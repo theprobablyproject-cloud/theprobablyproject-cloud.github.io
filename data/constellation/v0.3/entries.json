@@ -1,0 +1,164 @@
+{
+  "records": [
+    {
+      "entryType": "Atlas",
+      "id": "con_1294321a4caee414",
+      "publicRoute": "/alpha-clash-tcg-atlas",
+      "publicSummary": "A public-source research map of the publisher, game systems, rules, products, fictional universe, organized play and creator network.",
+      "status": "Phases 1–4 complete · Phase 5 creator network active; credit audit open",
+      "title": "Alpha Clash TCG Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_57fa0629e26fdb1c",
+      "publicRoute": "/research#atlases",
+      "publicSummary": "A developing map of the storyworld, its creative contributors and production relationships, beginning with an initial discovery tranche.",
+      "status": "Active research build · Not complete",
+      "title": "Astria Legends Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_657a73a86ef4608d",
+      "publicRoute": "/research#atlases",
+      "publicSummary": "A franchise-wide research map of Keisuke Itagaki’s Baki manga and adaptations: publication chronology, characters, story arcs, martial arts, fights, editions and production credits.",
+      "status": "Foundation established · Research in development",
+      "title": "Baki Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_748c2c00270840ec",
+      "publicRoute": "/comics-creators-atlas",
+      "publicSummary": "A source-backed index of comic creators, professional roles, work-specific credits, collaborations and the people behind the finished page. Credit roles and exact works remain separate.",
+      "status": "Charter established · Data ingestion in progress",
+      "title": "Getting Closer to Comics Creators Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_ee82671164c6444c",
+      "publicRoute": "/rippaverse-atlas",
+      "publicSummary": "A research view of the independent comics publisher, its connected titles and creators, its publishing history and its media network.",
+      "status": "Broad Atlas scope paused; bounded Release Radar work only",
+      "title": "Rippaverse Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_839f0d4c106d3967",
+      "publicRoute": "/research#atlases",
+      "publicSummary": "A title-by-title map of filmmaker Scott B. Hansen’s screen work, with director, producer, writer and company credits assessed as distinct roles.",
+      "status": "Active research · Individual credit verification in progress",
+      "title": "Scott Hansen Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_466d279f88d2867d",
+      "publicRoute": "/research#atlases",
+      "publicSummary": "A career and creative-work map spanning acting, comedy, voice performance, music, recordings, live work and collaborations.",
+      "status": "Seed charter active · Tracklist and metadata checks open",
+      "title": "Stephen Kramer Glickman Atlas"
+    },
+    {
+      "entryType": "Atlas",
+      "id": "con_20fc75e31b987f6a",
+      "publicRoute": "/dick-tracy-atlas",
+      "publicSummary": "A connected reference to the strip’s publication history, creative periods, contributors, syndication, collected editions, archives and reader access.",
+      "status": "Active research · Access and reproduction questions open",
+      "title": "The Dick Tracy Atlas"
+    },
+    {
+      "id": "con_08aa02c530c6e8ed",
+      "title": "The French Baron — Creator & Graphic-Novel Research Cluster",
+      "entryType": "Research Cluster",
+      "status": "Research cluster · Book 1 publication and producer node candidates prepared; standalone article not currently published",
+      "publicSummary": "A source-led cluster connecting the campaign-announced The French Baron — Book 1 publication, the Chuck Dixon creator profile and Jean-François Cavelier's property-level creator record. Publication, fulfillment and individual credit claims remain source-specific.",
+      "publicRoute": "/editorial-web.html#node-ewn_3da15e1a76d103e5",
+      "editorialWebIds": [
+        "ewn_cef09c724f9843a6",
+        "ewn_1761c9545c50d920",
+        "ewn_3da15e1a76d103e5"
+      ]
+    },
+    {
+      "id": "con_eab7b27c8c953957",
+      "title": "Sasha / Scarlet (DC Comics character)",
+      "entryType": "Character",
+      "status": "Published · Mainline continuity · Identity and issue #4 sidekick relationship verified",
+      "publicSummary": "Sasha / Scarlet is a mainline DC character in the 2009 Batman and Robin storyline. DC identifies Scarlet as Red Hood's sidekick in #4; the Grand Comics Database indexes Scarlet as Sasha and Red Hood as Jason Todd. Distinct from Sasha Bordeaux and Gan.",
+      "publicRoute": "/editorial-web#node-ewn_8f8cf4f282f96c9e",
+      "editorialWebIds": [
+        "ewn_8f8cf4f282f96c9e",
+        "ewn_4f8736568d60475a"
+      ]
+    },
+    {
+      "id": "con_6756853d6890f8c7",
+      "title": "Gan (Batman: White Knight continuity)",
+      "entryType": "Character",
+      "status": "Published · White Knight continuity · Publisher-synopsis identity verified",
+      "publicSummary": "Gan is a character in Sean Murphy's Batman: White Knight continuity. DC's official Red Hood #1 synopsis identifies her as a local girl from East Backport who seeks Jason Todd's help. Distinct from mainline Sasha / Scarlet and Sasha Bordeaux.",
+      "publicRoute": "/editorial-web#node-ewn_ed9d2afb07107764",
+      "editorialWebIds": [
+        "ewn_ed9d2afb07107764",
+        "ewn_ab181a49a317e2d3"
+      ]
+    },
+    {
+      "id": "con_9b6d2f4a1c8e7305",
+      "title": "Dick Grayson / Robin / Nightwing (DC Comics character)",
+      "entryType": "Character",
+      "status": "Published · Mainline continuity · Identity and Robin-to-Nightwing transition verified",
+      "publicSummary": "Dick Grayson is DC's original Robin and later becomes Nightwing. Robin and Nightwing are identities of one person; the Robin mantle is shared by distinct characters. Verified connections: Bruce Wayne as guardian and mentor; Jason Todd as successor in the mainline Robin mantle.",
+      "publicRoute": "/editorial-web#node-ewn_6f4b2d91a8c7e305",
+      "editorialWebIds": [
+        "ewn_6f4b2d91a8c7e305",
+        "ewn_e1a476479757bea6",
+        "ewn_4f8736568d60475a"
+      ]
+    },
+    {
+      "id": "con_20261211d01a0001",
+      "title": "Tim Drake / Robin III (DC Comics character)",
+      "entryType": "Character",
+      "status": "Candidate for first-site publication · core identity verified; research coverage remains partial",
+      "publicSummary": "Tim Drake is the third Robin in mainline DC Comics continuity and later operates as Red Robin. His succession links to Jason Todd and Damian Wayne are contextual mantle history, not direct personal relationships.",
+      "editorialWebIds": [
+        "ewn_9b3e7a61c4d820f5"
+      ],
+      "publicRoute": "/editorial-web.html#node-ewn_9b3e7a61c4d820f5"
+    },
+    {
+      "entryType": "Person",
+      "id": "con_3b4ec163ac2941fb",
+      "publicRoute": "/nodes/chester-gould.html",
+      "publicSummary": "Creator of the syndicated Dick Tracy newspaper comic strip. Core identity and creator credit are supported; complete bibliography remains open.",
+      "status": "Partially verified · core identity supported",
+      "title": "Chester Gould",
+      "editorialWebIds": [
+        "ewn_cb20261215000001"
+      ]
+    },
+    {
+      "entryType": "Organization",
+      "id": "con_02c40bd78d4c4cac",
+      "publicRoute": "/nodes/dc-studios.html",
+      "publicSummary": "Film, television and animation studio division. Current internal structure and project-level production boundaries remain under research.",
+      "status": "Partially verified · internal structure remains open",
+      "title": "DC Studios",
+      "editorialWebIds": [
+        "ewn_cb20261215000002"
+      ]
+    },
+    {
+      "entryType": "Organization",
+      "id": "con_7d1b501c18314053",
+      "publicRoute": "/nodes/infinite-horizons-arcade.html",
+      "publicSummary": "Retro arcade and community venue in Tucker, Georgia. Business identity is supported; published street addresses conflict.",
+      "status": "Partially verified · street address unresolved",
+      "title": "Infinite Horizons Arcade",
+      "editorialWebIds": [
+        "ewn_cb20261215000003"
+      ]
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sourceVersion": "0.3"
+}
