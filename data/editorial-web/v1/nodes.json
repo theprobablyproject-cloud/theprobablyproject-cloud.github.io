@@ -1398,7 +1398,11 @@
       "name": "Eric July",
       "nodeType": "Person",
       "primaryDomain": "Music / Comics",
-      "verificationStatus": "Verified"
+      "verificationStatus": "Verified",
+      "relatedNodeIds": [
+        "ewn_cb20261215000005",
+        "ewn_cb20261215000006"
+      ]
     },
     {
       "canonicalUrl": "https://www.dc.com/talent/joe-quesada",
@@ -1447,7 +1451,10 @@
       "name": "Infinite Horizons Arcade",
       "nodeType": "Organization",
       "primaryDomain": "Games & Interactive Media",
-      "verificationStatus": "Partially Verified"
+      "verificationStatus": "Partially Verified",
+      "relatedNodeIds": [
+        "ewn_cb20261215000004"
+      ]
     },
     {
       "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/infinite-realities-comics.html",
