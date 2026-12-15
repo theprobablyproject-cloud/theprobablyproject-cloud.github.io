@@ -147,7 +147,10 @@
       "name": "Rippaverse",
       "nodeType": "Organization",
       "primaryDomain": "Comics",
-      "verificationStatus": "Verified"
+      "verificationStatus": "Verified",
+      "recordState": "SUPERSEDED_CANDIDATE",
+      "supersededBy": "ewn_cb20261215000006",
+      "supersededOn": "2026-12-15"
     },
     {
       "id": "ewn_1e0737c825a1dddd",
@@ -1445,6 +1448,79 @@
       "nodeType": "Organization",
       "primaryDomain": "Games & Interactive Media",
       "verificationStatus": "Partially Verified"
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/infinite-realities-comics.html",
+      "id": "ewn_cb20261215000004",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "name": "Infinite Realities Comics",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics & Games Retail",
+      "verificationStatus": "Partially Verified",
+      "description": "Independent comics-and-games retailer and community hub in Tucker, Georgia. Retail scope and public location are supported; legal entity and full ownership chronology remain open.",
+      "descriptionSourceUrls": [
+        "https://infiniterealitiescomics.com/",
+        "https://www.tuckerga.gov/intuckers/january-2019/business-of-the-month-infinite-realities/",
+        "https://www.ajc.com/arts-entertainment/2026/08/at-tuckers-new-retro-arcade-owners-want-all-players-to-feel-like-winners/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261215000003"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/for-canon-sake.html",
+      "id": "ewn_cb20261215000005",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_6b9256bba4f61c78"
+      ],
+      "name": "For Canon’s Sake",
+      "nodeType": "Source / Publication",
+      "primaryDomain": "Comics / Podcast / Media",
+      "verificationStatus": "Partially Verified",
+      "description": "Podcast hosted by Eric July, launched in 2019 and relaunched on the Rippaverse Podcast Network in December 2026. Legacy feed continuity remains partially verified.",
+      "descriptionSourceUrls": [
+        "https://rippaverse.com/podcasts/for-canon-sake/",
+        "https://rippaverse.com/podcasts/for-canon-sake/about/",
+        "https://ericdjuly.com/about/",
+        "https://rippaverse.com/podcasts/"
+      ],
+      "relatedNodeIds": [
+        "ewn_fd39f5f50c40e6f7",
+        "ewn_cb20261215000006"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/rippaverse.html",
+      "id": "ewn_cb20261215000006",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "name": "Rippaverse",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics",
+      "verificationStatus": "Partially Verified",
+      "description": "Independent comic-book and graphic-novel publisher founded by Eric July. Imprints and Hachette distribution are supported; founding chronology and legal formation remain unresolved.",
+      "descriptionSourceUrls": [
+        "https://rippaverse.com/about/",
+        "https://www.hachettebookgroup.com/articles/hachette-book-group-announces-rippaverse-publishing-as-new-third-party-sales-and-distribution-partner/",
+        "https://rippaverse.com/rippaverse-expands-globally-with-hachette-deal/"
+      ],
+      "relatedNodeIds": [
+        "ewn_fd39f5f50c40e6f7",
+        "ewn_cb20261215000005"
+      ],
+      "supersedes": [
+        "ewn_1c614dcc3c7e05f6"
+      ]
     }
   ]
 }

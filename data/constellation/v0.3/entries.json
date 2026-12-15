@@ -157,8 +157,41 @@
       "editorialWebIds": [
         "ewn_cb20261215000003"
       ]
+    },
+    {
+      "entryType": "Organization",
+      "id": "con_cb20261215000004",
+      "publicRoute": "/nodes/infinite-realities-comics.html",
+      "publicSummary": "Independent comics-and-games retailer and community hub in Tucker, Georgia. Its public retail scope and location are supported; legal entity and full ownership chronology remain open.",
+      "status": "Partially verified · retailer identity and location supported",
+      "title": "Infinite Realities Comics",
+      "editorialWebIds": [
+        "ewn_cb20261215000004"
+      ]
+    },
+    {
+      "entryType": "Source / Publication",
+      "id": "con_cb20261215000005",
+      "publicRoute": "/nodes/for-canon-sake.html",
+      "publicSummary": "Podcast hosted by Eric July, launched in 2019 and relaunched on the Rippaverse Podcast Network in December 2026. Legacy feed continuity remains partially verified.",
+      "status": "Partially verified · show identity and relaunch supported",
+      "title": "For Canon’s Sake",
+      "editorialWebIds": [
+        "ewn_cb20261215000005"
+      ]
+    },
+    {
+      "entryType": "Organization",
+      "id": "con_cb20261215000006",
+      "publicRoute": "/nodes/rippaverse.html",
+      "publicSummary": "Independent comic-book and graphic-novel publisher founded by Eric July. Imprints and Hachette distribution are supported; founding chronology and legal formation remain unresolved.",
+      "status": "Partially verified · publisher identity and distribution supported",
+      "title": "Rippaverse",
+      "editorialWebIds": [
+        "ewn_cb20261215000006"
+      ]
     }
   ],
   "schemaVersion": "1.0.0",
-  "sourceVersion": "0.3"
+  "sourceVersion": "0.4"
 }
