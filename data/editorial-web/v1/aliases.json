@@ -1,0 +1,117 @@
+{
+  "records": [
+    {
+      "id": "ewa_dfe516a141c50b3c",
+      "alias": "Batman",
+      "canonicalNodeId": "ewn_e1a476479757bea6",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Bruce Wayne's primary superhero identity in mainline DC Comics. This is an identity/persona of Bruce Wayne, not a separate character node or a general mantle record."
+    },
+    {
+      "id": "ewa_9b6d2f4a1c8e7305",
+      "alias": "Robin",
+      "canonicalNodeId": "ewn_6f4b2d91a8c7e305",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Dick Grayson's original superhero identity in mainline DC Comics. This alias is scoped to Dick's tenure and is not a generic node for the Robin mantle or for other characters who held it."
+    },
+    {
+      "id": "ewa_9b6d2f4a1c8e7306",
+      "alias": "Nightwing",
+      "canonicalNodeId": "ewn_6f4b2d91a8c7e305",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Dick Grayson's later superhero identity after leaving the Robin role. This is an identity of Dick Grayson, not a separate person node."
+    },
+    {
+      "id": "ewa_9b6d2f4a1c8e7307",
+      "alias": "Richard John Grayson",
+      "canonicalNodeId": "ewn_6f4b2d91a8c7e305",
+      "aliasKind": "Alternate Name",
+      "verificationStatus": "Verified",
+      "scope": "Full-name variant indexed for Dick Grayson by the Grand Comics Database."
+    },
+    {
+      "id": "ewa_2e6f4a8c1d9b7501",
+      "alias": "Robin (Damian Wayne)",
+      "canonicalNodeId": "ewn_2e6f4a8c1d9b7305",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Mainline DC Comics identity held by Damian Wayne. Qualified to distinguish Damian's Robin tenure from Dick Grayson's original Robin identity and other distinct holders of the shared mantle; not a separate person node."
+    },
+    {
+      "id": "ewa_20261211d01a0001",
+      "alias": "Robin III",
+      "canonicalNodeId": "ewn_9b3e7a61c4d820f5",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Tim Drake's third Robin identity in mainline DC Comics continuity; distinct from Dick Grayson's and Damian Wayne's uses of the Robin mantle."
+    },
+    {
+      "id": "ewa_20261211d01a0002",
+      "alias": "Red Robin",
+      "canonicalNodeId": "ewn_9b3e7a61c4d820f5",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Tim Drake's later superhero identity after his Robin tenure; not a separate person node."
+    },
+    {
+      "id": "ewa_2026121200000001",
+      "alias": "Batgirl",
+      "canonicalNodeId": "ewn_5c4b2a91d7e6038f",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Cassandra Cain's tenure as the fourth Batgirl in mainline DC Comics. Batgirl is a shared legacy mantle, not a unique identity or a separate Cassandra node."
+    },
+    {
+      "id": "ewa_2026121200000002",
+      "alias": "Orphan",
+      "canonicalNodeId": "ewn_5c4b2a91d7e6038f",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Later identity used by Cassandra Cain; explicitly identified by DC's official Cassandra Cain profile."
+    },
+    {
+      "id": "ewa_2026121200000003",
+      "alias": "Black Bat",
+      "canonicalNodeId": "ewn_5c4b2a91d7e6038f",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Identity mapped to Cassandra Cain by the Grand Comics Database. Exact chronology and issue-level scope remain open research."
+    },
+    {
+      "id": "ewa_2026121200000004",
+      "alias": "Kasumi",
+      "canonicalNodeId": "ewn_5c4b2a91d7e6038f",
+      "aliasKind": "Fictional Identity / Mantle",
+      "verificationStatus": "Verified",
+      "scope": "Additional identity mapped to Cassandra Cain by the Grand Comics Database. Exact chronology and continuity scope remain open research."
+    },
+    {
+      "id": "ewa_cb20261212000001",
+      "alias": "Faye Black",
+      "canonicalNodeId": "ewn_cb20261212000001",
+      "aliasKind": "Pen Name",
+      "verificationStatus": "Verified",
+      "scope": "Public author byline used by Carrow Brown for selected prose work. Carrow Brown's own author profile states she writes as Carrow Brown and Faye Black; the Fine Print product page identifies Faye Black as author. This is an alias, not a separate person node."
+    },
+    {
+      "id": "ewa_cb20261212000002",
+      "alias": "67 North",
+      "canonicalNodeId": "ewn_cb20261212000002",
+      "aliasKind": "Former Band Name",
+      "verificationStatus": "Verified",
+      "scope": "Earlier name used by the St. Louis band before the Big Blue Monkey period and the adoption of Story of the Year; exact transition date is not established."
+    },
+    {
+      "id": "ewa_cb20261212000003",
+      "alias": "Big Blue Monkey",
+      "canonicalNodeId": "ewn_cb20261212000002",
+      "aliasKind": "Former Band Name",
+      "verificationStatus": "Verified",
+      "scope": "Earlier name used by the same St. Louis band before Story of the Year was in use by 2002; not a separate current band node."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}
