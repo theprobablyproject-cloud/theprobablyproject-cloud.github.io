@@ -57,7 +57,7 @@ function categoryFor(record){return CATEGORY_BY_TYPE[record.entryType]||"Unclass
 function searchText(record){
  const linked=(record.editorialWebIds||[]).map(id=>{
   const node=nodesById.get(id);
-  return node?[node.name,node.description,...(aliasesByNode.get(id)||[])].join(" "):"";
+  return node?[node.name,...(aliasesByNode.get(id)||[])].join(" "):"";
  }).join(" ");
  return norm([record.title,record.entryType,record.publicSummary,record.status,record.id,linked].join(" "));
 }
