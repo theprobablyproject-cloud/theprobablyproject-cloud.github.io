@@ -21,6 +21,7 @@ const VERIFIED_PATHS=new Set([
  "/rippaverse-atlas.html",
  "/dick-tracy-atlas.html",
  "/editorial-web.html",
+ "/research.html",
  "/nodes/chester-gould.html",
  "/nodes/dc-studios.html",
  "/nodes/infinite-horizons-arcade.html",
@@ -33,7 +34,8 @@ const ROUTE_ALIASES={
  "/comics-creators-atlas":"/comics-creators-atlas.html",
  "/rippaverse-atlas":"/rippaverse-atlas.html",
  "/dick-tracy-atlas":"/dick-tracy-atlas.html",
- "/editorial-web":"/editorial-web.html"
+ "/editorial-web":"/editorial-web.html",
+ "/research":"/research.html"
 };
 const norm=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase();
 let records=[];
@@ -50,7 +52,7 @@ function resolveRoute(raw){
  const fragment=hashAt<0?"":raw.slice(hashAt+1);
  const path=ROUTE_ALIASES[sourcePath]||sourcePath;
  if(!VERIFIED_PATHS.has(path))return null;
- if(fragment&&!anchorIds.has(fragment))return null;
+ if(fragment&&!(path==="/research.html"&&fragment==="atlases")&&!anchorIds.has(fragment))return null;
  return path+(fragment?"#"+fragment:"");
 }
 function categoryFor(record){return CATEGORY_BY_TYPE[record.entryType]||"Unclassified";}
@@ -150,11 +152,12 @@ function render(){
   actions.className="registry-card-actions";
   const primaryRoute=resolveRoute(record.publicRoute);
   if(primaryRoute){
-   actions.append(makeLink(primaryRoute,record.entryType==="Atlas"?"Open Atlas framework →":"Open canonical record →"));
+   const atlasIndex=record.entryType==="Atlas"&&primaryRoute==="/research.html#atlases";
+   actions.append(makeLink(primaryRoute,atlasIndex?"View Atlas project status →":record.entryType==="Atlas"?"Open Atlas framework →":"Open canonical record →"));
    if(record.entryType==="Atlas"){
     const note=document.createElement("span");
     note.className="registry-unresolved";
-    note.textContent="Framework page · research content not yet loaded";
+    note.textContent=atlasIndex?"Project index · dedicated Atlas page not yet published":"Framework page · research content not yet loaded";
     actions.append(note);
    }
   }else{
