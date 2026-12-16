@@ -150,7 +150,13 @@ function render(){
   actions.className="registry-card-actions";
   const primaryRoute=resolveRoute(record.publicRoute);
   if(primaryRoute){
-   actions.append(makeLink(primaryRoute,"Open canonical record →"));
+   actions.append(makeLink(primaryRoute,record.entryType==="Atlas"?"Open Atlas framework →":"Open canonical record →"));
+   if(record.entryType==="Atlas"){
+    const note=document.createElement("span");
+    note.className="registry-unresolved";
+    note.textContent="Framework page · research content not yet loaded";
+    actions.append(note);
+   }
   }else{
    const unresolved=document.createElement("span");
    unresolved.className="registry-unresolved";
