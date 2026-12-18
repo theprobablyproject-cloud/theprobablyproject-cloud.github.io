@@ -14,3 +14,6 @@ main{min-height:65vh}.breadcrumbs{padding:1.1rem var(--gutter) 0;max-width:var(-
 @media(max-width:420px){.wordmark{grid-template-columns:1.7rem auto;column-gap:.45rem}.wordmark-name{font-size:.65rem;letter-spacing:.1em}.wordmark-sub{font-size:.5rem;letter-spacing:.07em}.menu-toggle{padding:.4rem .55rem}}
 @media(max-width:720px){.site-header{grid-template-columns:1fr auto}.menu-toggle{display:block;grid-column:2;grid-row:1}.primary-nav{display:none;grid-column:1/-1;grid-row:2;flex-direction:column;align-items:stretch;gap:.2rem;padding:.6rem 0}.primary-nav.open{display:flex}.primary-nav a{padding:.65rem 0;border-bottom:1px solid rgba(232,220,197,.18)}.global-search{grid-column:1/-1;grid-row:3;width:100%}.hero{grid-template-columns:1fr}.hero-note{max-width:30rem}.path-grid{grid-template-columns:1fr}.section-heading{display:block}.result-card{grid-template-columns:1fr;gap:.35rem}.record-sections{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr}.footer-bottom{display:block}.footer-bottom span{display:block;margin:.4rem 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Omega: global search paused until a verified public index is ready. */
+.global-search{display:none!important}
