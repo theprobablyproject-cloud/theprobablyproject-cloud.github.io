@@ -1,0 +1,1824 @@
+{
+  "schemaVersion": "1.0.0",
+  "flight": "06",
+  "parentBranch": "omega/flight-05-projection-reconciliation",
+  "parentCommit": "beb463c081b52c2518fc5aabddea6dfce4bc1007",
+  "branch": "omega/flight-06-canonical-id-ledger",
+  "snapshot": {
+    "registryRecords": 19,
+    "nodeDataRecords": 95,
+    "aliasRecords": 14,
+    "publishedNodeDetailFiles": 40,
+    "directoryCards": 37,
+    "unprojectedDataOnlyRecords": 72,
+    "orphanDirectoryIds": 14
+  },
+  "canonicalIdReconciliation": {
+    "proposedMappings": [
+      {
+        "id": "ewn_43626e12f4ec816aa2cfc4a5634ab3f1",
+        "name": "Vietnam",
+        "detailPage": "nodes/vietnam.html",
+        "proposedNodeType": "Country / Nation",
+        "proposedDomain": "Southeast Asia",
+        "pageStatus": "Bounded country-context profile",
+        "sourceEvidenceUrls": [
+          "https://assets.publishing.service.gov.uk/media/6a3a740deaee00074150f25f/Vietnam_Toponymic_Factfile.pdf",
+          "https://www.ncbi.nlm.nih.gov/books/NBK620912/",
+          "https://link.springer.com/chapter/10.1007/978-981-13-0743-0_2",
+          "https://academic.oup.com/book/48569/chapter-abstract/421415153"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical record; page also has canonical URL.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_cb20261213000004",
+        "name": "Dick Tracy",
+        "detailPage": "nodes/dick-tracy.html",
+        "proposedNodeType": "Fictional character / Person",
+        "proposedDomain": "Comics / newspaper strip",
+        "pageStatus": "Partially verified",
+        "sourceEvidenceUrls": [
+          "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/mid-twentieth-century-1930s-to-1960s/detective-dick-tracy/",
+          "https://www.dicktracymuseum.com/timeline-1",
+          "https://www.dicktracymuseum.com/biography",
+          "https://aspace.lib.uiowa.edu/repositories/2/archival_objects/526617"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical record; creator and chronology claims source-attributed.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_cb20261214000010",
+        "name": "Static — Virgil Hawkins",
+        "detailPage": "nodes/static-virgil-hawkins.html",
+        "proposedNodeType": "Fictional character / Person",
+        "proposedDomain": "Comics / Milestone",
+        "pageStatus": "Partially Verified; text-only/noindex posture",
+        "sourceEvidenceUrls": [
+          "https://www.dc.com/characters/static",
+          "https://www.loc.gov/exhibitions/geppi-gems/about-this-exhibition/superheroes/dc-comics/static/",
+          "https://www.comics.org/character/17496/",
+          "https://www.dc.com/tv/static-shock-2000-2004"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical record; page explicitly says no semantic graph edges in this release.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_42a26e12f4ec818aa185e65bbae2c9b1",
+        "name": "Tea Lam's Corner",
+        "detailPage": "nodes/tea-lams-corner.html",
+        "proposedNodeType": "Business / Restaurant",
+        "proposedDomain": "Food & Culinary",
+        "pageStatus": "Partially verified; bounded identity profile",
+        "sourceEvidenceUrls": [
+          "https://linktr.ee/tealamscorner",
+          "https://www.clover.com/online-ordering/3WMEZ186Z13Y1",
+          "https://diggwinnett.com/small-business-spotlight-tea-lams-corner/",
+          "https://www.gwinnettcounty.gov/content/LocalUser/dwruser/BackflowCustomerList/Back_Flow_Listing.pdf"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical Notion record; no semantic edge asserted.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_43626e12f4ec81728490d6c7fe7a153f",
+        "name": "Bánh mì",
+        "detailPage": "nodes/banh-mi.html",
+        "proposedNodeType": "Dish / food tradition",
+        "proposedDomain": "Food & Culinary",
+        "pageStatus": "Evidence-qualified public article",
+        "sourceEvidenceUrls": [
+          "https://link.springer.com/chapter/10.1007/978-981-13-0743-0_2",
+          "https://www.jstor.org/stable/10.7312/sing21368.7",
+          "https://doi.org/10.1080/15528014.2023.2263986",
+          "https://govietnam.travel/en/food/banh-mi/"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical Notion record; canonical page URL exists.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_cb20261214000008",
+        "name": "Big Time Rush",
+        "detailPage": "nodes/big-time-rush.html",
+        "proposedNodeType": "Music group / Collective",
+        "proposedDomain": "Music",
+        "pageStatus": "Partially verified",
+        "sourceEvidenceUrls": [
+          "https://www.allmusic.com/artist/big-time-rush-mn0002534053/biography",
+          "https://paramountglobalcontent.com/title/big-time-rush",
+          "https://www.paramountpressexpress.com/nickelodeon/shows/big-time-rush",
+          "https://www.grammy.com/news/big-time-rush-songs-memories-stories-dale-pa-ya-spanglish-boyfriend-worldwide-the-turd-song-interview-tour-reunion/"
+        ],
+        "mappingAssessment": "PROVISIONAL: exact ID is present on the Editorial Web directory card, but the detail page inspected does not repeat a canonical node ID. Do not ingest until that ID is confirmed in the originating record.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_7d8b3c2a91f604e5",
+        "name": "Onyx Rayne — Book 1",
+        "detailPage": "nodes/onyx-rayne-book-1.html",
+        "proposedNodeType": "Comic publication / Creative Work",
+        "proposedDomain": "Comics / Graphic Novel",
+        "pageStatus": "Identity verified; bibliographic maturity partially verified",
+        "sourceEvidenceUrls": [
+          "https://danielles-games.itch.io/onyx-rayne-book-1",
+          "https://www.lulu.com/shop/danielle-fuller/onyx-rayne/ebook/product-dy4jgz4.html",
+          "https://globalcomix.com/c/onyx-rayne"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical node record; page explicitly records Book 1 → Onyx Rayne series.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_4c6f2a91d8b735e0",
+        "name": "Onyx Rayne — Book 2",
+        "detailPage": "nodes/onyx-rayne-book-2.html",
+        "proposedNodeType": "Comic publication / Creative Work",
+        "proposedDomain": "Comics / Graphic Novel",
+        "pageStatus": "Identity verified; bibliographic maturity partially verified",
+        "sourceEvidenceUrls": [
+          "https://www.lulu.com/shop/danielle-fuller/onyx-rayne-book-2/ebook/product-w4g69vq.html",
+          "https://globalcomix.com/c/onyx-rayne"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical node record; page explicitly records Book 2 → Onyx Rayne series.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_cb20261213000005",
+        "name": "Max Allan Collins",
+        "detailPage": "nodes/max-allan-collins.html",
+        "proposedNodeType": "Person / Creator",
+        "proposedDomain": "Comics / Literature / Film",
+        "pageStatus": "Curated profile; broader credits selective",
+        "sourceEvidenceUrls": [
+          "https://aspace.lib.uiowa.edu/agents/people/1121",
+          "https://www.lib.uiowa.edu/scua/msc/tomsc550/msc500/msc500.htm",
+          "https://privateeyewriters.com/2025/06/03/150/",
+          "https://www.prnewswire.com/news-releases/mystery-writers-of-america-announces-2017-grand-masters-max-allan-collins-and-ellen-hart-plus-2017-raven-and-ellery-queen-award-winners-300369107.html"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical node record; first-site review release wording retained.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_cb20261214000007",
+        "name": "Denys Cowan",
+        "detailPage": "nodes/denys-cowan.html",
+        "proposedNodeType": "Person / Creator",
+        "proposedDomain": "Comics / Animation",
+        "pageStatus": "Published on Cloudflare Pages",
+        "sourceEvidenceUrls": [
+          "https://www.denyscowanart.com/about/",
+          "https://www.comic-con.org/awards/eisner-awards/hall-of-fame/",
+          "https://www.ubcpress.ca/conversations-with-denys-cowan",
+          "https://www.dc.com/talent/denys-cowan"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical node record; page canonical URL points to Cloudflare Pages.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_43626e12f4ec817facb8fb3c519df281",
+        "name": "Korero Press",
+        "detailPage": "nodes/korero-press.html",
+        "proposedNodeType": "Organization / Publisher",
+        "proposedDomain": "Comics publishing / Visual culture",
+        "pageStatus": "Partially Verified",
+        "sourceEvidenceUrls": [
+          "https://find-and-update.company-information.service.gov.uk/company/08517047",
+          "https://www.koreropress.com/about-us/",
+          "https://www.koreropress.com/sales-and-distribution/",
+          "https://www.ipgbook.com/korero-press-publisher-KRP.php"
+        ],
+        "mappingAssessment": "Exact ID embedded in page canonical Notion record; canonical URL points to Cloudflare Pages.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_20261215a1b00e01",
+        "name": "Rhinestone Monster",
+        "detailPage": "nodes/rhinestone-monster.html",
+        "proposedNodeType": "Creative Work / Album",
+        "proposedDomain": "Music",
+        "pageStatus": "Partially Verified",
+        "sourceEvidenceUrls": [
+          "https://stephenglickman.lnk.to/rhinestonemonster",
+          "https://open.spotify.com/embed/album/0Bxs7pWQZhImhXxcNRiLZV",
+          "https://music.amazon.com/albums/B0HM53RV51"
+        ],
+        "mappingAssessment": "Exact stable node ID embedded in page; artist and album relation stated in page.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_20261215a17e0001",
+        "name": "Arnold Schwarzenegger",
+        "detailPage": "nodes/arnold-schwarzenegger.html",
+        "proposedNodeType": "Person",
+        "proposedDomain": "Film / Public service",
+        "pageStatus": "Partially Verified",
+        "sourceEvidenceUrls": [
+          "https://www.schwarzenegger.com/bio/",
+          "https://governors.library.ca.gov/governor/arnold-schwarzenegger/",
+          "https://www.oceanfutures.org/news/press-releases/arnold-schwarzenegger-teams-up-with-jean-michel-cousteau",
+          "https://www.wondersofthesea3d.com/"
+        ],
+        "mappingAssessment": "Exact stable node ID embedded in page; film credit claims are source-attributed.",
+        "proposedCanonicalNodeRecord": false
+      },
+      {
+        "id": "ewn_20261215c0a57e01",
+        "name": "Cousteau Family",
+        "detailPage": "nodes/cousteau-family.html",
+        "proposedNodeType": "Family / Collective",
+        "proposedDomain": "Ocean exploration / Documentary",
+        "pageStatus": "Partially Verified",
+        "sourceEvidenceUrls": [
+          "https://www.oceanfutures.org/about/cousteau-family",
+          "https://www.oceanfutures.org/about/jean-michel-cousteau",
+          "https://www.oceanfutures.org/about/cousteau-family/celine-cousteau",
+          "https://www.oceanfutures.org/about/cousteau-family/fabien-cousteau",
+          "https://www.oceanfutures.org/exploration/films/wonders-of-the-sea-3d"
+        ],
+        "mappingAssessment": "Exact stable node ID embedded in page; participation is scoped to named family members.",
+        "proposedCanonicalNodeRecord": false
+      }
+    ],
+    "confirmedExactIdMatches": 13,
+    "provisionalAnchorOnlyMatches": 1,
+    "ingestPerformed": false,
+    "notes": [
+      "Thirteen detail pages repeat their exact directory ID in a canonical node/Notion/stable record section and contain source lists.",
+      "Big Time Rush's detail page does not repeat the directory ID; only the Editorial Web card supplies it. Keep provisional until the originating record confirms it.",
+      "No ID was truncated, regenerated, normalized, or substituted. Canonical node JSON was not modified."
+    ]
+  },
+  "relationshipLedger": {
+    "directionalEdges": [
+      {
+        "subjectId": "ewn_e1a476479757bea6",
+        "subjectName": "Bruce Wayne",
+        "predicate": "guardian_of",
+        "objectId": "ewn_4f8736568d60475a",
+        "objectName": "Jason Todd",
+        "continuity": "Mainline DC",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/characters/red-hood",
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_e1a476479757bea6",
+        "subjectName": "Bruce Wayne",
+        "predicate": "father_of",
+        "objectId": "ewn_2e6f4a8c1d9b7305",
+        "objectName": "Damian Wayne",
+        "continuity": "Mainline DC",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/characters/damian-wayne",
+          "https://www.dc.com/characters/batman"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_e1a476479757bea6",
+        "subjectName": "Bruce Wayne",
+        "predicate": "mentor_of",
+        "objectId": "ewn_9b3e7a61c4d820f5",
+        "objectName": "Tim Drake",
+        "continuity": "Mainline DC",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/characters/tim-drake"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_6f4b2d91a8c7e305",
+        "subjectName": "Dick Grayson",
+        "predicate": "mentor_and_temporary_partner_of",
+        "objectId": "ewn_2e6f4a8c1d9b7305",
+        "objectName": "Damian Wayne",
+        "continuity": "Batman Reborn / Mainline DC",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_8f8cf4f282f96c9e",
+        "subjectName": "Sasha / Scarlet",
+        "predicate": "sidekick_of",
+        "objectId": "ewn_4f8736568d60475a",
+        "objectName": "Jason Todd / Red Hood",
+        "continuity": "Mainline Batman and Robin (2009)",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4",
+          "https://www.comics.org/issue/42587/"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_4f8736568d60475a",
+        "subjectName": "Jason Todd",
+        "predicate": "mentor_of",
+        "objectId": "ewn_ed9d2afb07107764",
+        "objectName": "Gan",
+        "continuity": "Batman: White Knight continuity only",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-2",
+          "https://www.dc.com/blog/2022/11/15/sean-murphy-and-clay-mccormack-on-building-white-knights-bat-family"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_4f8736568d60475a",
+        "subjectName": "Jason Todd",
+        "predicate": "precedes_in_robin_mantle_sequence",
+        "objectId": "ewn_9b3e7a61c4d820f5",
+        "objectName": "Tim Drake",
+        "continuity": "Mainline DC; mantle history, not personal relationship",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_9b3e7a61c4d820f5",
+        "subjectName": "Tim Drake",
+        "predicate": "earlier_robin_mantle_holder_than",
+        "objectId": "ewn_2e6f4a8c1d9b7305",
+        "objectName": "Damian Wayne",
+        "continuity": "Mainline DC; Stephanie Brown intervenes; not immediate succession",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+          "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_43626e12f4ec816aa2cfc4a5634ab3f1",
+        "subjectName": "Vietnam",
+        "predicate": "qualified_cultural_historical_association_with",
+        "objectId": "ewn_43626e12f4ec81728490d6c7fe7a153f",
+        "objectName": "Bánh mì",
+        "continuity": "Country and food-tradition context; no exclusive-origin claim",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://link.springer.com/chapter/10.1007/978-981-13-0743-0_2",
+          "https://doi.org/10.1080/15528014.2023.2263986"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_7d8b3c2a91f604e5",
+        "subjectName": "Onyx Rayne — Book 1",
+        "predicate": "part_of",
+        "objectId": "ewn_bd49f5a4a8e37ac6",
+        "objectName": "Onyx Rayne",
+        "continuity": "Publication-series relation",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://globalcomix.com/c/onyx-rayne",
+          "https://danielles-games.itch.io/onyx-rayne-book-1"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_4c6f2a91d8b735e0",
+        "subjectName": "Onyx Rayne — Book 2",
+        "predicate": "part_of",
+        "objectId": "ewn_bd49f5a4a8e37ac6",
+        "objectName": "Onyx Rayne",
+        "continuity": "Publication-series relation",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://globalcomix.com/c/onyx-rayne",
+          "https://www.lulu.com/shop/danielle-fuller/onyx-rayne-book-2/ebook/product-w4g69vq.html"
+        ],
+        "reciprocityExpectation": "No reverse edge expected; predicate is directional.",
+        "publicationAction": "No automatic publication or graph mutation."
+      },
+      {
+        "subjectId": "ewn_cb20261213000004",
+        "subjectName": "Dick Tracy",
+        "predicate": "created_by",
+        "objectId": "ewn_cb20261215000001",
+        "objectName": "Chester Gould",
+        "continuity": "Original syndicated newspaper strip character / creator",
+        "verificationStatus": "Verified in source page's cited evidence; ledger transcription",
+        "evidencePage": "Existing node detail page and its Sources and evidence section",
+        "evidenceUrls": [
+          "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/mid-twentieth-century-1930s-to-1960s/detective-dick-tracy/",
+          "https://www.dicktracymuseum.com/biography"
+        ],
+        "reciprocityExpectation": "Directional work/character-to-creator edge; no reciprocal edge expected.",
+        "publicationAction": "No automatic publication or graph mutation."
+      }
+    ],
+    "unresolvedEndpointCandidates": [
+      {
+        "subjectId": "ewn_cb20261214000007",
+        "subjectName": "Denys Cowan",
+        "predicate": "contributor_to",
+        "objectId": null,
+        "objectName": "Nightwing (2016) #144",
+        "reason": "Page source records an issue-specific comics credit, but no canonical node for the issue is established in this audit.",
+        "evidenceUrls": [
+          "https://www.dc.com/comics/nightwing-2016/nightwing-2016-144"
+        ]
+      },
+      {
+        "subjectId": "ewn_20261215a17e0001",
+        "subjectName": "Arnold Schwarzenegger",
+        "predicate": "narrated",
+        "objectId": null,
+        "objectName": "Wonders of the Sea 3D",
+        "reason": "Film node absent from canonical node data; do not invent endpoint ID.",
+        "evidenceUrls": [
+          "https://www.wondersofthesea3d.com/",
+          "https://sansebastianfestival.com/2017/sections_and_films/official_selection/7/655566/in"
+        ]
+      },
+      {
+        "subjectId": "ewn_20261215a17e0001",
+        "subjectName": "Arnold Schwarzenegger",
+        "predicate": "produced",
+        "objectId": null,
+        "objectName": "Wonders of the Sea 3D",
+        "reason": "Film node absent from canonical node data; do not invent endpoint ID.",
+        "evidenceUrls": [
+          "https://www.wondersofthesea3d.com/",
+          "https://www.oceanfutures.org/news/press-releases/arnold-schwarzenegger-teams-up-with-jean-michel-cousteau"
+        ]
+      },
+      {
+        "subjectId": "ewn_20261215c0a57e01",
+        "subjectName": "Cousteau Family",
+        "predicate": "documentary_participant_in",
+        "objectId": null,
+        "objectName": "Wonders of the Sea 3D",
+        "reason": "Film node absent from canonical node data; page scopes participation to Jean-Michel, Céline and Fabien Cousteau.",
+        "evidenceUrls": [
+          "https://www.oceanfutures.org/exploration/films/wonders-of-the-sea-3d",
+          "https://www.oceanfutures.org/about/cousteau-family"
+        ]
+      },
+      {
+        "subjectId": "ewn_cb20261213000003",
+        "subjectName": "Stephen Kramer Glickman",
+        "predicate": "released",
+        "objectId": "ewn_20261215a1b00e01",
+        "objectName": "Rhinestone Monster",
+        "reason": "Album page states artist released album; album endpoint is proposed from the exact detail-page ID.",
+        "evidenceUrls": [
+          "https://stephenglickman.lnk.to/rhinestonemonster",
+          "https://open.spotify.com/embed/album/0Bxs7pWQZhImhXxcNRiLZV"
+        ],
+        "verificationStatus": "Source-backed candidate; subject node exists, album node proposed but not yet ingested."
+      }
+    ],
+    "limitations": [
+      "Only explicit, directionally worded claims with cited source support are entered as edges.",
+      "No reverse edges are inferred. Reciprocal expectation is predicate-specific; current pages do not provide a formal reciprocity schema.",
+      "Static / Virgil Hawkins explicitly states that no semantic graph edges are published in that release; no edges were inferred from co-mention or co-appearance.",
+      "No graph mutations were made."
+    ]
+  },
+  "dataOnlyClassification": {
+    "count": 72,
+    "publicationGate": "CLOSED",
+    "byNodeType": {
+      "Series / Franchise": 15,
+      "Creative Work": 12,
+      "Organization": 10,
+      "Person": 24,
+      "Film": 3,
+      "Character": 5,
+      "Collective / Group": 2,
+      "Creative Work / Planned Graphic Novel": 1
+    },
+    "byRecordState": {
+      "ACTIVE_OR_UNSPECIFIED": 71,
+      "SUPERSEDED_CANDIDATE": 1
+    },
+    "records": [
+      {
+        "canonicalUrl": "https://www.dc.com/comics/richard-dragon-2004/richard-dragon-7",
+        "id": "ewn_00b9183eb40c258b",
+        "lastVerified": "2026-11-25",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Richard Dragon (DC, 2004 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.comics.org/issue/59359/",
+        "id": "ewn_0316bb7d0f4671c4",
+        "lastVerified": "2026-11-25",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Robin (DC, 1993 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.youtube.com/watch?v=l4ciFmOCqIE",
+        "id": "ewn_087cb16a597d036d",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_c017832c93cdd66b"
+        ],
+        "name": "Reptile's Theme",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://cartoons.osu.edu/about/staff-directory",
+        "id": "ewn_08969290df37908b",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "The Ohio State University — Billy Ireland Cartoon Library & Museum",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.tylersmyth.com/",
+        "id": "ewn_0b6beb9d12c32703",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Tyler Smyth",
+        "nodeType": "Person",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/talent/rob-leigh",
+        "id": "ewn_0c8138e6ea0b0192",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Rob Leigh",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.youtube.com/watch?v=l4ciFmOCqIE",
+        "id": "ewn_0d1a784fbc6a305d",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_ea3b7a8eeb9c371b"
+        ],
+        "name": "Sonny Moore",
+        "nodeType": "Person",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic",
+        "id": "ewn_10d4ab2fec50fb4d",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Popular Monster (2019 single)",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.007.com/",
+        "id": "ewn_1314470270eb3491",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_e071d7b8ab26f729"
+        ],
+        "name": "James Bond (Eon cinematic franchise)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Film & Television",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/graphic-novels/batman-sword-of-azrael-1992/batman-sword-of-azrael",
+        "id": "ewn_1860fe21b6eb8e55",
+        "identityNature": "Fictional",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "name": "Jean-Paul Valley / Azrael",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://rippaverse.com/creator/eric-july/",
+        "id": "ewn_1c614dcc3c7e05f6",
+        "identityNature": "Real-world / Historical",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_6751b8809253b84b"
+        ],
+        "name": "Rippaverse",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "recordState": "SUPERSEDED_CANDIDATE",
+        "supersededBy": "ewn_cb20261215000006",
+        "supersededOn": "2026-12-15",
+        "flight06ProjectionClassification": "SUPERSEDED_CANDIDATE — RETAIN FOR HISTORY; DO NOT PROJECT",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_1e0737c825a1dddd",
+        "name": "Robin War",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.dc.com/graphic-novels/robin-war-2015/robin-war",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_8509081e8ad1054f"
+        ],
+        "description": "2015 DC crossover event collected in the 2016 Robin War graphic novel. DC's collection listing includes Red Hood/Arsenal #7 among its component stories, while the official Robin War #1 synopsis says Red Hood returns to Gotham amid conflict among the Robins. This node identifies the crossover's published scope, not a complete reading or issue-by-issue analysis.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/graphic-novels/robin-war-2015/robin-war",
+          "https://www.dc.com/comics/robin-war-2015/robin-war-1"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://skrillex.com/",
+        "id": "ewn_27cf363deda650da",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_ea3b7a8eeb9c371b"
+        ],
+        "name": "Skrillex",
+        "nodeType": "Person",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/blog/2016/04/18/the-dctv-secrets-of-gotham-ep-2-18-pinewood",
+        "id": "ewn_27f755790aeec292",
+        "identityNature": "Fictional",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "name": "Michael Washington Lane",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_2eb47126637d1f53",
+        "name": "Air Strike (2018) / Unbreakable Spirit",
+        "nodeType": "Film",
+        "primaryDomain": "Film / Television",
+        "canonicalUrl": "https://www.hi-fex.com/portfolio/unbreakable-spirit",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_e071d7b8ab26f729"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://library2.sdsu.edu/people/pamela-jackson",
+        "id": "ewn_338a2b56c961d3b2",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Pamela Jackson",
+        "nodeType": "Person",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.comics.org/issue/1635695/",
+        "id": "ewn_347376d192743f04",
+        "lastVerified": "2026-11-25",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Robin II: The Joker's Wild (DC, 1991 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/talent/carlos-d-anda",
+        "id": "ewn_353575723d19493c",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-08",
+        "name": "Carlos D'Anda",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Carlos D’Anda is a comic-book artist whose DC work includes Deathblow, Outsiders, Justice League, Suicide Squad, and Batman: Arkham City. He has served as both penciler and colorist on published comics.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/talent/carlos-d-anda"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://library.columbia.edu/about/staff/klg19.html",
+        "id": "ewn_3962dca91cd55dcd",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Karen Green",
+        "nodeType": "Person",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dcuniverseinfinite.com/comics/book/worldstorm-2006-1/f7fa4ea8-9c2d-42d3-bf4d-94e251266057",
+        "id": "ewn_3f40fcb2c4adbfe5",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_4846d0f99c766015"
+        ],
+        "name": "Worldstorm #1 (2006)",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://fallinginreverse.com/",
+        "id": "ewn_40f4716035b2f1f2",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Ronnie Radke",
+        "nodeType": "Person",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/16726930433939-Mortal-Kombat-1-FAQ",
+        "id": "ewn_41cbaa091ba02664",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_af9734a9eff68375"
+        ],
+        "name": "Mortal Kombat (video game franchise)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Video Games",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/blog/2016/10/04/warren-ellis-wildstorm-universe-return-to-dc",
+        "id": "ewn_429c95600c735f6c",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_6751b8809253b84b",
+          "ewl_bedd13e8ef700cd9"
+        ],
+        "name": "The Wild Storm (2017 relaunch)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/talent/jim-lee",
+        "id": "ewn_461986dbb2ff4fe9",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-08",
+        "name": "Jim Lee",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Jim Lee is a Korean-born American comic-book artist, writer, editor, and publisher. He co-founded Image Comics and founded WildStorm Productions; he is now DC’s president, publisher, and chief creative officer, while remaining known for work such as X-Men, Batman: Hush, and Superman: For Tomorrow.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/talent/jim-lee",
+          "https://carnegie.org/great-immigrants/jim-lee/"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_4741f18ca028dfa6",
+        "name": "Fields of Gold (2023)",
+        "nodeType": "Film",
+        "primaryDomain": "Film / Television",
+        "canonicalUrl": "https://watch.plex.tv/en-GB/movie/fields-of-gold-2023/credits",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_e071d7b8ab26f729"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.onipress.com/about",
+        "id": "ewn_4a8bfc05f33cde46",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_6751b8809253b84b"
+        ],
+        "name": "Oni Press",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics publishing",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://library.columbia.edu/about/staff/klg19.html",
+        "id": "ewn_4d2498fe8def212d",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Columbia University Libraries — Rare Book & Manuscript Library",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://charlesmassabo.com/music-producer",
+        "id": "ewn_5485e3adabd21b33",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Charles Massabo",
+        "nodeType": "Person",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_54ab2dcaf018d5c0",
+        "name": "Guillaume Saint-Jacques de Montalent — The French Baron",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictional Character",
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "description": "Guillaume Saint-Jacques de Montalent is a medieval Templar/Crusader knight of royal blood who becomes immortal after drinking sacred wine discovered beneath a chapel in Jerusalem. The campaign presents him as an immortal force for good who fights for justice and peace across the centuries.",
+        "descriptionSourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "appearance": {
+          "status": "Not documented",
+          "summary": "The reviewed public campaign text identifies this character but does not provide a sufficiently specific visual description. No appearance details are inferred.",
+          "scope": "Campaign copy reviewed; individual issue/page appearances and visual reference still require verification.",
+          "sourceUrls": [
+            "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+          ]
+        },
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/comics/deathblow-2006/deathblow-1",
+        "id": "ewn_571b430456451b07",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Deathblow #1 (DC/WildStorm, 2006 series)",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.watertower-music.com/release/mortal-kombat-songs-inspired-by-the-warriors/",
+        "id": "ewn_5f911a24d2097a15",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_5ca3fee228d3bbae"
+        ],
+        "name": "Mortal Kombat: Songs Inspired by the Warriors",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.bgsu.edu/library/pcl/contact.html",
+        "id": "ewn_610c002955b2acc8",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Sasha Kim",
+        "nodeType": "Person",
+        "primaryDomain": "Popular culture / cross-media archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_62ab7872426bd35e",
+        "name": "Batman: War Games",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-one",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_8509081e8ad1054f"
+        ],
+        "description": "2004 Batman crossover event collected in multiple volumes. DC's official collected-edition listings document constituent stories across Batman, Detective Comics, Robin, Nightwing, Batgirl, Catwoman and related titles. This node maps the event and publisher-defined collection scope only; it does not claim that every constituent issue has been read or analyzed.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-act-1",
+          "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-act-2",
+          "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-act-3",
+          "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-one",
+          "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-two"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://library2.sdsu.edu/people/pamela-jackson",
+        "id": "ewn_652a35cb770b2b11",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "San Diego State University — Comic Arts Collection & Center for Comics Studies",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.bgsu.edu/library/pcl/contact.html",
+        "id": "ewn_6833a410142ba0e3",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Tyne Lowe",
+        "nodeType": "Person",
+        "primaryDomain": "Alternative comics / manuscripts archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_688d86ce59a16562",
+        "name": "Rabbi Moshe ben Maimon — The Sage (campaign-listed character)",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictionalized Historical Reference",
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "identityNature": "Fictionalized Character",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "description": "Rabbi Moshe ben Maimon is listed in the campaign as “The Sage.” The name corresponds to the historical philosopher and physician Maimonides; the campaign’s fictionalized use of that name should not be mistaken for a verified account of the historical person.",
+        "descriptionSourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "appearance": {
+          "status": "Not documented",
+          "summary": "The reviewed public campaign text identifies this character but does not provide a sufficiently specific visual description. No appearance details are inferred.",
+          "scope": "Campaign copy reviewed; individual issue/page appearances and visual reference still require verification.",
+          "sourceUrls": [
+            "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+          ]
+        },
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/graphic-novels/deathblow-2006/deathblow-and-then-you-live",
+        "id": "ewn_6a2e372e058336b3",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-08",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Deathblow (DC/WildStorm, 2006 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Deathblow (2006) is a nine-issue DC/WildStorm comic series written by Brian Azzarello, with art by Carlos D’Anda and other contributors. It follows Michael Cray, codename Deathblow, after he is believed dead and becomes entangled in a violent new conflict.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/graphic-novels/deathblow-2006/deathblow-and-then-you-live",
+          "https://www.dc.com/comics/deathblow-2006/deathblow-1"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.007.com/film/on-her-majestys-secret-service/",
+        "id": "ewn_71df94428b79651f",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_e071d7b8ab26f729"
+        ],
+        "name": "On Her Majesty's Secret Service (1969 film)",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Film & Television",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://cartoons.osu.edu/about/staff-directory",
+        "id": "ewn_754cff6ad7429194",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Jenny Robb",
+        "nodeType": "Person",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/comics/wildstorm-michael-cray-2017/wildstorm-michael-cray-1",
+        "id": "ewn_7ad9bce345ad886c",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "The Wild Storm: Michael Cray (2017 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_7bd8fc7ae713508f",
+        "name": "Vincent Shade / Vincent Vladimir Shade",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.kickstarter.com/projects/thefrenchbaron/the-french-baron",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-08",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_d129abe328e59dd4"
+        ],
+        "description": "Vincent Shade is a visual artist and co-creator of The French Baron graphic novel. The project credits him as creator and co-writer alongside Jean-François Cavelier, with Chuck Dixon writing the comic and Shade providing its artwork.",
+        "descriptionSourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+          "https://www.frenchbaron.com/"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://backwordzmusic.com/the-movement-3/",
+        "id": "ewn_848923b857f05355",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_389e4271169533ab",
+          "ewl_5e8711009e352663",
+          "ewl_ea3b7a8eeb9c371b"
+        ],
+        "name": "BackWordz",
+        "nodeType": "Collective / Group",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_8e1bf2ddbd328e1c",
+        "name": "Paul Cavelier — The Lost Son / Next French Baron",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictional Character",
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "description": "Paul Cavelier is presented in the campaign as “The Lost Son” and the next French Baron, positioning him as a successor to Guillaume Saint-Jacques de Montalent.",
+        "descriptionSourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "appearance": {
+          "status": "Not documented",
+          "summary": "The reviewed public campaign text identifies this character but does not provide a sufficiently specific visual description. No appearance details are inferred.",
+          "scope": "Campaign copy reviewed; individual issue/page appearances and visual reference still require verification.",
+          "sourceUrls": [
+            "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+          ]
+        },
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_8f4e5fccc44a2d70",
+        "name": "Batman: Second Chances",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.dc.com/graphic-novels/batman-second-chances",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "description": "Collected edition of stories from Batman #402–403, #408–416 and Annual #11. DC's official listing says Batman meets a young Jason Todd and attempts to guide him away from crime; DC's editorial reading guides describe the collection's role in Jason's post-Crisis origin and Robin succession. This entry records publisher-defined collection scope and premise; no firsthand reading is claimed.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/graphic-novels/batman-second-chances",
+          "https://www.dc.com/blog/2016/09/12/through-the-years-five-batman-graphic-novels-to-get-you-started",
+          "https://www.dc.com/blog/2025-09-09/the-real-jason-todd-a-red-hood-reading-guide"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_9c1c4a734802433a",
+        "name": "The French Baron",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.frenchbaron.com/",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_baa01a623df29d13",
+          "ewl_0605abc7d9dffae8"
+        ],
+        "description": "The French Baron is an original superhero graphic-novel property conceived by Jean-François Cavelier. Its official project materials identify Chuck Dixon as writer and Vincent Shade as artist.",
+        "descriptionSourceUrls": [
+          "https://www.frenchbaron.com/",
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_9cdfc1b9dbba3482",
+        "name": "Batman and Robin (2009) #1–6, #24–25",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_4846d0f99c766015",
+          "ewl_8509081e8ad1054f"
+        ],
+        "description": "Two separated issue ranges from DC's 2009 Batman and Robin series: #1–6, including the Red Hood/Scarlet arc in #4–6 (foreshadowed by the red-hooded vigilante and Scarlet material in #3), and #24–25, which follows Jason Todd/Red Hood's later prison-break and brief alliance with Batman and Robin. These are not one continuous arc; #7–23 are outside this node's scope.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-1-2009",
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-3-2009",
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4",
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-2009-6",
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-24",
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-25"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.lib.umich.edu/users/superman/",
+        "id": "ewn_a2919fe161ee1549",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "David S. Carter",
+        "nodeType": "Person",
+        "primaryDomain": "Comics and video-game librarianship",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_a4115bc13c974624",
+        "name": "The Watcher (2000)",
+        "nodeType": "Film",
+        "primaryDomain": "Film / Television",
+        "canonicalUrl": "https://www.metacritic.com/movie/the-watcher/credits/",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_e071d7b8ab26f729"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://fallinginreverse.com/",
+        "id": "ewn_a70f26094c00df9a",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "name": "Falling In Reverse",
+        "nodeType": "Collective / Group",
+        "primaryDomain": "Music",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.comics.org/series/4207/",
+        "id": "ewn_aa9a23c715028fdf",
+        "lastVerified": "2026-11-25",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Robin (DC, 1991 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_ab181a49a317e2d3",
+        "name": "Batman: White Knight Presents: Red Hood #1–2",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-1",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "description": "Two-issue 2022 miniseries set in Sean Murphy's Batman: White Knight continuity. DC's official #1 synopsis describes Jason Todd's post-Robin history and his alliance with Gan; #2 continues their story. Keep this alternate-continuity Jason and Gan distinct from mainline Jason Todd and Sasha/Scarlet.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-1",
+          "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-2",
+          "https://www.dc.com/blog/2022/04/14/the-white-knight-universe-is-expanding",
+          "https://www.comics.org/series/187677/"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_afd1c92895a97837",
+        "name": "Victoria English — Queenpin of Thames",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictional Character",
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "description": "Victoria English is a character in The French Baron campaign materials, where she is identified by the title “Queenpin of Thames.”",
+        "descriptionSourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "appearance": {
+          "status": "Not documented",
+          "summary": "The reviewed public campaign text identifies this character but does not provide a sufficiently specific visual description. No appearance details are inferred.",
+          "scope": "Campaign copy reviewed; individual issue/page appearances and visual reference still require verification.",
+          "sourceUrls": [
+            "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+          ]
+        },
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dcuniverseinfinite.com/comics/book/deathblow-1993-1/f6f3b5ba-0af7-4b2e-a31f-e500b683d41a/cc-spotlight-jim-lee",
+        "id": "ewn_b8a90ee6a1a449fb",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Deathblow (Image/WildStorm, 1993 series)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://globalcomix.com/c/onyx-rayne",
+        "id": "ewn_bd49f5a4a8e37ac6",
+        "identityNature": "Fictional",
+        "name": "Onyx Rayne",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Independent Comics / Horror / Mystery",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://dynamite.com/info/",
+        "id": "ewn_bd9d87eb2b3d13ec",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_6751b8809253b84b"
+        ],
+        "name": "Dynamite Entertainment",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics publishing",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/comics/deathblow-2006/deathblow-1",
+        "id": "ewn_cf4fb4574fb535b9",
+        "identityNature": "Fictional",
+        "lastVerified": "2026-12-08",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "name": "Michael Cray / Deathblow (original WildStorm continuity)",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Michael Cray is the black-ops operative known as Deathblow, a hard-edged WildStorm character whose stories place him in covert military operations and the aftermath of extraordinary biological changes. DC’s collected stories describe him as a former Navy SEAL whose exposure to a mutagen eventually manifests in regenerative abilities.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/graphic-novels/deathblow-sinners-and-saints",
+          "https://www.dc.com/graphic-novels/deathblow-2006/deathblow-and-then-you-live"
+        ],
+        "appearance": {
+          "status": "Chronology linked",
+          "summary": "Deathblow has a long publication history. Use the linked issue-by-issue chronology rather than treating this node as an exhaustive appearance list.",
+          "scope": "Chronology covers the character's publication appearances and flags flashbacks and continuity notes; verify individual entries against the linked issue records.",
+          "readingOrderUrl": "https://www.dcuguide.com/Deathblow_%28Michael_Cray%29_Chronology",
+          "sourceUrls": [
+            "https://www.dc.com/graphic-novels/deathblow-sinners-and-saints",
+            "https://www.dcuguide.com/Deathblow_%28Michael_Cray%29_Chronology"
+          ]
+        },
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/graphic-novels/batman-sword-of-azrael-1992/batman-sword-of-azrael",
+        "id": "ewn_d094d2561a73e3e3",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "Batman: Sword of Azrael (1992) — series",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/characters/mister-miracle",
+        "id": "ewn_d127dcb6ea547235",
+        "identityNature": "Fictional",
+        "lastVerified": "2026-11-25",
+        "name": "Mister Miracle (Scott Free)",
+        "nodeType": "Person",
+        "primaryDomain": "DC Comics / Fictional Character",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_d4d18c5e6f5c1a2a",
+        "name": "Batman #357",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.comics.org/issue/37185/",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_4846d0f99c766015"
+        ],
+        "description": "1983 issue of DC's Batman series that introduces Jason Todd before he becomes Robin. DC's official Red Hood profile and Batman history identify Batman #357 as Jason's first appearance; Grand Comics Database provides the issue-level bibliographic record. Scope is limited to issue identity and first-appearance significance, not panel-level interpretation.",
+        "descriptionSourceUrls": [
+          "https://www.comics.org/issue/37185/",
+          "https://www.dc.com/characters/red-hood",
+          "https://www.dc.com/blog/2019/04/02/batman-a-history-of-heroics-1980s-1990s",
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.bgsu.edu/library/pcl/contact.html",
+        "id": "ewn_db54e14b9afd00bb",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Bowling Green State University — Browne Popular Culture Library",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/talent/brian-azzarello",
+        "id": "ewn_dfb0311f2470ddc9",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-08",
+        "name": "Brian Azzarello",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Brian Azzarello is an American comic-book writer known for creator-owned crime and noir work, especially 100 Bullets with artist Eduardo Risso, as well as DC stories including Batman: Broken City, Joker, Luthor, and Wonder Woman.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/talent/brian-azzarello",
+          "https://imagecomics.com/creators/brian-azzarello"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://library.washu.edu/directory/page/3/",
+        "id": "ewn_e318c5016f451fc2",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Andrea Degener",
+        "nodeType": "Person",
+        "primaryDomain": "Illustration / comics archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_e9774a0413173dd3",
+        "name": "A Death in the Family — Batman #426–429",
+        "nodeType": "Creative Work",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-09",
+        "layerIds": [
+          "ewl_8509081e8ad1054f"
+        ],
+        "description": "1988 Batman storyline collected from Batman #426–429, depicting Jason Todd's final confrontation with the Joker and the death of the second Robin. DC's collection listing also includes Batman #440–442 and The New Titans #60–61; those additional issues are outside this node's four-issue arc scope.",
+        "descriptionSourceUrls": [
+          "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition",
+          "https://www.dc.com/blog/2020/10/12/how-a-death-in-the-family-shook-the-world"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_ef0822668604cff2",
+        "name": "The Red Death — Book 2 (campaign-announced)",
+        "nodeType": "Creative Work / Planned Graphic Novel",
+        "primaryDomain": "Comics",
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "identityNature": "Announced Creative Work",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/blog/2016/11/21/the-jim-lee-interview",
+        "id": "ewn_f01c04887276754f",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_6751b8809253b84b",
+          "ewl_bedd13e8ef700cd9"
+        ],
+        "name": "WildStorm (comics universe / imprint)",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "id": "ewn_f06e6b72fbde1143",
+        "name": "Ibn Rukn a-Dawla — The Red Death",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictional Character",
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "identityNature": "Fictional",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-07",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "description": "Ibn Rukn a-Dawla, known as the Red Death, is identified in the campaign as the French Baron’s arch-nemesis and principal adversary. The reviewed campaign text names him but does not provide a fuller biography.",
+        "descriptionSourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "appearance": {
+          "status": "Not documented",
+          "summary": "The reviewed public campaign text identifies this character but does not provide a sufficiently specific visual description. No appearance details are inferred.",
+          "scope": "Campaign copy reviewed; individual issue/page appearances and visual reference still require verification.",
+          "sourceUrls": [
+            "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+          ]
+        },
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/",
+        "id": "ewn_f2577dcacb49fcc7",
+        "lastVerified": "2026-11-24",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_6751b8809253b84b"
+        ],
+        "name": "DC Comics",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.comics.org/series/9987/details/creators/",
+        "id": "ewn_f6569d61c570b4ac",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-08",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_d129abe328e59dd4"
+        ],
+        "name": "Kevin Nowlan",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Kevin Nowlan is a veteran comic-book artist and storyteller whose work spans penciling, inking, coloring, and lettering. His credits include Batman: Sword of Azrael, Doctor Strange, Superman, and character designs for Batman: The Animated Series.",
+        "descriptionSourceUrls": [
+          "https://baltimorecomiccon.com/guest/kevin-nowlan/",
+          "https://www.comics.org/series/9987/details/creators/"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.lib.umich.edu/users/superman/",
+        "id": "ewn_f747b32298a4db7b",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "University of Michigan Library",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://library.washu.edu/spec/slate-archive/",
+        "id": "ewn_f7adea6542dbc9e1",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Washington University in St. Louis — Dowd Illustration Research Archive",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics research / archives",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://cartoons.osu.edu/about/staff-directory",
+        "id": "ewn_fbf193ece6a7ebef",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-11-26",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "name": "Wendy Pflug",
+        "nodeType": "Person",
+        "primaryDomain": "Comics collections / metadata",
+        "verificationStatus": "Verified",
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      },
+      {
+        "canonicalUrl": "https://www.dc.com/talent/joe-quesada",
+        "id": "ewn_fd5f3ba9c9eded69",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-08",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_d129abe328e59dd4"
+        ],
+        "name": "Joe Quesada",
+        "nodeType": "Person",
+        "primaryDomain": "Comics",
+        "verificationStatus": "Verified",
+        "description": "Joe Quesada is an American comic-book artist, writer, and editor who helped shape Marvel’s modern publishing era. He served as Marvel editor-in-chief from 2000 to 2010 and later as chief creative officer, while also working across comics, television, animation, and film.",
+        "descriptionSourceUrls": [
+          "https://www.marvel.com/comics/creators/13152/joe_quesada",
+          "https://baltimorecomiccon.com/guest/joe-quesada/"
+        ],
+        "flight06ProjectionClassification": "DATA_ONLY — SUPPORTING / UNCLASSIFIED FOR PUBLIC PROJECTION",
+        "publicationGate": "CLOSED — no explicit publication authorization found in this audit",
+        "classificationBasis": "Verified canonical data record but no matching Editorial Web directory card; verificationStatus does not authorize publication."
+      }
+    ]
+  },
+  "timDrakeStatus": {
+    "registryStatus": "Candidate for first-site publication · core identity verified; research coverage remains partial",
+    "nodeId": "ewn_9b3e7a61c4d820f5",
+    "directoryAnchorPresent": true,
+    "detailPage": "nodes/tim-drake-robin-iii.html",
+    "resolution": "UNRESOLVED — retain existing status",
+    "reason": "Directory anchor and linked detail page establish presence in this working-copy projection, but do not establish what 'first-site publication' refers to (first site, first publication milestone, or prior release). No source establishes intended milestone or authorizes status replacement."
+  },
+  "controls": {
+    "canonicalNodesJsonModified": false,
+    "registryJsonModified": false,
+    "aliasesJsonModified": false,
+    "editorialWebHtmlModified": false,
+    "nodePagesModified": false,
+    "productionModified": false,
+    "cloudflareModified": false,
+    "deployment": false,
+    "spendUsd": 0
+  }
+}
