@@ -461,3 +461,10 @@ a:focus-visible,button:focus-visible{outline-color:var(--gold)}
 .archive-status{grid-column:1/-1;margin:0;color:var(--muted);font:10px var(--mono)}
 .archive-entry[hidden]{display:none!important}
 @media(max-width:760px){.archive-discovery{grid-template-columns:1fr;padding:24px var(--gutter) 10px}.archive-filters button{padding:10px 11px}}
+
+/* Flight 19 — shared public footer navigation */
+.site-footer .footer-top{max-width:1200px;margin:0 auto;grid-template-columns:minmax(150px,1fr) minmax(260px,2fr) minmax(180px,1fr);align-items:start}
+.site-footer .footer-top nav{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem}
+.site-footer .footer-top nav a{font-size:11px;color:var(--white);text-decoration:none}
+.site-footer .footer-top nav a:hover{color:var(--cyan)}
+@media(max-width:720px){.site-footer .footer-top{grid-template-columns:1fr;gap:18px}.site-footer .footer-top nav{gap:14px}}
