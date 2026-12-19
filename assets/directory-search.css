@@ -1,0 +1,22 @@
+/* Shared reader-facing directory search used by Editorial Web, Story Archive, Discover and Creators. */
+.directory-shell{max-width:var(--measure);margin:0 auto;padding:1.2rem var(--gutter) clamp(3rem,6vw,5rem)}
+.directory-tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.65rem;align-items:center}
+.directory-query{width:100%;min-height:3.35rem;padding:.8rem 1rem;border:1px solid var(--archive-tan);border-radius:2px;background:rgba(255,255,255,.82);color:var(--obsidian);font:inherit}
+.directory-clear{min-height:3.35rem;padding:.75rem 1rem;border:1px solid var(--archive-tan);background:transparent;color:var(--obsidian);font:700 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.directory-query:focus-visible,.directory-clear:focus-visible,.directory-category:focus-visible,.directory-result a:focus-visible{outline:3px solid var(--archive-tan);outline-offset:3px}
+.directory-category-label{margin:1.25rem 0 .55rem;color:#554b40;font:700 .68rem var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.directory-categories{display:flex;flex-wrap:wrap;gap:.5rem}
+.directory-category{min-height:2.5rem;padding:.55rem .85rem;border:1px solid var(--archive-tan);border-radius:2px;background:rgba(255,255,255,.24);color:var(--obsidian);font:700 .68rem var(--mono);letter-spacing:.055em;text-transform:uppercase;cursor:pointer}
+.directory-category[aria-pressed=true]{background:var(--obsidian);border-color:var(--obsidian);color:#f5efe5}
+.directory-status{min-height:1.5rem;margin:1.1rem 0 .7rem;color:#554b40;font:.72rem/1.6 var(--mono)}
+.directory-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.directory-results[hidden]{display:none}
+.directory-result{min-width:0;padding:1.2rem;border:1px solid var(--archive-tan);background:rgba(255,255,255,.22);display:flex;flex-direction:column;gap:.45rem}
+.directory-result-category{margin:0;color:#554b40;font:700 .65rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.directory-result h2{margin:.1rem 0;font-size:1.25rem;line-height:1.25}
+.directory-result h2 a{color:var(--obsidian);text-decoration:none}
+.directory-result h2 a:hover{text-decoration:underline;text-underline-offset:.18em}
+.directory-result p:last-child{margin:.15rem 0 0;color:var(--obsidian);font-size:.9rem;line-height:1.65}
+.directory-result img{display:block;width:100%;max-width:22rem;height:auto;margin:0 0 .6rem;border:1px solid var(--archive-tan)}
+.directory-empty{grid-column:1/-1;padding:1.2rem;border:1px dashed var(--archive-tan);color:var(--obsidian)}
+@media(max-width:680px){.directory-tools{grid-template-columns:1fr}.directory-results{grid-template-columns:1fr}.directory-clear{justify-self:start}}
