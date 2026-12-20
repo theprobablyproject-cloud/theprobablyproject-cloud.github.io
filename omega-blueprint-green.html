@@ -154,6 +154,9 @@
 <li><strong>Google Calendar</strong> handles approved time-based coordination. Private personal/work events and public release-calendar information are separate data classes.</li>
 <li><strong>Social publishing tools</strong> are channel-specific adapters, not the publication's editorial brain. Instagram, Facebook, TikTok and Threads can have different connected accounts, permissions, formats and preferred routes.</li>
 </ul>
+<div class="green-note"><strong>The social arm's anatomy:</strong> the <em>Mouth / Communications Array</em> owns outbound messages and publication. The <em>Nervous System / Command Bus</em> resolves the destination, coordinates one executor and prevents duplicate dispatch. The <em>Processing Core</em> performs route preflight, package validation and evidence transformation. <em>Heart / Armor</em> checks rights, privacy, approval and account scope. <em>Lungs and Power Core</em> check capacity, quotas, backpressure and the $0.00 ceiling. <em>Memory</em> preserves the approved copy, post identity and readback evidence. <em>Eyes</em> verify the public result. The <em>Cockpit / HUD</em> shows route health, approval state and blockers. This is a connected capability across existing organs, not a new independent publisher.</div>
+<p>That map explains why a social post can be blocked even when the AI has written the caption and an account appears connected: the Mouth may have content, while the Nervous System lacks a certified executor, the Power Core lacks a verified usage meter, or the Heart has not cleared publication. The correct response is to report the failing gate, not to improvise a second publisher.</p>
+<p>The five-workspace picture is a practical “five quadrants” map, not five equal authorities. Omega Core Final's formal architecture remains four canonical layers—Notion, Google Drive, Airtable and Linear. Dropbox is the separate working/binary asset archive; Composio is transport between the AI and supported services. Each role stays distinct.</p>
 <div class="green-note"><strong>The routing rule:</strong> store a durable rule in its canonical home, a task in the execution system, a structured fact in its assigned registry, a file in its proper archive, and source code in Git. Link between them using stable IDs and URLs. Do not create a second source of truth just because a connector makes it easy.</div>
 </section>
 
@@ -171,6 +174,41 @@
 <li><strong>Recovery:</strong> retain the last known-good source, the changed file list, the commit or version, and a rollback route.</li>
 </ul>
 <p>The system should be additive. It should reuse the existing architecture, stable IDs, workflows and standards instead of building a parallel dispatcher or replacing working modules without evidence. The best integration is often a small connection that removes a repeated manual step while preserving the existing source of truth.</p>
+<h3>The connective code: a mission contract</h3>
+<p>The Zord does not run on one universal script. Its connective logic is a combination of prompts, structured mission records, provider-specific actions, workflow configuration and verification rules. A portable mission contract makes the important parts explicit before an automation or AI agent begins. This is an illustrative data shape, not a credential file or a drop-in API payload:</p>
+<div class="green-prompt"><h3>Example mission contract</h3><pre>{
+  "mission": "publish-approved-research-page",
+  "objective": "Deliver one approved reader-facing page",
+  "target": {
+    "repository": "approved-site-repository",
+    "path": "research/example.html",
+    "host": "approved-first-host"
+  },
+  "inputs": ["approved-source-records", "rights-clearance"],
+  "constraints": {
+    "spend_limit": 0,
+    "preserve_source": true,
+    "no_unapproved_publication": true
+  },
+  "steps": [
+    "inspect_precedent",
+    "verify_identity_and_sources",
+    "prepare_candidate",
+    "run_quality_and_rights_checks",
+    "obtain_release_approval",
+    "publish_to_authorized_host",
+    "read_back_exact_route",
+    "record_checkpoint"
+  ],
+  "acceptance": [
+    "source_version_recorded",
+    "required_checks_pass",
+    "deployment_confirmed",
+    "visitor_route_verified"
+  ],
+  "on_failure": "stop_preserve_state_classify_and_resume"
+}</pre></div>
+<p>The execution pattern is deliberately boring: validate the contract; check the target and duplicates; gather evidence; perform one authorized step; read back the result; update the checkpoint; then continue. Provider-specific code belongs in the relevant adapter or workflow and should never be guessed from a generic example. Secrets belong in the provider's secure credential system, never in this contract.</p>
 </section>
 
 <section class="green-section" id="pilot">
@@ -360,7 +398,7 @@ Do not rebuild the system or change unrelated components. Report what is confirm
 <tr><td>Research, search and bounded crawling</td><td>ACTIVE — BOUNDED</td><td>Source retrieval and public crawling work within defined scope; they are not unrestricted or always-on.</td></tr>
 <tr><td>Supervised mission chain</td><td>ACTIVE — TESTED SCOPE</td><td>An eight-stage supervised chain passed its defined test. This does not prove a universal autonomous runtime.</td></tr>
 <tr><td>Controlled social dispatch</td><td>BLOCKED — PRODUCTION</td><td>ChannelGrid + Railguard remains shadow/preflight only. No certified healthy universal publisher or atomic single-writer control is established.</td></tr>
-<tr><td>Image creation and Vault admission</td><td>DEGRADED / OPEN</td><td>Governance and workflow are integrated; generation, rights, admission, backup and restore remain separate acceptance gates.</td></tr>
+<tr><td>Image creation and Vault admission</td><td>DEGRADED / OPEN</td><td>The public Image Vault has 12 entries and remains open/growing. Generation, rights, admission, backup and restore remain separate acceptance gates for each asset.</td></tr>
 <tr><td>Memory and recovery</td><td>PARTIAL</td><td>Notion, Drive, Dropbox, Airtable, Linear and GitHub preserve different classes of information. Full native workspace recovery is not certified.</td></tr>
 <tr><td>Phase 1 anatomy census</td><td>OPEN</td><td>Ownership, native data coverage, relationships/attachments, capacity and restore proof still require further evidence.</td></tr>
 <tr><td>S09 / Airtable capacity and recovery gate</td><td>BLOCKED / UNKNOWN</td><td>Plan/usage headroom, permissions and independent full restore evidence are not established. Do not infer capacity from a connected account.</td></tr>
