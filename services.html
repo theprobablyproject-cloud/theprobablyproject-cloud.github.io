@@ -3,52 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Professional-grade creative, editorial, digital and production services from The Probably Project. Competitive pricing, flexible partnerships and service exchanges welcome.">
+<meta name="description" content="Professional-grade creative, editorial, research, production and digital services from The Probably Project, with flexible pricing, freelance arrangements and creative partnerships.">
 <meta name="theme-color" content="#19161F">
 <title>Services — The Probably Project</title>
 <link rel="stylesheet" href="/assets/omega-noir.css">
 <script type="module" src="/assets/omega-noir.js"></script>
 <style>
-.services-intro{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,5vw,4rem) var(--gutter) 1rem}
-.services-intro p{max-width:58rem}
-.services-tools{display:grid;gap:1rem;margin:0 0 1.6rem}
-.services-search{display:flex;gap:.65rem;align-items:center}
-.services-search input{width:100%;min-width:0;background:transparent;border:1px solid var(--archive-tan);padding:.85rem 1rem;color:var(--obsidian);font:inherit}
-.services-search input:focus-visible{outline:3px solid var(--omega-purple);outline-offset:2px}
-.services-filters{display:flex;flex-wrap:wrap;gap:.55rem}
-.services-filters button{border:1px solid var(--archive-tan);background:transparent;color:var(--obsidian);padding:.6rem .9rem;font:.68rem var(--mono);cursor:pointer}
-.services-filters button[aria-pressed=true]{background:var(--obsidian);border-color:var(--obsidian);color:var(--parchment)}
-.services-count,.service-status{font:.65rem var(--mono);letter-spacing:.09em;text-transform:uppercase}
-.services-count{margin:0;color:var(--obsidian)}
-.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-.service-card{border:1px solid var(--archive-tan);padding:clamp(1.2rem,2.5vw,1.7rem);display:flex;flex-direction:column;min-height:100%}
-.service-card[hidden]{display:none!important}
-.service-card h2{font-size:clamp(1.35rem,2.2vw,1.8rem);margin:.65rem 0}
-.service-card p{margin:.4rem 0 .8rem}
-.service-card ul{margin:.2rem 0 1.1rem;padding-left:1.2rem}
-.service-card li{padding:.12rem 0}
-.service-topline{display:flex;justify-content:space-between;gap:.75rem;align-items:center;flex-wrap:wrap}
-.service-number{font:.65rem var(--mono);letter-spacing:.12em;color:var(--omega-purple)}
-.service-status{display:inline-block;border:1px solid var(--archive-tan);padding:.28rem .48rem;color:var(--obsidian)}
-.service-card .service-note{font-size:.82rem;color:#625747;border-top:1px solid rgba(183,167,141,.65);padding-top:.8rem;margin-top:auto}
-.service-empty{border:1px dashed var(--archive-tan);padding:2rem;margin-top:1.5rem}
-.service-empty[hidden]{display:none!important}
-.service-principles{background:var(--obsidian);color:var(--parchment);padding:clamp(2.5rem,6vw,5rem) var(--gutter)}
-.service-principles>div{max-width:var(--measure);margin:0 auto}
-.service-principles h2{color:var(--parchment)}
-.service-principles p,.service-principles li{color:var(--archive-tan)}
-.principle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
-.principle{border-top:1px solid rgba(232,220,197,.35);padding:1rem 0}
-.principle h3{color:var(--parchment);margin:.2rem 0 .55rem}
-.service-process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;counter-reset:steps}
-.process-step{border-top:2px solid var(--omega-purple);padding:1rem 0}
-.process-step strong{display:block;font: .65rem var(--mono);letter-spacing:.1em;margin-bottom:.6rem}
-.process-step p{font-size:.9rem;margin:0}
-.services-contact{background:#ded0b5}
-.services-contact .section-wrap{padding-top:clamp(3rem,6vw,5rem);padding-bottom:clamp(3rem,6vw,5rem)}
-.services-contact-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
-.services-contact-actions .button-secondary{color:var(--obsidian);border-color:var(--archive-tan)}
-@media(max-width:720px){.services-grid,.principle-grid,.service-process{grid-template-columns:1fr}.services-search{display:block}.services-filters button{flex:1 1 calc(50% - .55rem)}}
+.services-intro{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,5vw,4.5rem) var(--gutter)}
+.services-intro>p{max-width:54rem;color:var(--obsidian)}
+.service-terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.7rem}
+.service-term{border:1px solid var(--archive-tan);padding:1.3rem;min-height:100%}
+.service-term h3{margin:.35rem 0 .6rem}
+.service-term p{margin:0;color:var(--obsidian);font-size:.91rem}
+.service-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.service-card{border:1px solid var(--archive-tan);padding:clamp(1.25rem,2.5vw,1.8rem);display:flex;flex-direction:column;align-items:flex-start;min-height:100%}
+.service-card h2{font-size:clamp(1.35rem,2vw,1.8rem);margin:.65rem 0}
+.service-card p,.service-card li{font-size:.93rem;color:var(--obsidian)}
+.service-card p{margin:.3rem 0 .7rem}
+.service-card ul{padding-left:1.2rem;margin:.25rem 0 .75rem}
+.service-card li{margin:.3rem 0}
+.service-card .card-code{color:var(--omega-purple)}
+.service-card .text-link{margin-top:auto}
+.service-note{font:.72rem/1.65 var(--mono);color:var(--obsidian);border-left:3px solid var(--omega-purple);padding:.65rem .85rem;margin-top:.8rem}
+.tool-list{list-style:none!important;padding:0!important;margin:.35rem 0 .8rem!important}
+.tool-list li{padding:.55rem 0;border-top:1px solid rgba(183,167,141,.65)}
+.tool-list strong{display:block;color:var(--obsidian)}
+@media(max-width:760px){.service-terms,.service-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-page="services">
@@ -56,158 +36,43 @@
 <header class="site-header">
 <a class="wordmark" href="/index.html" aria-label="The Probably Project home"><span class="wordmark-name">THE PROBABLY PROJECT</span><span class="wordmark-sub">INDEPENDENT JOURNALISM &amp; RESEARCH</span></a>
 <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span></button>
-<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"></nav>
+<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+<a data-nav="home" href="/index.html">Home</a><a data-nav="stories" href="/archive.html">Story Archive</a><a data-nav="research" href="/research.html">Research</a><a data-nav="discover" href="/discover.html">Discover</a><a data-nav="services" href="/services.html" aria-current="page">Services</a><a data-nav="portfolio" href="/portfolio/corbin-shanklin/">Portfolio</a><a data-nav="about" href="/about.html">About</a>
+</nav>
+<form class="global-search" role="search" action="/discover.html" method="get"><label class="visually-hidden" for="global-query">Search The Probably Project</label><span aria-hidden="true" class="search-mark">Ω</span><input autocomplete="off" id="global-query" name="q" placeholder="Search the archive…" type="search"><button type="submit">Search</button></form>
 </header>
 <main id="main-content">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><span aria-current="page">Services</span></li></ol></nav>
-<section class="page-hero">
-<p class="eyebrow">THE PROBABLY PROJECT / SERVICES &amp; PARTNERSHIPS</p>
-<h1>Professional-grade work. More accessible terms.</h1>
-<p class="page-deck">High-quality creative, editorial, technical and production support—without the inflated price tag. Whether you need one deliverable, temporary contract support or a long-term creative partner, we are ready to find a practical way to make good work happen.</p>
+<section class="page-hero"><p class="eyebrow">SERVICES / CREATIVE &amp; PROFESSIONAL COLLABORATION</p><h1>Professional-grade work. <em>More accessible terms.</em></h1><p class="page-deck">Creative, editorial, research, production and digital support—available for a focused project, a temporary contract or a longer-term working relationship. Good work should be within reach.</p></section>
+<section class="services-intro" aria-labelledby="terms-title">
+<p class="eyebrow">A BETTER WAY TO WORK TOGETHER</p><h2 id="terms-title">Good work shouldn't be out of reach.</h2>
+<p>We aim to deliver professional-grade quality without an inflated price tag. Scope, schedule and deliverables shape every quote; when the fit is right, we work hard to make our pricing among the most competitive for comparable quality. Bring us a competing quote and, where the work and terms genuinely align, we'll do our best to beat it.</p>
+<div class="service-terms">
+<article class="service-term"><p class="card-code">01 / STRAIGHTFORWARD PRICING</p><h3>Flexible by design.</h3><p>One-off assignments, defined project fees, hourly work, temporary contracts, recurring freelance support or longer-term arrangements. We'll discuss the scope before proposing terms.</p></article>
+<article class="service-term"><p class="card-code">02 / SKILLS FOR SKILLS</p><h3>Barter &amp; exchanges.</h3><p>Cash isn't the only way to make a good collaboration happen. We're open to reasonable trades involving services, skills, goods or other mutually useful contributions.</p></article>
+<article class="service-term"><p class="card-code">03 / BUILD SOMETHING TOGETHER</p><h3>Partnerships welcome.</h3><p>We welcome collaborators, independent creators, small businesses and organizations interested in a practical partnership—not just a one-time transaction.</p></article>
+</div>
+<p class="service-note">Working with a limited or nonexistent budget? Start the conversation anyway. We can't promise every project or exchange will be workable, but we'll consider thoughtful proposals in good faith.</p>
 </section>
-<section class="service-principles" aria-labelledby="pricing-heading">
-<div><p class="eyebrow">FLEXIBLE BY DESIGN</p><h2 id="pricing-heading">Good work shouldn't be out of reach.</h2>
-<p>We believe clients should not have to choose between quality and affordability. We work to make our rates among the most competitive available for comparable professional-grade work, and we will work hard to beat a competing quote when scope, timing and quality genuinely align.</p>
-<div class="principle-grid">
-<article class="principle"><h3>Competitive pricing</h3><p>Bring us a competing quote or a budget. We’ll assess the scope and work toward a better deal without compromising the agreed standard of work.</p></article>
-<article class="principle"><h3>Barter &amp; exchanges</h3><p>Cash is not the only way to work together. We welcome thoughtful trades of services, skills, goods and other mutually useful contributions.</p></article>
-<article class="principle"><h3>Partnerships &amp; collaboration</h3><p>Need temporary contract support, a recurring freelancer or a longer-term partner? We are open to ongoing relationships and flexible arrangements.</p></article>
-</div>
-<p><strong>Don't let your budget stop you from starting the conversation.</strong> If you have little or no money available, tell us what you need and what you could contribute. We cannot promise every request will be workable, but we are willing to explore possibilities before saying no.</p>
-</div>
-</section>
-
-<section class="services-intro" aria-labelledby="services-heading">
-<div class="section-heading"><div><p>WHAT WE CAN HELP WITH</p><h2 id="services-heading">A flexible toolkit for getting good work done.</h2></div><p>12 SERVICE AREAS</p></div>
-<p>We work with independent creators, writers, artists, publishers, small businesses, organizations and individuals. Our goal is professional-grade work at a more accessible price point than comparable providers. Bring us your budget or another quote: when scope, timing and quality align, we will work hard to beat it.</p>
-<div class="services-tools">
-<label class="visually-hidden" for="service-query">Search services</label>
-<div class="services-search"><input id="service-query" type="search" placeholder="Search services, skills or deliverables…" autocomplete="off"></div>
-<div class="services-filters" role="group" aria-label="Filter services by department">
-<button type="button" data-service-filter="all" aria-pressed="true">All services</button>
-<button type="button" data-service-filter="editorial" aria-pressed="false">Editorial &amp; Research</button>
-<button type="button" data-service-filter="digital" aria-pressed="false">Digital &amp; Media</button>
-<button type="button" data-service-filter="creative" aria-pressed="false">Creative Development</button>
-<button type="button" data-service-filter="business" aria-pressed="false">Business &amp; Planning</button>
-<button type="button" data-service-filter="talent" aria-pressed="false">Talent &amp; Partnerships</button>
-</div>
-<p class="services-count" id="services-count" aria-live="polite">12 SERVICE AREAS</p>
-</div>
-<div class="services-grid" id="services-grid">
-<article class="service-card" data-service-card data-category="editorial" data-search="reviews criticism film television comics comic books literature books music video games media analysis editorial journalism reviews">
-<div class="service-topline"><span class="service-number">01 / EDITORIAL</span><span class="service-status">ESTABLISHED</span></div>
-<h2>Editorial, Reviews &amp; Criticism</h2>
-<p>Thoughtful criticism and editorial support across creative mediums, grounded in close reading, research and a clear point of view.</p>
-<ul><li>Reviews of film, television, comics, books, music and video games.</li><li>Critical essays, analysis and editorial development.</li><li>Manuscript, article and content feedback.</li><li>Commissioned critique and creative-work assessments.</li></ul>
-<p class="service-note">Commissioned feedback is separate from independent publication coverage. Payment does not buy a positive review, a particular verdict or guaranteed publication.</p>
-</article>
-<article class="service-card" data-service-card data-category="digital" data-search="website design development redesign maintenance accessibility usability digital archive directory database interactive features publishing">
-<div class="service-topline"><span class="service-number">02 / DIGITAL</span><span class="service-status">ESTABLISHED</span></div>
-<h2>Website Design &amp; Digital Development</h2>
-<p>Websites and digital experiences that make information easier to find, understand and use.</p>
-<ul><li>Website design, builds and redesigns.</li><li>Content organization and website maintenance.</li><li>Digital archives, directories and searchable collections.</li><li>Custom page features and publishing workflows.</li><li>Accessibility and usability reviews.</li></ul>
-<p class="service-note">Project scope, hosting, third-party services and ongoing costs are identified before work begins. We do not assume paid subscriptions or metered services are included.</p>
-</article>
-<article class="service-card" data-service-card data-category="editorial" data-search="research reports research assistance source checking documentation literature review information gathering reports">
-<div class="service-topline"><span class="service-number">03 / RESEARCH</span><span class="service-status">ESTABLISHED</span></div>
-<h2>Research &amp; Reports</h2>
-<p>Organized research that helps answer a question, clarify a subject or give a project a stronger foundation.</p>
-<ul><li>Research reports and background briefs.</li><li>Source discovery, verification and documentation.</li><li>Research organization and annotated references.</li><li>Subject overviews and evidence-led analysis.</li></ul>
-<p class="service-note">We distinguish sourced information, interpretation and unresolved questions. We do not fabricate evidence or guarantee a desired conclusion.</p>
-</article>
-<article class="service-card" data-service-card data-category="digital" data-search="video editing production post production DaVinci Resolve Adobe Premiere Pro Photoshop Creative Cloud sizzle reel tone reel showreel demo reel promotional video image editing">
-<div class="service-topline"><span class="service-number">04 / MULTIMEDIA</span><span class="service-status">PROJECT-BASED</span></div>
-<h2>Video Production, Editing &amp; Reel Development</h2>
-<p>Polished visual materials that help a project, performer or creative professional show what they can do.</p>
-<ul><li>Video editing and post-production.</li><li>Sizzle reels, tone reels, showreels and demo reels.</li><li>Promotional and short-form social video.</li><li>Audio/video synchronization and visual cleanup.</li><li>Image editing and Photoshop work.</li></ul>
-<p class="service-note">Tools include DaVinci Resolve, Adobe Premiere Pro, Photoshop and Adobe Creative Cloud. Deliverables, licensed assets, source files and revision scope are agreed in advance.</p>
-</article>
-<article class="service-card" data-service-card data-category="editorial" data-search="freelance article writing writer editing copyediting line editing proofreading contract temporary long term screenwriting script screenplay comic book film television book narrative story development">
-<div class="service-topline"><span class="service-number">05 / WRITING &amp; EDITING</span><span class="service-status">ESTABLISHED</span></div>
-<h2>Freelance Writing, Editing &amp; Story Development</h2>
-<p>Need a writer or editor to step into a project? We offer flexible support, from a single assignment to temporary contract work or a longer-term professional relationship.</p>
-<ul><li>Freelance article writing and commissioned editorial content.</li><li>Copyediting, line editing, proofreading and developmental feedback.</li><li>Comic book, film and television script development.</li><li>Book, narrative and story development.</li><li>Structure, pacing, dialogue, clarity and research support.</li><li>Temporary contract assignments and ongoing freelance arrangements.</li></ul>
-<p class="service-note">We agree on subject, voice, length, research expectations, deadlines, revisions and rights before work begins. Editorial independence and factual standards remain intact.</p>
-</article><article class="service-card" data-service-card data-category="talent" data-search="networking introductions creative matchmaking writer artist illustrator letterer colorist editor publisher creator actor model musician casting director agency label auditions representation">
-<div class="service-topline"><span class="service-number">06 / CONNECTIONS</span><span class="service-status">COLLABORATIVE</span></div>
-<h2>Networking, Introductions &amp; Creative Matchmaking</h2>
-<p>Good projects—and good careers—often move forward when the right people meet. We help identify potential connections and open professional conversations.</p>
-<ul><li>Writer ↔ artist; artist ↔ letterer; colorist ↔ artist.</li><li>Writer ↔ editor; creator ↔ publisher; illustrator ↔ designer.</li><li>Actors and models seeking agencies, casting directors or audition opportunities.</li><li>Musicians seeking labels, managers, collaborators or industry introductions.</li><li>Creative and professional networking tailored to the project or career goal.</li></ul>
-<p class="service-note">Introductions depend on fit, availability, consent and third-party interest. We do not guarantee representation, auditions, contracts or placements.</p>
-</article>
-<article class="service-card" data-service-card data-category="business" data-search="publicity marketing social media management promotion campaigns press kits content strategy audience development creator spotlights">
-<div class="service-topline"><span class="service-number">07 / PUBLICITY</span><span class="service-status">PROJECT-BASED</span></div>
-<h2>Publicity, Marketing &amp; Social Media</h2>
-<p>Helping creators and organizations communicate what they do and reach the people who may care about it.</p>
-<ul><li>Publicity planning and campaign coordination.</li><li>Social media planning and account support.</li><li>Content strategy and publishing calendars.</li><li>Press materials, media kits and creator spotlights.</li><li>Audience-development recommendations.</li></ul>
-<p class="service-note">Platforms, posting volume, approvals, response duties and reporting are scoped individually. Publicity cannot guarantee press coverage, audience growth or sales.</p>
-</article>
-<article class="service-card" data-service-card data-category="business" data-search="productivity calendaring calendar editorial calendar planning workflow organization project management coordination administrative creative projects">
-<div class="service-topline"><span class="service-number">08 / OPERATIONS</span><span class="service-status">ESTABLISHED</span></div>
-<h2>Productivity, Calendaring &amp; Project Management</h2>
-<p>Turning a busy collection of ideas, deadlines and moving parts into a plan people can actually use.</p>
-<ul><li>Editorial and content calendars.</li><li>Workflow and productivity systems.</li><li>Project plans, timelines and task organization.</li><li>Creative-project coordination.</li><li>Research and administrative organization.</li></ul>
-<p class="service-note">We can help build the system, organize the work or provide agreed ongoing coordination.</p>
-</article>
-<article class="service-card" data-service-card data-category="business" data-search="Georgia Atlanta liaison local assistance coordination on the ground local research information gathering representation">
-<div class="service-topline"><span class="service-number">09 / GEORGIA LIAISON</span><span class="service-status">BY ARRANGEMENT</span></div>
-<h2>Georgia-Based Liaison &amp; Local Assistance</h2>
-<p>A local point of contact for appropriate projects that benefit from someone on the ground in Atlanta or elsewhere in Georgia.</p>
-<ul><li>Local research and information gathering.</li><li>Project coordination and practical assistance.</li><li>Georgia-based introductions and liaison support.</li><li>On-the-ground coordination for agreed tasks.</li></ul>
-<p class="service-note">Availability depends on location, travel, timing and the nature of the request. We do not provide legal representation or claim official authority.</p>
-</article>
-<article class="service-card" data-service-card data-category="creative" data-search="custom artwork hand painted canvas digital art illustration graphic design branding layout art direction design review">
-<div class="service-topline"><span class="service-number">10 / VISUAL ART</span><span class="service-status">PROJECT-BASED</span></div>
-<h2>Custom Artwork, Illustration &amp; Graphic Design</h2>
-<p>Original visual work and thoughtful design support for creators, businesses, publications and personal projects.</p>
-<ul><li>Hand-painted canvases and custom artwork.</li><li>Digital art creation and illustration.</li><li>Graphic design and visual assets.</li><li>Layout, promotional graphics and creative materials.</li><li>Graphic design review, critique and improvement recommendations.</li></ul>
-<p class="service-note">Original artwork, formats, dimensions, materials, usage rights, revisions and delivery are scoped individually.</p>
-</article>
-<article class="service-card" data-service-card data-category="digital" data-search="TPP Studios SEA-MOP technical tools software production assets Dropbox Cloudinary GitHub GitHub Pages Cloudflare Pages Image Vault project publishing">
-<div class="service-topline"><span class="service-number">11 / TPP STUDIOS</span><span class="service-status">IN DEVELOPMENT</span></div>
-<h2>TPP Studios: SEA-MOP &amp; Our Production Toolkit</h2>
-<p>SEA-MOP is our original game project and a window into the creative work of TPP Studios. Here is a look at the real-world digital toolkit supporting its artwork, asset management and public project presentation.</p>
-<ul><li><strong>GitHub:</strong> source files, version history and project change tracking.</li><li><strong>GitHub Pages:</strong> primary public project-site publishing.</li><li><strong>Cloudflare Pages:</strong> secondary website deployment and mirror.</li><li><strong>Cloudinary:</strong> optimized delivery of project artwork and visual assets.</li><li><strong>Dropbox:</strong> preservation of original artwork and the master asset catalog.</li><li><strong>Image Vault:</strong> organized public-facing presentation of cleared original artwork.</li></ul>
-<p class="service-note">These are the confirmed tools in SEA-MOP’s current digital production and presentation workflow. We are keeping the list factual rather than claiming a game engine or programming framework that is not part of the confirmed stack.</p>
-<p><a class="text-link" href="/sea-mop.html">Explore SEA-MOP and TPP Studios →</a></p>
-</article>
-<article class="service-card" data-service-card data-category="business" data-search="custom projects other services bespoke support consultation collaboration unusual requests cross disciplinary creative professional problem solving">
-<div class="service-topline"><span class="service-number">12 / OPEN BRIEF</span><span class="service-status">BY ARRANGEMENT</span></div>
-<h2>Custom Projects &amp; Other Services</h2>
-<p>Not every useful project fits neatly into a department. Bring us the unusual request, the half-formed idea or the problem you have not figured out how to describe yet.</p>
-<ul><li>Custom creative and professional projects.</li><li>Cross-disciplinary problem-solving.</li><li>Consultation on unusual or specialized requests.</li><li>Practical support shaped around an agreed outcome.</li></ul>
-<p class="service-note">We’ll be honest about what we can deliver ourselves, what may need a collaborator and whether the request is a good fit.</p>
-</article>
-</div>
-<div class="service-empty" id="service-empty" hidden role="status"><h3>No matching services</h3><p>Try another search term or choose a different department. If your project does not fit a category, you can still contact us.</p></div>
-</section>
-
-<section class="section-wrap" aria-labelledby="approach-heading">
-<div class="section-heading"><div><p>A CLEAR STARTING POINT</p><h2 id="approach-heading">How working together works.</h2></div><p>FROM FIRST MESSAGE TO DELIVERY</p></div>
-<div class="service-process">
-<div class="process-step"><strong>01 / INQUIRE</strong><p>Tell us what you're trying to accomplish, your timeline and any budget or exchange ideas.</p></div>
-<div class="process-step"><strong>02 / DISCUSS</strong><p>We'll talk through fit, scope, availability, location and what a useful result looks like.</p></div>
-<div class="process-step"><strong>03 / AGREE</strong><p>Before work starts, we'll confirm deliverables, responsibilities, timing, price or barter terms in writing.</p></div>
-<div class="process-step"><strong>04 / DELIVER</strong><p>We'll work to the agreed scope and communicate if anything material needs to change.</p></div>
-</div>
-<p style="margin-top:1.5rem">Service availability is described as <strong>Established</strong> (demonstrable working experience), <strong>Project-based</strong> (scope and resources assessed per request), or <strong>Collaborative</strong> (dependent on suitable introductions or partners). These labels describe how a request is handled, not a guarantee of availability or outcome.</p>
-</section>
-<section class="services-contact" aria-labelledby="contact-services-heading">
-<div class="section-wrap">
-<p class="eyebrow">HAVE SOMETHING IN MIND?</p>
-<h2 id="contact-services-heading">Tell us what you're trying to make happen.</h2>
-<p>Not sure which department fits? Have an unusual request? Need help but don't have a conventional budget? Reach out anyway. We can start with a conversation.</p>
-<div class="services-contact-actions"><a class="button" href="mailto:theprobablyproject@gmail.com?subject=Services%20inquiry%20%E2%80%94%20The%20Probably%20Project">Email The Probably Project</a><a class="button button-secondary" href="/about.html">Find all contact information</a></div>
-<p style="margin-top:1rem;font-size:.85rem">Digital services, writing, production and creative collaborations are considered worldwide. Georgia-based liaison requests are considered throughout the state where practical.</p>
+<section class="section-wrap" aria-labelledby="services-title">
+<div class="section-heading"><div><p>THE SERVICE DIRECTORY</p><h2 id="services-title">What we can help with</h2></div><p>12 SERVICE AREAS</p></div>
+<div class="service-list">
+<article class="service-card"><p class="card-code">01 / EDITORIAL</p><h2>Editorial, Reviews &amp; Criticism</h2><p>Thoughtful editorial work for publications, creators, publishers and projects that need clear, informed writing.</p><ul><li>Reviews, criticism, features and interviews</li><li>Editorial research, fact-checking and source review</li><li>Coverage across entertainment, comics, film, television, gaming and culture</li><li>Editorial planning and story development</li></ul></article>
+<article class="service-card"><p class="card-code">02 / DIGITAL</p><h2>Website Design &amp; Digital Development</h2><p>Practical, reader-focused websites and digital experiences, from information architecture through implementation and refinement.</p><ul><li>Website structure, page design and navigation</li><li>Responsive layouts and accessible content presentation</li><li>Content organization, searchable directories and digital archives</li><li>Site maintenance, review and improvement planning</li></ul></article>
+<article class="service-card"><p class="card-code">03 / RESEARCH</p><h2>Research &amp; Reports</h2><p>Structured research that makes the source trail, context, limitations and findings understandable.</p><ul><li>Background research and source verification</li><li>Research briefs, reports and documentation</li><li>Creator, company, subject and project research</li><li>Timelines, relationship mapping and research organization</li></ul></article>
+<article class="service-card"><p class="card-code">04 / VIDEO &amp; REELS</p><h2>Video Production, Editing &amp; Reel Development</h2><p>Video and editorial presentation support for pitches, portfolios, promotion and creative projects.</p><ul><li>Sizzle reels, tone reels and showreels</li><li>Video editing, assembly and pacing</li><li>Promotional and presentation videos</li><li>Visual selection, sequencing and story structure</li></ul><p class="service-note">Production tools used in the current workflow include DaVinci Resolve and Adobe Creative Cloud applications such as Premiere Pro and Photoshop; the right tool depends on the assignment.</p></article>
+<article class="service-card"><p class="card-code">05 / FREELANCE &amp; CONTRACT</p><h2>Freelance Writing, Editing &amp; Story Development</h2><p>Flexible editorial capacity for teams that need an extra writer or editor, whether for a single assignment or an ongoing relationship.</p><ul><li>Freelance article writing, features and copywriting</li><li>Copyediting, line editing and proofreading</li><li>Developmental feedback and story structure</li><li>Comic, film and television script/story development</li><li>Temporary contract assignments and longer-term arrangements</li></ul></article>
+<article class="service-card"><p class="card-code">06 / CREATIVE CONNECTIONS</p><h2>Networking, Introductions &amp; Creative Matchmaking</h2><p>Helping creative people find the collaborators, professional contacts and complementary skills that can move a project forward.</p><ul><li>Writers ↔ artists; artists ↔ letterers; colorists ↔ artists</li><li>Writers ↔ editors and creative teams</li><li>Actors and models seeking agency, casting-director or audition connections</li><li>Musicians seeking labels, managers, producers or collaborators</li><li>Introductions between creators, publishers and production professionals</li></ul><p class="service-note">Introductions are made where a relevant connection exists; availability, representation, auditions, signings and outcomes are never guaranteed.</p></article>
+<article class="service-card"><p class="card-code">07 / PUBLICITY</p><h2>Publicity, Marketing &amp; Social Media</h2><p>Clear, audience-aware communications that help projects explain what they are and why people should care.</p><ul><li>Campaign and publicity planning</li><li>Social content, captions and editorial calendars</li><li>Creator, project and release announcements</li><li>Messaging, positioning and promotional copy</li></ul></article>
+<article class="service-card"><p class="card-code">08 / OPERATIONS</p><h2>Productivity, Calendaring &amp; Project Management</h2><p>Organizational support that helps teams keep the work visible and the next step clear.</p><ul><li>Editorial and production calendars</li><li>Task structures, schedules and workflow documentation</li><li>Project tracking and coordination</li><li>Process cleanup and practical operating guides</li></ul></article>
+<article class="service-card"><p class="card-code">09 / GEORGIA</p><h2>Georgia-Based Liaison &amp; Local Assistance</h2><p>Remote coordination and practical local assistance for projects, organizations and collaborators working in or around Georgia.</p><ul><li>Local research and location-oriented coordination</li><li>Scheduling, information gathering and liaison support</li><li>Project-specific errands or assistance by prior agreement</li></ul></article>
+<article class="service-card"><p class="card-code">10 / ART &amp; DESIGN</p><h2>Custom Artwork, Illustration &amp; Graphic Design</h2><p>Original visual work and thoughtful design support for personal, editorial, promotional and creative projects.</p><ul><li>Hand-painted canvases and custom artwork</li><li>Digital art, illustration and visual concepts</li><li>Graphic design, layouts and promotional graphics</li><li>Design review, critique and refinement recommendations</li></ul></article>
+<article class="service-card"><p class="card-code">11 / TPP STUDIOS</p><h2>SEA-MOP &amp; Our Production Toolkit</h2><p>SEA-MOP is a Probably TPP Studios project and a practical example of how we organize, preserve and present a creative property. The tools below describe the current digital production and presentation workflow—not a claim about a particular game engine or programming framework.</p><ul class="tool-list"><li><strong>GitHub</strong>Source files, version history and project change tracking.</li><li><strong>GitHub Pages</strong>Primary public project-site publishing.</li><li><strong>Cloudflare Pages</strong>Secondary website deployment and mirror.</li><li><strong>Cloudinary</strong>Optimized delivery of project artwork and visual assets.</li><li><strong>Dropbox</strong>Preservation of originals and the master asset catalog.</li><li><strong>Image Vault</strong>Public-facing presentation of cleared original artwork.</li></ul><a class="text-link" href="/sea-mop.html">Explore SEA-MOP and TPP Studios →</a></article>
+<article class="service-card"><p class="card-code">12 / LET'S TALK</p><h2>Custom Projects &amp; Other Services</h2><p>Have a project that doesn't fit neatly into one of these categories? Tell us what you're trying to accomplish. We can discuss a tailored scope, a collaboration or a referral where appropriate.</p><a class="text-link" href="/contact.html">Contact The Probably Project →</a></article>
 </div>
 </section>
+<section class="browse-panel"><p class="eyebrow">START A CONVERSATION</p><h2>Tell us what you're building.</h2><p>Share the project, the help you need, your timeline and any budget or exchange ideas you have in mind. We'll respond with an honest sense of fit and possible next steps.</p><a class="button" href="/contact.html">Discuss a project</a> <a class="button button-secondary" href="mailto:theprobablyproject@gmail.com">Email The Probably Project</a></section>
 </main>
-<footer class="site-footer">
-<div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"></nav><p class="footer-note">INDEPENDENT JOURNALISM &amp; RESEARCH</p></div>
-<div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div>
-</footer>
-<script>
-(()=>{const input=document.getElementById("service-query"),buttons=[...document.querySelectorAll("[data-service-filter]")],cards=[...document.querySelectorAll("[data-service-card]")],count=document.getElementById("services-count"),empty=document.getElementById("service-empty");let category="all";const run=()=>{const q=input.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const categoryMatch=category==="all"||card.dataset.category===category;const textMatch=!q||(card.dataset.search+" "+card.textContent).toLocaleLowerCase().includes(q);const visible=categoryMatch&&textMatch;card.hidden=!visible;if(visible)shown++;});count.textContent=shown+" OF "+cards.length+" SERVICE AREAS";empty.hidden=shown!==0;};buttons.forEach(button=>button.addEventListener("click",()=>{category=button.dataset.serviceFilter;buttons.forEach(item=>item.setAttribute("aria-pressed",String(item===button)));run();}));input.addEventListener("input",run);run();})();
-</script>
+<footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Stories</a><a href="/research.html">Research</a><a href="/discover.html">Discover</a><a href="/services.html">Services</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav><p class="footer-note">OMEGA NOIR · INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Creative, editorial and production services.</span></div></footer>
 </body>
 </html>
