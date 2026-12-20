@@ -769,7 +769,8 @@
       "summary": "American comic-book writer and novelist. Selected credits, Bane co-creation with Graham Nolan, and work-specific relationships are documented with explicit attribution boundaries.",
       "canonicalRoute": "/nodes/chuck-dixon.html",
       "subjectIds": [
-        "ewn_cef09c724f9843a6"
+        "ewn_cef09c724f9843a6",
+        "ewn_f2577dcacb49fcc7"
       ],
       "aliases": [],
       "medium": [
@@ -799,7 +800,8 @@
       "summary": "Comic-book writer and novelist associated with Rippaverse. Selected writing and co-writing credits and joint character co-creation with Evan Scale are documented.",
       "canonicalRoute": "/nodes/carrow-brown.html",
       "subjectIds": [
-        "ewn_cb20261212000001"
+        "ewn_cb20261212000001",
+        "ewn_1c614dcc3c7e05f6"
       ],
       "aliases": [
         "Faye Black"
@@ -831,7 +833,8 @@
       "summary": "Creator publicly associated with the independent unfiction mystery / psychological-horror comic Onyx Rayne . Two separate Lulu editions list Fuller as author; the profile preserves the limits of the available career and credit evidence.",
       "canonicalRoute": "/nodes/danielle-fuller.html",
       "subjectIds": [
-        "ewn_cb20261214000006"
+        "ewn_cb20261214000006",
+        "ewn_bd49f5a4a8e37ac6"
       ],
       "aliases": [],
       "medium": [
@@ -861,7 +864,8 @@
       "summary": "American musician, comic-book creator, children's picture-book author and Rippaverse founder. The profile distinguishes music, property creation, issue writing and executive roles; unresolved credits remain visibly qualified.",
       "canonicalRoute": "/nodes/eric-july.html",
       "subjectIds": [
-        "ewn_fd39f5f50c40e6f7"
+        "ewn_fd39f5f50c40e6f7",
+        "ewn_1c614dcc3c7e05f6"
       ],
       "aliases": [],
       "medium": [
@@ -1058,7 +1062,9 @@
       "title": "Cassandra Cain: Calligraphic Movement",
       "summary": "Original character-focused artwork accompanying the Cassandra Cain / Batgirl / Orphan Node. Warm parchment and dark ink create a visual language of movement, control, and martial discipline.",
       "canonicalRoute": "/image-vault.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_5c4b2a91d7e6038f"
+      ],
       "aliases": [],
       "medium": [
         "Image",
@@ -1086,7 +1092,9 @@
       "title": "Jason Todd / Red Hood: Rebuilt from the Ruins",
       "summary": "Original character artwork accompanying the Jason Todd / Red Hood Node, presenting the character through a dramatic visual of reconstruction, survival, and identity after upheaval.",
       "canonicalRoute": "/image-vault.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_4f8736568d60475a"
+      ],
       "aliases": [],
       "medium": [
         "Image",
@@ -1114,7 +1122,10 @@
       "title": "Tim Drake / Robin III: Deductive Pathways",
       "summary": "Abstract architectural artwork accompanying the Tim Drake / Robin III Node. Layered dark pathways converge toward a narrow illuminated opening, giving the image a visual language of investigation, inference and discovery.",
       "canonicalRoute": "/image-vault.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_6f4b2d91a8c7e305",
+        "ewn_9b3e7a61c4d820f5"
+      ],
       "aliases": [],
       "medium": [
         "Image",
@@ -1170,7 +1181,9 @@
       "title": "Eric July: Independent Signal",
       "summary": "Abstract original artwork accompanying the published Eric July Node. Its independent-signal motif frames his work across music and comics without presenting a documentary portrait.",
       "canonicalRoute": "/image-vault.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_fd39f5f50c40e6f7"
+      ],
       "aliases": [],
       "medium": [
         "Image",
@@ -1253,7 +1266,12 @@
       "title": "Moving Beyond the Bat",
       "summary": "An in-depth exploration of paternal responsibility, mentorship, autonomy and legacy through Batman and the many people who have carried the Robin identity.",
       "canonicalRoute": "/stories/moving-beyond-the-bat.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_4f8736568d60475a",
+        "ewn_6f4b2d91a8c7e305",
+        "ewn_9b3e7a61c4d820f5",
+        "ewn_e1a476479757bea6"
+      ],
       "aliases": [],
       "medium": [
         "Project"
@@ -1311,9 +1329,16 @@
       "title": "Jason Todd / Red Hood Concept Album",
       "summary": "A 14-track, AI-assisted fan concept album following Jason Todd from his history as Robin through a sequence of Gotham stories, unexpected alliances and questions about justice.",
       "canonicalRoute": "/red-hood-ai-album.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_4f8736568d60475a",
+        "ewn_6f4b2d91a8c7e305",
+        "ewn_e1a476479757bea6",
+        "ewn_f2577dcacb49fcc7"
+      ],
       "aliases": [],
       "medium": [
+        "Music",
+        "Album",
         "Project"
       ],
       "date": null,
