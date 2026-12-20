@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Omega Blueprint Green: a transparent field guide to the anatomy, software, workflows, safeguards and operating practices behind the Omega Zord.">
+<meta name="theme-color" content="#19161F">
+<title>Omega Blueprint Green — The Omega Zord Field Manual | The Probably Project</title>
+<link rel="stylesheet" href="/assets/omega-noir.css">
+<script type="module" src="/assets/omega-noir.js"></script>
+<style>
+.green-shell{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,6vw,5rem) var(--gutter)}
+.green-intro{max-width:58rem;font:1.08rem/1.9 var(--serif)}
+.green-intro p{margin:0 0 1.15rem}
+.green-meta{display:flex;gap:.7rem 1.4rem;flex-wrap:wrap;border-top:1px solid var(--archive-tan);border-bottom:1px solid var(--archive-tan);padding:1rem 0;margin:1.7rem 0 2.2rem;font:.66rem var(--mono);letter-spacing:.07em}
+.green-note{border-left:3px solid var(--omega-purple);padding:1rem 1.2rem;margin:1.5rem 0;background:rgba(110,59,184,.07)}
+.green-alert{border-left:3px solid #9b6a24;padding:1rem 1.2rem;margin:1.5rem 0;background:rgba(155,106,36,.08)}
+.green-toc{border:1px solid var(--archive-tan);padding:clamp(1.2rem,3vw,2rem);margin:2.5rem 0}
+.green-toc ol{padding-left:1.35rem}.green-toc li{padding:.35rem 0}
+.green-section{padding:2rem 0;border-top:1px solid var(--archive-tan);scroll-margin-top:2rem}
+.green-section h2{margin-top:0}
+.green-section p,.green-section li{max-width:66rem}
+.green-section table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+.green-section th,.green-section td{border:1px solid var(--archive-tan);padding:.75rem;vertical-align:top;text-align:left}
+.green-section th{font:.68rem var(--mono);letter-spacing:.05em;text-transform:uppercase;background:rgba(183,167,141,.13)}
+.green-section code{overflow-wrap:anywhere}
+.green-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.3rem 0}
+.green-card{border:1px solid var(--archive-tan);padding:1.15rem}
+.green-card h3{margin:.15rem 0 .55rem}.green-card p{font-size:.88rem;margin:0}
+.green-kicker{font:.66rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--omega-purple)}
+.green-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem;margin:1.3rem 0}
+.green-flow div{border:1px solid var(--archive-tan);padding:.85rem;text-align:center;font-size:.82rem}
+.green-flow strong{display:block;margin-bottom:.3rem}
+.green-prompt{border:1px solid var(--archive-tan);padding:1rem 1.1rem;margin:1rem 0;background:rgba(183,167,141,.08)}
+.green-prompt h3{margin:0 0 .55rem;font-size:1rem}
+.green-prompt pre{white-space:pre-wrap;overflow-wrap:anywhere;font: .82rem/1.6 var(--mono);margin:.4rem 0 0}
+.green-status{display:inline-block;font:.62rem var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:.2rem .4rem;border:1px solid var(--archive-tan);white-space:nowrap}
+.green-end{background:var(--obsidian);color:var(--parchment);padding:2rem;margin-top:2.5rem}
+.green-end p{color:var(--archive-tan);max-width:58rem}
+@media(max-width:720px){.green-grid{grid-template-columns:1fr}.green-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.green-section table{display:block;overflow-x:auto;white-space:normal}}
+</style>
+</head>
+<body data-page="discover">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<a class="wordmark" href="/index.html" aria-label="The Probably Project home"><span class="wordmark-name">THE PROBABLY PROJECT</span><span class="wordmark-sub">INDEPENDENT JOURNALISM &amp; RESEARCH</span></a>
+<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+<a data-nav="home" href="/index.html">Home</a><a data-nav="stories" href="/archive.html">Story Archive</a><a data-nav="research" href="/research.html">Research</a><a data-nav="discover" href="/discover.html" aria-current="page">Discover</a><a data-nav="about" href="/about.html">About</a>
+</nav>
+<form class="global-search" role="search" action="/discover.html" method="get"><label class="visually-hidden" for="global-query">Ω Search The Probably Project</label><span aria-hidden="true" class="search-mark">Ω</span><input id="global-query" name="q" type="search" placeholder="Search the archive…" autocomplete="off"><button type="submit">Search</button></form>
+</header>
+<main id="main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/projects.html">Projects</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><span aria-current="page">Omega Blueprint Green</span></li></ol></nav>
+<section class="page-hero">
+<p class="eyebrow">THE PROBABLY PROJECT / OPEN SYSTEMS NOTEBOOK</p>
+<h1>Omega Blueprint Green</h1>
+<p class="page-deck">The Omega Zord Field Manual — Version 1.0</p>
+<p class="page-deck">A transparent map of the machine: its anatomy, software, connections, operating methods, safeguards, known limitations and lessons learned.</p>
+</section>
+<article class="green-shell">
+<div class="green-note"><strong>Why “Green”?</strong> Volume One teaches the reader how to build a dependable AI-assisted operation. Omega Blueprint Green opens the workshop doors and maps one real implementation in detail. It is a companion field manual, not Volume Two and not a claim that every planned capability is finished.</div>
+<div class="green-meta"><span>OMEGA BLUEPRINT SERIES</span><span>COMPANION FIELD MANUAL</span><span>VERSION 1.0</span><span>PUBLIC TRANSPARENCY EDITION</span><span>20 DECEMBER 2026</span></div>
+<div class="green-intro">
+<p>This guide explains how the Omega Zord is put together and how its pilot operates it. It names the internal systems, software, methods and vocabulary that normally stay behind the public-facing publication. Here, the names are part of the lesson. You will see Omega Stream, CyberStream, Omega Noir, Command Forge, Omega Core Final, the Zord's organs and the tools that connect them.</p>
+<p>The central idea is not that one AI model magically runs an entire company. The Omega Zord is a coordinated operating framework built around an AI assistant, a human pilot, connected services, durable records, repeatable workflows and explicit safety gates. Its strength comes from assigning each job to the right place, giving the AI enough context to work, breaking large goals into manageable missions, checking the results and preserving what was learned.</p>
+<p>The Probably Project is the working case study. The same design can be adapted to a newsroom, a small business, a creative studio, a research project or a personal operation. You do not need our exact software, brand language or budget to use the underlying principles.</p>
+</div>
+<div class="green-alert"><strong>Transparency is not credential disclosure.</strong> This guide publishes architecture, methods, examples and capability limits. It does not publish passwords, API keys, OAuth tokens, private account identifiers, recovery codes, private correspondence, protected personal data or rights-restricted source material. A transparent system still protects its people and accounts.</div>
+<nav class="green-toc" aria-label="Guide contents">
+<p class="eyebrow">FIELD MANUAL / CONTENTS</p><h2>Find your way around the Zord.</h2>
+<ol>
+<li><a href="#model">What the Omega Zord is</a></li>
+<li><a href="#anatomy">The anatomy: 15 operating systems</a></li>
+<li><a href="#stack">The connected software and five workspaces</a></li>
+<li><a href="#flow">How information and work move through the machine</a></li>
+<li><a href="#pilot">The pilot, Omega Stream and Command Forge</a></li>
+<li><a href="#flights">How to design a good flight</a></li>
+<li><a href="#precedent">Precedent, pivots and learning from failure</a></li>
+<li><a href="#safety">The heart, armor and release gates</a></li>
+<li><a href="#examples">Real examples from The Probably Project</a></li>
+<li><a href="#prompts">Reusable pilot prompts</a></li>
+<li><a href="#diagnostics">Troubleshooting the Zord</a></li>
+<li><a href="#practice">Exercises and operating checklist</a></li>
+<li><a href="#status">Current capability map and open work</a></li>
+</ol>
+</nav>
+
+<section class="green-section" id="model">
+<p class="green-kicker">01 / THE MACHINE</p><h2>What the Omega Zord is — and what it is not.</h2>
+<p>The Omega Zord is the operating body built around Project Omega. Project Omega is the broader operating system and governance framework; the Zord is the anatomy metaphor that makes the connected capabilities easier to understand, route and improve. They are distinct but integrated. The publication, its research library, creative work and other projects are missions that use the framework; they are not all the same system.</p>
+<p>Think of the Zord as a human-piloted machine with an AI-assisted brain, a set of senses and manipulators, a memory architecture, a communications system, a power and capacity model, a safety system and a cockpit. The organs describe responsibilities. They are not necessarily separate apps, servers or autonomous agents. One provider can support several organs, and one organ can depend on several providers.</p>
+<div class="green-grid">
+<article class="green-card"><p class="green-kicker">THE PILOT</p><h3>Human judgment and authority</h3><p>The owner chooses the destination, sets boundaries, approves consequential actions and decides what success means. The AI can recommend and execute bounded work; it does not become the owner.</p></article>
+<article class="green-card"><p class="green-kicker">THE BRAIN</p><h3>AI reasoning and planning</h3><p>The model interprets instructions, reasons over available context, plans steps, drafts material and coordinates tools. Its output still needs evidence and verification.</p></article>
+<article class="green-card"><p class="green-kicker">THE BODY</p><h3>Tools, data and workflows</h3><p>Connected services hold records, files, tasks and publishing destinations. Workflows move information between them under defined permissions and checks.</p></article>
+<article class="green-card"><p class="green-kicker">THE COCKPIT</p><h3>Visibility and control</h3><p>The pilot needs to know what the mission is doing, what has been completed, what is blocked, what is waiting for approval and how to resume safely.</p></article>
+</div>
+<p>The Zord is not an always-on autonomous robot, a single database, a magical memory that knows every file, or a guarantee that every connected app action works. It does not have a universal event bus, a certified global executor, or a fully live telemetry dashboard. Some abilities are demonstrated in bounded supervised workflows; others are designed, partial, blocked or unknown. This manual keeps those distinctions visible.</p>
+</section>
+
+<section class="green-section" id="anatomy">
+<p class="green-kicker">02 / THE ANATOMY</p><h2>The 15 operating systems.</h2>
+<p>The current HUD uses 15 named systems as a practical scorecard. The wider anatomy includes supporting structures such as the Processing Core, Pockets/Cargo Bays and reflective Skin. Those supporting structures explain how the machine works, but they are not extra rows in the 15-system HUD. Percentages below are the last accepted baseline from the 13 December 2026 reconciliation, not live measurements. Status labels are more important than the number.</p>
+<table>
+<thead><tr><th>Organ</th><th>Baseline</th><th>State</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><strong>Brain</strong></td><td>77%</td><td>ACTIVE</td><td>Research synthesis, decision support, editorial planning, standards and mission design. It proposes and reasons; external evidence still decides whether factual claims are sound.</td></tr>
+<tr><td><strong>Eyes</strong></td><td>86%</td><td>ACTIVE</td><td>Search, source comparison, file inspection, repository review, provider readbacks and visual checks. Coverage and freshness vary by source.</td></tr>
+<tr><td><strong>Ears</strong></td><td>51%</td><td>DEGRADED</td><td>Inbound signals such as email, events, feedback and notifications. Supervised intake works in tested cases; there is no universal always-on listener.</td></tr>
+<tr><td><strong>Nervous System</strong></td><td>60%</td><td>DEGRADED</td><td>Routes work between tools and missions using Command Forge, Linear, Activepieces and connector transport. There is no universal event bus, persistent global queue or certified single executor.</td></tr>
+<tr><td><strong>Arms</strong></td><td>75%</td><td>ACTIVE</td><td>Controlled retrieval and movement across connected services: searching, reading, gathering, transferring and preparing material within granted permissions.</td></tr>
+<tr><td><strong>Hands</strong></td><td>81%</td><td>ACTIVE</td><td>Builds and edits records, pages, assets and deliverables; creates typed research nodes; packages releases; and performs approved calendar or file operations.</td></tr>
+<tr><td><strong>Memory</strong></td><td>71%</td><td>DEGRADED</td><td>Durable rules, research, structured records, tasks and files live across Notion, Airtable, Linear, Google Drive, Dropbox and GitHub. They are not automatically synchronized into one perfect memory. Native restore coverage is incomplete.</td></tr>
+<tr><td><strong>Mouth</strong></td><td>73%</td><td>DEGRADED</td><td>Public website releases, email and social communications. Supervised editorial publication has been demonstrated; automated social dispatch and broad multi-host release remain gated.</td></tr>
+<tr><td><strong>Heart / Armor</strong></td><td>85%</td><td>ACTIVE</td><td>Owner approval, privacy, rights, source integrity, least privilege, provenance and the no-spend boundary. Many protections are operating rules and review gates, not automatic software enforcement.</td></tr>
+<tr><td><strong>Lungs</strong></td><td>52%</td><td>DEGRADED</td><td>Capacity, rate limits, quotas, retries, backpressure and recovery. The design recognizes these needs, but provider meters and automated failover are incomplete.</td></tr>
+<tr><td><strong>Power Core</strong></td><td>63%</td><td>DEGRADED</td><td>Supplies the operating budget and available capacity. The TPP implementation uses a strict $0.00 external-spend ceiling; unknown provider billing or quotas are treated as unknown, not assumed free.</td></tr>
+<tr><td><strong>Frame / Chassis</strong></td><td>84%</td><td>ACTIVE</td><td>The stable architecture, doctrine, repositories and source-of-truth assignments that keep the operation from becoming a pile of disconnected tools.</td></tr>
+<tr><td><strong>Legs</strong></td><td>78%</td><td>ACTIVE</td><td>Bounded movement through search, browser and crawler workflows. Crawling is constrained; this is not unrestricted navigation or unattended traversal.</td></tr>
+<tr><td><strong>Touch</strong></td><td>53%</td><td>DEGRADED</td><td>Feedback, creator correspondence, comments and relationship signals. Supervised intake is demonstrated, but channel coverage is partial.</td></tr>
+<tr><td><strong>Cockpit / HUD</strong></td><td>61%</td><td>DEGRADED</td><td>The Morning Launchpad, mission checkpoints and status summaries. It is a manually refreshed, evidence-backed view—not a live telemetry service.</td></tr>
+</tbody>
+</table>
+<h3>Supporting structures</h3>
+<ul>
+<li><strong>Processing / Integration Core:</strong> transforms information between services, validates packages, checks routes and coordinates adapters. AEGIS, Photon Alignment and Composio/Activepieces contribute to this role; the documented governance methods are not autonomous enforcement engines.</li>
+<li><strong>Pockets / Cargo Bays:</strong> the places where working files, assets, portable copies and recovery packages are stored. A file existing in a folder does not prove that it is backed up or restorable.</li>
+<li><strong>Skin / Reflective Armor:</strong> the public-facing transparency layer: published research records, sources, explanations, status notes and carefully selected evidence. It should reveal how conclusions were reached without exposing private data.</li>
+<li><strong>Pilot's seat:</strong> the human operator's mobile interface and decision process. The system is designed to be usable from a phone, not dependent on a person sitting at a workstation all day.</li>
+</ul>
+<div class="green-note"><strong>How to read the score:</strong> the 70.00% aggregate is a historical accepted capability-maturity baseline (1,050 of 1,500 points), not a probability of success, an uptime figure or a live health check. An organ can have a high score and still be DEGRADED if a critical capability is missing. Never promote a status because a percentage looks good.</div>
+</section>
+
+<section class="green-section" id="stack">
+<p class="green-kicker">03 / SOFTWARE &amp; CONNECTIVE TISSUE</p><h2>The connected software: five workspaces, plus the transport layer.</h2>
+<p>The core workspace is deliberately divided by responsibility. The five named workspaces are not five copies of the same database. Each has a job and a boundary. Composio is the connector/transport bridge that lets the AI reach supported services; it is not a sixth place to store canonical project knowledge.</p>
+<table>
+<thead><tr><th>Workspace</th><th>Primary responsibility</th><th>Use it for</th><th>Do not confuse it with</th></tr></thead>
+<tbody>
+<tr><td><strong>Notion</strong></td><td>Governance and durable knowledge</td><td>Omega Core Final, operating doctrine, specialist standards, mission notes, research narratives and the Operating Control Center.</td><td>A task queue, binary archive or automatic runtime memory.</td></tr>
+<tr><td><strong>Google Drive</strong></td><td>Portable files and recovery</td><td>Documents, exports, recovery packages, portable copies and independent archival destinations.</td><td>A complete backup merely because a folder exists; copies need integrity checks and restore tests.</td></tr>
+<tr><td><strong>Airtable</strong></td><td>Structured registries and evidence records</td><td>Existing integration, workflow, dependency, checkpoint, preservation and Editorial Web records.</td><td>A free-for-all database. Capacity, permissions, record identity and schema constraints must be checked before writes.</td></tr>
+<tr><td><strong>Linear</strong></td><td>Execution management</td><td>Tasks, owners, priorities, blockers, dependencies, milestones and delivery status.</td><td>The permanent home for doctrine or source files.</td></tr>
+<tr><td><strong>Dropbox</strong></td><td>Working files and media archive</td><td>Creative masters, working assets, Image Vault source material, selected recovery copies and file delivery.</td><td>A replacement for Notion, Airtable or Linear; a Dropbox copy alone is not an independent backup if the source is also Dropbox.</td></tr>
+</tbody>
+</table>
+<p><strong>The bridge:</strong> Composio exposes supported provider actions and moves requests between the AI and connected services. Direct ChatGPT connectors, GitHub, Cloudflare, Google Calendar, Gmail, Adobe, Canva and other approved app surfaces add specialized capabilities. Activepieces runs named cross-app automations when their exact flow is enabled, healthy and authorized. A connection being present does not prove that every action works.</p>
+<h3>Code, hosting and public delivery</h3>
+<ul>
+<li><strong>GitHub</strong> holds website source code, history, branches and reviewable changes. A commit is a record of source state, not proof that a visitor can see the page.</li>
+<li><strong>Cloudflare Pages and GitHub Pages</strong> are separate public delivery destinations in the TPP website setup. A mirror is not automatically updated just because the first host changed. Each destination needs its own release action and readback under the current release contract.</li>
+<li><strong>Gmail</strong> is the source of truth for mailbox correspondence. Mission notes can link to a thread and preserve the relevant decision, but they should not pretend to replace the mailbox.</li>
+<li><strong>Google Calendar</strong> handles approved time-based coordination. Private personal/work events and public release-calendar information are separate data classes.</li>
+<li><strong>Social publishing tools</strong> are channel-specific adapters, not the publication's editorial brain. Instagram, Facebook, TikTok and Threads can have different connected accounts, permissions, formats and preferred routes.</li>
+</ul>
+<div class="green-note"><strong>The routing rule:</strong> store a durable rule in its canonical home, a task in the execution system, a structured fact in its assigned registry, a file in its proper archive, and source code in Git. Link between them using stable IDs and URLs. Do not create a second source of truth just because a connector makes it easy.</div>
+</section>
+
+<section class="green-section" id="flow">
+<p class="green-kicker">04 / THE CONNECTIVE TISSUE</p><h2>How information and work move through the machine.</h2>
+<p>A reliable mission is a controlled chain, not a giant prompt followed by blind trust. The AI interprets the objective, gathers evidence, chooses the proper system, prepares a bounded change, checks it, and records what happened. The pilot remains responsible for approvals and the definition of done.</p>
+<div class="green-flow" aria-label="Mission flow"><div><strong>1. Intake</strong>Goal, scope, limits</div><div><strong>2. Identify</strong>Canonical record, duplicates</div><div><strong>3. Research</strong>Evidence and uncertainty</div><div><strong>4. Build</strong>Small authorized change</div><div><strong>5. Verify</strong>Independent readback</div><div><strong>6. Approve</strong>Human release gate</div><div><strong>7. Deliver</strong>Exact destination</div><div><strong>8. Resume</strong>Checkpoint and recovery</div></div>
+<h3>The connective tissue</h3>
+<ul>
+<li><strong>Stable identity:</strong> use a record ID, file ID, page URL, issue key, repository path or other stable identifier. Names alone are often ambiguous.</li>
+<li><strong>Evidence:</strong> attach the source to the claim. Separate what a provider returned, what the AI inferred and what a human decided.</li>
+<li><strong>Handoffs:</strong> make the next system's input explicit. A Gmail message may become a Linear task; a research record may inform a website node; a Dropbox master may produce a resized derivative.</li>
+<li><strong>State:</strong> keep clear labels such as DRAFT, READY, APPROVED, PUBLISHED, VERIFIED, DEGRADED, BLOCKED and UNKNOWN. These are different states, not interchangeable synonyms.</li>
+<li><strong>Readback:</strong> after a write, fetch the destination and inspect the result. A successful API response is not enough to claim a visitor-facing outcome.</li>
+<li><strong>Recovery:</strong> retain the last known-good source, the changed file list, the commit or version, and a rollback route.</li>
+</ul>
+<p>The system should be additive. It should reuse the existing architecture, stable IDs, workflows and standards instead of building a parallel dispatcher or replacing working modules without evidence. The best integration is often a small connection that removes a repeated manual step while preserving the existing source of truth.</p>
+</section>
+
+<section class="green-section" id="pilot">
+<p class="green-kicker">05 / PILOT CONTROLS</p><h2>Omega Stream, CyberStream and Command Forge.</h2>
+<p><strong>Omega Stream</strong> is the activation language for entering the Project Omega operating workspace. <strong>CyberStream</strong> is an equivalent command name. These words establish context; they do not grant new permissions or override the governing rules.</p>
+<p><strong>Command Forge</strong> is the pilot interface for turning an objective into an executable mission. It should make the important decisions visible: target, scope, permitted actions, constraints, acceptance criteria, checkpoints, approval gates and final readback. It is not a magical command that guarantees a task has been completed.</p>
+<h3>Why checkpoints matter</h3>
+<p>A checkpoint is a compact, inspectable moment where the pilot can see what changed, what evidence supports it, what remains open and what happens next. Checkpoints prevent a long mission from becoming an opaque sequence of tool calls. They are especially useful before an irreversible or public-facing step.</p>
+<h3>Authority and precedence</h3>
+<ol>
+<li>Current explicit owner instructions and action-specific approvals.</li>
+<li><strong>Omega Core Final v0.1</strong>, adopted 14 December 2026.</li>
+<li>The approved architecture and canonical source-of-truth assignments.</li>
+<li>Approved specialist standards and cross-cutting safeguards.</li>
+<li>The mission's own execution contract and acceptance criteria.</li>
+<li>Implementation records, snapshots and historical evidence.</li>
+</ol>
+<p>Core W and Core XYZ (Exceed) are preserved as historical provenance; Core Final is the active governing doctrine. When sources conflict, use the highest applicable authority, preserve the conflicting record and document the resolution. A historical document must not silently become an active instruction.</p>
+<p><strong>Omega Noir</strong> is the visual/editorial language used by the publication's redesigned website: dark foundations, warm contrast, restrained purple and gold, and a confident editorial hierarchy. It is the public-facing design system, not a technical dependency or a separate AI model.</p>
+</section>
+
+<section class="green-section" id="flights">
+<p class="green-kicker">06 / MISSION DESIGN</p><h2>How to break work into good flights.</h2>
+<p>A flight is a bounded mission with a clear destination. The flight should be small enough to understand, verify and resume, but large enough to produce a useful result. The right size depends on risk. Routine reversible work can move in a compact batch; public releases, rights decisions and account changes need more deliberate gates.</p>
+<h3>A practical flight brief</h3>
+<table><thead><tr><th>Field</th><th>What to specify</th></tr></thead><tbody>
+<tr><td>Objective</td><td>One sentence describing the outcome, not a vague activity.</td></tr>
+<tr><td>Target</td><td>The exact page, record, file, repository, workflow or destination.</td></tr>
+<tr><td>Scope</td><td>What is included and what is explicitly excluded.</td></tr>
+<tr><td>Inputs</td><td>Existing sources, stable IDs, reference files and relevant precedent.</td></tr>
+<tr><td>Constraints</td><td>Budget, tools, rights, privacy, time, permissions and no-go actions.</td></tr>
+<tr><td>Deliverables</td><td>The actual file, page, record, report or verified action expected.</td></tr>
+<tr><td>Acceptance test</td><td>How we will know the outcome is correct and complete.</td></tr>
+<tr><td>Checkpoint</td><td>Where to stop safely, what to record and how to resume.</td></tr>
+</tbody></table>
+<h3>Why smaller missions win</h3>
+<ul>
+<li>They reduce ambiguity: one target is easier to inspect than ten unrelated goals.</li>
+<li>They reduce blast radius: a mistake affects fewer files, records or pages.</li>
+<li>They improve verification: each result can be read back before the next step depends on it.</li>
+<li>They make recovery cheaper: the last known-good checkpoint is easier to identify.</li>
+<li>They create reusable precedent: a successful flight becomes a tested pattern for the next one.</li>
+</ul>
+<p>For ordinary low-risk work, a short 3–5 minute flight can be a useful operating rhythm: clarify the target, perform one bounded action, inspect the result and record the next step. That is a working cadence, not a universal time limit. Complex research, writing and deployment missions can take longer; the principle is to create meaningful checkpoints rather than rush.</p>
+</section>
+
+<section class="green-section" id="precedent">
+<p class="green-kicker">07 / LEARNING SYSTEM</p><h2>Precedent, pivots and learning from failure.</h2>
+<p>Before trying a new route, inspect what happened the last time. Search prior flights, issues, commits, run logs and recovery notes. Extract the useful parts: what worked, what failed, the exact failure condition, the correction, the verification method and the remaining limitation. Reusing precedent is not blindly repeating an old solution; it is avoiding the cost of rediscovering known facts.</p>
+<h3>The pivot rule</h3>
+<p>When a route fails, do not keep repeating the same action with slightly different wording. Stop, preserve the error and the last known-good state, identify the layer that failed, and choose a materially different supported route. A pivot should change the failing assumption, not simply rename the same attempt.</p>
+<ol>
+<li><strong>Observe:</strong> capture the exact error, timestamp, target and step.</li>
+<li><strong>Contain:</strong> stop retries that could create duplicates, spend money or damage the source.</li>
+<li><strong>Classify:</strong> is the failure in identity, permission, capacity, provider adapter, content, deployment or verification?</li>
+<li><strong>Compare precedent:</strong> find a previously successful method and the conditions under which it worked.</li>
+<li><strong>Pivot:</strong> use a different authorized route, or mark the step BLOCKED if none exists.</li>
+<li><strong>Prove:</strong> test the corrected route on a bounded target and independently read back the result.</li>
+<li><strong>Record:</strong> update the runbook with the failure, correction and limits so the next flight starts smarter.</li>
+</ol>
+<h3>What our failures taught us</h3>
+<ul>
+<li><strong>Do not equate a connected account with a healthy action.</strong> An integration can be authenticated while one adapter returns an error. Test the exact operation.</li>
+<li><strong>Do not equate a draft with a publication.</strong> A created post, queued item or successful media upload is not a live public post. Verify the platform's published object and permalink.</li>
+<li><strong>Do not equate a source commit with a deployed page.</strong> A Git commit, deployment object and visitor-facing route are separate facts. Check each layer.</li>
+<li><strong>Do not assume a backup is restorable.</strong> A folder listing or duplicate file is not a recovery test. Verify integrity and restore into an isolated location.</li>
+<li><strong>Do not trust a partial export as a complete database.</strong> Record coverage, missing IDs, attachments and relationship limits. Keep the source intact.</li>
+<li><strong>Do not add a new tool to solve a problem caused by unclear routing.</strong> Fix ownership, handoffs and acceptance criteria before expanding the stack.</li>
+</ul>
+<p>One practical example: a video montage initially failed when an FFmpeg crossfade chain encountered frame-rate negotiation trouble. The successful pivot used individual fade-in/fade-out clips and concatenation. The final video passed a full decode test, representative frames were inspected, and the finished file plus recovery package were delivered to Dropbox with matching provider content hashes. The lesson is not “always use this exact command”; it is to isolate the failing stage, choose a simpler supported path, validate the output and preserve the recipe.</p>
+</section>
+
+<section class="green-section" id="safety">
+<p class="green-kicker">08 / THE HEART &amp; ARMOR</p><h2>Safety, rights, approvals and the $0.00 boundary.</h2>
+<p>The Zord's heart is its governing rules. Its armor is the set of checks that prevent an otherwise capable system from doing something harmful, unauthorized or simply wrong. The owner remains the final authority for consequential decisions.</p>
+<ul>
+<li><strong>Zero spend:</strong> The Probably Project's operating ceiling is $0.00. No paid service, trial, metered dependency, credit purchase, top-up, subscription or automatic reload is allowed. If cost cannot be established, do not assume the action is free.</li>
+<li><strong>Rights:</strong> confirm ownership, permission, license, attribution and intended use before publishing an image, document, quote or other asset. A file in a working folder is not automatically cleared for every use.</li>
+<li><strong>Privacy:</strong> do not expose credentials, private correspondence, personal records or account recovery material in public documentation or logs.</li>
+<li><strong>Least privilege:</strong> a connector's broad account access is not a reason to use it. Check the permission required for the specific action.</li>
+<li><strong>Preservation:</strong> keep source files, stable IDs, prior versions, commit history and recovery evidence. Prefer reversible, additive changes.</li>
+<li><strong>Publication:</strong> drafting, review, approval, release readiness, first-host deployment, mirror deployment and visitor verification are separate states.</li>
+<li><strong>Mission continuity:</strong> do not interrupt an unrelated live mission just to make an architecture diagram look tidy.</li>
+<li><strong>Provider exclusions:</strong> TinyFish is prohibited across Project Omega and the Zord. Do not use it as a browser, crawler, fallback or automation route.</li>
+</ul>
+<p>For a public release, the normal chain is: prepare a candidate, verify the source and rights, run the required quality checks, obtain the relevant approval, publish to the authorized host, read back the exact route, update any separately authorized mirror and preserve the release evidence. No one step proves the next.</p>
+</section>
+
+<section class="green-section" id="examples">
+<p class="green-kicker">09 / CASE STUDIES</p><h2>What the machine has actually done.</h2>
+<p>These examples show the difference between a demonstrated capability and a design aspiration. They are deliberately specific about the scope of each result.</p>
+<div class="green-grid">
+<article class="green-card"><p class="green-kicker">EDITORIAL FORGE</p><h3>Research to website</h3><p>Typed research nodes, stable identities, source-backed relationships and supervised website release have been demonstrated. The Editorial Web Build &amp; Release Protocol and type-specific standards define the detailed method. Multi-host publication and every visitor-level route check remain separate gates.</p></article>
+<article class="green-card"><p class="green-kicker">VIDEO ARMORY</p><h3>External-first production</h3><p>A five-image video montage was produced with local FFmpeg, validated with FFprobe and a full decode, packaged with its source images and script, and delivered to Dropbox. This is a proven workflow for that bounded format—not proof that every video or AI-generation path is qualified.</p></article>
+<article class="green-card"><p class="green-kicker">IMAGE CREATION</p><h3>Asset readiness pipeline</h3><p>The framework separates creative brief, generation, provenance, rights review, derivative creation, Vault admission, backup and publication. A generated candidate is not automatically a cleared public asset. Each stage has its own acceptance test.</p></article>
+<article class="green-card"><p class="green-kicker">CONTROLLED DISPATCH</p><h3>Social publishing remains gated</h3><p>ChannelGrid + Railguard has a shadow/preflight role, but production dispatch is not certified. The available evidence does not establish a healthy universal executor, atomic claim ledger or complete provider usage visibility. No draft or test should be described as a public post.</p></article>
+<article class="green-card"><p class="green-kicker">RECOVERY</p><h3>Backups need restore proof</h3><p>Selected recovery copies and isolated restore tests exist. Broader native Notion, Airtable and Linear recovery remains incomplete. The correct status is partial where coverage or restoration has not been proven.</p></article>
+<article class="green-card"><p class="green-kicker">PUBLICATION DESIGN</p><h3>Omega Noir</h3><p>The public site uses the Omega Noir visual system and a static-first architecture. HTML, CSS and small JavaScript enhancements keep the reader experience portable. Each host is checked independently; a mirrored repository is not a live deployment receipt.</p></article>
+</div>
+</section>
+
+<section class="green-section" id="prompts">
+<p class="green-kicker">10 / THE PILOT'S TOOLKIT</p><h2>Reusable prompts for operating your own Zord.</h2>
+<p>These are starting patterns, not magic phrases. Replace the bracketed details and keep the boundaries that matter. If an action is consequential, say whether you want research, a draft, an internal change or publication.</p>
+<div class="green-prompt"><h3>A. Mission intake</h3><pre>Enter [WORKSPACE / PROJECT NAME]. Objective: [ONE CLEAR RESULT].
+Target: [EXACT FILE, RECORD, PAGE OR SYSTEM].
+Scope: [WHAT IS INCLUDED]. Exclusions: [WHAT MUST NOT CHANGE].
+Use existing tools and the established source of truth. Check prior precedent before choosing a route. Cost ceiling: [$0.00 or your stated limit].
+Deliverable: [WHAT MUST EXIST].
+Acceptance test: [HOW TO PROVE IT WORKS].
+Preserve source history and stop at the defined approval gate.
+Return a plain-English checkpoint with completed work, evidence, blockers and next safe step.</pre></div>
+<div class="green-prompt"><h3>B. Precedent review</h3><pre>Before attempting this, review the closest prior successful and failed runs.
+Tell me: what worked, what failed, why it failed, what was changed, what evidence proved the correction, and which limitations remain.
+Reuse proven steps where the conditions match. Do not repeat a failed route without a materially different hypothesis.</pre></div>
+<div class="green-prompt"><h3>C. Small flight</h3><pre>Break this objective into the smallest useful flight that produces a verifiable result.
+Do one bounded unit of work at a time. Preserve a known-good checkpoint after each material change.
+Do not expand scope just because another improvement is visible.</pre></div>
+<div class="green-prompt"><h3>D. Research and evidence</h3><pre>Research [QUESTION / SUBJECT]. Separate confirmed facts, reasonable inferences, disputed claims and unknowns.
+Use primary sources where possible. Attach a source to each material claim, record the date and explain gaps.
+Do not fill missing evidence with a guess. Recommend the next check that would reduce uncertainty most.</pre></div>
+<div class="green-prompt"><h3>E. Safe pivot</h3><pre>The current route failed at [EXACT STEP] with [ERROR].
+Stop blind retries. Preserve the last known-good state and identify the failing layer.
+Compare the failure with prior attempts. Propose a materially different, authorized, zero-cost route.
+If no safe route is evidenced, mark the step BLOCKED rather than improvising.</pre></div>
+<div class="green-prompt"><h3>F. Release and verification</h3><pre>Prepare the release candidate for [DESTINATION]. Do not publish until the required approval is present.
+Check content, source, rights, accessibility, links and affected assets. Record the exact source commit or version.
+After publication, independently read back the exact public route. Verify any mirror separately.
+Report source, deployment, visitor-facing verification and rollback as distinct results.</pre></div>
+<div class="green-prompt"><h3>G. Troubleshooting</h3><pre>The system appears to be malfunctioning. Diagnose by organ: Brain, Eyes, Ears, Nervous System, Arms, Hands, Memory, Mouth, Heart/Armor, Lungs, Power Core, Frame, Legs, Touch or Cockpit/HUD.
+Identify the symptom, affected capability, evidence, likely failing layer, last known-good state and safest bounded test.
+Do not rebuild the system or change unrelated components. Report what is confirmed and what remains unknown.</pre></div>
+</section>
+
+<section class="green-section" id="diagnostics">
+<p class="green-kicker">11 / MAINTENANCE</p><h2>Troubleshooting the Zord by symptom.</h2>
+<table><thead><tr><th>Symptom</th><th>Check first</th><th>Safe response</th></tr></thead><tbody>
+<tr><td>The AI misunderstands the job.</td><td>Brain / Pilot: objective, context, authority and acceptance test.</td><td>Restate the outcome, target and exclusions. Split multiple objectives into separate flights.</td></tr>
+<tr><td>It cannot find the right information.</td><td>Eyes / Ears: source, search scope, freshness, access and exact identity.</td><td>Search the canonical source. Use a stable ID or exact title. Mark missing evidence UNKNOWN.</td></tr>
+<tr><td>A tool call fails.</td><td>Arms / Hands / Nervous System: connector, action scope, adapter, permissions and provider response.</td><td>Stop blind retries. Capture the error and test one bounded alternative only if it is authorized.</td></tr>
+<tr><td>The system repeats work or creates duplicates.</td><td>Nervous System / Memory: stable ID, duplicate check, idempotency and claim state.</td><td>Do not rerun blindly. Search for the destination object and read back its status before deciding whether to resume.</td></tr>
+<tr><td>It cannot remember a decision.</td><td>Memory: was the decision saved to its canonical durable home?</td><td>Find the source record, update the correct checkpoint and link it. Do not create a duplicate authority.</td></tr>
+<tr><td>A page or post is missing publicly.</td><td>Mouth / Hands: source commit, release approval, deployment, host and exact route.</td><td>Separate source, deployment and visitor verification. Check the intended host before changing anything.</td></tr>
+<tr><td>A provider runs out of capacity or cost is unclear.</td><td>Lungs / Power Core: quota, usage meter, rate limit, billing and reset information.</td><td>Pause the affected route. Unknown cost is not free capacity. Find a verified free route or mark BLOCKED.</td></tr>
+<tr><td>A backup exists but recovery is uncertain.</td><td>Memory / Pockets: independent provider, integrity hash, scope and restore test.</td><td>Restore a copy into an isolated location. Never overwrite the canonical source to test a backup.</td></tr>
+<tr><td>The status dashboard looks healthy but the action fails.</td><td>Cockpit / HUD: timestamp, source evidence and whether the display is manual or live.</td><td>Refresh from canonical systems. A stale summary is not telemetry; report the exact evidence date.</td></tr>
+</tbody></table>
+<p>Do not start by replacing the model, migrating the database or rebuilding the automation. Find the layer where the failure occurs. Many apparent AI failures are actually missing context, stale records, ambiguous identity, a disconnected adapter, a permission boundary or an unverified release step.</p>
+</section>
+
+<section class="green-section" id="practice">
+<p class="green-kicker">12 / PRACTICE</p><h2>Exercises and the operating checklist.</h2>
+<h3>Exercise 1 — Build a tiny command center</h3>
+<p>Choose one real project. Write a one-paragraph mission brief, save the durable rules in one knowledge home, create a task in one execution system and store the working files in one file home. Link the three together. Do not create a second copy of the same record in every tool.</p>
+<h3>Exercise 2 — Run a one-flight delivery</h3>
+<p>Pick a reversible deliverable such as a draft page or a research summary. Define its target and acceptance test, complete one bounded flight, read back the saved result and record a resume checkpoint. Do not publish it publicly as part of this exercise.</p>
+<h3>Exercise 3 — Rehearse a failure</h3>
+<p>Use a harmless test file in an isolated folder. Simulate a missing file, failed connection or bad export. Record the exact error, identify the failing layer, restore the last known-good version and document the recovery. Never experiment on the only copy of an important asset.</p>
+<h3>Before every flight</h3>
+<ul>
+<li>Is the objective specific and the target unambiguous?</li>
+<li>Did I check prior precedent and the canonical source?</li>
+<li>Are the cost, rights, privacy and permission boundaries explicit?</li>
+<li>Is this the right tool for the job, or am I adding unnecessary complexity?</li>
+<li>Can the work be split into a smaller, safer mission?</li>
+<li>What result will prove completion?</li>
+<li>What is the last known-good state and rollback route?</li>
+<li>Does this step require owner approval before it becomes public or consequential?</li>
+</ul>
+<h3>At closeout</h3>
+<ul>
+<li>Read back the exact destination and inspect the result.</li>
+<li>Separate completed work from blocked, partial and unknown work.</li>
+<li>Record the source version, commit, stable ID or file path.</li>
+<li>Preserve failures and corrections as precedent.</li>
+<li>State the next safe action and how another session can resume.</li>
+</ul>
+</section>
+
+<section class="green-section" id="status">
+<p class="green-kicker">13 / THE CURRENT MAP</p><h2>What is built, what is partial and what is still open.</h2>
+<p>This is a point-in-time public summary based on the latest accepted anatomy and capability records available for this edition. The 15-organ percentages are the last accepted 13 December baseline; the status notes reflect the later 13–15 December evidence overlays. They are not live monitoring.</p>
+<table><thead><tr><th>Capability</th><th>Evidence-backed state</th><th>What that means</th></tr></thead><tbody>
+<tr><td>Omega Core Final v0.1</td><td>ADOPTED / GOVERNING</td><td>Owner-adopted 14 December 2026. Core W and Core XYZ remain historical provenance.</td></tr>
+<tr><td>Four-layer architecture and five-workspace map</td><td>DOCUMENTED / IN USE</td><td>Notion, Drive, Airtable and Linear retain their canonical assignments; Dropbox is the working/binary asset archive; Composio is transport.</td></tr>
+<tr><td>Editorial Forge and supervised release</td><td>ACTIVE — BOUNDED</td><td>Typed research-node creation and a supervised Cloudflare first-host release have been demonstrated. Multi-host and universal zero-touch release are not certified.</td></tr>
+<tr><td>Research, search and bounded crawling</td><td>ACTIVE — BOUNDED</td><td>Source retrieval and public crawling work within defined scope; they are not unrestricted or always-on.</td></tr>
+<tr><td>Supervised mission chain</td><td>ACTIVE — TESTED SCOPE</td><td>An eight-stage supervised chain passed its defined test. This does not prove a universal autonomous runtime.</td></tr>
+<tr><td>Controlled social dispatch</td><td>BLOCKED — PRODUCTION</td><td>ChannelGrid + Railguard remains shadow/preflight only. No certified healthy universal publisher or atomic single-writer control is established.</td></tr>
+<tr><td>Image creation and Vault admission</td><td>DEGRADED / OPEN</td><td>Governance and workflow are integrated; generation, rights, admission, backup and restore remain separate acceptance gates.</td></tr>
+<tr><td>Memory and recovery</td><td>PARTIAL</td><td>Notion, Drive, Dropbox, Airtable, Linear and GitHub preserve different classes of information. Full native workspace recovery is not certified.</td></tr>
+<tr><td>Phase 1 anatomy census</td><td>OPEN</td><td>Ownership, native data coverage, relationships/attachments, capacity and restore proof still require further evidence.</td></tr>
+<tr><td>S09 / Airtable capacity and recovery gate</td><td>BLOCKED / UNKNOWN</td><td>Plan/usage headroom, permissions and independent full restore evidence are not established. Do not infer capacity from a connected account.</td></tr>
+<tr><td>Live unified HUD / event bus</td><td>NOT ESTABLISHED</td><td>The current HUD is a manually refreshed summary. There is no certified universal event bus, global executor or real-time cockpit.</td></tr>
+</tbody></table>
+<p>These boundaries are part of the design, not embarrassing footnotes. A useful field manual should tell a reader where the machine works, where it needs a pilot, where it is still being built and where it must stop.</p>
+</section>
+
+<div class="green-end">
+<p class="eyebrow">THE COMPANION TO VOLUME ONE</p><h2>Build the operation. Then learn its anatomy.</h2>
+<p><em>The Omega Blueprint</em>, Volume One, teaches the general method: define an outcome, understand your AI partner, build a command center, choose tools, design workflows, delegate, verify, recover and complete an operation. Omega Blueprint Green shows how those principles were assembled into the Omega Zord—and how to inspect the machine when something goes wrong.</p>
+<p>Start with the reader-friendly handbook, then return here as your technical map and maintenance reference.</p>
+<a class="button" href="/omega-blueprint.html">Read The Omega Blueprint — Volume One →</a>
+</div>
+<p style="margin-top:2rem"><a class="text-link" href="/projects.html">← Back to Projects</a></p>
+</article>
+</main>
+<footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/research.html">Research</a><a href="/discover.html">Discover</a><a href="/projects.html">Projects</a><a href="/about.html">About</a></nav><p class="footer-note">INDEPENDENT JOURNALISM &amp; RESEARCH</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
+</body>
+</html>
