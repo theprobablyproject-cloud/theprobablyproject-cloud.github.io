@@ -1528,6 +1528,20 @@
       "supersedes": [
         "ewn_1c614dcc3c7e05f6"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sea-mop.html",
+      "id": "ewn_cb20261220000001",
+      "identityNature": "Original TPP Creative Work",
+      "lastVerified": "2026-12-20",
+      "name": "SEA-MOP",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Games & Interactive Media",
+      "verificationStatus": "Verified",
+      "description": "SEA-MOP is an original Probably Project creature-raising RPG concept focused on companionship, exploration and a living digital wilderness. It is in concept development; no platform or release date has been announced.",
+      "descriptionSourceUrls": [
+        "https://theprobablyproject-cloud.github.io/sea-mop.html"
+      ]
     }
   ]
 }
