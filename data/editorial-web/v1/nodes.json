@@ -1560,6 +1560,27 @@
         "https://prhcomics.com/book/?isbn=9781787749382",
         "https://www.penguinrandomhouse.com/books/840688/the-legendary-witch-is-reborn-as-an-oppressed-princess-vol1-by-written-by-touko-amekawa/"
       ]
+    },
+    {
+      "id": "ewn_20261220000003",
+      "name": "Sonic the Hedgehog 4",
+      "nodeType": "Film",
+      "primaryDomain": "Film / Television",
+      "canonicalUrl": "https://www.paramount.com/movies/sonic-hedgehog-4",
+      "identityNature": "Announced Creative Work",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The fourth live-action / animation hybrid Sonic the Hedgehog feature. Paramount lists a North American theatrical release of March 19, 2027. The official synopsis introduces Amy Rose's warning that Dr. Robotnik is alive and planning to rewrite history, bringing Sonic and his allies into conflict with Metal Sonic. Jeff Fowler returns to direct; final credits and some cast roles remain subject to confirmation.",
+      "descriptionSourceUrls": [
+        "https://www.paramount.com/movies/sonic-hedgehog-4",
+        "https://www.parasales.net/news/sonic-the-hedgehog-4-trailer-tease-new-poster-and-imax-announce-available-now",
+        "https://www.sega.co.jp/release/261210_1.html",
+        "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/",
+        "https://www.thewrap.com/creative-content/movies/sonic-the-hedgehog-4-trailer/"
+      ]
     }
   ]
 }
