@@ -769,8 +769,7 @@
       "summary": "American comic-book writer and novelist. Selected credits, Bane co-creation with Graham Nolan, and work-specific relationships are documented with explicit attribution boundaries.",
       "canonicalRoute": "/nodes/chuck-dixon.html",
       "subjectIds": [
-        "ewn_cef09c724f9843a6",
-        "ewn_f2577dcacb49fcc7"
+        "ewn_cef09c724f9843a6"
       ],
       "aliases": [],
       "medium": [
@@ -800,8 +799,7 @@
       "summary": "Comic-book writer and novelist associated with Rippaverse. Selected writing and co-writing credits and joint character co-creation with Evan Scale are documented.",
       "canonicalRoute": "/nodes/carrow-brown.html",
       "subjectIds": [
-        "ewn_cb20261212000001",
-        "ewn_1c614dcc3c7e05f6"
+        "ewn_cb20261212000001"
       ],
       "aliases": [
         "Faye Black"
@@ -833,8 +831,7 @@
       "summary": "Creator publicly associated with the independent unfiction mystery / psychological-horror comic Onyx Rayne . Two separate Lulu editions list Fuller as author; the profile preserves the limits of the available career and credit evidence.",
       "canonicalRoute": "/nodes/danielle-fuller.html",
       "subjectIds": [
-        "ewn_cb20261214000006",
-        "ewn_bd49f5a4a8e37ac6"
+        "ewn_cb20261214000006"
       ],
       "aliases": [],
       "medium": [
@@ -864,8 +861,7 @@
       "summary": "American musician, comic-book creator, children's picture-book author and Rippaverse founder. The profile distinguishes music, property creation, issue writing and executive roles; unresolved credits remain visibly qualified.",
       "canonicalRoute": "/nodes/eric-july.html",
       "subjectIds": [
-        "ewn_fd39f5f50c40e6f7",
-        "ewn_1c614dcc3c7e05f6"
+        "ewn_fd39f5f50c40e6f7"
       ],
       "aliases": [],
       "medium": [
@@ -1266,12 +1262,7 @@
       "title": "Moving Beyond the Bat",
       "summary": "An in-depth exploration of paternal responsibility, mentorship, autonomy and legacy through Batman and the many people who have carried the Robin identity.",
       "canonicalRoute": "/stories/moving-beyond-the-bat.html",
-      "subjectIds": [
-        "ewn_4f8736568d60475a",
-        "ewn_6f4b2d91a8c7e305",
-        "ewn_9b3e7a61c4d820f5",
-        "ewn_e1a476479757bea6"
-      ],
+      "subjectIds": [],
       "aliases": [],
       "medium": [
         "Project"
@@ -1330,10 +1321,7 @@
       "summary": "A 14-track, AI-assisted fan concept album following Jason Todd from his history as Robin through a sequence of Gotham stories, unexpected alliances and questions about justice.",
       "canonicalRoute": "/red-hood-ai-album.html",
       "subjectIds": [
-        "ewn_4f8736568d60475a",
-        "ewn_6f4b2d91a8c7e305",
-        "ewn_e1a476479757bea6",
-        "ewn_f2577dcacb49fcc7"
+        "ewn_4f8736568d60475a"
       ],
       "aliases": [],
       "medium": [
@@ -1351,6 +1339,427 @@
       "provenance": {
         "sourceRecord": "Explore directory",
         "rightsBasis": null
+      }
+    },
+    {
+      "id": "story:wonders-of-the-sea-review-publication-ready",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/wonders-of-the-sea-review-publication-ready.html"
+      },
+      "recordType": "Article",
+      "title": "Wonders of the Sea Review: A Retrospective of Oceanic Importance",
+      "summary": "GREAT ARTICLE RESTORATION / BATCH 01 · 02 / FILM REVIEW",
+      "canonicalRoute": "/stories/wonders-of-the-sea-review-publication-ready.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Film & Television"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/wonders-of-the-sea-review-publication-ready.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:future-of-dc-projects",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/future-of-dc-projects.html"
+      },
+      "recordType": "Article",
+      "title": "The Future of DC: Major Projects, What’s Moving and What’s in Limbo",
+      "summary": "A dated look at DC Studios’ film and television pipeline, separating projects in production from those still in development or uncertain.",
+      "canonicalRoute": "/stories/future-of-dc-projects.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Film & Television"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/future-of-dc-projects.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:meet-danielle-fuller",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/meet-danielle-fuller.html"
+      },
+      "recordType": "Article",
+      "title": "Meet Danielle Fuller, the Creator Behind Onyx Rayne",
+      "summary": "A reconstructed creator spotlight exploring the visual storytelling, atmosphere and unanswered questions of Danielle Fuller’s Onyx Rayne.",
+      "canonicalRoute": "/stories/meet-danielle-fuller.html",
+      "subjectIds": [
+        "ewn_bd49f5a4a8e37ac6",
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/meet-danielle-fuller.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:theres-probably-more-to-the-story",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/theres-probably-more-to-the-story.html"
+      },
+      "recordType": "Article",
+      "title": "There’s Probably More to the Story: What We’re Building",
+      "summary": "GREAT ARTICLE RESTORATION / BATCH 01 · 01 / PROJECT INTRODUCTION",
+      "canonicalRoute": "/stories/theres-probably-more-to-the-story.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/theres-probably-more-to-the-story.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:tea-lams-corner-banh-mi",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/tea-lams-corner-banh-mi.html"
+      },
+      "recordType": "Article",
+      "title": "Tea Lam’s Corner Culinary Perspective: Is Their Bánh Mì the Best Sandwich in Lawrenceville?",
+      "summary": "A first-person visit to Tea Lam’s Corner, a long-awaited bánh mì and the flavors, hospitality and details that made the meal memorable.",
+      "canonicalRoute": "/stories/tea-lams-corner-banh-mi.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Food & Places"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/tea-lams-corner-banh-mi.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:alternatively-pressed-16-tracks-on-repeat",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/alternatively-pressed-16-tracks-on-repeat.html"
+      },
+      "recordType": "Article",
+      "title": "Alternatively Pressed: 16 Tracks on Repeat Right Now",
+      "summary": "A 16-track snapshot from Spotify On Repeat, spanning alternative, metal, electronic crossovers and left-field discoveries.",
+      "canonicalRoute": "/stories/alternatively-pressed-16-tracks-on-repeat.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/alternatively-pressed-16-tracks-on-repeat.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:alternatively-pressed-volume-two",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/alternatively-pressed-volume-two.html"
+      },
+      "recordType": "Article",
+      "title": "Alternatively Pressed, Volume Two: Fourteen Tracks on Repeat",
+      "summary": "Alternatively Pressed, Volume Two: Fourteen Tracks on Repeat — The Probably Project. Text-only reconstructed edition.",
+      "canonicalRoute": "/stories/alternatively-pressed-volume-two.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/alternatively-pressed-volume-two.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:what-is-an-atlas",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/what-is-an-atlas.html"
+      },
+      "recordType": "Article",
+      "title": "What Is an Atlas? Mapping the People, Works and Connections Behind Creative Culture",
+      "summary": "THE JOURNAL / RECOVERED EDITION",
+      "canonicalRoute": "/stories/what-is-an-atlas.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Research"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/what-is-an-atlas.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:inside-onyx-rayne",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/inside-onyx-rayne.html"
+      },
+      "recordType": "Article",
+      "title": "Inside Onyx Rayne: Danielle Fuller’s Unfiction Mystery",
+      "summary": "THE JOURNAL / RECOVERED EDITION",
+      "canonicalRoute": "/stories/inside-onyx-rayne.html",
+      "subjectIds": [
+        "ewn_bd49f5a4a8e37ac6",
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/inside-onyx-rayne.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:onyx-rayne-review",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/onyx-rayne-review.html"
+      },
+      "recordType": "Article",
+      "title": "Onyx Rayne Review: A Retrospective on Danielle Fuller’s Eerie Unfiction Mystery Comic",
+      "summary": "GREAT ARTICLE RESTORATION / BATCH 01 · 03 / COMICS REVIEW",
+      "canonicalRoute": "/stories/onyx-rayne-review.html",
+      "subjectIds": [
+        "ewn_bd49f5a4a8e37ac6",
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/onyx-rayne-review.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:denys-cowan-artistry",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/denys-cowan-artistry.html"
+      },
+      "recordType": "Article",
+      "title": "The Question, Static Shock and More: The Incredible Artistry of Denys Cowan",
+      "summary": "A text-only reconstructed feature on Denys Cowan’s work across The Question, Milestone Media, Static Shock, animation and illustration.",
+      "canonicalRoute": "/stories/denys-cowan-artistry.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/denys-cowan-artistry.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:warner-bros-static-shock-image-request",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/warner-bros-static-shock-image-request.html"
+      },
+      "recordType": "Article",
+      "title": "Warner Bros. Denied Our Static Shock Image Request. What Does That Mean for Independent Publishers?",
+      "summary": "Warner Bros. Denied Our Static Shock Image Request. What Does That Mean for Independent Publishers?",
+      "canonicalRoute": "/stories/warner-bros-static-shock-image-request.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/warner-bros-static-shock-image-request.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:for-canon-sake-rippaverse-podcast-network",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/for-canon-sake-rippaverse-podcast-network.html"
+      },
+      "recordType": "Article",
+      "title": "For Canon Sake 2.0: A Promising First Look at the Rippaverse Podcast Network",
+      "summary": "A first-listener review of the Rippaverse Podcast Network relaunch, its creator proposition and the first episode of For Canon Sake.",
+      "canonicalRoute": "/stories/for-canon-sake-rippaverse-podcast-network.html",
+      "subjectIds": [
+        "ewn_1c614dcc3c7e05f6"
+      ],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/for-canon-sake-rippaverse-podcast-network.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:introduction-to-the-rippaverse",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/introduction-to-the-rippaverse.html"
+      },
+      "recordType": "Article",
+      "title": "The Probably Project Presents: An Introduction to the Rippaverse",
+      "summary": "A personal introduction to the independent comic-book publisher founded by Eric July, its growing universe and how readers can support it — The Probably Project.",
+      "canonicalRoute": "/stories/introduction-to-the-rippaverse.html",
+      "subjectIds": [
+        "ewn_1c614dcc3c7e05f6",
+        "ewn_fd39f5f50c40e6f7"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/introduction-to-the-rippaverse.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:seven-women-of-the-rippaverse",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/seven-women-of-the-rippaverse.html"
+      },
+      "recordType": "Article",
+      "title": "Seven Women of the Rippaverse: A Character Spotlight",
+      "summary": "Seven women from across the Rippaverse, from psychic leadership and scientific expertise to supernatural horror and superhuman strength — The Probably Project.",
+      "canonicalRoute": "/stories/seven-women-of-the-rippaverse.html",
+      "subjectIds": [
+        "ewn_1c614dcc3c7e05f6"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/seven-women-of-the-rippaverse.html",
+        "sourcePage": "archive.html"
       }
     }
   ]
