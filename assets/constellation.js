@@ -1,230 +1,35 @@
-(()=>{
-const root=document.getElementById("constellation-entries");
-const status=document.getElementById("constellation-status");
-const search=document.getElementById("registry-search");
-const categoryRoot=document.getElementById("registry-categories");
-if(!root||!status||!search||!categoryRoot)return;
-
-const CATEGORY_ORDER=["People","Organizations","Works & Publications","Characters","Projects","Research Collections"];
-const CATEGORY_BY_TYPE={
- "Person":"People",
- "Organization":"Organizations",
- "Source / Publication":"Works & Publications",
- "Character":"Characters",
- "Project":"Projects",
- "Atlas":"Research Collections",
- "Research Cluster":"Research Collections"
-};
-const VERIFIED_PATHS=new Set([
- "/alpha-clash-tcg-atlas.html",
- "/comics-creators-atlas.html",
- "/rippaverse-atlas.html",
- "/dick-tracy-atlas.html",
- "/editorial-web.html",
- "/research.html",
- "/nodes/chester-gould.html",
- "/nodes/dc-studios.html",
- "/nodes/infinite-horizons-arcade.html",
- "/nodes/infinite-realities-comics.html",
- "/nodes/for-canon-sake.html",
- "/nodes/rippaverse.html"
-]);
-const ROUTE_ALIASES={
- "/alpha-clash-tcg-atlas":"/alpha-clash-tcg-atlas.html",
- "/comics-creators-atlas":"/comics-creators-atlas.html",
- "/rippaverse-atlas":"/rippaverse-atlas.html",
- "/dick-tracy-atlas":"/dick-tracy-atlas.html",
- "/editorial-web":"/editorial-web.html",
- "/research":"/research.html"
-};
-const norm=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase();
-let records=[];
-let nodesById=new Map();
-let aliasesByNode=new Map();
-let anchorIds=new Set();
-let activeCategory="All";
-let activeQuery="";
-
-function resolveRoute(raw){
- if(typeof raw!=="string"||!raw.startsWith("/"))return null;
- const hashAt=raw.indexOf("#");
- const sourcePath=hashAt<0?raw:raw.slice(0,hashAt);
- const fragment=hashAt<0?"":raw.slice(hashAt+1);
- const path=ROUTE_ALIASES[sourcePath]||sourcePath;
- if(!VERIFIED_PATHS.has(path))return null;
- if(fragment&&!(path==="/research.html"&&fragment==="atlases")&&!anchorIds.has(fragment))return null;
- return path+(fragment?"#"+fragment:"");
+(()=>{"use strict";
+const root=document.getElementById("constellation-entries"),status=document.getElementById("constellation-status"),form=document.getElementById("registry-form"),search=document.getElementById("registry-search");
+const controls={category:document.getElementById("registry-category"),subject:document.getElementById("registry-subject"),medium:document.getElementById("registry-medium"),date:document.getElementById("registry-date")};
+if(!root||!status||!form||!search||Object.values(controls).some(x=>!x))return;
+const norm=v=>String(v||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+let records=[],subjects=new Map(),activated=false;
+function option(select,value,label){const o=document.createElement("option");o.value=value;o.textContent=label;select.append(o);}
+function populate(){
+ const values={category:new Set(),subject:new Set(),medium:new Set(),date:new Set()};
+ records.forEach(r=>{values.category.add(r.recordType);(r.subjectIds||[]).forEach(id=>{const n=subjects.get(id);if(n)values.subject.add(id);});(r.medium||[]).forEach(v=>values.medium.add(v));if(r.date)values.date.add(String(r.date).slice(0,4));});
+ Object.entries(values).forEach(([key,set])=>[...set].sort((a,b)=>String(a).localeCompare(String(b))).forEach(v=>option(controls[key],v,key==="subject"?subjects.get(v).name:v)));
 }
-function categoryFor(record){return CATEGORY_BY_TYPE[record.entryType]||"Unclassified";}
-function searchText(record){
- const linked=(record.editorialWebIds||[]).map(id=>{
-  const node=nodesById.get(id);
-  return node?[node.name,...(aliasesByNode.get(id)||[])].join(" "):"";
- }).join(" ");
- return norm([record.title,record.entryType,record.publicSummary,record.status,record.id,linked].join(" "));
-}
-function makeLink(href,label){
- const link=document.createElement("a");
- link.href=href;
- link.textContent=label;
- return link;
-}
-function renderCategories(){
- categoryRoot.replaceChildren();
- const counts=new Map(CATEGORY_ORDER.map(category=>[category,0]));
- records.forEach(record=>{
-  const category=categoryFor(record);
-  if(counts.has(category))counts.set(category,counts.get(category)+1);
- });
- const all=document.createElement("button");
- all.type="button";
- all.className="registry-category-button";
- all.dataset.category="All";
- all.setAttribute("aria-pressed",String(activeCategory==="All"));
- all.append(document.createTextNode("All records "));
- const allCount=document.createElement("span");
- allCount.className="registry-category-count";
- allCount.textContent=String(records.length);
- all.append(allCount);
- all.addEventListener("click",()=>setCategory("All"));
- categoryRoot.append(all);
- CATEGORY_ORDER.forEach(category=>{
-  const count=counts.get(category)||0;
-  const button=document.createElement("button");
-  button.type="button";
-  button.className="registry-category-button";
-  button.dataset.category=category;
-  button.disabled=count===0;
-  button.setAttribute("aria-pressed",String(activeCategory===category));
-  button.append(document.createTextNode(category+" "));
-  const number=document.createElement("span");
-  number.className="registry-category-count";
-  number.textContent=String(count);
-  button.append(number);
-  button.addEventListener("click",()=>setCategory(category));
-  categoryRoot.append(button);
- });
-}
-function setCategory(category){
- activeCategory=category;
- categoryRoot.querySelectorAll("button").forEach(button=>{
-  button.setAttribute("aria-pressed",String(button.dataset.category===activeCategory));
- });
- render();
-}
+function searchText(r){const related=(r.subjectIds||[]).map(id=>{const n=subjects.get(id);return n?[n.name,...(n.aliases||[])].join(" "):"";}).join(" ");const media=(r.medium||[]).flatMap(v=>{const n=norm(v);return n==="image"?["image","images","artwork"]:n==="comic"?["comic","comics"]:n==="music"?["music","album","albums","song","songs"]: [v];});return norm([r.title,r.summary,r.recordType,...(r.aliases||[]),...media,...(r.tags||[]),related].join(" "));}
+function routeFor(raw){if(typeof raw!=="string"||!raw.startsWith("/")||raw.startsWith("//")||raw.includes(".."))return null;return raw.replace(/^\/(editorial-web|research|alpha-clash-tcg-atlas|comics-creators-atlas|rippaverse-atlas|dick-tracy-atlas)(#|$)/,(m,p,s)=>"/"+p+".html"+s);}
 function render(){
- const rows=records.filter(record=>{
-  const category=categoryFor(record);
-  return (activeCategory==="All"||category===activeCategory)&&(!activeQuery||searchText(record).includes(activeQuery));
- }).sort((a,b)=>{
-  const ca=CATEGORY_ORDER.indexOf(categoryFor(a));
-  const cb=CATEGORY_ORDER.indexOf(categoryFor(b));
-  return (ca-cb)||a.title.localeCompare(b.title);
- });
- root.replaceChildren();
- root.hidden=false;
- status.textContent="Showing "+rows.length+" of "+records.length+" public records"+(activeCategory==="All"?"":" · "+activeCategory);
- if(!rows.length){
-  const empty=document.createElement("p");
-  empty.className="registry-empty";
-  empty.textContent="No public Registry records match this search. Try another name, alias or collection.";
-  root.append(empty);
-  return;
- }
- rows.forEach(record=>{
-  const card=document.createElement("article");
-  card.className="registry-card";
-  const meta=document.createElement("div");
-  meta.className="registry-card-meta";
-  const category=document.createElement("span");
-  category.className="registry-card-category";
-  category.textContent=categoryFor(record);
-  const type=document.createElement("span");
-  type.className="registry-card-type";
-  type.textContent=record.entryType||"Record";
-  meta.append(category,type);
-  const heading=document.createElement("h3");
-  heading.textContent=record.title;
-  const summary=document.createElement("p");
-  summary.className="registry-card-summary";
-  summary.textContent=record.publicSummary||"A public Registry record. Further description is not currently available.";
-  const actions=document.createElement("div");
-  actions.className="registry-card-actions";
-  const primaryRoute=resolveRoute(record.publicRoute);
-  if(primaryRoute){
-   const atlasIndex=record.entryType==="Atlas"&&primaryRoute==="/research.html#atlases";
-   actions.append(makeLink(primaryRoute,atlasIndex?"View Atlas project status →":record.entryType==="Atlas"?"Open Atlas framework →":"Open canonical record →"));
-   if(record.entryType==="Atlas"){
-    const note=document.createElement("span");
-    note.className="registry-unresolved";
-    note.textContent=atlasIndex?"Project index · dedicated Atlas page not yet published":"Framework page · research content not yet loaded";
-    actions.append(note);
-   }
-  }else{
-   const unresolved=document.createElement("span");
-   unresolved.className="registry-unresolved";
-   unresolved.textContent="Canonical destination under review · record retained";
-   actions.append(unresolved);
-  }
-  const related=[];
-  (record.editorialWebIds||[]).forEach(id=>{
-   const node=nodesById.get(id);
-   const anchor="node-"+id;
-   const href="/editorial-web.html#"+anchor;
-   if(node&&anchorIds.has(anchor)&&href!==primaryRoute)related.push({href,label:node.name||id});
-  });
-  if(related.length){
-   const wrap=document.createElement("div");
-   wrap.className="registry-related";
-   const label=document.createElement("span");
-   label.className="registry-related-label";
-   label.textContent="Explore in the Editorial Web";
-   wrap.append(label);
-   related.forEach(item=>wrap.append(makeLink(item.href,item.label)));
-   actions.append(wrap);
-  }
-  card.append(meta,heading,summary,actions);
-  root.append(card);
- });
+ const query=norm(search.value),tokens=query.split(" ").filter(Boolean),selected={category:controls.category.value,subject:controls.subject.value,medium:controls.medium.value,date:controls.date.value};
+ activated=Boolean(query||Object.values(selected).some(Boolean));if(!activated){root.replaceChildren();root.hidden=true;status.textContent="The catalogue is ready. Search or choose a filter to begin.";return;}
+ const matches=records.filter(r=>{
+  if(selected.category&&r.recordType!==selected.category)return false;
+  if(selected.subject&&!(r.subjectIds||[]).includes(selected.subject))return false;
+  if(selected.medium&&!(r.medium||[]).includes(selected.medium))return false;
+  if(selected.date&&String(r.date||"").slice(0,4)!==selected.date)return false;
+  const hay=searchText(r);return !tokens.length||tokens.every(t=>hay.includes(t));
+ }).sort((a,b)=>a.title.localeCompare(b.title));
+ root.replaceChildren();root.hidden=false;status.textContent="Showing "+matches.length+" of "+records.length+" eligible public records.";
+ if(!matches.length){const p=document.createElement("p");p.className="registry-empty";p.textContent="No public records match that combination. Try another name, alias or filter.";root.append(p);return;}
+ matches.forEach(r=>{const card=document.createElement("article");card.className="registry-card";const meta=document.createElement("div");meta.className="registry-card-meta";const kind=document.createElement("span");kind.textContent=r.recordType;meta.append(kind);(r.medium||[]).slice(0,2).forEach(v=>{const s=document.createElement("span");s.textContent=v;meta.append(s);});if(r.date){const d=document.createElement("span");d.textContent=(r.dateType==="last-verified"?"Last verified: ":"Date: ")+r.date;meta.append(d);}const h=document.createElement("h3");h.textContent=r.title;const p=document.createElement("p");p.className="registry-card-summary";p.textContent=r.summary||"Public catalogue record.";const actions=document.createElement("div");actions.className="registry-card-actions";const href=routeFor(r.canonicalRoute);if(href){const a=document.createElement("a");a.href=href;a.textContent="Open record →";actions.append(a);}card.append(meta,h,p,actions);root.append(card);});
 }
-async function fetchJson(path){
- const response=await fetch(path,{cache:"no-cache",credentials:"same-origin"});
- if(!response.ok)throw new Error("Unable to load "+path);
- return response.json();
-}
-async function load(){
- try{
-  const [entryData,nodeData,aliasData,editorialResponse]=await Promise.all([
-   fetchJson("/data/constellation/v0.3/entries.json"),
-   fetchJson("/data/editorial-web/v1/nodes.json"),
-   fetchJson("/data/editorial-web/v1/aliases.json"),
-   fetch("/editorial-web.html",{cache:"no-cache",credentials:"same-origin"})
-  ]);
-  if(!editorialResponse.ok)throw new Error("Editorial Web route unavailable");
-  const editorialHtml=await editorialResponse.text();
-  const editorialDocument=new DOMParser().parseFromString(editorialHtml,"text/html");
-  anchorIds=new Set(Array.from(editorialDocument.querySelectorAll("[id]")).map(element=>element.id));
-  const rawRecords=Array.isArray(entryData.records)?entryData.records:[];
-  const ids=rawRecords.map(record=>record.id);
-  if(!rawRecords.length||ids.some(id=>!id)||new Set(ids).size!==ids.length)throw new Error("Registry record identity check failed");
-  records=rawRecords;
-  nodesById=new Map((Array.isArray(nodeData.records)?nodeData.records:[]).map(node=>[node.id,node]));
-  aliasesByNode=new Map();
-  (Array.isArray(aliasData.records)?aliasData.records:[]).forEach(alias=>{
-   if(alias.verificationStatus!=="Verified"||!alias.canonicalNodeId||!alias.alias)return;
-   const current=aliasesByNode.get(alias.canonicalNodeId)||[];
-   current.push(alias.alias);
-   aliasesByNode.set(alias.canonicalNodeId,current);
-  });
-  renderCategories();
-  render();
- }catch(error){
-  status.textContent="The public Registry sources could not be verified. No unverified results are displayed.";
-  root.replaceChildren();
-  root.hidden=true;
-  categoryRoot.replaceChildren();
- }
-}
-search.addEventListener("input",()=>{activeQuery=norm(search.value.trim());render();});
-load();
+async function load(){try{const [catalog,nodeData,aliasData]=await Promise.all([fetch("/data/constellation/v1/catalogue.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch("/data/editorial-web/v1/nodes.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch("/data/editorial-web/v1/aliases.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();})]);
+ const nodes=(nodeData.records||[]).filter(n=>n.verificationStatus==="Verified");const aliases=aliasData.records||[];subjects=new Map(nodes.map(n=>[n.id,{name:n.name,aliases:aliases.filter(a=>a.canonicalNodeId===n.id&&a.verificationStatus==="Verified").map(a=>a.alias)}]));
+ records=(catalog.records||[]).filter(r=>r.publicEligibility==="approved-public-index"&&r.publicationStatus&&r.source&&r.source.id&&r.id&&r.title&&r.canonicalRoute&&r.recordType);
+ if(!records.length)throw Error();populate();status.textContent="The catalogue is ready. Search or choose a filter to begin.";root.hidden=true;
+ }catch(e){root.replaceChildren();root.hidden=true;status.textContent="The public catalogue could not be verified. No results are being displayed.";}}
+form.addEventListener("submit",e=>{e.preventDefault();render();});search.addEventListener("input",render);Object.values(controls).forEach(c=>c.addEventListener("change",render));load();
 })();

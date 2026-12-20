@@ -1,0 +1,1766 @@
+{
+  "schemaVersion": "1.0.0",
+  "governance": {
+    "publicOnly": true,
+    "verificationRequired": true,
+    "publicationAuthorizationRequired": true,
+    "rightsClearanceRequiredForImages": true,
+    "excludedRecords": [
+      "Unverified or partially verified nodes",
+      "Atlas Directory entries removed from public navigation",
+      "Artwork without clear original TPP provenance",
+      "Drafts and private records"
+    ]
+  },
+  "records": [
+    {
+      "id": "constellation:con_08aa02c530c6e8ed",
+      "source": {
+        "system": "Constellation Registry v0.3",
+        "id": "con_08aa02c530c6e8ed"
+      },
+      "recordType": "Research collection",
+      "title": "The French Baron — Creator & Graphic-Novel Research Cluster",
+      "summary": "A source-led cluster connecting the campaign-announced The French Baron — Book 1 publication, the Chuck Dixon creator profile and Jean-François Cavelier's property-level creator record. Publication, fulfillment and individual credit claims remain source-specific.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_3da15e1a76d103e5",
+      "subjectIds": [
+        "ewn_cef09c724f9843a6",
+        "ewn_1761c9545c50d920",
+        "ewn_3da15e1a76d103e5"
+      ],
+      "aliases": [],
+      "medium": [
+        "Research"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [],
+      "publicationStatus": "Existing public Registry record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_08aa02c530c6e8ed"
+      }
+    },
+    {
+      "id": "constellation:con_eab7b27c8c953957",
+      "source": {
+        "system": "Constellation Registry v0.3",
+        "id": "con_eab7b27c8c953957"
+      },
+      "recordType": "Character",
+      "title": "Sasha / Scarlet (DC Comics character)",
+      "summary": "Sasha / Scarlet is a mainline DC character in the 2009 Batman and Robin storyline. DC identifies Scarlet as Red Hood's sidekick in #4; the Grand Comics Database indexes Scarlet as Sasha and Red Hood as Jason Todd. Distinct from Sasha Bordeaux and Gan.",
+      "canonicalRoute": "/editorial-web#node-ewn_8f8cf4f282f96c9e",
+      "subjectIds": [
+        "ewn_8f8cf4f282f96c9e",
+        "ewn_4f8736568d60475a"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [],
+      "publicationStatus": "Existing public Registry record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_eab7b27c8c953957"
+      }
+    },
+    {
+      "id": "constellation:con_6756853d6890f8c7",
+      "source": {
+        "system": "Constellation Registry v0.3",
+        "id": "con_6756853d6890f8c7"
+      },
+      "recordType": "Character",
+      "title": "Gan (Batman: White Knight continuity)",
+      "summary": "Gan is a character in Sean Murphy's Batman: White Knight continuity. DC's official Red Hood #1 synopsis identifies her as a local girl from East Backport who seeks Jason Todd's help. Distinct from mainline Sasha / Scarlet and Sasha Bordeaux.",
+      "canonicalRoute": "/editorial-web#node-ewn_ed9d2afb07107764",
+      "subjectIds": [
+        "ewn_ed9d2afb07107764",
+        "ewn_ab181a49a317e2d3"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [],
+      "publicationStatus": "Existing public Registry record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_6756853d6890f8c7"
+      }
+    },
+    {
+      "id": "constellation:con_9b6d2f4a1c8e7305",
+      "source": {
+        "system": "Constellation Registry v0.3",
+        "id": "con_9b6d2f4a1c8e7305"
+      },
+      "recordType": "Character",
+      "title": "Dick Grayson / Robin / Nightwing (DC Comics character)",
+      "summary": "Dick Grayson is DC's original Robin and later becomes Nightwing. Robin and Nightwing are identities of one person; the Robin mantle is shared by distinct characters. Verified connections: Bruce Wayne as guardian and mentor; Jason Todd as successor in the mainline Robin mantle.",
+      "canonicalRoute": "/editorial-web#node-ewn_6f4b2d91a8c7e305",
+      "subjectIds": [
+        "ewn_6f4b2d91a8c7e305",
+        "ewn_e1a476479757bea6",
+        "ewn_4f8736568d60475a"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [],
+      "publicationStatus": "Existing public Registry record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_9b6d2f4a1c8e7305"
+      }
+    },
+    {
+      "id": "constellation:con_20261211d01a0001",
+      "source": {
+        "system": "Constellation Registry v0.3",
+        "id": "con_20261211d01a0001"
+      },
+      "recordType": "Character",
+      "title": "Tim Drake / Robin III (DC Comics character)",
+      "summary": "Tim Drake is the third Robin in mainline DC Comics continuity and later operates as Red Robin. His succession links to Jason Todd and Damian Wayne are contextual mantle history, not direct personal relationships.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_9b3e7a61c4d820f5",
+      "subjectIds": [
+        "ewn_9b3e7a61c4d820f5"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [],
+      "publicationStatus": "Existing public Registry record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_20261211d01a0001"
+      }
+    },
+    {
+      "id": "node:ewn_1761c9545c50d920",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_1761c9545c50d920"
+      },
+      "recordType": "Node",
+      "title": "Jean-François Cavelier",
+      "summary": "Jean-François Cavelier is a Paris-born film and television sales, distribution, and production professional who created The French Baron. The official project site identifies him as the original creator of the French superhero property, developed as a graphic novel with writer Chuck Dixon and artist Vincent Shade.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_1761c9545c50d920",
+      "subjectIds": [
+        "ewn_1761c9545c50d920"
+      ],
+      "aliases": [],
+      "medium": [
+        "Film",
+        "Television",
+        "Comics"
+      ],
+      "date": "2026-12-08",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.frenchbaron.com/",
+        "sourceUrls": [
+          "https://www.frenchbaron.com/"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_2e6f4a8c1d9b7305",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_2e6f4a8c1d9b7305"
+      },
+      "recordType": "Node",
+      "title": "Damian Wayne",
+      "summary": "Damian Wayne is the biological son of Bruce Wayne and Talia al Ghul, raised in secret within the League of Assassins and later brought to Gotham to become Robin. This node covers mainline DC Comics continuity and distinguishes Damian's identity from the shared Robin mantle and its other holders.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_2e6f4a8c1d9b7305",
+      "subjectIds": [
+        "ewn_2e6f4a8c1d9b7305"
+      ],
+      "aliases": [
+        "Robin (Damian Wayne)"
+      ],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-10",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/characters/damian-wayne",
+        "sourceUrls": [
+          "https://www.dc.com/characters/damian-wayne",
+          "https://www.dc.com/characters/batman",
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+          "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder",
+          "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_3da15e1a76d103e5",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_3da15e1a76d103e5"
+      },
+      "recordType": "Node",
+      "title": "The French Baron — Book 1 (campaign-announced)",
+      "summary": "The French Baron — Book 1 is the announced first volume of a planned two-book graphic-novel story, centred on Guillaume Saint-Jacques de Montalent and his origin as an immortal hero.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_3da15e1a76d103e5",
+      "subjectIds": [
+        "ewn_3da15e1a76d103e5"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": "2026-12-07",
+      "dateType": "last-verified",
+      "tags": [
+        "Creative Work / Planned Graphic Novel"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon",
+        "sourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_4f8736568d60475a",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_4f8736568d60475a"
+      },
+      "recordType": "Node",
+      "title": "Jason Todd",
+      "summary": "Jason Todd is a fictional character in DC's mainline comics continuity: he becomes the second Robin and later returns as Red Hood. He and Damian Wayne are separate holders of the Robin mantle, with Tim Drake intervening; this is contextual mantle history, not a direct personal relationship.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_4f8736568d60475a",
+      "subjectIds": [
+        "ewn_4f8736568d60475a"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-09",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/characters/red-hood",
+        "sourceUrls": [
+          "https://www.dc.com/characters/red-hood",
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+          "https://www.dc.com/blog/2019/04/02/batman-a-history-of-heroics-1980s-1990s",
+          "https://www.comics.org/issue/37185/",
+          "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_5c4b2a91d7e6038f",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_5c4b2a91d7e6038f"
+      },
+      "recordType": "Node",
+      "title": "Cassandra Cain",
+      "summary": "Cassandra Cain is a DC Comics character raised by assassin David Cain and trained to read body language as a fighting language. She becomes the fourth Batgirl and later operates as Orphan, a cherished member of the Batman family.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_5c4b2a91d7e6038f",
+      "subjectIds": [
+        "ewn_5c4b2a91d7e6038f"
+      ],
+      "aliases": [
+        "Batgirl",
+        "Black Bat",
+        "Kasumi",
+        "Orphan"
+      ],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-12",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/characters/cassandra-cain",
+        "sourceUrls": [
+          "https://www.dc.com/characters/cassandra-cain",
+          "https://www.dc.com/blog/2018/05/29/relationship-roundup-stephanie-brown-and-cassandra-cain"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_6f4b2d91a8c7e305",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_6f4b2d91a8c7e305"
+      },
+      "recordType": "Node",
+      "title": "Dick Grayson",
+      "summary": "Dick Grayson is DC Comics' original Robin and later becomes Nightwing. During Bruce Wayne's absence in the Batman Reborn period, Dick takes Damian Wayne under his wing and partners with him as Batman and Robin. Robin and Nightwing are identities held by the same person; the Robin mantle is also used by other distinct characters.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_6f4b2d91a8c7e305",
+      "subjectIds": [
+        "ewn_6f4b2d91a8c7e305"
+      ],
+      "aliases": [
+        "Nightwing",
+        "Richard John Grayson",
+        "Robin"
+      ],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-10",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/characters/nightwing",
+        "sourceUrls": [
+          "https://www.dc.com/characters/nightwing",
+          "https://www.dc.com/characters/robin",
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+          "https://www.comics.org/character/144/",
+          "https://www.comics.org/character/12/",
+          "https://www.dcuniverseinfinite.com/comics/book/detective-comics-1937-38/bbe01ec4-d9c9-4ac5-9e9e-ef2719aff731",
+          "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_8f8cf4f282f96c9e",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_8f8cf4f282f96c9e"
+      },
+      "recordType": "Node",
+      "title": "Sasha / Scarlet",
+      "summary": "Sasha, known as Scarlet, is a character in DC's mainline Batman and Robin (2009) storyline. DC's official synopsis introduces Scarlet as Red Hood's sidekick; the Grand Comics Database indexes Scarlet as Sasha and Red Hood as Jason Todd in Batman and Robin #4. Keep her distinct from Sasha Bordeaux and from Gan in the White Knight continuity. This node is limited to identity and the issue #4 sidekick relationship; it does not make claims about recruitment, agency, or the character's full biography.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_8f8cf4f282f96c9e",
+      "subjectIds": [
+        "ewn_8f8cf4f282f96c9e"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-09",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4",
+        "sourceUrls": [
+          "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4",
+          "https://www.comics.org/issue/676602/",
+          "https://www.dc.com/graphic-novels/detective-comics-1937/batman-new-gotham-vol-2"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_9b3e7a61c4d820f5",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_9b3e7a61c4d820f5"
+      },
+      "recordType": "Node",
+      "title": "Tim Drake",
+      "summary": "Tim Drake is a fictional DC Comics character who becomes the third Robin in mainline continuity and later operates as Red Robin. His succession links to Jason Todd and Damian Wayne describe distinct holders of the Robin mantle, not direct personal relationships.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_9b3e7a61c4d820f5",
+      "subjectIds": [
+        "ewn_9b3e7a61c4d820f5"
+      ],
+      "aliases": [
+        "Red Robin",
+        "Robin III"
+      ],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-11",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/characters/tim-drake",
+        "sourceUrls": [
+          "https://www.dc.com/characters/tim-drake",
+          "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+          "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_adeb6490072d2d37",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_adeb6490072d2d37"
+      },
+      "recordType": "Node",
+      "title": "Wonders of the Sea (2017)",
+      "summary": "Wonders of the Sea (2017) — verified Editorial Web reference.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_adeb6490072d2d37",
+      "subjectIds": [
+        "ewn_adeb6490072d2d37"
+      ],
+      "aliases": [],
+      "medium": [
+        "Film",
+        "Television"
+      ],
+      "date": "2026-12-07",
+      "dateType": "last-verified",
+      "tags": [
+        "Film"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.crew-united.com/en/Wonders-of-the-Sea-3D__254537.html",
+        "sourceUrls": []
+      }
+    },
+    {
+      "id": "node:ewn_cb20261212000001",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cb20261212000001"
+      },
+      "recordType": "Node",
+      "title": "Carrow Brown",
+      "summary": "Carrow Brown is a comic-book writer and novelist associated with Rippaverse. Official publisher character pages list her as a co-creator with Evan Scale of six Dirty Deeds characters; Rippaverse also credits her as writer or co-writer on a range of comics.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_cb20261212000001",
+      "subjectIds": [
+        "ewn_cb20261212000001"
+      ],
+      "aliases": [
+        "Faye Black"
+      ],
+      "medium": [
+        "Comics"
+      ],
+      "date": "2026-12-12",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://rippaverse.com/creator/carrow-brown/",
+        "sourceUrls": [
+          "https://rippaverse.com/creator/carrow-brown/",
+          "https://rippaverse.com/characters/arad-karr/",
+          "https://rippaverse.com/characters/beatles/",
+          "https://rippaverse.com/characters/felsiar/",
+          "https://rippaverse.com/characters/rinlyn/",
+          "https://rippaverse.com/characters/spingy/",
+          "https://rippaverse.com/characters/sulia-karr/"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_cb20261212000002",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cb20261212000002"
+      },
+      "recordType": "Node",
+      "title": "Story of the Year",
+      "summary": "American post-hardcore and alternative-rock band from St. Louis, Missouri, formed in 1995. The group previously performed as 67 North and Big Blue Monkey before adopting Story of the Year. Its 2026 lineup is Dan Marsala, Ryan Phillips, Adam Russell and Josh Wills; A.R.S.O.N. is its seventh studio album.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_cb20261212000002",
+      "subjectIds": [
+        "ewn_cb20261212000002"
+      ],
+      "aliases": [
+        "67 North",
+        "Big Blue Monkey"
+      ],
+      "medium": [
+        "Music"
+      ],
+      "date": "2026-12-12",
+      "dateType": "last-verified",
+      "tags": [
+        "Collective / Group"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://storyoftheyear.net/",
+        "sourceUrls": [
+          "https://storyoftheyear.net/",
+          "https://www.youtube.com/@storyoftheyear",
+          "https://www.firstalert4.com/2026/02/18/produced-bi-state-story-year-discusses-their-new-album-arson-living-st-louis-more/",
+          "https://www.musicconnection.com/in-the-studio-story-of-the-year/",
+          "https://chorus.fm/features/interviews/dan-marsala-of-story-of-the-year-2/",
+          "https://maytherockbewithyou.com/mtrbwy/2026/02/ryan-phillips-of-story-of-the-year-video-interview/",
+          "https://bassmusicianmagazine.com/2026/05/interview-with-bassist-adam-russell/",
+          "https://www.therockpit.net/2026/interview-a-rock-and-roll-life-mark-talks-to-adam-russell-of-story-of-the-year/",
+          "https://music.apple.com/us/artist/story-of-the-year/2417172",
+          "https://www.allmusic.com/artist/story-of-the-year-mn0000525243",
+          "https://musicbrainz.org/artist/e2c3c508-f0ab-49af-92c9-a81d66d67405"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_cb20261213000003",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cb20261213000003"
+      },
+      "recordType": "Node",
+      "title": "Stephen Kramer Glickman",
+      "summary": "Canadian solo musical artist, actor and comedian. Known for portraying Gustavo Rocque on Nickelodeon's Big Time Rush; that fictional character is distinct from Glickman and from the real-world band. His music catalogue includes The Moving Company (2021), subsequent singles and Rhinestone Monster (2026). The artist identity is established; the broader discography and selected credits remain under research.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_cb20261213000003",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": "2026-12-13",
+      "dateType": "last-verified",
+      "tags": [
+        "Individual / Solo Artist"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://stephenkramerglickman.com/",
+        "sourceUrls": [
+          "https://stephenkramerglickman.com/",
+          "https://www.youtube.com/@OfficialStephenKramerGlickman",
+          "https://open.spotify.com/embed/album/0Bxs7pWQZhImhXxcNRiLZV",
+          "https://music.amazon.com/albums/B0HM53RV51",
+          "https://starrymag.com/stephen-kramer-glickman-rhinestone-monster/",
+          "https://ouchmagazine.com/blogs/features/stephen-kramer-glickman-from-sold-out-tours-w-big-time-rush-to-first-ever-studio-album",
+          "https://ventsmagazine.com/2026/10/14/interview-stephen-kramer-glickman/",
+          "https://music.apple.com/us/artist/stephen-kramer-glickman/1543566510",
+          "https://music.apple.com/us/artist/stephen-kramer-glickman/518416544",
+          "https://jewishjournal.com/culture/arts/313163/comedian-stephen-glickman-brings-laughter-during-pandemic/"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_cb20261214000006",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cb20261214000006"
+      },
+      "recordType": "Node",
+      "title": "Danielle Fuller",
+      "summary": "Danielle Fuller is the creator publicly associated with Onyx Rayne, an independent unfiction mystery / psychological-horror comic. Creator-published Lulu listings credit her as author of two separately listed books; broader career history and additional production roles are not asserted.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_cb20261214000006",
+      "subjectIds": [
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": "2026-12-13",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/danielle-fuller.html",
+        "sourceUrls": [
+          "https://ssr.globalcomix.com/c/onyx-rayne",
+          "https://ssr.globalcomix.com/a/unfictioncreator",
+          "https://www.lulu.com/shop/danielle-fuller/onyx-rayne/ebook/product-dy4jgz4.html",
+          "https://www.lulu.com/shop/danielle-fuller/onyx-rayne-book-2/ebook/product-w4g69vq.html",
+          "https://danielles-games.itch.io/",
+          "https://www.theindieauthors.com/collective/meet-danielle-fuller-author-of-onyx-rayne"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_cef09c724f9843a6",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cef09c724f9843a6"
+      },
+      "recordType": "Node",
+      "title": "Chuck Dixon",
+      "summary": "Chuck Dixon is an American comic-book writer best known for extensive 1990s work on Batman-related titles. His credits also include Robin, Nightwing, Detective Comics, Bane: Conquest, and numerous other adventure and licensed comics.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_cef09c724f9843a6",
+      "subjectIds": [
+        "ewn_cef09c724f9843a6"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": "2026-12-08",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/talent/chuck-dixon",
+        "sourceUrls": [
+          "https://www.dc.com/talent/chuck-dixon",
+          "https://us.macmillan.com/author/chuckdixon"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_e1a476479757bea6",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_e1a476479757bea6"
+      },
+      "recordType": "Node",
+      "title": "Bruce Wayne",
+      "summary": "Bruce Wayne is DC's Gotham City billionaire who operates as Batman. He is the biological father of Damian Wayne, whom he raises and trains as Robin, and the former guardian and mentor of Jason Todd. This node covers the mainline DC Comics character and Batman identity.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_e1a476479757bea6",
+      "subjectIds": [
+        "ewn_e1a476479757bea6"
+      ],
+      "aliases": [
+        "Batman"
+      ],
+      "medium": [
+        "Comics",
+        "DC"
+      ],
+      "date": "2026-12-10",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/characters/batman",
+        "sourceUrls": [
+          "https://www.dc.com/characters/batman",
+          "https://www.dc.com/characters/damian-wayne"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_ed9d2afb07107764",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_ed9d2afb07107764"
+      },
+      "recordType": "Node",
+      "title": "Gan",
+      "summary": "Gan is a fictional character in Sean Murphy's Batman: White Knight continuity. DC's official synopsis for Batman: White Knight Presents: Red Hood #1 identifies her as a local girl from East Backport who seeks Jason Todd's help and is willing to fight alongside him. Keep Gan distinct from mainline-continuity Sasha / Scarlet and from Sasha Bordeaux. This node is limited to publisher-synopsis identity and continuity; it does not assert panel-level details or a full character biography.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_ed9d2afb07107764",
+      "subjectIds": [
+        "ewn_ed9d2afb07107764"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "DC Black Label"
+      ],
+      "date": "2026-12-09",
+      "dateType": "last-verified",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-1",
+        "sourceUrls": [
+          "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-1",
+          "https://www.dc.com/blog/2022/04/14/the-white-knight-universe-is-expanding",
+          "https://www.comics.org/issue/2422796/"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_fd39f5f50c40e6f7",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_fd39f5f50c40e6f7"
+      },
+      "recordType": "Node",
+      "title": "Eric July",
+      "summary": "Eric July — verified Editorial Web reference.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_fd39f5f50c40e6f7",
+      "subjectIds": [
+        "ewn_fd39f5f50c40e6f7"
+      ],
+      "aliases": [],
+      "medium": [
+        "Music",
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Person"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://ericdjuly.com/about/",
+        "sourceUrls": []
+      }
+    },
+    {
+      "id": "explore:creators:chuck-dixon",
+      "source": {
+        "system": "Explore",
+        "id": "Chuck Dixon"
+      },
+      "recordType": "Creator",
+      "title": "Chuck Dixon",
+      "summary": "American comic-book writer and novelist. Selected credits, Bane co-creation with Graham Nolan, and work-specific relationships are documented with explicit attribution boundaries.",
+      "canonicalRoute": "/nodes/chuck-dixon.html",
+      "subjectIds": [
+        "ewn_cef09c724f9843a6"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Creator profile"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Creators"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:creators:carrow-brown",
+      "source": {
+        "system": "Explore",
+        "id": "Carrow Brown"
+      },
+      "recordType": "Creator",
+      "title": "Carrow Brown",
+      "summary": "Comic-book writer and novelist associated with Rippaverse. Selected writing and co-writing credits and joint character co-creation with Evan Scale are documented.",
+      "canonicalRoute": "/nodes/carrow-brown.html",
+      "subjectIds": [
+        "ewn_cb20261212000001"
+      ],
+      "aliases": [
+        "Faye Black"
+      ],
+      "medium": [
+        "Comics",
+        "Creator profile"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Creators"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:creators:danielle-fuller",
+      "source": {
+        "system": "Explore",
+        "id": "Danielle Fuller"
+      },
+      "recordType": "Creator",
+      "title": "Danielle Fuller",
+      "summary": "Creator publicly associated with the independent unfiction mystery / psychological-horror comic Onyx Rayne . Two separate Lulu editions list Fuller as author; the profile preserves the limits of the available career and credit evidence.",
+      "canonicalRoute": "/nodes/danielle-fuller.html",
+      "subjectIds": [
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Creator profile"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Creators"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:creators:eric-july",
+      "source": {
+        "system": "Explore",
+        "id": "Eric July"
+      },
+      "recordType": "Creator",
+      "title": "Eric July",
+      "summary": "American musician, comic-book creator, children's picture-book author and Rippaverse founder. The profile distinguishes music, property creation, issue writing and executive roles; unresolved credits remain visibly qualified.",
+      "canonicalRoute": "/nodes/eric-july.html",
+      "subjectIds": [
+        "ewn_fd39f5f50c40e6f7"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Creator profile"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Creators"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:original-artwork:raven-library",
+      "source": {
+        "system": "Explore",
+        "id": "Raven Library"
+      },
+      "recordType": "Image",
+      "title": "Raven Library",
+      "summary": "A signature Probably Project library visual built around the central Ω, with raven imagery, Norse knotwork and runic details, bronze architectural motifs, and TPP blackletter lettering.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Original Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:original-artwork:starforge-bridge",
+      "source": {
+        "system": "Explore",
+        "id": "Starforge Bridge"
+      },
+      "recordType": "Image",
+      "title": "Starforge Bridge",
+      "summary": "An original Probably Project scene centered on the Starforge Bridge, one of the named environments in the project's visual world.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Original Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:original-artwork:moonlit-observatory",
+      "source": {
+        "system": "Explore",
+        "id": "Moonlit Observatory"
+      },
+      "recordType": "Image",
+      "title": "Moonlit Observatory",
+      "summary": "An original Probably Project scene depicting the Moonlit Observatory, another named environment within the project's visual world.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Original Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:original-artwork:hall-of-unwritten-worlds",
+      "source": {
+        "system": "Explore",
+        "id": "Hall of Unwritten Worlds"
+      },
+      "recordType": "Image",
+      "title": "Hall of Unwritten Worlds",
+      "summary": "An Probably Project environment piece imagining a hall devoted to stories, histories, and worlds that have yet to be written.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Original Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:original-artwork:world-tree-nine-realms",
+      "source": {
+        "system": "Explore",
+        "id": "World Tree: Nine Realms"
+      },
+      "recordType": "Image",
+      "title": "World Tree: Nine Realms",
+      "summary": "An Probably Project cosmology visual drawing on the World Tree motif to connect multiple realms within one shared imaginative framework.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Original Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:original-artwork:obsidian-tide-clock",
+      "source": {
+        "system": "Explore",
+        "id": "Obsidian Tide Clock"
+      },
+      "recordType": "Image",
+      "title": "Obsidian Tide Clock",
+      "summary": "An Probably Project concept image built around an obsidian timepiece and the movement of tides, combining time, cycles, and atmosphere.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Original Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:character-artwork:cassandra-cain-calligraphic-movement",
+      "source": {
+        "system": "Explore",
+        "id": "Cassandra Cain: Calligraphic Movement"
+      },
+      "recordType": "Image",
+      "title": "Cassandra Cain: Calligraphic Movement",
+      "summary": "Original character-focused artwork accompanying the Cassandra Cain / Batgirl / Orphan Node. Warm parchment and dark ink create a visual language of movement, control, and martial discipline.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [
+        "ewn_5c4b2a91d7e6038f"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Character Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:character-artwork:jason-todd-red-hood-rebuilt-from-the-ruins",
+      "source": {
+        "system": "Explore",
+        "id": "Jason Todd / Red Hood: Rebuilt from the Ruins"
+      },
+      "recordType": "Image",
+      "title": "Jason Todd / Red Hood: Rebuilt from the Ruins",
+      "summary": "Original character artwork accompanying the Jason Todd / Red Hood Node, presenting the character through a dramatic visual of reconstruction, survival, and identity after upheaval.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [
+        "ewn_4f8736568d60475a"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Character Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:character-artwork:tim-drake-robin-iii-deductive-pathways",
+      "source": {
+        "system": "Explore",
+        "id": "Tim Drake / Robin III: Deductive Pathways"
+      },
+      "recordType": "Image",
+      "title": "Tim Drake / Robin III: Deductive Pathways",
+      "summary": "Abstract architectural artwork accompanying the Tim Drake / Robin III Node. Layered dark pathways converge toward a narrow illuminated opening, giving the image a visual language of investigation, inference and discovery.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [
+        "ewn_6f4b2d91a8c7e305",
+        "ewn_9b3e7a61c4d820f5"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Character Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:research-artwork:constellation-registry-anglo-saxon-celestial-atlas",
+      "source": {
+        "system": "Explore",
+        "id": "Constellation Registry: Anglo-Saxon Celestial Atlas"
+      },
+      "recordType": "Image",
+      "title": "Constellation Registry: Anglo-Saxon Celestial Atlas",
+      "summary": "The existing hero artwork displayed on the public Constellation Registry, bringing an Anglo-Saxon-inspired celestial atlas into the visual identity of the research directory.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Research Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:character-artwork:eric-july-independent-signal",
+      "source": {
+        "system": "Explore",
+        "id": "Eric July: Independent Signal"
+      },
+      "recordType": "Image",
+      "title": "Eric July: Independent Signal",
+      "summary": "Abstract original artwork accompanying the published Eric July Node. Its independent-signal motif frames his work across music and comics without presenting a documentary portrait.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [
+        "ewn_fd39f5f50c40e6f7"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Character Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:character-artwork:gustavo-rocque-control-room",
+      "source": {
+        "system": "Explore",
+        "id": "Gustavo Rocque: Control Room"
+      },
+      "recordType": "Image",
+      "title": "Gustavo Rocque: Control Room",
+      "summary": "Stylized recording-control-room artwork accompanying the published Gustavo Rocque character Node, representing the fictional music producer through the creative environment he inhabits.",
+      "canonicalRoute": "/image-vault.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Original artwork"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Character Artwork"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": "Original TPP-created artwork, identified as such in Explore directory"
+      }
+    },
+    {
+      "id": "explore:projects:the-omega-blueprint",
+      "source": {
+        "system": "Explore",
+        "id": "The Omega Blueprint"
+      },
+      "recordType": "Project",
+      "title": "The Omega Blueprint",
+      "summary": "Volume One — The Operating System. A practical, beginner-friendly guide to building a capable AI-assisted operation through ten chapters and a closing Field Glossary. Read Omega Blueprint Green alongside it as the special companion chapter.",
+      "canonicalRoute": "/omega-blueprint.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Project"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Projects"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:projects:moving-beyond-the-bat",
+      "source": {
+        "system": "Explore",
+        "id": "Moving Beyond the Bat"
+      },
+      "recordType": "Project",
+      "title": "Moving Beyond the Bat",
+      "summary": "An in-depth exploration of paternal responsibility, mentorship, autonomy and legacy through Batman and the many people who have carried the Robin identity.",
+      "canonicalRoute": "/stories/moving-beyond-the-bat.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Project"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Projects"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:projects:sea-mop",
+      "source": {
+        "system": "Explore",
+        "id": "SEA-MOP"
+      },
+      "recordType": "Project",
+      "title": "SEA-MOP",
+      "summary": "A single-player creature-raising RPG concept built around companionship, exploration and the strange beauty of a vast digital wilderness.",
+      "canonicalRoute": "/sea-mop.html",
+      "subjectIds": [
+        "ewn_cb20261220000001"
+      ],
+      "aliases": [
+        "CMOP"
+      ],
+      "medium": [
+        "Project"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Projects"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "explore:projects:jason-todd-red-hood-concept-album",
+      "source": {
+        "system": "Explore",
+        "id": "Jason Todd / Red Hood Concept Album"
+      },
+      "recordType": "Project",
+      "title": "Jason Todd / Red Hood Concept Album",
+      "summary": "A 14-track, AI-assisted fan concept album following Jason Todd from his history as Robin through a sequence of Gotham stories, unexpected alliances and questions about justice.",
+      "canonicalRoute": "/red-hood-ai-album.html",
+      "subjectIds": [
+        "ewn_4f8736568d60475a"
+      ],
+      "aliases": [],
+      "medium": [
+        "Music",
+        "Album",
+        "Project"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Projects"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Explore directory",
+        "rightsBasis": null
+      }
+    },
+    {
+      "id": "story:wonders-of-the-sea-review-publication-ready",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/wonders-of-the-sea-review-publication-ready.html"
+      },
+      "recordType": "Article",
+      "title": "Wonders of the Sea Review: A Retrospective of Oceanic Importance",
+      "summary": "GREAT ARTICLE RESTORATION / BATCH 01 · 02 / FILM REVIEW",
+      "canonicalRoute": "/stories/wonders-of-the-sea-review-publication-ready.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Film & Television"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/wonders-of-the-sea-review-publication-ready.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:future-of-dc-projects",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/future-of-dc-projects.html"
+      },
+      "recordType": "Article",
+      "title": "The Future of DC: Major Projects, What’s Moving and What’s in Limbo",
+      "summary": "A dated look at DC Studios’ film and television pipeline, separating projects in production from those still in development or uncertain.",
+      "canonicalRoute": "/stories/future-of-dc-projects.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Film & Television"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/future-of-dc-projects.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:meet-danielle-fuller",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/meet-danielle-fuller.html"
+      },
+      "recordType": "Article",
+      "title": "Meet Danielle Fuller, the Creator Behind Onyx Rayne",
+      "summary": "A reconstructed creator spotlight exploring the visual storytelling, atmosphere and unanswered questions of Danielle Fuller’s Onyx Rayne.",
+      "canonicalRoute": "/stories/meet-danielle-fuller.html",
+      "subjectIds": [
+        "ewn_bd49f5a4a8e37ac6",
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/meet-danielle-fuller.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:theres-probably-more-to-the-story",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/theres-probably-more-to-the-story.html"
+      },
+      "recordType": "Article",
+      "title": "There’s Probably More to the Story: What We’re Building",
+      "summary": "GREAT ARTICLE RESTORATION / BATCH 01 · 01 / PROJECT INTRODUCTION",
+      "canonicalRoute": "/stories/theres-probably-more-to-the-story.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/theres-probably-more-to-the-story.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:tea-lams-corner-banh-mi",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/tea-lams-corner-banh-mi.html"
+      },
+      "recordType": "Article",
+      "title": "Tea Lam’s Corner Culinary Perspective: Is Their Bánh Mì the Best Sandwich in Lawrenceville?",
+      "summary": "A first-person visit to Tea Lam’s Corner, a long-awaited bánh mì and the flavors, hospitality and details that made the meal memorable.",
+      "canonicalRoute": "/stories/tea-lams-corner-banh-mi.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Food & Places"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/tea-lams-corner-banh-mi.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:alternatively-pressed-16-tracks-on-repeat",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/alternatively-pressed-16-tracks-on-repeat.html"
+      },
+      "recordType": "Article",
+      "title": "Alternatively Pressed: 16 Tracks on Repeat Right Now",
+      "summary": "A 16-track snapshot from Spotify On Repeat, spanning alternative, metal, electronic crossovers and left-field discoveries.",
+      "canonicalRoute": "/stories/alternatively-pressed-16-tracks-on-repeat.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/alternatively-pressed-16-tracks-on-repeat.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:alternatively-pressed-volume-two",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/alternatively-pressed-volume-two.html"
+      },
+      "recordType": "Article",
+      "title": "Alternatively Pressed, Volume Two: Fourteen Tracks on Repeat",
+      "summary": "Alternatively Pressed, Volume Two: Fourteen Tracks on Repeat — The Probably Project. Text-only reconstructed edition.",
+      "canonicalRoute": "/stories/alternatively-pressed-volume-two.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/alternatively-pressed-volume-two.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:what-is-an-atlas",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/what-is-an-atlas.html"
+      },
+      "recordType": "Article",
+      "title": "What Is an Atlas? Mapping the People, Works and Connections Behind Creative Culture",
+      "summary": "THE JOURNAL / RECOVERED EDITION",
+      "canonicalRoute": "/stories/what-is-an-atlas.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Research"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/what-is-an-atlas.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:inside-onyx-rayne",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/inside-onyx-rayne.html"
+      },
+      "recordType": "Article",
+      "title": "Inside Onyx Rayne: Danielle Fuller’s Unfiction Mystery",
+      "summary": "THE JOURNAL / RECOVERED EDITION",
+      "canonicalRoute": "/stories/inside-onyx-rayne.html",
+      "subjectIds": [
+        "ewn_bd49f5a4a8e37ac6",
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/inside-onyx-rayne.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:onyx-rayne-review",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/onyx-rayne-review.html"
+      },
+      "recordType": "Article",
+      "title": "Onyx Rayne Review: A Retrospective on Danielle Fuller’s Eerie Unfiction Mystery Comic",
+      "summary": "GREAT ARTICLE RESTORATION / BATCH 01 · 03 / COMICS REVIEW",
+      "canonicalRoute": "/stories/onyx-rayne-review.html",
+      "subjectIds": [
+        "ewn_bd49f5a4a8e37ac6",
+        "ewn_cb20261214000006"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/onyx-rayne-review.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:denys-cowan-artistry",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/denys-cowan-artistry.html"
+      },
+      "recordType": "Article",
+      "title": "The Question, Static Shock and More: The Incredible Artistry of Denys Cowan",
+      "summary": "A text-only reconstructed feature on Denys Cowan’s work across The Question, Milestone Media, Static Shock, animation and illustration.",
+      "canonicalRoute": "/stories/denys-cowan-artistry.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/denys-cowan-artistry.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:warner-bros-static-shock-image-request",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/warner-bros-static-shock-image-request.html"
+      },
+      "recordType": "Article",
+      "title": "Warner Bros. Denied Our Static Shock Image Request. What Does That Mean for Independent Publishers?",
+      "summary": "Warner Bros. Denied Our Static Shock Image Request. What Does That Mean for Independent Publishers?",
+      "canonicalRoute": "/stories/warner-bros-static-shock-image-request.html",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/warner-bros-static-shock-image-request.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:for-canon-sake-rippaverse-podcast-network",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/for-canon-sake-rippaverse-podcast-network.html"
+      },
+      "recordType": "Article",
+      "title": "For Canon Sake 2.0: A Promising First Look at the Rippaverse Podcast Network",
+      "summary": "A first-listener review of the Rippaverse Podcast Network relaunch, its creator proposition and the first episode of For Canon Sake.",
+      "canonicalRoute": "/stories/for-canon-sake-rippaverse-podcast-network.html",
+      "subjectIds": [
+        "ewn_1c614dcc3c7e05f6"
+      ],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/for-canon-sake-rippaverse-podcast-network.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:introduction-to-the-rippaverse",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/introduction-to-the-rippaverse.html"
+      },
+      "recordType": "Article",
+      "title": "The Probably Project Presents: An Introduction to the Rippaverse",
+      "summary": "A personal introduction to the independent comic-book publisher founded by Eric July, its growing universe and how readers can support it — The Probably Project.",
+      "canonicalRoute": "/stories/introduction-to-the-rippaverse.html",
+      "subjectIds": [
+        "ewn_1c614dcc3c7e05f6",
+        "ewn_fd39f5f50c40e6f7"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/introduction-to-the-rippaverse.html",
+        "sourcePage": "archive.html"
+      }
+    },
+    {
+      "id": "story:seven-women-of-the-rippaverse",
+      "source": {
+        "system": "Story Archive",
+        "id": "/stories/seven-women-of-the-rippaverse.html"
+      },
+      "recordType": "Article",
+      "title": "Seven Women of the Rippaverse: A Character Spotlight",
+      "summary": "Seven women from across the Rippaverse, from psychic leadership and scientific expertise to supernatural horror and superhuman strength — The Probably Project.",
+      "canonicalRoute": "/stories/seven-women-of-the-rippaverse.html",
+      "subjectIds": [
+        "ewn_1c614dcc3c7e05f6"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Story Archive"
+      ],
+      "publicationStatus": "Listed in the public Story Archive",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRoute": "/stories/seven-women-of-the-rippaverse.html",
+        "sourcePage": "archive.html"
+      }
+    }
+  ]
+}
