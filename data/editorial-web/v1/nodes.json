@@ -1542,6 +1542,24 @@
       "descriptionSourceUrls": [
         "https://theprobablyproject-cloud.github.io/sea-mop.html"
       ]
+    },
+    {
+      "id": "ewn_20261220000002",
+      "name": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1",
+      "nodeType": "Creative Work / Manga Volume",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/legendary-witch-oppressed-princess-vol-1.html",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "The first English-language Titan Manga paperback volume of the fantasy / isekai manga adaptation written by Touko Amekawa and illustrated by Nae Serizawa. It follows Princess Claudia, whose past-life memories return and reveal that she was Adelheid, a legendary witch. Publisher and distributor catalog records identify the volume, creators, format, page count, ISBN and scheduled U.S. release.",
+      "descriptionSourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382",
+        "https://www.penguinrandomhouse.com/books/840688/the-legendary-witch-is-reborn-as-an-oppressed-princess-vol1-by-written-by-touko-amekawa/"
+      ]
     }
   ]
 }
