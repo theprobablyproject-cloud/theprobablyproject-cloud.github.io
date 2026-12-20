@@ -10,7 +10,7 @@ function populate(){
  records.forEach(r=>{values.category.add(r.recordType);(r.subjectIds||[]).forEach(id=>{const n=subjects.get(id);if(n)values.subject.add(id);});(r.medium||[]).forEach(v=>values.medium.add(v));if(r.date)values.date.add(String(r.date).slice(0,4));});
  Object.entries(values).forEach(([key,set])=>[...set].sort((a,b)=>String(a).localeCompare(String(b))).forEach(v=>option(controls[key],v,key==="subject"?subjects.get(v).name:v)));
 }
-function searchText(r){const related=(r.subjectIds||[]).map(id=>{const n=subjects.get(id);return n?[n.name,...(n.aliases||[])].join(" "):"";}).join(" ");return norm([r.title,r.summary,r.recordType,...(r.aliases||[]),...(r.medium||[]),...(r.tags||[]),related].join(" "));}
+function searchText(r){const related=(r.subjectIds||[]).map(id=>{const n=subjects.get(id);return n?[n.name,...(n.aliases||[])].join(" "):"";}).join(" ");const media=(r.medium||[]).flatMap(v=>{const n=norm(v);return n==="image"?["image","images","artwork"]:n==="comic"?["comic","comics"]:n==="music"?["music","album","albums","song","songs"]: [v];});return norm([r.title,r.summary,r.recordType,...(r.aliases||[]),...media,...(r.tags||[]),related].join(" "));}
 function routeFor(raw){if(typeof raw!=="string"||!raw.startsWith("/")||raw.startsWith("//")||raw.includes(".."))return null;return raw.replace(/^\/(editorial-web|research|alpha-clash-tcg-atlas|comics-creators-atlas|rippaverse-atlas|dick-tracy-atlas)(#|$)/,(m,p,s)=>"/"+p+".html"+s);}
 function render(){
  const query=norm(search.value),tokens=query.split(" ").filter(Boolean),selected={category:controls.category.value,subject:controls.subject.value,medium:controls.medium.value,date:controls.date.value};
