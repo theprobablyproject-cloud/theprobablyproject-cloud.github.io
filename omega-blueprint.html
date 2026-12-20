@@ -3,11 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The Omega Blueprint: a practical field guide to building a capable digital operation with AI, connected tools and repeatable workflows.">
+<meta name="description" content="The Omega Blueprint, Volume One: The Operating System. A practical, step-by-step guide to building a capable AI-assisted digital operation.">
 <meta name="theme-color" content="#19161F">
-<title>The Omega Blueprint — The Probably Project</title>
+<title>The Omega Blueprint — Volume One: The Operating System | The Probably Project</title>
 <link rel="stylesheet" href="/assets/omega-noir.css">
 <script type="module" src="/assets/omega-noir.js"></script>
+<style>
+.book-shell{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,6vw,5rem) var(--gutter)}
+.book-note{border-left:3px solid var(--omega-purple);padding:.9rem 1.2rem;margin:0 0 2.5rem;background:rgba(110,59,184,.07);font-size:.9rem}
+.book-intro{max-width:55rem;font:1.12rem/1.9 var(--serif)}
+.book-intro p{margin:0 0 1.25rem}
+.book-meta{display:flex;gap:.7rem 1.4rem;flex-wrap:wrap;border-top:1px solid var(--archive-tan);border-bottom:1px solid var(--archive-tan);padding:1rem 0;margin:1.7rem 0 2.2rem;font:.66rem var(--mono);letter-spacing:.07em}
+.book-meta span{color:var(--obsidian)}
+.book-toc{border:1px solid var(--archive-tan);padding:clamp(1.2rem,3vw,2rem);margin:2.5rem 0}
+.book-toc h2{margin-top:0}
+.book-toc ol{padding-left:1.4rem;margin:.5rem 0}
+.book-toc li{padding:.45rem 0;border-bottom:1px solid rgba(183,167,141,.35)}
+.book-toc li:last-child{border:0}
+.book-toc a{text-decoration:none}
+.book-toc a:hover{text-decoration:underline}
+.chapter-row{display:grid;grid-template-columns:3.3rem 1fr auto;gap:1rem;align-items:start;padding:1.25rem 0;border-bottom:1px solid rgba(183,167,141,.6)}
+.chapter-number{font:.7rem var(--mono);color:var(--omega-purple);padding-top:.35rem}
+.chapter-row h3{margin:0 0 .35rem}
+.chapter-row p{margin:0;color:var(--obsidian);font-size:.9rem}
+.chapter-state{font:.6rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#665b4b;white-space:nowrap;padding-top:.4rem}
+.chapter-state.available{color:#236342}
+.book-section{padding:2rem 0;border-top:1px solid var(--archive-tan)}
+.book-section h2{margin-top:0}
+.book-section p{max-width:55rem}
+.book-promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.book-promise article{border:1px solid var(--archive-tan);padding:1.2rem}
+.book-promise h3{margin:.2rem 0 .5rem}
+.book-promise p{margin:0;font-size:.86rem}
+.book-link{display:inline-block;margin-top:1rem;color:var(--omega-purple);font-weight:700}
+.book-end{background:var(--obsidian);color:var(--parchment);padding:2rem;margin-top:2.5rem}
+.book-end p{color:var(--archive-tan);max-width:55rem}
+@media(max-width:650px){.chapter-row{grid-template-columns:2.3rem 1fr}.chapter-state{grid-column:2}.book-promise{grid-template-columns:1fr}}
+</style>
 </head>
 <body data-page="discover">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -22,77 +54,65 @@
 <main id="main-content">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/discover.html">Discover</a></li><li><a href="/projects.html">Projects</a></li><li><span aria-current="page">The Omega Blueprint</span></li></ol></nav>
 <section class="page-hero">
-<p class="eyebrow">A PROBABLY PROJECT FLAGSHIP</p>
+<p class="eyebrow">THE PROBABLY PROJECT / BOOK ONE</p>
 <h1>The Omega Blueprint</h1>
-<p class="page-deck">Build an extraordinary digital operation with AI, your smartphone and the hours you already have.</p>
+<p class="page-deck">Volume One — The Operating System</p>
+<p class="page-deck">A practical guide to turning an idea into a working, AI-assisted operation—with clear instructions, useful tools, human judgment and room for a real life outside the project.</p>
 </section>
-<section class="section-wrap">
-<div class="section-heading"><div><p>THE PREMISE</p><h2>More capability. Not another full-time job.</h2></div><p>PROJECT BRIEF / V0.1</p></div>
-<p>The Omega Blueprint is a practical, transparent field guide to building and operating a connected digital workspace with AI. It is written for people with jobs, responsibilities and limited spare time — people who can think through a task, give direction from a phone, and let a well-designed system carry the work forward.</p>
-<p>The Probably Project is the case study: a real-world operation spanning publishing, research, websites, visual assets, project development, outreach and automation. The point is not that everyone should build a publication. The point is that the same operating principles can support very different ambitions.</p>
-<p><strong>The promise is leverage, not magic.</strong> AI can accelerate research, drafting, production and coordination. People still set goals, supply judgment, protect private information, check facts, approve consequential actions and take responsibility for what goes public.</p>
-</section>
-<section class="browse-panel" aria-labelledby="operating-loop">
-<p class="eyebrow">THE OPERATING LOOP</p><h2 id="operating-loop">A simple system, repeated well.</h2>
-<p>Turn a goal into a finished result through a visible, repeatable cycle.</p>
-<div class="path-grid">
-<article class="path-card"><span class="card-code">01 / DEFINE</span><h2>Outcome</h2><p>Describe what success looks like, who it serves and what must not happen.</p></article>
-<article class="path-card"><span class="card-code">02 / PLAN</span><h2>Workflow</h2><p>Break the outcome into steps, dependencies, tools and review points.</p></article>
-<article class="path-card"><span class="card-code">03 / EXECUTE</span><h2>Production</h2><p>Let AI and connected tools perform bounded work with a clear record of progress.</p></article>
-<article class="path-card"><span class="card-code">04 / VERIFY</span><h2>Quality control</h2><p>Check sources, links, calculations, permissions, presentation and real-world results.</p></article>
-<article class="path-card"><span class="card-code">05 / RELEASE</span><h2>Human decision</h2><p>Approve consequential actions, publish deliberately and preserve a rollback path.</p></article>
-<article class="path-card"><span class="card-code">06 / IMPROVE</span><h2>Learning loop</h2><p>Record what worked, what failed, what it cost and what should change next time.</p></article>
+<article class="book-shell">
+<p class="book-note"><strong>Book in progress.</strong> This is the developing reader edition of Volume One. Chapter One is available as the first complete instructional chapter. The remaining chapters are mapped below and will be added as they are written, tested and revised.</p>
+<div class="book-meta"><span>THE OMEGA BLUEPRINT SERIES</span><span>VOLUME ONE</span><span>THE OPERATING SYSTEM</span><span>DEVELOPMENTAL READER EDITION</span></div>
+<div class="book-intro">
+<p>A capable digital operation does not begin with a complicated dashboard, a dozen subscriptions or a perfect prompt. It begins when you can explain what you want to accomplish—and build a reliable way to get there.</p>
+<p>This book teaches that process. You will learn how to define a project, work with AI as a capable but fallible partner, choose a small tool stack, design repeatable workflows, delegate bounded tasks, check the results and improve the system without losing control of it.</p>
+<p>The examples come from real production work at The Probably Project: maintaining websites, organizing research, developing books, managing creative assets, coordinating connected tools and recovering from mistakes. The publication is the case study, not the limit of the method. The same principles can support a creative practice, a small business, a personal learning project or a demanding household system.</p>
+<p>The central idea is straightforward: <strong>you remain the operator; the system makes your effort go further.</strong> AI can help plan, draft, research, transform and coordinate. It does not remove the need to decide what matters, protect information, verify claims or approve consequential actions.</p>
+</div>
+<nav class="book-toc" aria-label="Book contents">
+<p class="eyebrow">CONTENTS / VOLUME ONE</p><h2>Read the book</h2>
+<ol>
+<li><a href="/omega-blueprint/chapter-01.html"><strong>Chapter 1 — Start With the Outcome</strong></a> <span class="chapter-state available">Available</span></li>
+<li>Chapter 2 — Understanding Your AI Partner <span class="chapter-state">Planned</span></li>
+<li>Chapter 3 — Building Your Command Center <span class="chapter-state">Planned</span></li>
+<li>Chapter 4 — Building Your Tool Stack <span class="chapter-state">Planned</span></li>
+<li>Chapter 5 — Designing Your First Workflow <span class="chapter-state">Planned</span></li>
+<li>Chapter 6 — Learning to Delegate <span class="chapter-state">Planned</span></li>
+<li>Chapter 7 — Quality Control and Verification <span class="chapter-state">Planned</span></li>
+<li>Chapter 8 — Automation, Continuity and Recovery <span class="chapter-state">Planned</span></li>
+<li>Chapter 9 — Running Your Operation From a Phone <span class="chapter-state">Planned</span></li>
+<li>Chapter 10 — Your First Complete Operation <span class="chapter-state">Planned</span></li>
+</ol>
+</nav>
+<section class="book-section">
+<p class="eyebrow">HOW THIS BOOK WORKS</p><h2>Every chapter should leave you able to do something.</h2>
+<p>This is intended to be a how-to guide, not a catalogue of interesting AI concepts. Each chapter will move from explanation to action, then give you a way to check whether the work is complete.</p>
+<div class="book-promise">
+<article><h3>Learn the idea</h3><p>Plain-English explanations, the reason a step matters, and the limits you need to understand before using it.</p></article>
+<article><h3>Follow the method</h3><p>Numbered instructions, prerequisites, reusable prompts and worked examples you can adapt to your own project.</p></article>
+<article><h3>Prove it works</h3><p>Failure modes, recovery guidance, a practical exercise and a completion checkpoint—not just a reassuring summary.</p></article>
 </div>
 </section>
-<section class="section-wrap" aria-labelledby="chapters">
-<div class="section-heading"><div><p>THE FIELD GUIDE</p><h2 id="chapters">What the Blueprint will teach</h2></div><p>PROPOSED CONTENT MAP</p></div>
-<div class="record-sections">
-<section class="record-section"><h2>01. The mindset</h2><p>From chatbot to operating partner. Set outcomes, define boundaries, delegate clearly and keep human judgment where it matters.</p></section>
-<section class="record-section"><h2>02. The vocabulary</h2><p>Plain-English explanations of prompts, context, models, agents, connectors, plugins, APIs, automations, workflows, branches, repositories, deployments, nodes, manifests and verification.</p></section>
-<section class="record-section"><h2>03. Choosing your AI team</h2><p>Why ChatGPT is the lead workspace in this case study; where Claude, Gemini, Grok and specialist tools may help; how to compare models fairly with the same task instead of relying on brand claims.</p></section>
-<section class="record-section"><h2>04. Build your tool stack</h2><p>How to choose a small set of connected services for files, research, design, code, communication, scheduling, data and automation — without installing everything or paying for tools you do not need.</p></section>
-<section class="record-section"><h2>05. Design workflows</h2><p>Turn recurring work into repeatable sequences with inputs, outputs, ownership, checkpoints, failure handling and a clear definition of done.</p></section>
-<section class="record-section"><h2>06. Work from your phone</h2><p>Use short check-ins, voice notes, queued tasks and concise status reports to keep projects moving between the demands of a day job.</p></section>
-<section class="record-section"><h2>07. Make things</h2><p>Practical examples for websites, articles, research libraries, images, social content, presentations, outreach and small digital products.</p></section>
-<section class="record-section"><h2>08. Automate responsibly</h2><p>Understand triggers, actions, schedules, integrations, retries, logs and human approval gates. Automate routine work, not unchecked consequences.</p></section>
-<section class="record-section"><h2>09. Quality, safety and trust</h2><p>Fact-checking, source provenance, copyright, privacy, account permissions, security, accessibility, backups, reversibility and honest status reporting.</p></section>
-<section class="record-section"><h2>10. Your own Omega</h2><p>Adapt the system to fitness, budgeting, animal care, cooking, art, learning, networking, a side business or any other sustained goal.</p></section>
-</div>
+<section class="book-section">
+<p class="eyebrow">THE CHAPTER MAP</p><h2>The operating system, step by step.</h2>
+<div class="chapter-row"><span class="chapter-number">01</span><div><h3><a href="/omega-blueprint/chapter-01.html">Start With the Outcome</a></h3><p>Turn a vague ambition into a defined project with a result, boundaries and a test for success.</p><a class="book-link" href="/omega-blueprint/chapter-01.html">Read Chapter One →</a></div><span class="chapter-state available">Available</span></div>
+<div class="chapter-row"><span class="chapter-number">02</span><div><h3>Understanding Your AI Partner</h3><p>Learn what AI systems do well, where they fail, how context changes results and why a confident answer is not proof.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">03</span><div><h3>Building Your Command Center</h3><p>Create a simple home for goals, decisions, files, tasks and the current state of your work.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">04</span><div><h3>Building Your Tool Stack</h3><p>Choose services by job, cost, access and reliability; avoid collecting tools without a purpose.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">05</span><div><h3>Designing Your First Workflow</h3><p>Break a repeatable task into inputs, steps, handoffs, checks and a clear finish line.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">06</span><div><h3>Learning to Delegate</h3><p>Give AI bounded responsibility with the context, permissions and checkpoints the task requires.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">07</span><div><h3>Quality Control and Verification</h3><p>Check facts, links, calculations, rights, accessibility and real-world results before release.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">08</span><div><h3>Automation, Continuity and Recovery</h3><p>Understand triggers, logs, retries, backups, rollback and the boundary between routine automation and consequential decisions.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">09</span><div><h3>Running Your Operation From a Phone</h3><p>Use short check-ins, voice notes and focused approvals to keep work moving around the rest of your day.</p></div><span class="chapter-state">Planned</span></div>
+<div class="chapter-row"><span class="chapter-number">10</span><div><h3>Your First Complete Operation</h3><p>Put the pieces together in a practical project, then review what worked and what needs to change.</p></div><span class="chapter-state">Planned</span></div>
 </section>
-<section class="section-wrap" aria-labelledby="not-just-publishing">
-<div class="section-heading"><div><p>ONE FRAMEWORK / MANY USES</p><h2 id="not-just-publishing">The publication is only one example.</h2></div></div>
-<div class="path-grid">
-<article class="path-card"><span class="card-code">PERSONAL SYSTEMS</span><h2>Everyday life</h2><p>Meal planning, cooking, household organization, budgeting education, routines and personal learning.</p></article>
-<article class="path-card"><span class="card-code">CREATIVE WORK</span><h2>Make and share</h2><p>Writing, illustration, design, video, portfolios, newsletters, social media and creative experiments.</p></article>
-<article class="path-card"><span class="card-code">PROFESSIONAL GROWTH</span><h2>Build momentum</h2><p>Research, networking, career development, project management, small-business operations and continuing education.</p></article>
-</div>
+<section class="book-section">
+<p class="eyebrow">THE CASE STUDY</p><h2>Built from real work, designed to transfer.</h2>
+<p>The Probably Project provides examples of the full cycle: a goal becomes a plan; the plan becomes files, research, pages or other deliverables; those deliverables are checked; a human decides what is ready; and the result is preserved so the next round begins from a known state.</p>
+<p>Examples will identify what was actually done, what required human judgment, what failed, what was repaired and what remains unfinished. Tool names and availability can change, so the durable lesson is the method—not a promise that one product or free tier will last forever.</p>
 </section>
-<section class="browse-panel" aria-labelledby="honest-boundaries">
-<p class="eyebrow">THE NON-NEGOTIABLES</p><h2 id="honest-boundaries">Useful AI requires honest boundaries.</h2>
-<p>The guide will distinguish what AI can draft, what connected tools can actually do, what requires user permission, what must be checked independently and what should remain a human decision. It will show the failures and repairs alongside the wins. It will not promise effortless income, perfect accuracy, unlimited free usage or unattended autonomy.</p>
-<p>Costs, usage limits, model capabilities and plugin availability change. Every recommendation will be labelled with the date and the conditions under which it was tested.</p>
-</section>
-<section class="section-wrap" aria-labelledby="visual-system">
-<div class="section-heading"><div><p>ART DIRECTION</p><h2 id="visual-system">A field manual with an editorial soul.</h2></div></div>
-<p>The visual identity should combine the clarity of an architectural blueprint with the warmth and credibility of an independent publication: deep charcoal, parchment, restrained violet, fine technical lines, numbered modules and diagrams that explain real processes.</p>
-<div class="record-sections">
-<section class="record-section"><h2>Hero illustration</h2><p>A bespoke, abstract system map: one central Omega mark connected to a handful of clear workstations — research, writing, design, publishing, communication and automation. No fake dashboards, illegible pseudo-text or stock robot imagery.</p></section>
-<section class="record-section"><h2>Workflow diagrams</h2><p>Reusable diagrams for the operating loop, a phone-to-finished-work workflow, a human approval gate, a content pipeline and a safe automation with a recovery path.</p></section>
-<section class="record-section"><h2>Tool cards</h2><p>Consistent visual cards explaining each tool's job, strengths, limitations, cost model, privacy considerations and the conditions where it is worth connecting.</p></section>
-<section class="record-section"><h2>Field notes</h2><p>Annotated screenshots or recreated examples, command cards, checklists, before-and-after repairs and short case-study timelines — all labelled so readers can distinguish real evidence from illustration.</p></section>
-</div>
-</section>
-<section class="section-wrap" aria-labelledby="connected-reading">
-<div class="section-heading"><div><p>CONNECTED KNOWLEDGE</p><h2 id="connected-reading">The nodes this project should connect.</h2></div></div>
-<p>The first public connection is Projects → The Omega Blueprint. As the guide develops, it should connect to dedicated, independently maintained explainers and case studies rather than becoming one enormous page.</p>
-<div class="record-sections">
-<section class="record-section"><h2>Core concepts</h2><p>Workflow design, prompt construction, AI model evaluation, agent boundaries, context management and terminology.</p></section>
-<section class="record-section"><h2>Production examples</h2><p>Website architecture and releases, editorial research, image provenance, social publishing, outreach and project development.</p></section>
-<section class="record-section"><h2>Tool ecosystem</h2><p>ChatGPT, model alternatives, file storage, GitHub, design tools, research systems, calendars, communications and automation platforms.</p></section>
-<section class="record-section"><h2>Transferable playbooks</h2><p>Fitness, personal organization, cooking, animal care, creative practice, learning, networking and small-business systems.</p></section>
-</div>
-<p><a class="text-link" href="/projects.html">← Back to Projects</a></p>
-</section>
+<div class="book-end"><p class="eyebrow">BEGIN HERE</p><h2>Chapter One: Start With the Outcome</h2><p>Before choosing an AI model, connecting an app or writing a long prompt, define the result you are trying to create.</p><a class="button" href="/omega-blueprint/chapter-01.html">Read Chapter One →</a></div>
+<p style="margin-top:2rem"><a class="text-link" href="/projects.html">← Back to Projects</a></p>
+</article>
 </main>
 <footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/research.html">Research</a><a href="/discover.html">Discover</a><a href="/projects.html">Projects</a><a href="/about.html">About</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
 </body>
