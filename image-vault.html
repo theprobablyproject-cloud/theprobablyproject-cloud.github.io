@@ -78,6 +78,10 @@
 .vault-use-links{margin:0;padding:.45rem .8rem;background:rgba(255,255,255,.42);border-bottom:1px solid var(--archive-tan);font:.72rem/1.5 var(--mono);color:#554b40}
 .vault-use-links a,.vault-related-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
 .vault-use-links a:hover,.vault-use-links a:focus-visible,.vault-related-link:hover,.vault-related-link:focus-visible{border-bottom-color:currentColor;text-decoration:underline;text-underline-offset:3px}
+
+.vault-spotlight-link{display:block;color:inherit;text-decoration:none}
+.vault-spotlight-link:focus-visible,.vault-gallery-preview-link:focus-visible{outline:2px solid var(--archive-tan);outline-offset:3px}
+.vault-gallery-preview-link{display:block;min-width:0;color:inherit;text-decoration:none}
 </style>
 </head>
 <body data-page="image-vault">
@@ -92,21 +96,21 @@
 </header>
 <main id="main-content">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/discover.html">Discover</a></li><li><span aria-current="page">Image Vault</span></li></ol></nav>
-<section class="page-hero"><p class="eyebrow">DISCOVER / MEDIA ARCHIVE</p><h1>Image Vault</h1><p class="page-deck">Search, filter and explore the visual archive and the stories behind each image.</p></section><figure class="vault-artwork vault-spotlight"><img src="https://res.cloudinary.com/c0ovhqie/image/upload/v1797373748/jason-todd-red-hood-rebuilt-from-the-ruins-2026-12-15-v01.png" alt="Jason Todd / Red Hood: Rebuilt from the Ruins, original Probably Project artwork." width="600" height="343" fetchpriority="high" loading="eager" decoding="async"><figcaption><span>Jason Todd / Red Hood: Rebuilt from the Ruins</span><span>THE PROBABLY PROJECT · PUBLISHED NODE ARTWORK</span></figcaption></figure>
+<section class="page-hero"><p class="eyebrow">DISCOVER / MEDIA ARCHIVE</p><h1>Image Vault</h1><p class="page-deck">Search, filter and explore the visual archive and the stories behind each image.</p></section><figure class="vault-artwork vault-spotlight"><a class="vault-spotlight-link" href="/nodes/jason-todd-red-hood.html" aria-label="View the Jason Todd / Red Hood Node"><img src="https://res.cloudinary.com/c0ovhqie/image/upload/v1797373748/jason-todd-red-hood-rebuilt-from-the-ruins-2026-12-15-v01.png" alt="Jason Todd / Red Hood: Rebuilt from the Ruins, original Probably Project artwork." width="600" height="343" fetchpriority="high" loading="eager" decoding="async"></a><figcaption><span><a class="vault-related-link" href="/nodes/jason-todd-red-hood.html">Jason Todd / Red Hood: Rebuilt from the Ruins</a></span><span>THE PROBABLY PROJECT · PUBLISHED NODE ARTWORK</span></figcaption></figure>
 <section class="vault-intro" aria-labelledby="vault-heading"><span class="vault-status">● OPEN — TPP VISUAL ARCHIVE</span><h2 id="vault-heading">Explore the collection</h2><p>Browse the creative archive and official TPP brand materials. Search by title, subject, creator or descriptive text, or filter the artwork by one of five subcategories. The artwork collection brings original TPP creations, published Node visuals and Constellation Registry artwork together. Official logos and business materials remain in a separate Brand &amp; Business collection. Original Dropbox masters remain preserved; this page uses existing Cloudinary delivery copies for display.</p></section>
 <section class="vault-tools" aria-label="Search and browse the Image Vault"><label class="vault-search-label"><span class="visually-hidden">Search the image vault</span><input id="vault-search" type="search" placeholder="Search the Image Vault…" autocomplete="off" spellcheck="false"></label><label class="vault-category-label"><span class="visually-hidden">Browse by category</span><select id="vault-category"><option value="">All categories</option><optgroup label="TPP Artwork &amp; Creative Works"><option value="artwork:people-characters">People &amp; Characters</option><option value="artwork:places-worlds">Places &amp; Worlds</option><option value="artwork:atlases-reference">Atlases, Maps &amp; Reference Art</option><option value="artwork:games-projects">Games &amp; Original Projects</option><option value="artwork:editorial-feature">Editorial &amp; Feature Artwork</option></optgroup><optgroup label="TPP Brand &amp; Business Assets"><option value="brand">All Brand &amp; Business Assets</option><option value="brand:identity">Logos &amp; Identity</option><option value="brand:business-cards">Business Cards</option></optgroup></select></label></section><p class="vault-results" id="vault-results" aria-live="polite">Search the Vault or choose a category to explore the preserved image collection.</p>
 <section class="vault-galleries" aria-labelledby="vault-galleries-heading">
 <div class="vault-galleries-head"><h2 id="vault-galleries-heading">Carousel Galleries</h2><p>Curated image sets with 3–9 images each; four to six is the preferred range. Every gallery keeps its own captions and controls.</p></div>
 <div class="vault-gallery-list">
 <article class="vault-gallery-card">
-<div class="vault-gallery-preview" aria-label="Preview of four images in the SEA-MOP gallery">
+<a class="vault-gallery-preview-link" href="/sea-mop.html" aria-label="View the SEA-MOP project page"><div class="vault-gallery-preview" aria-label="Preview of four images in the SEA-MOP gallery">
 <img class="vault-gallery-lead" src="https://res.cloudinary.com/c0ovhqie/image/upload/v1797727560/probably-project/sea-mop/concept-artwork/01/Ravix/RVX-7F3A-0D91-C0DE.png" alt="Ravix concept artwork, gallery cover" width="600" height="600" loading="lazy" decoding="async">
 <div class="vault-gallery-thumbs" aria-hidden="true">
 <img src="https://res.cloudinary.com/c0ovhqie/image/upload/v1797727564/probably-project/image-vault/original-tpp-artwork/sea-mop-02.png" alt="" loading="lazy">
 <img src="https://res.cloudinary.com/c0ovhqie/image/upload/v1797727567/probably-project/image-vault/original-tpp-artwork/sea-mop-03.png" alt="" loading="lazy">
 <img src="https://res.cloudinary.com/c0ovhqie/image/upload/v1797727570/probably-project/image-vault/original-tpp-artwork/sea-mop-04.png" alt="" loading="lazy">
 </div>
-</div>
+</div></a>
 <div class="vault-gallery-copy"><p class="card-code">GAMES &amp; ORIGINAL PROJECTS · ORIGINAL TPP ARTWORK</p><h3><a class="vault-related-link" href="/sea-mop.html">SEA-MOP — Visual Development Gallery</a></h3><p><a class="vault-related-link" href="/sea-mop.html">Explore six original visual assets from SEA-MOP, The Probably Project’s game project. The collection documents a slice of the project’s visual development.</a></p><p class="vault-gallery-meta">6 images · Creator: The Probably Project · Source: original project artwork</p>
 <a class="vault-gallery-page-link" href="/sea-mop.html">Find these images on the SEA-MOP project page</a><button type="button" class="vault-gallery-open" data-open-gallery="sea-mop">Explore the gallery <span aria-hidden="true">→</span></button></div>
 </article>
