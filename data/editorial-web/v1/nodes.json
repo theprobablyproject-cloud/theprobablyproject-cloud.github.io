@@ -1581,6 +1581,47 @@
         "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/",
         "https://www.thewrap.com/creative-content/movies/sonic-the-hedgehog-4-trailer/"
       ]
+    },
+    {
+      "id": "ewn_20261220000004",
+      "name": "Badducks",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/badducks.html",
+      "identityNature": "Published Creative Work / Series",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "The manga series by Toryumon Takeda, published in English by Alien Books. A science-fiction crime adventure with dark humor and an unlikely found-family premise; the publisher recommends it for mature readers.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/manga-or-badducks",
+        "https://www.alienbooks.com/news-new-projects-and-logo"
+      ]
+    },
+    {
+      "id": "ewn_20261220000005",
+      "name": "Badducks — Volume 1",
+      "nodeType": "Creative Work / Manga Volume",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-1.html",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "The first English-language Alien Books volume of Toryumon Takeda's manga. Research note separates spoiler-free and spoiler-filled sections; core premise and edition details are verified, while the complete-volume ending is not established by the public publisher materials reviewed.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/manga-or-badducks",
+        "https://www.penguinrandomhouse.com/books/828028/badducks-vol-1-by-toryumon-takeda/",
+        "https://www.milkywayediciones.com/products/badducks-vol-1",
+        "https://preview.milkywayediciones.com/book/badducks/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220000004"
+      ]
     }
   ]
 }
