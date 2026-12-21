@@ -2252,6 +2252,25 @@
         "https://catalog.afi.com/Film/65572-FOREVER-STRONG",
         "https://www.rottentomatoes.com/m/10010155-forever_strong/cast-and-crew"
       ]
+    },
+    {
+      "id": "ewc_cb20261221000004",
+      "label": "The Illuminerdi — profile-listed founder — Joe Deckelmeier",
+      "relationshipType": "Founded by",
+      "direction": "from_to",
+      "from": "ewn_cb20261221000021",
+      "to": "ewn_cb20261221000022",
+      "status": "Active",
+      "verificationStatus": "Partially Verified",
+      "confidence": "Moderate",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_cb20261221000045"
+      ],
+      "sourceUrls": [
+        "https://muckrack.com/joe-deckelmeier"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"

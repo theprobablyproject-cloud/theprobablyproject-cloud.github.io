@@ -1968,6 +1968,84 @@
       "confidence": "Moderate",
       "lastChecked": "2026-12-21",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000045",
+      "title": "Muck Rack — Joe Deckelmeier professional profile",
+      "sourceType": "Journalist Profile / Professional Directory",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/joe-deckelmeier"
+      ],
+      "evidenceLevel": "Specialist media directory / profile",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000046",
+      "title": "Muck Rack — Joe Deckelmeier byline index",
+      "sourceType": "Journalist Byline Index",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/joe-deckelmeier/articles"
+      ],
+      "evidenceLevel": "Specialist byline archive / secondary",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000047",
+      "title": "Apple Podcasts — The Illuminerdi official podcast archive",
+      "sourceType": "Official Podcast Listing",
+      "authorOrganization": "Apple Podcasts",
+      "sourceUrls": [
+        "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270"
+      ],
+      "evidenceLevel": "Platform-hosted original programme listing",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000048",
+      "title": "The Illuminerdi — POWER RANGERS Live Stage Show Revealed!",
+      "sourceType": "Official Video / Channel",
+      "authorOrganization": "The Illuminerdi",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=acKJM0qrrJQ"
+      ],
+      "evidenceLevel": "Official outlet video / primary artifact",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000049",
+      "title": "WonderCon 2026 — Breaking into Entertainment Media and Content Creation",
+      "sourceType": "Event Programme",
+      "authorOrganization": "WonderCon 2026",
+      "sourceUrls": [
+        "https://wondercon2026.sched.com/event/2IztG"
+      ],
+      "evidenceLevel": "Event programme / secondary",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000050",
+      "title": "Muck Rack — Profile Criteria",
+      "sourceType": "Platform Verification Criteria",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/criteria"
+      ],
+      "evidenceLevel": "First-party methodology statement",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
