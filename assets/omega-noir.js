@@ -9,7 +9,7 @@ function initNavigation(){
   const destinations=[
     {key:"home",label:"Home",href:"/index.html"},
     {key:"stories",label:"Story Archive",href:"/archive.html"},
-    {key:"research",label:"Research",href:"/research.html"},
+    {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
     {key:"image-vault",label:"Image Vault",href:"/image-vault.html"},
     {key:"studios",label:"TPP Studios",href:"/projects.html"},
     {key:"services",label:"Services",href:"/services.html"},
@@ -18,7 +18,6 @@ function initNavigation(){
   ];
   const footerDestinations=[
     ...destinations,
-    {key:"registry",label:"Constellation Registry",href:"/constellation.html"},
     {key:"creators",label:"Creators",href:"/creators.html"},
     {key:"portfolio",label:"Portfolio",href:"/portfolio/corbin-shanklin/"},
     {key:"contact",label:"Contact",href:"mailto:theprobablyproject@gmail.com"}
@@ -46,7 +45,7 @@ function initNavigation(){
     form.action="/constellation.html";
     form.method="get";
     const input=one('input[name="q"]',form);
-    if(input)input.placeholder="Search the research catalogue…";
+    if(input)input.placeholder="Search the registry…";
   });
   if(!nav||!toggle)return;
   const close=()=>{
