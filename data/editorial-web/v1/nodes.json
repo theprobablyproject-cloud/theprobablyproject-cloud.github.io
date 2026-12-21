@@ -1604,6 +1604,9 @@
       "descriptionSourceUrls": [
         "https://www.alienbooks.com/manga-or-badducks",
         "https://www.alienbooks.com/news-new-projects-and-logo"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000013"
       ]
     },
     {
@@ -1626,7 +1629,8 @@
         "https://preview.milkywayediciones.com/book/badducks/"
       ],
       "relatedNodeIds": [
-        "ewn_20261220000004"
+        "ewn_20261220000004",
+        "ewn_cb20261221000013"
       ]
     },
     {
@@ -1649,7 +1653,8 @@
       ],
       "relatedNodeIds": [
         "ewn_20261220000004",
-        "ewn_20261220000005"
+        "ewn_20261220000005",
+        "ewn_cb20261221000013"
       ]
     },
     {
@@ -1829,6 +1834,32 @@
         "ewn_20261220lwfranchise01",
         "ewn_20261220000002",
         "ewn_cb20261221000011"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000013",
+      "name": "Toryumon Takeda",
+      "nodeType": "Person",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/toryumon-takeda.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "Toryumon Takeda is a Japanese manga artist and the writer and illustrator of Badducks. Penguin Random House credits Takeda as both author and illustrator of the English-language volumes and identifies Badducks as Takeda’s debut series.",
+      "descriptionSourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781962201629",
+        "https://prhcomics.com/book/?isbn=9781962201681",
+        "https://prhcomics.com/book/?isbn=9781962201735",
+        "https://www.alienbooks.com/manga-or-badducks",
+        "https://www.alienbooks.com/news-new-projects-and-logo"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220000004",
+        "ewn_20261220000005",
+        "ewn_20261220000006"
       ]
     }
   ]
