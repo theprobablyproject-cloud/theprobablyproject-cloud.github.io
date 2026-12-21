@@ -1262,7 +1262,9 @@
       "title": "Moving Beyond the Bat",
       "summary": "An in-depth exploration of paternal responsibility, mentorship, autonomy and legacy through Batman and the many people who have carried the Robin identity.",
       "canonicalRoute": "/stories/moving-beyond-the-bat.html",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_cb20261221000018"
+      ],
       "aliases": [],
       "medium": [
         "Project"
@@ -1276,7 +1278,10 @@
       "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecord": "Explore directory",
-        "rightsBasis": null
+        "rightsBasis": null,
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000018"
+        ]
       }
     },
     {

@@ -2201,6 +2201,23 @@
       "layerIds": [
         "ewl_6b9256bba4f61c78"
       ]
+    },
+    {
+      "id": "ewn_cb20261221000018",
+      "name": "Moving Beyond the Bat: An Exploration of Paternal Responsibility Within the Dynamic Duo",
+      "nodeType": "Creative Work / Book Manuscript",
+      "primaryDomain": "Comics / Critical Studies",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+      "identityNature": "Real-world / Original Work",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_8509081e8ad1054f"
+      ],
+      "description": "A book-length critical study by Corbin Shanklin examining paternal responsibility, duty of care, agency, mentorship, power asymmetry, succession and the Robin identity through Batman-related comics and screen continuities. Jason Todd is the central test case, with other Robins and adaptations providing distinct comparisons. The reader-facing website edition is developmental; primary-source research remains ongoing. This node verifies the work's identity and stated scope, not every underlying continuity or scholarly claim.",
+      "descriptionSourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ]
     }
   ]
 }
