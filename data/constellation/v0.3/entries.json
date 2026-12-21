@@ -366,6 +366,19 @@
       "editorialWebIds": [
         "ewn_20261220000010"
       ]
+    },
+    {
+      "entryType": "Person",
+      "id": "con_cb20261221000014",
+      "title": "Bhanu Pratap",
+      "publicRoute": "/nodes/bhanu-pratap.html",
+      "publicSummary": "Indian cartoonist and comic artist, also identified as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
+      "status": "Verified · public creator identity and selected publication history supported",
+      "editorialWebIds": [
+        "ewn_cb20261221000014",
+        "ewn_cb20261221000010",
+        "ewn_cb20261221000009"
+      ]
     }
   ],
   "schemaVersion": "1.0.0",
