@@ -2889,6 +2889,55 @@
           "https://muckrack.com/brandon-wm/articles"
         ],
         "relatedEditorialNodes": [
+          "ewn_cb20261221000021",
+          "ewn_cb20261221000022"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261221000022",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261221000022"
+      },
+      "recordType": "Node",
+      "title": "Joe Deckelmeier",
+      "summary": "Entertainment journalist and host with a public professional profile and byline record across MovieWeb and Screen Rant. Muck Rack attributes a Founder & Host role at The Illuminerdi; the exact role dates and legal implications are not established.",
+      "canonicalRoute": "/nodes/joe-deckelmeier.html",
+      "subjectIds": [
+        "ewn_cb20261221000022"
+      ],
+      "aliases": [],
+      "medium": [
+        "Entertainment Journalism",
+        "Film & Television",
+        "Digital Media",
+        "Pop Culture"
+      ],
+      "date": "2026-12-21",
+      "dateType": "last-verified",
+      "tags": [
+        "Person",
+        "Media & Journalism",
+        "Entertainment Journalism",
+        "Host",
+        "Producer"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261221000022",
+        "canonicalUrl": "https://muckrack.com/joe-deckelmeier",
+        "sourceUrls": [
+          "https://muckrack.com/joe-deckelmeier",
+          "https://muckrack.com/joe-deckelmeier/articles",
+          "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
+          "https://www.youtube.com/watch?v=acKJM0qrrJQ",
+          "https://wondercon2026.sched.com/event/2IztG",
+          "https://muckrack.com/criteria"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000022",
           "ewn_cb20261221000021"
         ]
       }

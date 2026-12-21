@@ -2295,7 +2295,34 @@
         "https://prowly.com/profiles/journalists/bryce-west",
         "https://muckrack.com/brandon-wm/articles"
       ],
-      "relatedNodeIds": []
+      "relatedNodeIds": [
+        "ewn_cb20261221000022"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000022",
+      "name": "Joe Deckelmeier",
+      "nodeType": "Person",
+      "primaryDomain": "Entertainment / Media & Journalism",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/joe-deckelmeier.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Joe Deckelmeier is an entertainment journalist and interview host whose public professional profile and byline record connect him with The Illuminerdi, MovieWeb and Screen Rant. Muck Rack lists him as a journalist, host and producer at Screen Rant; a host at MovieWeb; and Founder & Host of The Illuminerdi. Its profile biography also describes him as a founder of That Hashtag Show. These are attributed profile claims, not an independently audited employment or ownership history. Recent MovieWeb bylines are indexed through 19 December 2026; exact role dates, contract terms and legal ownership are not established.",
+      "descriptionSourceUrls": [
+        "https://muckrack.com/joe-deckelmeier",
+        "https://muckrack.com/joe-deckelmeier/articles",
+        "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
+        "https://www.youtube.com/watch?v=acKJM0qrrJQ",
+        "https://wondercon2026.sched.com/event/2IztG",
+        "https://muckrack.com/criteria"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000021"
+      ]
     }
   ]
 }
