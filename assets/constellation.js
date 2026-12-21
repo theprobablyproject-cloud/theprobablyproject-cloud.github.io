@@ -29,7 +29,7 @@ function render(){
 async function load(){try{const [catalog,nodeData,aliasData]=await Promise.all([fetch("/data/constellation/v1/catalogue.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch("/data/editorial-web/v1/nodes.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch("/data/editorial-web/v1/aliases.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();})]);
  const nodes=(nodeData.records||[]).filter(n=>n.verificationStatus==="Verified");const aliases=aliasData.records||[];subjects=new Map(nodes.map(n=>[n.id,{name:n.name,aliases:aliases.filter(a=>a.canonicalNodeId===n.id&&a.verificationStatus==="Verified").map(a=>a.alias)}]));
  records=(catalog.records||[]).filter(r=>r.publicEligibility==="approved-public-index"&&r.publicationStatus&&r.source&&r.source.id&&r.id&&r.title&&r.canonicalRoute&&r.recordType);
- if(!records.length)throw Error();populate();status.textContent="The catalogue is ready. Search or choose a filter to begin.";root.hidden=true;
+ if(!records.length)throw Error();populate();status.textContent="The catalogue is ready. Search or choose a filter to begin.";root.hidden=true;if(search.value.trim())render();
  }catch(e){root.replaceChildren();root.hidden=true;status.textContent="The public catalogue could not be verified. No results are being displayed.";}}
-form.addEventListener("submit",e=>{e.preventDefault();render();});search.addEventListener("input",render);Object.values(controls).forEach(c=>c.addEventListener("change",render));load();
+const initialQuery=new URLSearchParams(window.location.search).get("q");if(initialQuery)search.value=initialQuery;form.addEventListener("submit",e=>{e.preventDefault();render();});search.addEventListener("input",render);Object.values(controls).forEach(c=>c.addEventListener("change",render));load();
 })();
