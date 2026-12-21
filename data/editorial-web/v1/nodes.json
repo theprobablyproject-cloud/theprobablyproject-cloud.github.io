@@ -1563,7 +1563,7 @@
       "relatedNodeIds": [
         "ewn_cb20261220000007",
         "ewn_20261220lwfranchise01",
-        "ewn_cb20261221000010",
+        "ewn_cb20261221000012",
         "ewn_cb20261221000011"
       ]
     },
@@ -1698,7 +1698,7 @@
       "relatedNodeIds": [
         "ewn_20261220000002",
         "ewn_cb20261220000007",
-        "ewn_cb20261221000010",
+        "ewn_cb20261221000012",
         "ewn_cb20261221000011"
       ]
     },
@@ -1802,7 +1802,33 @@
       "relatedNodeIds": [
         "ewn_20261220lwfranchise01",
         "ewn_20261220000002",
-        "ewn_cb20261221000010"
+        "ewn_cb20261221000012"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000012",
+      "name": "Touko Amekawa",
+      "nodeType": "Person",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/touko-amekawa.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Touko Amekawa (雨川透子) is a Japanese light-novel author. She is credited as the author of The Legendary Witch Is Reborn as an Oppressed Princess; the English-language manga Volume 1 lists her as author, with Nae Serizawa credited as illustrator.",
+      "descriptionSourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382",
+        "https://www.penguinrandomhouse.com/books/840688/the-legendary-witch-is-reborn-as-an-oppressed-princess-vol1-by-written-by-touko-amekawa/9781787749382/",
+        "https://j-novel.club/series/the-legendary-witch-is-reborn-as-an-oppressed-princess",
+        "https://note.com/ameame_honey/n/na23ed3f21050"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220lwfranchise01",
+        "ewn_20261220000002",
+        "ewn_cb20261221000011"
       ]
     }
   ]
