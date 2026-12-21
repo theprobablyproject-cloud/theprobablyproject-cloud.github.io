@@ -1982,6 +1982,25 @@
         "https://titanbooks.com/help/page/about-us/",
         "https://media.titanbooks.com/rights/guides/files/illustrated_lbf25_lowres.pdf"
       ]
+    },
+    {
+      "id": "ewn_omega20261221000003",
+      "name": "Titan Books",
+      "nodeType": "Organization",
+      "primaryDomain": "Publishing / Comics",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/titan-books.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Titan Books is a London-based publishing division of Titan Publishing Group Ltd and part of Titan Entertainment Group, publishing genre fiction, licensed tie-ins and illustrated nonfiction.",
+      "descriptionSourceUrls": [
+        "https://titanbooks.com/help/page/about-us/",
+        "https://titanbooks.com/help/page/privacy-and-cookies/",
+        "https://titanbooks.com/creators/titan-books/"
+      ]
     }
   ]
 }
