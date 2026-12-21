@@ -1344,6 +1344,127 @@
           "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
         }
       ]
+    },
+    {
+      "id": "2016-assassins-creed-us-theatrical-release",
+      "workId": "assassins-creed-film-2016",
+      "title": "Assassin’s Creed",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "20th Century Fox",
+      "summary": "U.S. theatrical release of the film adaptation of Ubisoft’s video-game franchise, starring Michael Fassbender. This records the U.S. theatrical date, not an earlier premiere or another territory’s release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "IMDb — release information",
+          "url": "https://www.imdb.com/title/tt2094766/"
+        },
+        {
+          "label": "Box Office Mojo — release information",
+          "url": "https://www.boxofficemojo.com/title/tt2094766/"
+        }
+      ]
+    },
+    {
+      "id": "2016-sing-us-theatrical-release",
+      "workId": "sing-2016",
+      "title": "Sing",
+      "medium": "Movies",
+      "subtype": "Animated feature film theatrical release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Universal Pictures / Illumination",
+      "summary": "U.S. theatrical release of Illumination’s animated musical comedy. The anniversary entry preserves the U.S. theatrical date and does not conflate it with international release dates.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Box Office Mojo — release information",
+          "url": "https://www.boxofficemojo.com/title/tt3470600/"
+        }
+      ]
+    },
+    {
+      "id": "2016-passengers-us-theatrical-release",
+      "workId": "passengers-2016",
+      "title": "Passengers",
+      "medium": "Movies",
+      "subtype": "Science-fiction feature film theatrical release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Columbia Pictures",
+      "summary": "U.S. theatrical release of the science-fiction film starring Jennifer Lawrence and Chris Pratt. This records the U.S. theatrical date rather than a festival or international release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Box Office Mojo — release information",
+          "url": "https://www.boxofficemojo.com/title/tt1355644/"
+        }
+      ]
+    },
+    {
+      "id": "2016-geometry-dash-world-ios-release",
+      "workId": "geometry-dash-world-2016",
+      "title": "Geometry Dash World",
+      "medium": "Video Games",
+      "subtype": "iOS game release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "iOS",
+      "publisher": "RobTop Games",
+      "summary": "Initial iOS release of the rhythm-platform game. This entry is specifically the iOS milestone; Android availability may have a different date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple App Store — Geometry Dash World",
+          "url": "https://apps.apple.com/us/app/geometry-dash-world/id1112307917"
+        }
+      ]
+    },
+    {
+      "id": "2016-angry-birds-blast-ios-release",
+      "workId": "angry-birds-blast-2016",
+      "title": "Angry Birds Blast",
+      "medium": "Video Games",
+      "subtype": "iOS game release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "iOS",
+      "publisher": "Rovio Entertainment",
+      "summary": "Initial iOS release of Rovio’s Angry Birds puzzle game. This is the iOS release milestone; Rovio’s worldwide-launch announcement followed on December 22, 2016.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Rovio — official website and release information",
+          "url": "https://www.rovio.com/"
+        }
+      ]
+    },
+    {
+      "id": "2016-sairento-vr-windows-early-access",
+      "workId": "sairento-vr-2016",
+      "title": "Sairento VR (Early Access)",
+      "medium": "Video Games",
+      "subtype": "Windows Early Access launch",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "early_access_release",
+      "territory": "UNKNOWN",
+      "platform": "Windows PC / Steam",
+      "publisher": "Mixed Realms",
+      "summary": "Windows Early Access launch of the cyber-ninja VR action game. This marks the Early Access release only, not the full release, which followed in 2018.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Steam — Sairento VR",
+          "url": "https://store.steampowered.com/app/555880/Sairento_VR/"
+        }
+      ]
     }
   ]
 }
