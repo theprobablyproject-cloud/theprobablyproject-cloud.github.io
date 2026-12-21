@@ -40,210 +40,30 @@
 
 </header>
 <main id="main-content">
-<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/projects.html">TPP Studios</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><span aria-current="page">Chapter 9</span></li></ol></nav>
-<section class="page-hero"><p class="eyebrow">THE OMEGA BLUEPRINT / VOLUME ONE / CHAPTER 09</p><h1>Automation, Continuity and Recovery</h1><p class="page-deck">A practical guide to checking claims, calculations, files, permissions and public results before relying on or releasing them.</p></section>
-<article class="chapter-shell">
-<p class="chapter-edition"><strong>Developmental reader edition.</strong> This chapter teaches you to automate only stable, well-tested steps; make failures visible; preserve known-good states; and recover without losing control of the project.</p>
-<div class="chapter-meta"><span>VOLUME ONE / THE OPERATING SYSTEM</span><span>CHAPTER 09</span><span>REPEATABILITY & RECOVERY</span></div>
-<div class="chapter-prose"><p>By now, you can define a project, work with an AI assistant, build a tool stack, design a workflow, delegate bounded tasks and verify the result. The next question is what happens when the same work needs to happen again—and what happens when something goes wrong while it is happening.</p>
-<p>Automation can save time, but it can also repeat a mistake faster than a person would. Continuity keeps a project understandable when you pause, change tools or return after a week. Recovery gives you a safe way to respond when a step fails, a service becomes unavailable or an unexpected change reaches the work.</p>
-<p>This chapter treats automation as a controlled extension of a workflow, not a prize for using the most technology. You will learn to automate only what has earned the right to repeat, keep a record of what happened, preserve a known-good state and recover without making a bad situation worse.</p>
-
-<h2>1. Understand the difference between a workflow and automation</h2>
-<p>A workflow is the map of how work moves from a trigger to a finished result. Automation is a mechanism that performs one or more steps without requiring a person to initiate each one manually. A workflow can be entirely manual. An automated process still needs a workflow behind it.</p>
-<p>Imagine receiving a new research request. Your workflow might be: record the request, clarify its scope, collect source material, organize evidence, draft a response, verify it and deliver it. You could complete every step yourself. You could automate the initial record creation. You might later automate a notification when a record is ready for review. None of those changes should erase the verification step or silently authorize a public release.</p>
-<div class="instruction"><h3>Three levels of repeatability</h3>
-<ul>
-<li><strong>Manual procedure:</strong> A person follows written steps each time.</li>
-<li><strong>Assisted procedure:</strong> A tool prepares, sorts or checks something, while a person starts and reviews the work.</li>
-<li><strong>Automated procedure:</strong> A trigger starts a defined sequence and the system performs permitted steps on its own, with monitoring and exception handling.</li>
-</ul>
-<p>These are not quality rankings. A well-designed manual procedure is better than a fragile automation that nobody understands.</p></div>
-<p>Do not automate a task merely because a button or integration exists. First prove that the task is worth repeating, the inputs are predictable, the completion test is clear and the exceptions can be handled safely. Chapter Six taught you to test a workflow manually. Chapter Eight taught you to verify the output. Those lessons are prerequisites, not optional formalities.</p>
-
-<h2>2. Automate the stable parts—not the judgment</h2>
-<p>Good early automation usually handles predictable movement: copying an approved value into a record, creating a folder from a known template, sending an internal notification, checking whether a required field is blank or preparing a review queue. These tasks have clear inputs and observable outputs.</p>
-<p>Judgment-heavy work is different. Deciding whether a source is credible, whether a claim is fair, whether an image is cleared for publication, whether a person should be contacted or whether a page is ready to go live depends on context and consequence. A tool can help assemble the evidence, but the decision should remain with an accountable human unless you have a carefully justified and tested reason to do otherwise.</p>
-<div class="instruction"><h3>A practical first-automation test</h3>
-<ul>
-<li>Does the same trigger happen often enough to justify the setup?</li>
-<li>Are the inputs consistent and available with permission?</li>
-<li>Can you describe the expected result in one sentence?</li>
-<li>Can you detect a missing, duplicated or incorrect result?</li>
-<li>Can the process stop safely when something unexpected happens?</li>
-<li>Can you undo or repair the action without losing the original?</li>
-</ul>
-<p>If several answers are no, keep the task manual or automate only a smaller, safer part.</p></div>
-
-<h2>3. Identify triggers, actions and conditions</h2>
-<p>Every automated process needs a reason to start. That reason is its <strong>trigger</strong>. A trigger might be a person submitting a form, a new file appearing in an approved folder, a scheduled time arriving or a status changing in a project record.</p>
-<p>After the trigger, the automation performs <strong>actions</strong>: create a record, copy a value, check a field, move an approved file or notify a reviewer. A <strong>condition</strong> determines whether a branch should continue. For example, if a source record has an approval status, the process may prepare a publication packet; if approval is missing, it should stop and ask for review.</p>
-<p>Write the logic in plain language before choosing a tool:</p>
-<ol>
-<li>When a new item is submitted, create a tracking record.</li>
-<li>If the required fields are complete, assign it to the research queue.</li>
-<li>If a required field is missing, mark the record incomplete and notify the owner.</li>
-<li>Do not publish, contact anyone or delete the submitted source.</li>
-</ol>
-<p>This description is already a useful design. You can test it manually, hand it to a developer or use it to configure a no-code tool. It also makes the boundary visible: the process organizes work; it does not make the editorial decision.</p>
-
-<h2>4. Build an exception path before you build the happy path</h2>
-<p>A happy path describes what happens when every input is present and every service works. Real processes encounter empty fields, unexpected formats, duplicate submissions, expired access, unavailable services, rate limits, network interruptions and people changing their minds.</p>
-<p>An exception path tells the process what to do when the expected conditions are not met. The safest response is often to stop, preserve what has arrived, record the reason and ask for a person to decide what happens next.</p>
-<div class="instruction"><h3>Common exceptions and safe responses</h3>
-<ul>
-<li><strong>Missing information:</strong> Do not invent a value. Mark the item incomplete and request the missing information.</li>
-<li><strong>Duplicate input:</strong> Compare a stable identifier before creating a second record. If uncertain, flag a possible duplicate.</li>
-<li><strong>Permission denied:</strong> Stop. Do not try another account or broader access without authorization.</li>
-<li><strong>Service unavailable:</strong> Keep the original input and record the failed attempt. Retry only under a defined policy.</li>
-<li><strong>Unexpected output:</strong> Quarantine the result for review rather than forwarding it as if it passed.</li>
-<li><strong>Partial completion:</strong> Record which steps succeeded and which did not. Do not restart blindly.</li>
-</ul></div>
-<p>A process that stops safely is often more valuable than one that tries to be clever. A clear blocked state gives you information. A silent failure can leave you believing that work happened when it did not.</p>
-
-<h2>5. Use logs to make invisible work visible</h2>
-<p>A <strong>log</strong> is a record of events: what started, what was attempted, what changed, what succeeded and what failed. Logs are not just for engineers. A simple activity record can be a table with the date, item, step, result, owner and next action.</p>
-<p>For a small project, a useful log might record:</p>
-<ul>
-<li>the unique item or task identifier;</li>
-<li>the trigger and time the process started;</li>
-<li>the actions attempted and their outcomes;</li>
-<li>the record or file changed;</li>
-<li>any warning, skipped step or exception;</li>
-<li>whether a human review is still required.</li>
-</ul>
-<p>Keep logs proportionate. Do not collect private information just because a tool makes it easy. Avoid storing passwords, access tokens, private correspondence or unrelated personal details in ordinary notes. Record enough to diagnose the process, not enough to create a new privacy problem.</p>
-<p>Most importantly, a log is evidence that an event was recorded—not proof that the intended real-world outcome occurred. A line saying “notification sent” does not prove the recipient read it. A line saying “deployment succeeded” does not prove the page looks correct. Verify the result at the destination.</p>
-
-<h2>6. Design retries so they do not multiply mistakes</h2>
-<p>A retry is another attempt after a step fails. Retrying can help when a temporary network problem interrupts a harmless operation. It can be dangerous when the action is not safe to repeat.</p>
-<p>Suppose a workflow sends a request to create a new record. The service may create the record but fail to return a confirmation. If the workflow immediately retries, it may create a duplicate. The process does not know whether the first attempt failed or whether only the confirmation failed.</p>
-<p>Before allowing a retry, ask:</p>
-<ol>
-<li>Can the action safely happen more than once?</li>
-<li>Can the process check whether the first attempt already succeeded?</li>
-<li>Is there a stable identifier that prevents duplicate work?</li>
-<li>How many retries are allowed, and how long should the process wait?</li>
-<li>When should it stop and ask a person?</li>
-</ol>
-<p>For actions that change the outside world—publishing, sending messages, charging money, deleting data or changing permissions—do not assume that repeating the action is harmless. Require a clear confirmation or an idempotent design: a safeguard that makes repeated requests produce one intended result rather than multiple copies or effects.</p>
-<div class="prompt-card"><p>COMMAND DESK / RETRY POLICY</p><pre>For this workflow, identify every step that may be retried.
-
-For each step, explain:
-- whether repeating it is safe;
-- how to detect whether the first attempt already succeeded;
-- how duplicates will be prevented;
-- the maximum retry count and waiting period;
-- what condition should stop automatic retries;
-- when a human must review the result.
-
-Do not recommend automatic retries for an external or irreversible action unless you can explain how duplicate effects are prevented. If the behavior is uncertain, mark the step manual.</pre></div>
-
-<h2>7. Preserve a known-good state before changing a working process</h2>
-<p>Continuity means being able to understand where a project stands and resume from a reliable point. A known-good state is a version you have checked and can identify. It may be a dated copy of a document, a source-control commit, a database export, a deployment identifier or a written record of the last verified configuration.</p>
-<p>Before changing a workflow, save or identify the current working version. Record what you intend to change and why. Change one logical part at a time when practical. Test the new version with a small, safe example. Keep the earlier version until the new one has passed its checks.</p>
-<p>This is the difference between a backup and a recovery plan. A backup is a copy. A recovery plan explains which copy is authoritative, how to restore it, what may have changed since it was made and how you will verify the restored result.</p>
-<div class="instruction"><h3>A continuity note should answer five questions</h3>
-<ol>
-<li><strong>Where are we?</strong> Current project and workflow status.</li>
-<li><strong>What is authoritative?</strong> The approved source file, record or version.</li>
-<li><strong>What changed?</strong> The latest completed work and any known differences.</li>
-<li><strong>What remains?</strong> Open tasks, blocked items and pending decisions.</li>
-<li><strong>What is next?</strong> The next safe action and the condition for proceeding.</li>
-</ol></div>
-
-<h2>8. Plan recovery before you need it</h2>
-<p>Recovery is a sequence, not a panic button. When something goes wrong, the first goal is to prevent the problem from spreading. Do not immediately rerun the entire process, overwrite the last working copy or delete the evidence of what happened.</p>
-<ol>
-<li><strong>Stop the process.</strong> Pause further automatic actions if they could repeat or expand the problem.</li>
-<li><strong>Preserve the evidence.</strong> Keep the failed output, error message, timestamps and relevant version identifiers.</li>
-<li><strong>Establish the scope.</strong> Identify what changed, what did not, and whether an external action already occurred.</li>
-<li><strong>Choose the recovery point.</strong> Locate the last known-good version and confirm it is the correct source.</li>
-<li><strong>Repair narrowly.</strong> Change only what is needed. Avoid rebuilding unrelated parts of a working system.</li>
-<li><strong>Verify the repair.</strong> Repeat the checks that failed and inspect connected outputs for side effects.</li>
-<li><strong>Resume deliberately.</strong> Restart only the safe portion of the process, from a known point, with duplicate prevention.</li>
-<li><strong>Record the lesson.</strong> Update the instructions or exception path so the same failure is easier to recognize next time.</li>
-</ol>
-<p>Sometimes the correct recovery is not to restore an older copy. If new, legitimate work happened after the backup, blindly restoring the backup may destroy it. Compare versions, preserve both and reconcile the changes before choosing what becomes authoritative.</p>
-
-<h2>9. Use a human checkpoint for consequential automation</h2>
-<p>Automation should not quietly expand its own authority. A human checkpoint is a deliberate pause before an action that deserves judgment, confirmation or accountability. The checkpoint should say what is being reviewed, what evidence is available and what choices are permitted.</p>
-<p>For example, an automated process may assemble a release packet, check that required files exist and notify the editor. It should not infer approval from the fact that the packet is complete. The editor reviews the work and explicitly authorizes publication.</p>
-<p>Useful checkpoint language is specific:</p>
-<ul>
-<li>“The draft and source list are ready for editorial review.”</li>
-<li>“Two required fields are missing; the process is paused.”</li>
-<li>“The deployment succeeded, but the public page still needs a link and mobile check.”</li>
-<li>“The file is prepared; no external message has been sent.”</li>
-</ul>
-<p>A checkpoint should not be a vague green light. It should distinguish prepared, reviewed, approved, executed and verified. Those are different states.</p>
-
-<h2>10. Worked example: a resilient TPP chapter release</h2>
-<p>Consider the Omega Blueprint chapter process. The work begins with a defined chapter brief. A draft is written, reviewed, edited into the site format, linked from the book contents and project catalogue, then released to the primary site and mirror. A production deployment preserves the existing public assets while adding the new pages.</p>
-<p>The process can be divided into safe repeatable actions and decisions that need care:</p>
-<ul>
-<li><strong>Repeatable preparation:</strong> create the chapter file from the approved layout, check required headings, confirm previous and next links, and prepare the contents-page update.</li>
-<li><strong>Structured comparison:</strong> compare the exact changed-file list with the approved scope and verify that unrelated pages are untouched.</li>
-<li><strong>Preservation:</strong> record the current production deployment and asset manifest before creating a new release.</li>
-<li><strong>Controlled publication:</strong> release only the intended files, preserving the existing manifest and stopping if the production baseline changes unexpectedly.</li>
-<li><strong>Verification:</strong> check the deployment status, confirm the expected files and hashes are present, compare primary and mirror source files, and inspect the public pages.</li>
-<li><strong>Human judgment:</strong> decide whether the chapter is editorially ready and whether any visible issue requires repair before calling the mission complete.</li>
-</ul>
-<p>This is a useful example because it shows why a deployment status alone is not enough. A release can succeed technically while a chapter link is missing or a page is difficult to read. Conversely, a failed release attempt does not mean the source work should be discarded. The correct response is to preserve the working files, diagnose the failure and retry only after the baseline and scope are understood.</p>
-<p>The transferable lesson is simple: automate the repeatable checks and file movement, but preserve the human decision about what the work means and whether it is ready to meet the public.</p>
-
-<h2>11. Field exercise: make one workflow recoverable</h2>
-<p>Choose a workflow you already understand. It can be a weekly report, a newsletter draft, a research intake, a photo catalog or a personal project. Do not start with a high-risk process.</p>
-<ol>
-<li>Write the trigger, inputs, actions, conditions and intended output.</li>
-<li>Mark which steps are stable enough to automate and which require judgment.</li>
-<li>List at least five ways the process could fail or receive unexpected input.</li>
-<li>Write a safe response for each exception. Include when to stop and ask a person.</li>
-<li>Choose what should be recorded in a simple activity log.</li>
-<li>Define whether each automated action can be retried safely and how duplicates will be prevented.</li>
-<li>Identify the last known-good version and how you would restore or reconcile it.</li>
-<li>Write a continuity note that another person could use to resume the work.</li>
-<li>Run a small manual test, including at least one intentionally missing input or failure.</li>
-<li>Record what happened and revise the process before enabling any automation.</li>
-</ol>
-<p>If you do not have an automation tool, that is fine. A written exception plan and a manual test are meaningful progress. The point is to design a process that can survive an interruption before asking software to run it unattended.</p>
-
-<div class="prompt-card"><p>COMMAND DESK / CONTINUITY AND RECOVERY BRIEF</p><pre>Project or workflow:
-Authoritative source and current version:
-Last known-good state:
-Trigger and expected result:
-Steps that may run automatically:
-Steps that require human review:
-Important permissions and prohibited actions:
-What must be recorded in the activity log:
-Known exceptions and safe responses:
-Retry rules and duplicate-prevention method:
-Backup or recovery source:
-How to verify a restored or repaired result:
-Next safe action:
-
-Do not restart the full process automatically after an unclear failure. First identify what already happened, preserve the evidence and determine the safest point from which to resume. If the state is uncertain, stop and report the uncertainty.</pre></div>
-
-<div class="checkpoint">
-<p class="eyebrow">CHAPTER CHECKPOINT / 09</p><h3>You are ready to move on when…</h3>
-<ul>
-<li>You can explain the difference between a workflow and automation.</li>
-<li>You have identified stable steps that can be repeated safely and judgment-heavy steps that need review.</li>
-<li>Your process has a clear trigger, actions, conditions and exception paths.</li>
-<li>You know what the log records—and what it cannot prove.</li>
-<li>Retries are limited and cannot silently multiply consequential actions.</li>
-<li>You can identify a known-good state and explain how to restore or reconcile it.</li>
-<li>Your recovery plan starts by stopping, preserving evidence and establishing scope.</li>
-<li>A human checkpoint protects decisions that should not happen automatically.</li>
-<li>You have tested the process manually, including an exception, before enabling automation.</li>
-</ul>
-<p><strong>Reliable automation is not the process that never fails.</strong> It is the process that makes failure visible, limits the damage and gives you a safe way to recover.</p>
-</div>
-<h2>What comes next</h2>
-<p>Chapter Ten brings the whole volume together. You will take one project from a clear outcome through context, tools, workflow, delegation, verification, continuity and delivery. The goal is not to build a giant system. It is to complete one useful operation, learn from the result and leave behind a setup you can run again.</p></div>
-<nav class="chapter-pagination" aria-label="Chapter navigation"><a href="/omega-blueprint/chapter-08.html">← Previous: Chapter 8</a><span>Chapter 9 of 10</span><a href="/omega-blueprint/chapter-10.html">Next: Chapter 10 — Your First Complete Operation →</a></nav>
-</article></main>
-
-<footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/discover.html">Discover</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/services.html">Services</a><a href="/calendar.html">Media Calendar</a><a href="/creators.html">Creators</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="mailto:theprobablyproject@gmail.com">Contact</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/projects.html">TPP Studios</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><span aria-current="page">Chapter 9</span></li></ol></nav>
+<section class="page-hero"><p class="eyebrow">THE OMEGA BLUEPRINT / VOLUME ONE / CHAPTER 09</p><h1>Guardrails: Cost, Rights, Privacy and Safety</h1><p class="page-deck">Set the boundaries that keep useful work from becoming uncontrolled work.</p></section><article class="chapter-shell"><p class="chapter-edition"><strong>Omega Blueprint v2.0 — reader edition.</strong> Plain-language guidance and evidence-led field lessons. Detailed implementation references remain in the optional technical companion, Omega Blueprint Green.</p><div class="chapter-meta"><span>VOLUME ONE</span><span>CHAPTER 09</span><span>THE OMEGA BLUEPRINT</span></div><div class="chapter-prose"><p>A useful system needs boundaries that are clear before the work begins. The most important boundaries are often ordinary: how much money may be spent, what information may be accessed, which material may be reused, who may be contacted, and what must never be deleted without a recovery plan.</p>
+<p>Project Omega treats these as operating rules, not fine print.</p>
+<h2>Cost is a boundary, not a surprise</h2>
+<p>A free tool is useful only when the intended action is genuinely available without a charge. A free trial is not the same as a permanent free tier. A connected account does not prove that the next action is free. A provider credit balance can run out.</p>
+<p>Omega's strict no-cost rule requires the cost and entitlement to be known before a resource-consuming action. If the available allowance is unknown or exhausted, the safe response is to stop. The multi-model test illustrates the principle: the bounded run succeeded, then a provider quota was exhausted and the resource gate blocked further calls rather than moving to a paid upgrade.</p>
+<h2>Rights travel with the material</h2>
+<p>A file being available does not automatically mean it can be republished. A public image may have restrictions. A preview PDF may be available for review but not reproduction. A logo, photograph, quotation, or artwork may require a credit or a specific scope of permission.</p>
+<p>Keep a record of the source, permission, intended use, required credit, and any exclusions. If the rights are unclear, hold the material. Do not treat a folder location or a successful download as proof of permission.</p>
+<h2>Protect information and credentials</h2>
+<p>Use only the access needed for the task. Avoid copying passwords, API keys, access tokens, private personal information, or confidential records into public pages or untrusted forms. Separate public-facing material from internal records. When a task does not require sensitive information, do not collect it.</p>
+<p>Privacy is not solved by adding a disclaimer after the data has already been exposed. It begins with minimizing what is accessed and where it is stored.</p>
+<h2>External actions need clear authority</h2>
+<p>Reading is different from writing. Preparing a message is different from sending it. Drafting a page is different from publishing it. A connected service may technically allow an action, but that does not establish that the action is authorized.</p>
+<p>Define the boundary in advance. Identify the exact target, content, account, and expected result. Keep consequential or difficult-to-reverse decisions visible to the person responsible.</p>
+<h2>Preserve before changing</h2>
+<p>A safe change begins with a known source state. Keep the original, create a recoverable working copy where appropriate, and define how to reverse the change. Do not remove the only copy of a source because a newer version exists. Do not call a backup complete until a restore test supports that claim.</p>
+<h2>Make stopping normal</h2>
+<p>A stop condition is not a failure. It is the system protecting the project when identity, rights, cost, permissions, or evidence are uncertain. The right response is to explain what is missing and identify the smallest safe next step.</p>
+<h2>What this chapter establishes</h2>
+<p>Guardrails make useful work possible without turning convenience into uncontrolled authority. Cost, rights, privacy, external-action approval, and preservation should be part of the plan from the beginning.</p>
+<h3>Reader exercise — Write five stop conditions</h3>
+<p>For one project, write one explicit stop condition for cost, rights, privacy, permissions, and recovery. Make each condition observable. “Be careful” is not a stop condition; “do not publish an image unless its source and reuse permission are recorded” is.</p>
+<p><b>Source notes:</b> OMEGA CORE FINAL v0.1; External AI Agent Field Guide &amp; Project Omega Operating Charter v1.0; OMEGA-LIMITER/Armada record; rights and production-hold records.</p>
+</div><nav class="chapter-pagination"><a href="/omega-blueprint.html">← Back to the book</a><span>Chapter 9 of 16</span><a href="/omega-blueprint/chapter-10.html">Next chapter →</a></nav></article></main><footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/discover.html">Discover</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/services.html">Services</a><a href="/calendar.html">Media Calendar</a><a href="/creators.html">Creators</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="mailto:theprobablyproject@gmail.com">Contact</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
 </body>
 </html>
