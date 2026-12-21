@@ -609,10 +609,10 @@
       "medium": "Movies",
       "subtype": "Feature film theatrical release",
       "originalReleaseDate": "2007-03-02",
-      "dateType": "wide_theatrical",
+      "dateType": "limited_theatrical",
       "territory": "US",
       "publisher": "Paramount Pictures / Warner Bros. Pictures",
-      "summary": "AFI's institutional film record lists March 2, 2007 as the U.S. release date.",
+      "summary": "AFI records the Los Angeles and New York openings on March 2, 2007; this is the limited theatrical milestone, not the later wide expansion.",
       "verificationStatus": "confirmed",
       "sources": [
         {
