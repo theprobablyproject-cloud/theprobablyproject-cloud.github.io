@@ -1549,6 +1549,98 @@
           "url": "https://www.youtube.com/watch?v=LPxFvmrmyl0"
         }
       ]
+    },
+    {
+      "id": "2016-batman-13-us-comic-on-sale",
+      "workId": "batman-2016",
+      "title": "Batman #13",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Tom King; Mikel Janín",
+      "summary": "U.S. on-sale date for Batman #13, written by Tom King with art by Mikel Janín. The issue concludes the “I Am Suicide” storyline involving Batman, Bane, and Psycho-Pirate.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — official issue page",
+          "url": "https://www.dc.com/comics/batman-2016/batman-13"
+        },
+        {
+          "label": "Graphic Policy — December 21, 2016 new releases",
+          "url": "https://graphicpolicy.com/2016/12/20/new-releases-12212016/"
+        }
+      ]
+    },
+    {
+      "id": "2016-justice-league-vs-suicide-squad-1-us-comic-on-sale",
+      "workId": "justice-league-vs-suicide-squad-2016",
+      "title": "Justice League vs. Suicide Squad #1",
+      "medium": "Comics",
+      "subtype": "Crossover event — single issue",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Joshua Williamson; Jason Fabok",
+      "summary": "U.S. on-sale date for the opening issue of DC Rebirth’s Justice League vs. Suicide Squad crossover event, written by Joshua Williamson with art by Jason Fabok.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — official issue page",
+          "url": "https://www.dc.com/comics/justice-league-vs-suicide-squad-2016/justice-league-vs-suicide-squad-1"
+        }
+      ]
+    },
+    {
+      "id": "2016-black-hammer-6-us-comic-on-sale",
+      "workId": "black-hammer-2016",
+      "title": "Black Hammer #6",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "Dark Horse Comics",
+      "creator": "Jeff Lemire; Dean Ormston; Dave Stewart",
+      "summary": "U.S. on-sale date for Black Hammer #6, written by Jeff Lemire, illustrated by Dean Ormston, and colored by Dave Stewart. The issue explores Madame Dragonfly and the Cabin of Horrors.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Grand Comics Database — issue record",
+          "url": "https://www.comics.org/issue/1660697/"
+        },
+        {
+          "label": "GoCollect — Dark Horse December 2016 solicitations",
+          "url": "https://gocollect.com/blog/dark-horse-december-2016-solicitations"
+        }
+      ]
+    },
+    {
+      "id": "2016-gamora-1-us-comic-on-sale",
+      "workId": "gamora-2016",
+      "title": "Gamora #1",
+      "medium": "Comics",
+      "subtype": "First issue — solo ongoing series",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "Marvel Comics",
+      "creator": "Nicole Perlman; Marco Checchetto; Esad Ribić (cover)",
+      "summary": "U.S. on-sale date for the first issue of Gamora’s solo ongoing series, written by Nicole Perlman with art by Marco Checchetto and a cover by Esad Ribić.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "AIPT — Marvel preview and release details",
+          "url": "https://aiptcomics.com/2016/11/18/marvel-preview-gamora-1/"
+        },
+        {
+          "label": "Graphic Policy — issue preview",
+          "url": "https://graphicpolicy.com/2016/12/19/preview-gamora-1/"
+        }
+      ]
     }
   ]
 }
