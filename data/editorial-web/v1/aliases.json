@@ -119,6 +119,22 @@
       "aliasKind": "Fictional Identity / Mantle",
       "verificationStatus": "Verified",
       "scope": "Tim Drake's third Robin identity in mainline DC Comics continuity; distinct from Dick Grayson's and Damian Wayne's uses of the Robin mantle."
+    },
+    {
+      "id": "ewa_cb20261221000001",
+      "alias": "BTR",
+      "canonicalNodeId": "ewn_cb20261214000008",
+      "aliasKind": "Common Short Form",
+      "verificationStatus": "Verified",
+      "scope": "Common abbreviation for the real-world Big Time Rush musical group; not the Nickelodeon television series or its fictional band."
+    },
+    {
+      "id": "ewa_cb20261221000002",
+      "alias": "Harleen Quinzel",
+      "canonicalNodeId": "ewn_cb20261221000016",
+      "aliasKind": "Civilian Identity",
+      "verificationStatus": "Verified",
+      "scope": "Civilian identity associated with the DC Comics character Harley Quinn; does not merge separate adaptations or continuities."
     }
   ],
   "schemaVersion": "1.0.0"
