@@ -1776,8 +1776,8 @@
       "territory": "JP",
       "platform": "Game Boy",
       "publisher": "Kemco",
-      "summary": "Japan-only Game Boy adventure/puzzle game in which Snoopy runs errands with a limited budget and backpack capacity. The entry records the Japanese Game Boy release date, not a later regional release.",
-      "verificationStatus": "confirmed",
+      "summary": "Japan-only Game Boy adventure/puzzle game in which Snoopy runs errands with a limited budget and backpack capacity. MobyGames and Buttonmasher list December 21, 1996 as the release date. The Game Boy Database separately lists January 1997 as its release date while recording December 21, 1996 as a production date; preserve that discrepancy rather than treating it as confirmation.",
+      "verificationStatus": "corroborated",
       "sources": [
         {
           "label": "MobyGames — release date and publisher",
