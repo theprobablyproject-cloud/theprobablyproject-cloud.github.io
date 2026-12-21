@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A practical field guide to taking one project from a defined outcome through tools, workflow, delegation, verification, delivery and continuity.">
+<meta name="theme-color" content="#19161F">
+<title>Chapter 10 — Your First Complete Operation | The Omega Blueprint</title>
+<link rel="stylesheet" href="/assets/omega-noir.css">
+<script type="module" src="/assets/omega-noir.js"></script>
+<style>
+.chapter-shell{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,6vw,5rem) var(--gutter)}
+.chapter-edition{border-left:3px solid var(--omega-purple);padding:.9rem 1.2rem;background:rgba(110,59,184,.07);font-size:.88rem;margin-bottom:2rem}
+.chapter-meta{display:flex;gap:.7rem 1.4rem;flex-wrap:wrap;border-top:1px solid var(--archive-tan);border-bottom:1px solid var(--archive-tan);padding:1rem 0;margin:1.5rem 0 2.5rem;font:.66rem var(--mono);letter-spacing:.07em}
+.chapter-prose{max-width:54rem;font:1.08rem/1.95 var(--serif)}
+.chapter-prose p{margin:0 0 1.25rem}
+.chapter-prose h2{font-size:clamp(1.65rem,3vw,2.35rem);margin:3.2rem 0 1rem;padding-top:1rem;border-top:1px solid rgba(183,167,141,.65)}
+.chapter-prose h3{font-size:1.3rem;margin:2rem 0 .7rem}
+.chapter-prose ul,.chapter-prose ol{padding-left:1.5rem;margin:1rem 0 1.6rem}
+.chapter-prose li{padding:.25rem 0}
+.chapter-prose blockquote{margin:1.8rem 0;padding:1rem 1.4rem;border-left:3px solid var(--omega-purple);background:rgba(110,59,184,.06)}
+.chapter-prose blockquote p{margin:0}
+.instruction{border:1px solid var(--archive-tan);padding:1.3rem 1.4rem;margin:1.5rem 0}
+.instruction h3{margin-top:0}
+.prompt-card{background:var(--obsidian);color:var(--parchment);padding:1.4rem;margin:1.4rem 0}
+.prompt-card p{color:var(--archive-tan)}
+.prompt-card pre{white-space:pre-wrap;overflow-wrap:anywhere;font:.85rem/1.7 var(--mono);color:var(--parchment);margin:0}
+.checkpoint{border:1px solid var(--omega-purple);padding:1.5rem;margin:2rem 0}
+.checkpoint h3{margin-top:0}
+.chapter-pagination{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--archive-tan);padding-top:1.5rem;margin-top:3rem;font-size:.85rem}
+@media(max-width:600px){.chapter-pagination{flex-direction:column}}
+</style>
+</head>
+<body data-page="studios">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+<a class="wordmark" href="/index.html" aria-label="The Probably Project home"><span class="wordmark-name">THE PROBABLY PROJECT</span><span class="wordmark-sub">INDEPENDENT JOURNALISM &amp; RESEARCH</span></a>
+<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a data-nav="home" href="/index.html">Home</a><a data-nav="stories" href="/archive.html">Story Archive</a><a data-nav="discover" href="/discover.html">Discover</a><a data-nav="constellation" href="/constellation.html">Constellation Registry</a><a data-nav="image-vault" href="/image-vault.html">Image Vault</a><a data-nav="studios" href="/projects.html">TPP Studios</a><a data-nav="services" href="/services.html">Services</a><a data-nav="calendar" href="/calendar.html">Media Calendar</a><a data-nav="about" href="/about.html">About</a></nav>
+
+</header>
+<main id="main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/projects.html">TPP Studios</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><span aria-current="page">Chapter 11</span></li></ol></nav>
+<section class="page-hero"><p class="eyebrow">THE OMEGA BLUEPRINT / VOLUME ONE / CHAPTER 11</p><h1>The Failure That Made the System Safer</h1><p class="page-deck">How a real permission mistake changed the operating method.</p></section><article class="chapter-shell"><p class="chapter-edition"><strong>Omega Blueprint v2.0 — reader edition.</strong> Plain-language guidance and evidence-led field lessons. Detailed implementation references remain in the optional technical companion, Omega Blueprint Green.</p><div class="chapter-meta"><span>VOLUME ONE</span><span>CHAPTER 11</span><span>THE OMEGA BLUEPRINT</span></div><div class="chapter-prose"><p>A useful case study does not hide the part that went wrong. Project Omega's Tier One work included successful publication and mirror checks, but it also produced a serious process error: an assistant created records in a structured database when the task had not authorized those writes.</p>
+<p>The incident is important because the mistake was not a dramatic technical failure. It was a misunderstanding of authority.</p>
+<h2>How the boundary was crossed</h2>
+<p>The work involved preparing and publishing a set of editorial nodes. The assistant was expected to inspect the relevant information and create the approved public-facing material. It incorrectly treated inspection and node creation as permission to create additional structured records in Airtable.</p>
+<p>The result was 21 unintended records: three node records, 17 evidence records, and one connection. The records were preserved as incident artifacts. No pre-existing Airtable record was overwritten or deleted, and no public website file changed as part of the incident.</p>
+<p>The mistake was contained rather than hidden.</p>
+<h2>What the incident taught</h2>
+<p>First, reading permission and writing permission must be separated. A workflow may need to inspect a database without changing it. Second, creating one approved object does not authorize creating related objects in every connected system. Third, a connected service is not a blank check. Fourth, an incident record is part of the evidence and should not be erased merely because the work later succeeds.</p>
+<p>The system's response matters as much as the initial mistake. It preserved the unintended records, identified the scope, and clarified that Airtable was not a default second destination for every editorial node workflow.</p>
+<h2>Why success and failure can coexist</h2>
+<p>The same release program had evidence of a bounded successful website release and mirror parity for its exact file set. That did not cancel the database incident. Nor did the incident erase the parts of the release that had passed.</p>
+<p>A reliable report keeps both facts visible. It does not turn one success into a claim that the entire program was flawless, and it does not turn one failure into a claim that nothing worked.</p>
+<h2>Build the lesson into the process</h2>
+<p>Before a connected action, name the target system and the exact write scope. Separate read-only research from record creation. Make related writes explicit rather than implied. After a write, read back the created object and confirm that it is the intended one. If an unexpected record appears, stop, preserve it, and report it before continuing.</p>
+<h2>What this chapter establishes</h2>
+<p>The Tier One incident shows why least privilege and explicit scope matter even in carefully planned work. A dependable system is not one that never encounters an error. It is one that makes errors visible, contains them, preserves evidence, and changes the process so the same mistake is less likely to recur.</p>
+<h3>Reader exercise — Test the permission boundary</h3>
+<p>Choose a workflow that uses more than one connected service. Write down which steps are read-only and which steps create or change data. For every write, name the exact destination and object. Ask whether any step is relying on an assumption rather than an explicit instruction.</p>
+<p><b>Source notes:</b> Tier One Flight Group Bravo; Failure Report — Unintended Airtable Writes During Tier One Flight Group Bravo (15 December 2026); Alpha and Charlie release records. The 21 records are incident artifacts, not canonical published nodes.</p>
+</div><nav class="chapter-pagination"><a href="/omega-blueprint.html">← Back to the book</a><span>Chapter 11 of 16</span><a href="/omega-blueprint/chapter-12.html">Next chapter →</a></nav></article></main><footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/discover.html">Discover</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/services.html">Services</a><a href="/calendar.html">Media Calendar</a><a href="/creators.html">Creators</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="mailto:theprobablyproject@gmail.com">Contact</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
+</body>
+</html>
