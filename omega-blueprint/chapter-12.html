@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A practical field guide to taking one project from a defined outcome through tools, workflow, delegation, verification, delivery and continuity.">
+<meta name="theme-color" content="#19161F">
+<title>Chapter 10 — Your First Complete Operation | The Omega Blueprint</title>
+<link rel="stylesheet" href="/assets/omega-noir.css">
+<script type="module" src="/assets/omega-noir.js"></script>
+<style>
+.chapter-shell{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,6vw,5rem) var(--gutter)}
+.chapter-edition{border-left:3px solid var(--omega-purple);padding:.9rem 1.2rem;background:rgba(110,59,184,.07);font-size:.88rem;margin-bottom:2rem}
+.chapter-meta{display:flex;gap:.7rem 1.4rem;flex-wrap:wrap;border-top:1px solid var(--archive-tan);border-bottom:1px solid var(--archive-tan);padding:1rem 0;margin:1.5rem 0 2.5rem;font:.66rem var(--mono);letter-spacing:.07em}
+.chapter-prose{max-width:54rem;font:1.08rem/1.95 var(--serif)}
+.chapter-prose p{margin:0 0 1.25rem}
+.chapter-prose h2{font-size:clamp(1.65rem,3vw,2.35rem);margin:3.2rem 0 1rem;padding-top:1rem;border-top:1px solid rgba(183,167,141,.65)}
+.chapter-prose h3{font-size:1.3rem;margin:2rem 0 .7rem}
+.chapter-prose ul,.chapter-prose ol{padding-left:1.5rem;margin:1rem 0 1.6rem}
+.chapter-prose li{padding:.25rem 0}
+.chapter-prose blockquote{margin:1.8rem 0;padding:1rem 1.4rem;border-left:3px solid var(--omega-purple);background:rgba(110,59,184,.06)}
+.chapter-prose blockquote p{margin:0}
+.instruction{border:1px solid var(--archive-tan);padding:1.3rem 1.4rem;margin:1.5rem 0}
+.instruction h3{margin-top:0}
+.prompt-card{background:var(--obsidian);color:var(--parchment);padding:1.4rem;margin:1.4rem 0}
+.prompt-card p{color:var(--archive-tan)}
+.prompt-card pre{white-space:pre-wrap;overflow-wrap:anywhere;font:.85rem/1.7 var(--mono);color:var(--parchment);margin:0}
+.checkpoint{border:1px solid var(--omega-purple);padding:1.5rem;margin:2rem 0}
+.checkpoint h3{margin-top:0}
+.chapter-pagination{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--archive-tan);padding-top:1.5rem;margin-top:3rem;font-size:.85rem}
+@media(max-width:600px){.chapter-pagination{flex-direction:column}}
+</style>
+</head>
+<body data-page="studios">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+<a class="wordmark" href="/index.html" aria-label="The Probably Project home"><span class="wordmark-name">THE PROBABLY PROJECT</span><span class="wordmark-sub">INDEPENDENT JOURNALISM &amp; RESEARCH</span></a>
+<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a data-nav="home" href="/index.html">Home</a><a data-nav="stories" href="/archive.html">Story Archive</a><a data-nav="discover" href="/discover.html">Discover</a><a data-nav="constellation" href="/constellation.html">Constellation Registry</a><a data-nav="image-vault" href="/image-vault.html">Image Vault</a><a data-nav="studios" href="/projects.html">TPP Studios</a><a data-nav="services" href="/services.html">Services</a><a data-nav="calendar" href="/calendar.html">Media Calendar</a><a data-nav="about" href="/about.html">About</a></nav>
+
+</header>
+<main id="main-content">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/projects.html">TPP Studios</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><span aria-current="page">Chapter 12</span></li></ol></nav>
+<section class="page-hero"><p class="eyebrow">THE OMEGA BLUEPRINT / VOLUME ONE / CHAPTER 12</p><h1>Kintsugi: Release Without Losing the Mirror</h1><p class="page-deck">Repair a live system without discarding what already works.</p></section><article class="chapter-shell"><p class="chapter-edition"><strong>Omega Blueprint v2.0 — reader edition.</strong> Plain-language guidance and evidence-led field lessons. Detailed implementation references remain in the optional technical companion, Omega Blueprint Green.</p><div class="chapter-meta"><span>VOLUME ONE</span><span>CHAPTER 12</span><span>THE OMEGA BLUEPRINT</span></div><div class="chapter-prose"><p>A website can look correct on one host and still be wrong on another. A file can be updated in the source repository while the mirror remains stale. A deployment can report success while a required asset is missing. The visible page is only one part of the release.</p>
+<p>Project Omega uses the idea of Kintsugi—repair without discarding the whole—to describe a preserve-first approach to fixing and publishing a working site.</p>
+<h2>Preserve the known-good state</h2>
+<p>Before changing a live site, identify the current source commit, the files involved, and the last known-good deployment. Keep a rollback target. Make a list of the exact paths that should change.</p>
+<p>This avoids a common mistake: replacing an entire site to fix one page. If the rest of the site is already correct, a broad rebuild creates unnecessary risk.</p>
+<h2>Compare the complete release, not just the changed page</h2>
+<p>The primary website is GitHub Pages. Cloudflare Pages is the secondary mirror. A safe mirror check compares the complete path set, not just the files expected to change. It also checks that required routes exist and that the asset store has no missing bytes.</p>
+<p>The direct-upload procedure uses a Pages asset key derived from the file bytes and the file type. That detail belongs in the technical companion. The reader-facing lesson is simpler: matching filenames is not enough; the destination must contain the exact expected content.</p>
+<h2>Incremental first</h2>
+<p>The current publishing standard says to inspect the Cloudflare production deployment before uploading anything. If the source commit, full path set, required routes, and asset checks already match, record the verification and do not redeploy. If there are differences, reuse unchanged assets and upload only the missing or changed bytes.</p>
+<p>This is more careful than treating every release as a full replacement. It saves work and reduces the chance of disturbing pages that are already correct.</p>
+<h2>A successful deployment is not the whole acceptance test</h2>
+<p>A deployment record can confirm that a deployment completed. A path manifest can confirm that expected files are represented. An asset check can confirm that the deployment store is not missing required bytes. A public-route check can confirm that a visitor can reach the page. A visual inspection can confirm that the page is readable and laid out as intended.</p>
+<p>These are different checks. The report should say which ones passed and which were not available.</p>
+<p>For the December 21 Omega Blueprint Green mirror release, the API deployment and 153-path manifest checks passed, including a zero-missing asset check and a production readback tied to the exact GitHub source commit. Public browser rendering was not independently verified in that flight. That limitation remains part of the record.</p>
+<h2>Repair without erasing the evidence</h2>
+<p>If the mirror is wrong, compare the exact files and repair only the approved scope. Keep the earlier deployment as a rollback target. Record failed attempts as well as successful retries. A failed upload followed by a successful retry is useful evidence about the process; it should not be edited out of the history.</p>
+<h2>What this chapter establishes</h2>
+<p>A safe release is a controlled comparison between a known source and a destination, with preservation, incremental repair, readback, and rollback. “It deployed” is a useful status, but it is not the same as “the public experience is fully verified.”</p>
+<h3>Reader exercise — Make a release checklist</h3>
+<p>For a small website, record the source version, changed paths, full expected file list, backup or rollback target, deployment result, destination readback, public-route check, and visual check. Mark unavailable checks honestly rather than assuming they passed.</p>
+<p><b>Source notes:</b> Kintsugi repair records; Cloudflare Pages Direct Upload Mirror Publishing SOP v1.0; Flight 028 asset-store repair; Flight 030 Green mirror release. API and asset-store success must not be presented as visitor-level verification when browser checks were not completed.</p>
+</div><nav class="chapter-pagination"><a href="/omega-blueprint.html">← Back to the book</a><span>Chapter 12 of 16</span><a href="/omega-blueprint/chapter-13.html">Next chapter →</a></nav></article></main><footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/discover.html">Discover</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/services.html">Services</a><a href="/calendar.html">Media Calendar</a><a href="/creators.html">Creators</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="mailto:theprobablyproject@gmail.com">Contact</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
+</body>
+</html>
