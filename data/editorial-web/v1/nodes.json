@@ -1748,6 +1748,32 @@
         "https://www.publishersweekly.com/pw/print/20260525/100476-fantagraphics-looks-back-on-half-a-century.html",
         "https://www.fantagraphics.com/pages/resources-for-press-and-retailers",
         "https://www.kuow.org/books/2026-06-11/seattle-comics-publisher-fantagraphics-celebrates-50th-anniversary"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000010"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000010",
+      "name": "The World Is An After-Image",
+      "nodeType": "Creative Work / Graphic Novel",
+      "primaryDomain": "Comics / Graphic Novels",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-world-is-an-after-image.html",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "A 128-page hardcover graphic novel by cartoonist Bhanu Pratap, published by Fantagraphics. The publisher describes a surreal love story involving an HR manager, her girlfriend, and a young man trapped in his apartment by a terrifying phenomenon. Fantagraphics lists January 26, 2027 as the on-sale date; some retail listings show January 27, so the publisher date is used as the primary reference.",
+      "descriptionSourceUrls": [
+        "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
+        "https://www.fantagraphics.com/collections/bhanu-pratap",
+        "https://www.tcj.com/a-lot-of-my-comics-are-fart-jokes-an-interview-with-bhanu-pratap/",
+        "https://weeklypulllist.com/product-page?slug=world-is-an-after-image-hc-mr-63966"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000009"
       ]
     }
   ]
