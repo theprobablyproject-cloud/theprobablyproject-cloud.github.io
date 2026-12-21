@@ -2024,6 +2024,52 @@
         "https://awastudios.com/series/beast-mode-510/",
         "https://www.comics.org/issue/42587/"
       ]
+    },
+    {
+      "id": "ewn_cb20261214000008",
+      "name": "Big Time Rush",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Music",
+      "canonicalUrl": "https://bigtimerushofficial.com/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-14",
+      "layerIds": [
+        "ewl_389e4271169533ab"
+      ],
+      "description": "Big Time Rush is a Los Angeles pop group formed in 2009, comprising Kendall Schmidt, James Maslow, Carlos PenaVega and Logan Henderson. This node represents the real-world recording and performing band, distinct from the Nickelodeon television series and its fictional characters. Its principal lineup and broad identity are documented; detailed individual member roles and full release credits remain under research.",
+      "descriptionSourceUrls": [
+        "https://www.allmusic.com/artist/big-time-rush-mn0002534053/biography",
+        "https://paramountglobalcontent.com/title/big-time-rush",
+        "https://www.paramountpressexpress.com/nickelodeon/shows/big-time-rush",
+        "https://news.pollstar.com/2022/03/17/with-the-band-big-time-rush-makes-big-time-comeback-with-first-post-hiatus-headlining-tour/",
+        "https://www.grammy.com/news/big-time-rush-songs-memories-stories-dale-pa-ya-spanglish-boyfriend-worldwide-the-turd-song-interview-tour-reunion/",
+        "https://www.eonline.com/news/1313528/inside-big-time-rushs-reunion-8-years-in-the-making-its-our-time-to-run-the-show",
+        "https://bigtimerushofficial.com/",
+        "https://www.youtube.com/@BigTimeRush"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000016",
+      "name": "Harley Quinn",
+      "nodeType": "Person",
+      "primaryDomain": "Comics / DC",
+      "canonicalUrl": "https://www.dc.com/characters/harley-quinn",
+      "identityNature": "Fictional",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Harley Quinn is the identity adopted by Harleen Quinzel, a psychologist who worked as an intern at Arkham Asylum. Her involvement with the Joker is central to her origin; later stories follow her development beyond that relationship. This node represents the DC Comics character identity, not the animated series, individual adaptations or alternate-continuity versions.",
+      "descriptionSourceUrls": [
+        "https://www.dc.com/characters/harley-quinn",
+        "https://www.dc.com/blog/2019/05/22/brilliant-women-of-batman-harley-quinn-comes-into-her-own",
+        "https://www.dc.com/blog/2017/09/18/how-do-you-solve-a-problem-like-harley",
+        "https://www.dc.com/blog/2022/09/29/lady-of-lunacy-twelve-moments-that-defined-harley-quinn",
+        "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-16",
+        "https://www.comics.org/character/6178/"
+      ]
     }
   ]
 }
