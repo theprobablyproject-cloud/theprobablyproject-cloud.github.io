@@ -1478,6 +1478,85 @@
       "confidence": "High",
       "lastChecked": "2026-12-20",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261221000016",
+      "title": "Bhanu Pratap — publisher-hosted creator profile",
+      "sourceType": "Official Publisher Creator Page",
+      "authorOrganization": "Fantagraphics",
+      "sourceUrls": [
+        "https://www.fantagraphics.com/collections/bhanu-pratap"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261221000017",
+      "title": "The World Is An After-Image — official creator and publication listing",
+      "sourceType": "Official Publisher Product Page",
+      "authorOrganization": "Fantagraphics",
+      "sourceUrls": [
+        "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261221000018",
+      "title": "Cutting Season — official creator and publication listing",
+      "sourceType": "Official Publisher Product Page",
+      "authorOrganization": "Fantagraphics",
+      "sourceUrls": [
+        "https://www.fantagraphics.com/products/cutting-season"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261221000019",
+      "title": "Bhanu Pratap — in-depth creator interview",
+      "sourceType": "Interview",
+      "authorOrganization": "The Comics Journal",
+      "publicationDate": "2024-05-13",
+      "sourceUrls": [
+        "https://www.tcj.com/a-lot-of-my-comics-are-fart-jokes-an-interview-with-bhanu-pratap/"
+      ],
+      "evidenceLevel": "Primary / Direct Interview",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261221000020",
+      "title": "Strangers Publishing — publication history for Dear Mother & Other Stories",
+      "sourceType": "Publisher Publication History",
+      "authorOrganization": "Strangers Publishing",
+      "sourceUrls": [
+        "https://strangerspublishing.com/pages/strangers-publishing-history"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261221000021",
+      "title": "Bhanu Pratap — first-party public creator links and self-description",
+      "sourceType": "First-party Creator Profile",
+      "authorOrganization": "Bhanu Pratap",
+      "sourceUrls": [
+        "https://linktr.ee/bhanucomics"
+      ],
+      "evidenceLevel": "Primary / Direct",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"

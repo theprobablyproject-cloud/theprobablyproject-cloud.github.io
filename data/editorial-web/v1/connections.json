@@ -1581,6 +1581,69 @@
         "https://prhcomics.com/book/?isbn=73238818454500111",
         "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
       ]
+    },
+    {
+      "id": "ewc_20261221000007",
+      "label": "Bhanu Pratap — creator of → The World Is An After-Image",
+      "from": "ewn_cb20261221000014",
+      "to": "ewn_cb20261221000010",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_20261221000016",
+        "ewe_20261221000017",
+        "ewe_20261221000019"
+      ],
+      "sourceUrls": [
+        "https://www.fantagraphics.com/collections/bhanu-pratap",
+        "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
+        "https://www.tcj.com/a-lot-of-my-comics-are-fart-jokes-an-interview-with-bhanu-pratap/"
+      ]
+    },
+    {
+      "id": "ewc_20261221000008",
+      "label": "The World Is An After-Image — published by → Fantagraphics",
+      "from": "ewn_cb20261221000010",
+      "to": "ewn_cb20261221000009",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_20261221000017"
+      ],
+      "sourceUrls": [
+        "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image"
+      ]
+    },
+    {
+      "id": "ewc_20261221000009",
+      "label": "Bhanu Pratap — published work with → Fantagraphics",
+      "from": "ewn_cb20261221000014",
+      "to": "ewn_cb20261221000009",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_20261221000017",
+        "ewe_20261221000018"
+      ],
+      "sourceUrls": [
+        "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
+        "https://www.fantagraphics.com/products/cutting-season"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
