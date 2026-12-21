@@ -190,6 +190,17 @@
       "editorialWebIds": [
         "ewn_cb20261215000006"
       ]
+    },
+    {
+      "entryType": "Organization",
+      "id": "con_cb20261220000007",
+      "publicRoute": "/nodes/titan-manga.html",
+      "publicSummary": "Titan Manga is the English-language manga imprint of Titan Comics, launched in 2022. This node distinguishes the imprint from its parent publisher and the individual manga titles it publishes.",
+      "status": "Partially verified · imprint identity and 2022 launch supported",
+      "title": "Titan Manga",
+      "editorialWebIds": [
+        "ewn_cb20261220000007"
+      ]
     }
   ],
   "schemaVersion": "1.0.0",

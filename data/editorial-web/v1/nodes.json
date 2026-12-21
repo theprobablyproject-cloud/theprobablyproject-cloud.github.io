@@ -1645,6 +1645,32 @@
         "ewn_20261220000004",
         "ewn_20261220000005"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/titan-manga.html",
+      "id": "ewn_cb20261220000007",
+      "identityNature": "Publishing identity",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "name": "Titan Manga",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics / Manga",
+      "verificationStatus": "Partially Verified",
+      "description": "Titan Manga is the English-language manga imprint of Titan Comics, launched in 2022. This node treats it as a publishing identity rather than a separately verified legal company and distinguishes the imprint launch from Titan Comics' earlier manga publishing.",
+      "descriptionSourceUrls": [
+        "https://titan-comics.com/titan-manga/",
+        "https://titan-comics.com/news/all-about-titan-manga/",
+        "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/90240-titan-comics-expands-into-manga.html",
+        "https://media.titan-comics.com/comics/rights/guides/files/Comics_LBF25_lowres.pdf",
+        "https://titan-comics.com/schedule/2026/12/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01"
+      ]
     }
   ]
 }
