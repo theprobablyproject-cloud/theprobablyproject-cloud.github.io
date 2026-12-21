@@ -401,6 +401,17 @@
       "editorialWebIds": [
         "ewn_omega20261221000002"
       ]
+    },
+    {
+      "id": "con_omega20261221000003",
+      "entryType": "Organization",
+      "title": "Titan Books",
+      "publicRoute": "/nodes/titan-books.html",
+      "publicSummary": "Titan Books is a London-based publishing division of Titan Publishing Group Ltd and part of Titan Entertainment Group, publishing genre fiction, licensed tie-ins and illustrated nonfiction.",
+      "status": "Verified · official publisher sources",
+      "editorialWebIds": [
+        "ewn_omega20261221000003"
+      ]
     }
   ],
   "schemaVersion": "1.0.0",
