@@ -60,37 +60,28 @@
 <section class="page-hero">
 <p class="eyebrow">THE PROBABLY PROJECT / SPECIAL COMPANION CHAPTER</p>
 <h1>Omega Blueprint Green</h1>
-<p class="page-deck">The Omega Zord Field Manual — Special Companion Chapter to The Omega Blueprint, Volume One</p>
-<p class="page-deck">A transparent map of the machine: its anatomy, software, connections, operating methods, safeguards, known limitations and lessons learned.</p>
+<p class="page-deck">The technical companion to The Omega Blueprint — Volume One</p>
+<p class="page-deck">A deeper reference for readers who want to understand the system behind the book: its components, working methods, safeguards and documented limits.</p>
 </section>
 <article class="green-shell">
-<div class="green-note"><strong>Why “Green”?</strong> Volume One teaches the reader how to build a dependable AI-assisted operation. Omega Blueprint Green opens the workshop doors and maps one real implementation in detail. It is the special companion chapter to Volume One—not a standalone book or Volume Two, and not a claim that every planned capability is finished.</div>
-<div class="green-meta"><span>OMEGA BLUEPRINT SERIES</span><span>SPECIAL COMPANION CHAPTER</span><span>VERSION 1.0</span><span>PUBLIC TRANSPARENCY EDITION</span><span>20 DECEMBER 2026</span></div>
+<div class="green-note"><strong>How to use this companion:</strong> The main Blueprint explains the ideas and lessons in plain language. Green is optional. Use it when you want the technical map, component details, workflow mechanics, diagnostics or current capability evidence. You do not need to read it to understand Volume One.</div>
+<div class="green-meta"><span>OMEGA BLUEPRINT SERIES</span><span>SPECIAL COMPANION CHAPTER</span><span>TECHNICAL COMPANION</span><span>PUBLIC TRANSPARENCY EDITION</span><span>20 DECEMBER 2026</span></div>
 <div class="green-intro">
-<p>This guide explains how the Omega Zord is put together and how its pilot operates it. It names the internal systems, software, methods and vocabulary that normally stay behind the public-facing publication. Here, the names are part of the lesson. You will see Omega Stream, CyberStream, Omega Noir, Command Forge, Omega Core Final, the Zord's organs and the tools that connect them.</p>
-<p>The central idea is not that one AI model magically runs an entire company. The Omega Zord is a coordinated operating framework built around an AI assistant, a human pilot, connected services, durable records, repeatable workflows and explicit safety gates. Its strength comes from assigning each job to the right place, giving the AI enough context to work, breaking large goals into manageable missions, checking the results and preserving what was learned.</p>
-<p>The Probably Project is the working case study. The same design can be adapted to a newsroom, a small business, a creative studio, a research project or a personal operation. You do not need our exact software, brand language or budget to use the underlying principles.</p>
+<p>This companion documents how Project Omega is organized and operated. It provides the technical detail behind the main book: the system map, component roles, information flow, mission controls, safeguards, case examples and known limitations.</p>
+<p>The Omega Zord is a coordinated operating framework built around a human decision-maker, an AI assistant, connected services, durable records, repeatable workflows and explicit safeguards. The components have different responsibilities; a connected service or successful test does not automatically prove a complete autonomous capability.</p>
+<p>The Probably Project is the working case study. Readers may adapt the principles to a newsroom, a small business, a creative studio, a research project or a personal operation. The exact software and internal terminology are implementation details, not requirements.</p>
 </div>
 <div class="green-alert"><strong>Transparency is not credential disclosure.</strong> This guide publishes architecture, methods, examples and capability limits. It does not publish passwords, API keys, OAuth tokens, private account identifiers, recovery codes, private correspondence, protected personal data or rights-restricted source material. A transparent system still protects its people and accounts.</div>
-<nav class="green-toc" aria-label="Guide contents">
-<p class="eyebrow">FIELD MANUAL / CONTENTS</p><h2>Find your way around the Zord.</h2>
+<nav class="green-toc" aria-label="Technical companion contents">
+<p class="eyebrow">TECHNICAL COMPANION / CONTENTS</p><h2>Find the detail you need.</h2>
+<p>Start with the system map. Open the workflow and control sections when you need implementation detail. Use the status section to understand what is tested, limited or still open.</p>
 <ol>
-<li><a href="#model">What the Omega Zord is</a></li>
-<li><a href="#anatomy">The anatomy: 22 operating components</a></li>
-<li><a href="#stack">The connected software and five workspaces</a></li>
-<li><a href="#flow">How information and work move through the machine</a></li>
-<li><a href="#pilot">The pilot, Omega Stream and Command Forge</a></li>
-<li><a href="#flights">How to design a good flight</a></li>
-<li><a href="#precedent">Precedent, pivots and learning from failure</a></li>
-<li><a href="#safety">The heart, armor and release gates</a></li>
-<li><a href="#examples">Real examples from The Probably Project</a></li>
-<li><a href="#prompts">Reusable pilot prompts</a></li>
-<li><a href="#diagnostics">Troubleshooting the Zord</a></li>
-<li><a href="#practice">Exercises and operating checklist</a></li>
-<li><a href="#status">Current capability map and open work</a></li>
-<li><a href="#video-arm">The video production arm: production, editing and hosting</a></li>
-</ol>
-</nav>
+<li><strong>System map:</strong> <a href="#model">What the Zord is</a> · <a href="#anatomy">Component anatomy</a></li>
+<li><strong>How it works:</strong> <a href="#stack">Software and workspaces</a> · <a href="#flow">Information flow</a></li>
+<li><strong>How it is governed:</strong> <a href="#pilot">Pilot controls</a> · <a href="#flights">Mission design</a> · <a href="#safety">Safety and release gates</a></li>
+<li><strong>What experience taught us:</strong> <a href="#precedent">Precedent and failure</a> · <a href="#examples">Case studies</a></li>
+<li><strong>Practical reference:</strong> <a href="#prompts">Reusable prompts</a> · <a href="#diagnostics">Troubleshooting</a> · <a href="#practice">Exercises</a> · <a href="#status">Capability map</a></li>
+</ol></nav>
 
 <section class="green-section" id="model">
 <p class="green-kicker">01 / THE MACHINE</p><h2>What the Omega Zord is — and what it is not.</h2>
@@ -411,90 +402,6 @@ Do not rebuild the system or change unrelated components. Report what is confirm
 <tr><td>Live unified HUD / event bus</td><td>NOT ESTABLISHED</td><td>The current HUD is a manually refreshed summary. There is no certified universal event bus, global executor or real-time cockpit.</td></tr>
 </tbody></table>
 <p>These boundaries are part of the design, not embarrassing footnotes. A useful field manual should tell a reader where the machine works, where it needs a pilot, where it is still being built and where it must stop.</p>
-</section>
-
-<section class="green-section" id="video-arm">
-<p class="green-kicker">14 / THE VIDEO PRODUCTION ARM</p><h2>From source assets to a finished, hosted video.</h2>
-<p>The Probably Project can produce and edit short-form video without relying on a paid video-generation subscription. The first verified route combines preserved source media, local FFmpeg editing, FFprobe quality checks and public Cloudinary delivery. This section records the actual workflow, including the failed approach that taught us what to avoid.</p>
-<div class="green-note"><strong>Proof of concept:</strong> five distinct MP4s are hosted on the existing Cloudinary Free account: the Batman montage, two distinct Dropbox transfer tests, one separate cloud-render probe and the owner-approved Omega Noir historical teaser. All five are embedded below using native browser video controls. This is a live website-hosting test, not a claim that every browser or device has passed playback QA.</div>
-<div class="green-video-grid">
-<article class="green-video-card">
-<p class="green-kicker">01 / FINISHED RENDER</p><h3>Batman Visual Montage</h3>
-<p>A five-image, 17.5-second montage produced from preserved Probably Project artwork. The final H.264 file is 1920 × 1080 at 30 fps, with no audio.</p>
-<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="Batman Visual Montage, Flight 08.33, 17.5-second silent 1080p video"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813471/tpp-studios/video-production/omega-batman-visual-montage-flight-0833.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813471/tpp-studios/video-production/omega-batman-visual-montage-flight-0833.mp4">Open the MP4 directly.</a></video></div>
-<p class="green-video-meta">17.5 seconds · 1920 × 1080 · H.264 · 30 fps · Silent</p>
-</article>
-<article class="green-video-card">
-<p class="green-kicker">02 / HOSTING TEST</p><h3>First Video Upload Test</h3>
-<p>A representative 12-second MP4 from the December 15 Dropbox transfer tests. This verifies a second hosted video asset and a separate player instance.</p>
-<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="First Video Upload Test 01, 12-second 720p video"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813478/tpp-studios/video-production/omega-dropbox-first-video-test-01.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813478/tpp-studios/video-production/omega-dropbox-first-video-test-01.mp4">Open the MP4 directly.</a></video></div>
-<p class="green-video-meta">12 seconds · 1280 × 720 · H.264 · 24 fps</p>
-</article>
-<article class="green-video-card">
-<p class="green-kicker">03 / ADDITIONAL TRANSFER TEST</p><h3>First Video Upload Test 02</h3>
-<p>A second distinct 12-second MP4 from the December 15 Dropbox transfer series. Its file size matches tests 01 and 03, but its Cloudinary ETag differs, so it is retained as a separate sample rather than treated as a duplicate.</p>
-<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="First Video Upload Test 02, 12-second 720p video"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797815073/tpp-studios/video-production/omega-dropbox-first-video-test-02.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797815073/tpp-studios/video-production/omega-dropbox-first-video-test-02.mp4">Open the MP4 directly.</a></video></div>
-<p class="green-video-meta">12 seconds · 1280 × 720 · H.264 · 24 fps</p>
-</article>
-<article class="green-video-card">
-<p class="green-kicker">04 / CLOUD-RENDER EXPERIMENT</p><h3>Omega F08.32 — Cloud Render Probe</h3>
-<p>A separate 5-second technical render sample recovered from the December 15 production archive. It is included as an experiment reference, not presented as a finished editorial video.</p>
-<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="Omega F08.32 Magnific Cloud Render Probe, 5-second 720p technical sample"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797815256/tpp-studios/video-production/omega-f08-32-magnific-cloud-render-probe.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797815256/tpp-studios/video-production/omega-f08-32-magnific-cloud-render-probe.mp4">Open the MP4 directly.</a></video></div>
-<p class="green-video-meta">5.04 seconds · 1280 × 720 · H.264 · 24 fps</p>
-</article>
-<article class="green-video-card">
-<p class="green-kicker">05 / OWNER-APPROVED HISTORICAL EXPERIMENT</p><h3>Omega Noir — 10-Second Site Teaser (v01)</h3>
-<p>A 10-second proof-of-capability cut made from the existing Flight 08.33 Batman Visual Montage, finished with the TPP logo and an original synthesized audio sting. Owner review found the result “creepy as hell”; it is preserved as relevant production history, not as an endorsed creative direction or a style template for future TPP videos.</p>
-<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="Omega Noir 10-second site teaser, owner-approved historical experiment with original audio"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797817074/tpp-studios/video-production/omega-noir-10s-site-teaser-v01.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797817074/tpp-studios/video-production/omega-noir-10s-site-teaser-v01.mp4">Open the MP4 directly.</a></video></div>
-<p class="green-video-meta">10 seconds · 1920 × 1080 · H.264 · 30 fps · AAC audio</p>
-</article>
-</div>
-<h3>What worked</h3>
-<ul>
-<li>Local FFmpeg and FFprobe provided a zero-cost production and editing route.</li>
-<li>Aspect-preserving scale and padding standardized artwork without cropping it.</li>
-<li>Per-clip fade-ins and fade-outs followed by concatenation produced a stable render.</li>
-<li>FFprobe inspection, full decode, representative frame extraction, visual contact-sheet review and SHA-256 recording gave us a verifiable output.</li>
-<li>Cloudinary's existing Free account accepted the verified MP4s and returned public HTTPS video URLs suitable for native HTML5 playback.</li>
-<li>We successfully added an original synthesized audio sting to a 10-second edit. Online audio can also be considered, but only after checking and recording the exact license or permission for synchronization, editing, public distribution, attribution, territory and term; “royalty-free” alone is not a sufficient rights check.</li>
-</ul>
-<h3>What failed — and what we changed</h3>
-<ul>
-<li>The initial FFmpeg xfade chain failed during frame-rate negotiation with an invalid 1/0 rate. We replaced it with individual fade-in/fade-out segments and concat; the corrected render passed every recorded check.</li>
-<li>Everygen's native video-generation/export route returned NO_SUBSCRIPTION / HTTP 402 and required a paid plan. We excluded it rather than breach the $0.00 ceiling.</li>
-<li>The local Dropbox upload adapter could not accept an arbitrary runtime path, and the Google Drive upload route needed an unavailable S3-backed file key. These were delivery-handoff limitations, not render failures.</li>
-<li>A separate Omega brand-ident edit test successfully demonstrated trimming, contrast/saturation adjustment, a lower-third overlay, fades and a synthesized three-tone audio bed. The original silent ident, edited silent ident and edited-with-audio ident are all documented as successfully rendered and decoded. Their MP4 binaries were not recovered from the currently available Dropbox or Library sources in this pass, so they are not embedded until the actual files are recovered.</li>
-</ul>
-<h3>The repeatable production loop</h3>
-<ol>
-<li>Confirm the goal, aspect ratio, duration, rights and destination. For sourced audio, retain the exact source and license/permission evidence and verify the allowed uses.</li>
-<li>Preserve originals and create working copies.</li>
-<li>Normalize dimensions, frame rate, pixel format and audio in FFmpeg.</li>
-<li>Apply edits in small stages: trims, color, titles, fades and audio.</li>
-<li>When xfade negotiation is unstable, use per-clip fades and concat instead.</li>
-<li>Export a web-friendly H.264 MP4; inspect it with FFprobe and run a full decode.</li>
-<li>Extract and inspect representative frames; record size, duration, dimensions, frame rate and SHA-256.</li>
-<li>Upload the verified file to the existing Cloudinary Free account and verify its public HTTPS URL and metadata.</li>
-<li>Embed it with responsive HTML5 video controls, then test playback, keyboard access and mobile behavior.</li>
-</ol>
-<div class="green-alert"><strong>Cost, rights and publication boundary:</strong> the Cloudinary account remains on its Free plan; no paid service was activated. Hosted assets are public, so private, rights-held or unapproved material must never enter this pipeline. For online audio, verify the specific license or written permission before use and preserve its evidence. The Omega Noir teaser is retained as an owner-approved historical experiment; its deliberately unsettling tone is not the default creative direction for future work.</div>
-<p><a class="text-link" href="https://www.dropbox.com/scl/fi/djw2657j9ax17a6j1z6jk/10-Video-Production-Arm-2026-12-20.paper?rlkey=15e32vy6k6qklzgpfucz9wens&amp;dl=0">Read the complete production log in the Omega Pouch →</a></p>
-<h3>Video Production Arm v1.0 — owner-approved operating plan</h3>
-<p>Approved 21 December 2026. Build a repeatable, sophisticated, zero-cost editorial video pipeline. The owner approved the creative direction of TPP Motion Study 01. This does not waive individual rights, quality or publication checks.</p>
-<h4>Production systems</h4>
-<ul><li>Local FFmpeg and FFprobe: editing, mixing, rendering and validation; Python/Pillow for original motion graphics.</li><li>Adobe Firefly and cleared Image Vault assets: visual sources; verify rights for every external image.</li><li>Original synthesized audio or specifically licensed free audio: retain source, permission, attribution and synchronization terms.</li><li>Dropbox: proposed complete production archive; Cloudinary: public delivery; GitHub Pages: primary website; Cloudflare Pages: mirror; Omega Pouch: production log and recovery instructions.</li></ul>
-<h4>Standard workflow</h4>
-<ol><li>Brief, storyboard, rights check and asset inventory.</li><li>Preserve originals; create editable working copies and a versioned production manifest.</li><li>Render in stages; use per-clip fades and concatenation if transition chains fail.</li><li>Default target: 1080p, 30 fps, H.264 MP4, stereo AAC 48 kHz; captions for spoken content. Record exceptions.</li><li>Check full decode, metadata, representative frames, audio, accessibility and checksum.</li><li>Owner review at Omega Forge before public release.</li><li>Publish approved output, verify playback and both websites, record deployment IDs.</li><li>Archive source, final, licenses, scripts, checksums and approvals; verify independent recovery before deleting working files.</li></ol>
-<h4>Recovery and limitations</h4>
-<p>Maintain local working master, independent Dropbox archive and public Cloudinary delivery copy; a delivery copy is not a substitute for a complete source backup. Keep a second recovery package where feasible. Verify checksums and perform a restore test. Cloud backup and restore are not yet verified for Motion Study 01. If hosting or transfer fails, retain local files and do not publish broken links. No paid services, trials, metered dependencies, auto-reload, TinyFish or WordPress. Budget $0.00.</p>
-<h4>Development flights</h4>
-<p>V01 audit tools and precedents; V02 naming and folders; V03 recover historical assets; V04 reusable templates; V05 audio and rights; V06 automated QA; V07 backup and restore test; V08 editorial demonstration; V09 owner review; V10 publish the verified standard. Record results and failures in the Omega Pouch.</p>
-<h4>Motion Study 01 — approved creative direction</h4>
-<p>Original 18-second typographic orbital motion study with synthesized audio. The owner liked the result. The test is 1280 × 720 at 15 fps, not the 1080p/30 target. Full decode passed. Hosted vault images and third-party free assets were not incorporated because binary retrieval failed. The video and recovery ZIP have now been delivered to the TPP Dropbox Video folder. The video is also publicly hosted on Cloudinary; independent hash comparison and restore testing remain outstanding. Do not represent this test as a completed asset-based or disaster-recovery test.</p>
-<p><a class="button" href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797832572/tpp-motion-study-01.mp4">Watch Motion Study 01 →</a></p>
-<video controls preload="metadata" style="width:100%;max-width:800px" src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797832572/tpp-motion-study-01.mp4"></video>
-<p>Original motion study, 18 seconds, 720p at 15 fps, with original synthesized audio. Production archive preserved in Dropbox.</p>
-<p>Next: recover cleared source assets, test the full-resolution pipeline, verify independent archive restoration, and retain the approved draft and source. See the production log for details.</p>
 </section>
 
 <div class="green-end">
