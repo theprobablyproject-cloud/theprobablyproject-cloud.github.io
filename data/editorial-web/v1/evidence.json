@@ -1828,42 +1828,148 @@
     },
     {
       "id": "ewe_cb20261221000034",
-      "title": "The Illuminerdi — official company profile and publication description",
-      "sourceType": "Official Company Profile",
+      "title": "The Illuminerdi — LinkedIn company profile and self-description",
+      "sourceType": "First-party company profile",
       "authorOrganization": "The Illuminerdi",
       "sourceUrls": [
         "https://www.linkedin.com/company/theilluminerdi"
       ],
-      "evidenceLevel": "First-party organization profile",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Primary / First-party"
     },
     {
       "id": "ewe_cb20261221000035",
-      "title": "Corbin Shanklin — Muck Rack bylines for The Illuminerdi",
-      "sourceType": "Journalist Profile / Byline Archive",
-      "authorOrganization": "Muck Rack",
+      "title": "The Illuminerdi — official podcast listing and episode archive",
+      "sourceType": "Podcast platform listing",
+      "authorOrganization": "Apple Podcasts",
       "sourceUrls": [
-        "https://muckrack.com/corbin-shanklin/articles"
+        "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270"
       ],
-      "evidenceLevel": "Professional byline archive / Secondary",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Platform / Official show listing",
+      "publicationDate": "2019-05-29"
     },
     {
       "id": "ewe_cb20261221000036",
-      "title": "Joe Deckelmeier — Muck Rack profile and The Illuminerdi founder identification",
-      "sourceType": "Journalist Profile / Professional Directory",
+      "title": "The Ranger Wrap Up — official Illuminerdi video featuring hosts Joe and Corey",
+      "sourceType": "Official channel video",
+      "authorOrganization": "The Illuminerdi",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=acKJM0qrrJQ"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Primary / First-party video",
+      "publicationDate": "2020-03-14"
+    },
+    {
+      "id": "ewe_cb20261221000037",
+      "title": "Joe Deckelmeier — professional profile identifying The Illuminerdi founder and host role",
+      "sourceType": "Professional profile",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/joe-deckelmeier/articles"
       ],
-      "evidenceLevel": "Professional profile / Secondary",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000038",
+      "title": "Braxter Timberlake — professional profile identifying The Illuminerdi owner role and bylines",
+      "sourceType": "Professional profile",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/braxter-timberlake/articles"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Professional directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000039",
+      "title": "Kevin Fenix — professional biography identifying The Illuminerdi managing-editor role",
+      "sourceType": "Professional biography",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/kevin-fenix/bio"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Professional directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000040",
+      "title": "The Illuminerdi — media outlet profile and listed journalists",
+      "sourceType": "Media outlet directory profile",
+      "authorOrganization": "Prowly",
+      "sourceUrls": [
+        "https://prowly.com/profiles/outlets/the-illuminerdi"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Media directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000041",
+      "title": "Bryn Darby — professional profile and The Illuminerdi byline archive",
+      "sourceType": "Professional profile and byline index",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/bryn-darby/articles"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Professional directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000042",
+      "title": "Corbin Shanklin — The Illuminerdi byline archive",
+      "sourceType": "Journalist byline index",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/corbin-shanklin/articles"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Professional directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000043",
+      "title": "Bryce West — The Illuminerdi journalist listing",
+      "sourceType": "Journalist directory profile",
+      "authorOrganization": "Prowly",
+      "sourceUrls": [
+        "https://prowly.com/profiles/journalists/bryce-west"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Media directory / Secondary"
+    },
+    {
+      "id": "ewe_cb20261221000044",
+      "title": "The Illuminerdi multi-author bylines — Krishna Manoj, Caitlin Tyrrell and Ryan Bueta",
+      "sourceType": "Byline index",
+      "authorOrganization": "Muck Rack",
+      "sourceUrls": [
+        "https://muckrack.com/brandon-wm/articles"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "evidenceLevel": "Professional directory / Secondary"
     }
   ],
   "schemaVersion": "1.0.0"

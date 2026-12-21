@@ -2834,50 +2834,53 @@
       }
     },
     {
-      "id": "constellation:con_cb20261221000016",
+      "id": "constellation:con_cb20261221000021",
       "source": {
         "system": "Constellation Registry v1.0",
-        "id": "con_cb20261221000016"
+        "id": "con_cb20261221000021"
       },
       "recordType": "Organization",
       "title": "The Illuminerdi",
-      "summary": "A digital entertainment-news publication and media organization covering geek and pop culture, including television, movies and video games.",
+      "summary": "The Illuminerdi is a digital entertainment-news outlet covering geek and pop culture, including television, movies, video games and related fandom subjects. Its historical public record includes website articles, podcasting and video programming; legal identity and current operating status remain unverified.",
       "canonicalRoute": "/nodes/the-illuminerdi.html",
       "subjectIds": [
         "ewn_cb20261221000021"
       ],
-      "aliases": [
-        "theilluminerdi.com"
-      ],
+      "aliases": [],
       "medium": [
-        "Entertainment Journalism",
+        "Entertainment News",
         "Film & Television",
+        "Comics",
         "Video Games",
-        "Pop Culture"
+        "Anime",
+        "Fandom Culture"
       ],
       "date": null,
       "dateType": "",
       "tags": [
-        "Media Organization",
-        "Entertainment News",
+        "Entertainment Media",
         "Digital Publication",
-        "Pop Culture",
-        "Film & Television",
-        "Video Games"
+        "Entertainment News",
+        "Pop Culture"
       ],
-      "publicationStatus": "Published Editorial Web node",
+      "publicationStatus": "Published Editorial Web node · identity verified; broader research partially verified",
       "publicEligibility": "approved-public-index",
       "provenance": {
-        "sourceRecordId": "con_cb20261221000016",
-        "canonicalUrl": "https://www.linkedin.com/company/theilluminerdi",
+        "sourceRecordId": "con_cb20261221000021",
         "sourceUrls": [
           "https://www.linkedin.com/company/theilluminerdi",
+          "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
+          "https://www.youtube.com/watch?v=acKJM0qrrJQ",
+          "https://muckrack.com/joe-deckelmeier/articles",
+          "https://muckrack.com/braxter-timberlake/articles",
+          "https://muckrack.com/kevin-fenix/bio",
+          "https://prowly.com/profiles/outlets/the-illuminerdi",
+          "https://muckrack.com/bryn-darby/articles",
           "https://muckrack.com/corbin-shanklin/articles",
-          "https://muckrack.com/joe-deckelmeier/articles"
+          "https://prowly.com/profiles/journalists/bryce-west",
+          "https://muckrack.com/brandon-wm/articles"
         ],
-        "relatedEditorialNodes": [
-          "ewn_cb20261221000021"
-        ]
+        "relatedEditorialNodes": []
       }
     }
   ]

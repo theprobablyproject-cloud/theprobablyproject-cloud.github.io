@@ -2270,21 +2270,33 @@
       ]
     },
     {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-illuminerdi.html",
       "id": "ewn_cb20261221000021",
+      "identityNature": "Real-world media organization / publication brand",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_4dcfc7357e7eddfc",
+        "ewl_5e8711009e352663",
+        "ewl_6b9256bba4f61c78"
+      ],
       "name": "The Illuminerdi",
       "nodeType": "Organization",
-      "primaryDomain": "Entertainment News / Pop Culture",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-illuminerdi.html",
-      "identityNature": "Real-world / Media organization",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-21",
-      "description": "The Illuminerdi is a digital entertainment-news publication and media organization focused on geek and pop-culture coverage. Its public company profile describes coverage spanning television, movies and video games, while professional byline records document its editorial output and identify contributors associated with the outlet. This node records the publication and its public-facing editorial identity, not a verified legal entity, ownership structure, current operating status, or complete staff roster.",
+      "primaryDomain": "Entertainment / Media & Journalism",
+      "verificationStatus": "Verified",
+      "description": "The Illuminerdi is a digital entertainment-news outlet covering geek and pop culture, including television, movies, video games and related fandom subjects. Its historical public record includes website articles, a podcast and video programming; its legal identity and current operating status remain unverified.",
       "descriptionSourceUrls": [
         "https://www.linkedin.com/company/theilluminerdi",
+        "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
+        "https://www.youtube.com/watch?v=acKJM0qrrJQ",
+        "https://muckrack.com/joe-deckelmeier/articles",
+        "https://muckrack.com/braxter-timberlake/articles",
+        "https://muckrack.com/kevin-fenix/bio",
+        "https://prowly.com/profiles/outlets/the-illuminerdi",
+        "https://muckrack.com/bryn-darby/articles",
         "https://muckrack.com/corbin-shanklin/articles",
-        "https://muckrack.com/joe-deckelmeier/articles"
-      ],
-      "layerIds": []
+        "https://prowly.com/profiles/journalists/bryce-west",
+        "https://muckrack.com/brandon-wm/articles"
+      ]
     }
   ]
 }
