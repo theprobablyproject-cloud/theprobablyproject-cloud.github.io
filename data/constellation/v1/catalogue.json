@@ -2497,7 +2497,8 @@
       "provenance": {
         "sourceRecordId": "con_cb20261221000009",
         "relatedEditorialNodes": [
-          "ewn_cb20261221000010"
+          "ewn_cb20261221000010",
+          "ewn_cb20261221000014"
         ]
       }
     },
@@ -2543,7 +2544,8 @@
           "https://weeklypulllist.com/product-page?slug=world-is-an-after-image-hc-mr-63966"
         ],
         "relatedEditorialNodes": [
-          "ewn_cb20261221000009"
+          "ewn_cb20261221000009",
+          "ewn_cb20261221000014"
         ]
       }
     },
@@ -2733,6 +2735,56 @@
           "https://www.scenicrights.com/en/author/rodolfo-santullo/",
           "https://www.simonandschuster.com/authors/Rodolfo-Santullo/192083183",
           "https://prhcomics.com/book/?isbn=73238818454500111"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261221000014",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261221000014"
+      },
+      "recordType": "Creator",
+      "title": "Bhanu Pratap",
+      "summary": "Indian cartoonist and comic artist, also identified by Fantagraphics as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
+      "canonicalRoute": "/nodes/bhanu-pratap.html",
+      "subjectIds": [
+        "ewn_cb20261221000014",
+        "ewn_cb20261221000010",
+        "ewn_cb20261221000009"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Graphic Novels",
+        "Creator profile"
+      ],
+      "date": "2026-12-20",
+      "dateType": "last-verified",
+      "tags": [
+        "Creators",
+        "Cartoonist",
+        "Comic Artist",
+        "Painter",
+        "Animator",
+        "Fantagraphics"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261221000014",
+        "canonicalUrl": "https://www.fantagraphics.com/collections/bhanu-pratap",
+        "sourceUrls": [
+          "https://www.fantagraphics.com/collections/bhanu-pratap",
+          "https://www.fantagraphics.com/products/cutting-season",
+          "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
+          "https://www.tcj.com/a-lot-of-my-comics-are-fart-jokes-an-interview-with-bhanu-pratap/",
+          "https://strangerspublishing.com/pages/strangers-publishing-history"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000014",
+          "ewn_cb20261221000010",
+          "ewn_cb20261221000009"
         ]
       }
     }
