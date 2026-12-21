@@ -890,7 +890,7 @@
       "subtype": "PlayStation 2 game release",
       "originalReleaseDate": "2007-03-13",
       "dateType": "game_release",
-      "territory": "US",
+      "territory": "MULTI_REGION",
       "platform": "PlayStation 2",
       "publisher": "Sony Computer Entertainment",
       "summary": "Sony's official investor information lists March 13, 2007 as the North American release date for God of War II. The record preserves the stated North American scope.",
@@ -959,6 +959,149 @@
         {
           "label": "Activision — October 26, 2007 launch announcement",
           "url": "https://investor.activision.com/news-releases/news-release-details/activision-tears-it-store-shelves-launch-guitar-heror-iii"
+        }
+      ]
+    },
+    {
+      "id": "2017-resident-evil-7-na-eu-game-release",
+      "workId": "resident-evil-7-biohazard-2017",
+      "title": "Resident Evil 7 biohazard — North America and Europe release",
+      "medium": "Video Games",
+      "subtype": "Multi-platform game release",
+      "originalReleaseDate": "2017-01-24",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "publisher": "Capcom",
+      "summary": "Capcom's official release announcement specifies January 24, 2017 for North America and Europe. Japan's later January 26 date is recorded as a separate regional milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Capcom — official Resident Evil 7 release-date announcement",
+          "url": "https://www.capcom.co.jp/ir/english/news/html/e160614b.html"
+        }
+      ]
+    },
+    {
+      "id": "2017-resident-evil-7-japan-game-release",
+      "workId": "resident-evil-7-biohazard-2017",
+      "title": "Resident Evil 7 biohazard — Japan release",
+      "medium": "Video Games",
+      "subtype": "Multi-platform game release",
+      "originalReleaseDate": "2017-01-26",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "publisher": "Capcom",
+      "summary": "Capcom's official release announcement specifies January 26, 2017 for Japan, distinct from the January 24 North America and Europe release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Capcom — official Resident Evil 7 release-date announcement",
+          "url": "https://www.capcom.co.jp/ir/english/news/html/e160614b.html"
+        }
+      ]
+    },
+    {
+      "id": "2017-fire-emblem-echoes-japan-3ds-release",
+      "workId": "fire-emblem-echoes-shadows-of-valentia-2017",
+      "title": "Fire Emblem Echoes: Shadows of Valentia — Japan Nintendo 3DS release",
+      "medium": "Video Games",
+      "subtype": "Nintendo 3DS game release",
+      "originalReleaseDate": "2017-04-20",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "Nintendo 3DS",
+      "publisher": "Nintendo / Intelligent Systems",
+      "summary": "Nintendo's official investor launch schedule lists April 20, 2017 for the Japan Nintendo 3DS release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official launch schedule by region (April 2017–), page 6",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2017/170427_6e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2017-fire-emblem-echoes-us-3ds-release",
+      "workId": "fire-emblem-echoes-shadows-of-valentia-2017",
+      "title": "Fire Emblem Echoes: Shadows of Valentia — U.S. Nintendo 3DS release",
+      "medium": "Video Games",
+      "subtype": "Nintendo 3DS game release",
+      "originalReleaseDate": "2017-05-19",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo 3DS",
+      "publisher": "Nintendo / Intelligent Systems",
+      "summary": "Nintendo's official investor launch schedule lists May 19, 2017 for the U.S. Nintendo 3DS release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official launch schedule by region (April 2017–), page 6",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2017/170427_6e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2017-fire-emblem-echoes-europe-3ds-release",
+      "workId": "fire-emblem-echoes-shadows-of-valentia-2017",
+      "title": "Fire Emblem Echoes: Shadows of Valentia — Europe Nintendo 3DS release",
+      "medium": "Video Games",
+      "subtype": "Nintendo 3DS game release",
+      "originalReleaseDate": "2017-05-19",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Nintendo 3DS",
+      "publisher": "Nintendo / Intelligent Systems",
+      "summary": "Nintendo's official investor launch schedule lists May 19, 2017 for the Europe Nintendo 3DS region. This remains separate from the Japan and U.S. releases.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official launch schedule by region (April 2017–), page 6",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2017/170427_6e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2017-pokemon-i-choose-you-us-limited-theatrical-release",
+      "workId": "pokemon-the-movie-i-choose-you-2017",
+      "title": "Pokémon the Movie: I Choose You! — U.S. limited theatrical release",
+      "medium": "Movies",
+      "subtype": "Two-day event-cinema limited theatrical release",
+      "originalReleaseDate": "2017-11-05",
+      "dateType": "limited_theatrical",
+      "territory": "US",
+      "publisher": "The Pokémon Company International / Fathom Events",
+      "summary": "The Pokémon Company North America press site lists November 5, 2017 as the release date; its U.S. event announcement identifies November 5 and 6 as the original screening dates. The later November 11 and 14 encore dates are not merged into this first-release milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "The Pokémon Company North America — official product release date",
+          "url": "https://press.pokemon.com/en/Pokemon-the-Movie-I-Choose-You"
+        },
+        {
+          "label": "The Pokémon Company — U.S. original and encore screening schedule",
+          "url": "https://press.pokemon.com/en-NZ/Due-to-Popular-Demand-Pokemon-The-Movie-I-Choose-You-Gets-Two-Encore-S"
+        }
+      ]
+    },
+    {
+      "id": "2007-call-of-duty-4-us-retail-release",
+      "workId": "call-of-duty-4-modern-warfare-2007",
+      "title": "Call of Duty 4: Modern Warfare — U.S. retail release",
+      "medium": "Video Games",
+      "subtype": "Multi-platform game retail release",
+      "originalReleaseDate": "2007-11-06",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Xbox 360, PlayStation 3, Windows PC, Nintendo DS",
+      "publisher": "Activision / Infinity Ward",
+      "summary": "Activision's November 6, 2007 press release states that Call of Duty 4: Modern Warfare was available at retail outlets nationwide; the announcement lists the Xbox 360, PlayStation 3, Windows PC and Nintendo DS editions.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Activision — official November 6, 2007 launch announcement",
+          "url": "https://investor.activision.com/node/17326"
         }
       ]
     }
