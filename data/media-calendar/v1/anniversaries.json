@@ -901,6 +901,66 @@
           "url": "https://www.sony.com/en/SonyInfo/IR/news/120605_05.pdf"
         }
       ]
+    },
+    {
+      "id": "2017-mario-kart-8-deluxe-us-switch-release",
+      "workId": "mario-kart-8-deluxe-2017",
+      "title": "Mario Kart 8 Deluxe — U.S. Nintendo Switch release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch game release",
+      "originalReleaseDate": "2017-04-28",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo Switch",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official U.S. product page lists April 28, 2017 as the release date for Mario Kart 8 Deluxe.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo U.S. — Mario Kart 8 Deluxe official product page and release date",
+          "url": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+        }
+      ]
+    },
+    {
+      "id": "2017-arms-us-switch-release",
+      "workId": "arms-2017",
+      "title": "ARMS — U.S. Nintendo Switch release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch game release",
+      "originalReleaseDate": "2017-06-16",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo Switch",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official U.S. product page lists June 16, 2017 as the release date for ARMS.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo U.S. — ARMS official product page and release date",
+          "url": "https://www.nintendo.com/us/store/products/arms-switch/"
+        }
+      ]
+    },
+    {
+      "id": "2007-guitar-hero-iii-us-retail-release",
+      "workId": "guitar-hero-iii-legends-of-rock-2007",
+      "title": "Guitar Hero III: Legends of Rock — U.S. retail release",
+      "medium": "Video Games",
+      "subtype": "Multi-platform game retail release",
+      "originalReleaseDate": "2007-10-28",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "PlayStation 2, PlayStation 3, Wii, Xbox 360",
+      "publisher": "Activision / RedOctane",
+      "summary": "Activision's October 26, 2007 announcement states the game would officially reach retail shelves nationwide on Sunday, October 28, 2007.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Activision — October 26, 2007 launch announcement",
+          "url": "https://investor.activision.com/news-releases/news-release-details/activision-tears-it-store-shelves-launch-guitar-heror-iii"
+        }
+      ]
     }
   ]
 }
