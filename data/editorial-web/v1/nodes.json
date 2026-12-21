@@ -2239,6 +2239,34 @@
         "https://usrugbyfoundation.org/hall-of-fame-members/larry-gelwix",
         "https://www.deseret.com/2008/9/26/20276598/forever-strong/",
         "https://www.deseret.com/2008/10/7/20380136/larry-gelwix-the-real-forever-strong-coach/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000020"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000020",
+      "name": "T.C. Christensen",
+      "nodeType": "Person",
+      "primaryDomain": "Film / Television",
+      "canonicalUrl": "https://tc-dp.com/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "American cinematographer and filmmaker whose work spans feature films, large-format and IMAX productions, and projects on which he has also served as director and producer. A member of the American Society of Cinematographers, he is credited as director of photography on Forever Strong (2008). Selected public credits include 17 Miracles, Ephraim's Rescue, The Cokeville Miracle, Love, Kennedy, The Fighting Preacher and Escape from Germany.",
+      "descriptionSourceUrls": [
+        "https://tc-dp.com/",
+        "https://theasc.com/article/asc-close-up-t-c-christensen/",
+        "https://catalog.afi.com/Film/65572-FOREVER-STRONG",
+        "https://www.byutv.org/8766b012-5f00-449b-ad52-36be1f26714d/tc-christensen",
+        "https://www.rottentomatoes.com/m/10010155-forever_strong/cast-and-crew",
+        "https://www.fandango.com/people/tc-christensen-120709/film-credits"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000019"
       ]
     }
   ]
