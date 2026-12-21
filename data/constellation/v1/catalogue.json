@@ -2663,6 +2663,78 @@
         "sourceRecord": "Editorial Web creator profile",
         "rightsBasis": null
       }
+    },
+    {
+      "id": "node:ewn_20261220000003",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_20261220000003"
+      },
+      "recordType": "Node",
+      "title": "Zorro Annual #1",
+      "summary": "A 48-page one-shot from IDW Publishing and Alien Books. The new lead story is written by Rodolfo Santullo and illustrated by Matías Bergara and Magenta King; a classic Zorro story by Alex Toth is also included.",
+      "canonicalRoute": "/nodes/zorro-annual-1.html#node-ewn_20261220000003",
+      "subjectIds": [
+        "ewn_20261220000003",
+        "ewn_20261220000009"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics"
+      ],
+      "date": "2026-12-20",
+      "dateType": "last-verified",
+      "tags": [
+        "Publication",
+        "Comics",
+        "Zorro"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://prhcomics.com/book/?isbn=73238818454500111",
+        "sourceUrls": [
+          "https://prhcomics.com/book/?isbn=73238818454500111",
+          "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_20261220000009",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_20261220000009"
+      },
+      "recordType": "Node",
+      "title": "Rodolfo Santullo",
+      "summary": "Mexican-born Uruguayan writer, journalist, comic-book scriptwriter and editor. Selected graphic-novel credits and the Zorro Annual #1 writing credit are documented with source-backed role distinctions.",
+      "canonicalRoute": "/nodes/rodolfo-santullo.html",
+      "subjectIds": [
+        "ewn_20261220000009",
+        "ewn_20261220000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Creator profile"
+      ],
+      "date": "2026-12-20",
+      "dateType": "last-verified",
+      "tags": [
+        "Person",
+        "Creator",
+        "Writer"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.scenicrights.com/en/author/rodolfo-santullo/",
+        "sourceUrls": [
+          "https://www.scenicrights.com/en/author/rodolfo-santullo/",
+          "https://www.simonandschuster.com/authors/Rodolfo-Santullo/192083183",
+          "https://prhcomics.com/book/?isbn=73238818454500111"
+        ]
+      }
     }
   ]
 }
