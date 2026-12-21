@@ -1759,8 +1759,7 @@
         "https://www.kuow.org/books/2026-06-11/seattle-comics-publisher-fantagraphics-celebrates-50th-anniversary"
       ],
       "relatedNodeIds": [
-        "ewn_cb20261221000010",
-        "ewn_cb20261221000014"
+        "ewn_cb20261221000010"
       ]
     },
     {
@@ -1783,8 +1782,7 @@
         "https://weeklypulllist.com/product-page?slug=world-is-an-after-image-hc-mr-63966"
       ],
       "relatedNodeIds": [
-        "ewn_cb20261221000009",
-        "ewn_cb20261221000014"
+        "ewn_cb20261221000009"
       ]
     },
     {
@@ -1901,29 +1899,23 @@
       ]
     },
     {
-      "id": "ewn_cb20261221000014",
-      "name": "Bhanu Pratap",
+      "id": "ewn_20261220000010",
+      "name": "Matías Bergara",
       "nodeType": "Person",
-      "primaryDomain": "Comics / Graphic Novels",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/bhanu-pratap.html",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://www.humanoids.com/author/3652",
       "identityNature": "Real-world / Historical",
       "verificationStatus": "Verified",
       "lastVerified": "2026-12-20",
       "layerIds": [
-        "ewl_5e8711009e352663",
         "ewl_d129abe328e59dd4"
       ],
-      "description": "Indian cartoonist and comic artist, also identified by Fantagraphics as a painter and animator. Selected published works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027). The Comics Journal's 2024 interview provides first-person context on his creative development and approach to cartooning and visual composition.",
+      "description": "Uruguayan comic-book artist, illustrator and writer. Selected publisher-supported work includes Coda, Step by Bloody Step, Dengue and American Vampire: Second Cycle. Penguin Random House credits him as an interior artist on the new lead story in Zorro Annual #1, alongside Magenta King.",
       "descriptionSourceUrls": [
-        "https://www.fantagraphics.com/collections/bhanu-pratap",
-        "https://www.fantagraphics.com/products/cutting-season",
-        "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
-        "https://www.tcj.com/a-lot-of-my-comics-are-fart-jokes-an-interview-with-bhanu-pratap/",
-        "https://strangerspublishing.com/pages/strangers-publishing-history"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261221000010",
-        "ewn_cb20261221000009"
+        "https://www.humanoids.com/author/3652",
+        "https://www.dc.com/talent/matias-bergara",
+        "https://prhcomics.com/book/?isbn=73238818454500111",
+        "https://www.sktchd.com/art-feature/matias-bergara-art-feature-interview/"
       ]
     }
   ]
