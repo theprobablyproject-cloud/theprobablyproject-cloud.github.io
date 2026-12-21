@@ -1622,6 +1622,29 @@
       "relatedNodeIds": [
         "ewn_20261220000004"
       ]
+    },
+    {
+      "id": "ewn_20261220000006",
+      "name": "Badducks — Volume 2",
+      "nodeType": "Creative Work / Manga Volume",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-2.html",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "The second English-language Alien Books volume of Toryumon Takeda's manga. Research is based on the official publisher synopsis and edition metadata; spoiler-free and spoiler-filled sections distinguish verified setup details from events not established by public publisher materials.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/manga-or-badducks",
+        "https://www.penguinrandomhouse.com/books/828031/badducks-vol-2-by-toryumon-takeda/",
+        "https://idwpublishing.com/products/badducks-vol-2"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220000004",
+        "ewn_20261220000005"
+      ]
     }
   ]
 }
