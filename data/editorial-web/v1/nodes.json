@@ -2183,6 +2183,23 @@
         "https://paramountglobalcontent.com/title/big-time-rush",
         "https://www.prnewswire.com/news-releases/new-nickelodeon-series-premieres-with-a-big-time-rush-of-comedy-and-music-on-monday-jan-18-at-830-pm-etpt-80705677.html"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/moving-beyond-the-bat.html",
+      "id": "ewn_cb20261221000018",
+      "identityNature": "Real-world / Original Work",
+      "lastVerified": "2026-12-21",
+      "name": "Moving Beyond the Bat",
+      "nodeType": "Creative Work / Book Manuscript",
+      "primaryDomain": "Comics / Critical Studies",
+      "verificationStatus": "Partially Verified",
+      "description": "A book-length critical study by Corbin Shanklin examining paternal responsibility, care, agency, mentorship and succession through Batman and the people who have carried the Robin identity. Its current reader-facing website edition is explicitly developmental and remains distinct from the author-confirmed manuscript and its ongoing research record.",
+      "descriptionSourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "layerIds": [
+        "ewl_6b9256bba4f61c78"
+      ]
     }
   ]
 }
