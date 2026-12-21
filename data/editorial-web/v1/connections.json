@@ -1950,6 +1950,22 @@
       "confidence": "High",
       "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210016",
+      "from": "ewn_cb20261212000001",
+      "to": "ewn_cb20261215000006",
+      "label": "Carrow Brown — associated with — Rippaverse",
+      "direction": "from_to",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "sourceUrls": [
+        "https://rippaverse.com/creator/carrow-brown/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
