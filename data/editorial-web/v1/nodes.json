@@ -1727,6 +1727,28 @@
         "ewn_20261220000003",
         "ewn_cb20261220000007"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/fantagraphics.html",
+      "id": "ewn_cb20261221000009",
+      "identityNature": "Real-world / Publishing organization",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "name": "Fantagraphics",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics / Graphic Novels",
+      "verificationStatus": "Verified",
+      "description": "Fantagraphics is a U.S. independent comics and graphic-novel publisher founded in 1976 by Gary Groth and Michael (Mike) Catron. Its publishing history began with The Comics Journal and grew into a catalog of independent and auteurist comics, graphic novels, international work, graphic journalism, and archival editions. Its current publisher-published resources list distinct U.S. and Canadian distribution channels. Exact legal entity and current ownership structure are not established by the reviewed sources.",
+      "descriptionSourceUrls": [
+        "https://www.fantagraphics.com/pages/about-fantagraphics",
+        "https://blog.fantagraphics.com/40th-anniversary/",
+        "https://www.publishersweekly.com/pw/print/20260525/100476-fantagraphics-looks-back-on-half-a-century.html",
+        "https://www.fantagraphics.com/pages/resources-for-press-and-retailers",
+        "https://www.kuow.org/books/2026-06-11/seattle-comics-publisher-fantagraphics-celebrates-50th-anniversary"
+      ]
     }
   ]
 }
