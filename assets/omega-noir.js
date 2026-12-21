@@ -20,7 +20,6 @@ function initNavigation(){
   ];
   const footerDestinations=[
     ...destinations,
-    {key:"editorial-web",label:"Editorial Web",href:"/editorial-web.html"},
     {key:"creators",label:"Creators",href:"/creators.html"},
     {key:"portfolio",label:"Portfolio",href:"/portfolio/corbin-shanklin/"},
     {key:"contact",label:"Contact",href:"mailto:theprobablyproject@gmail.com"}
