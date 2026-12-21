@@ -2801,7 +2801,7 @@
       },
       "recordType": "Publication",
       "title": "The Shanklin Newsletter",
-      "summary": "The Probably Project's recurring editorial newsletter and column, bylined by Corbin Shanklin. Its first two documented editions were published in November and December 2026; Issue No. 2 is preserved as a deployed reconstruction, with the original manuscript and 22-item list unrecovered.",
+      "summary": "The Probably Project's recurring editorial newsletter and column, bylined by Corbin Shanklin. Three documented editions were published in November and December 2026; Issue No. 2 is preserved as a deployed reconstruction, while Issue No. 3 is a newly written edition.",
       "canonicalRoute": "/nodes/shanklin-newsletter.html",
       "subjectIds": [
         "ewn_cb20261221000017"
@@ -2825,7 +2825,8 @@
         "sourceRecordId": "con_cb20261221000015",
         "sourceUrls": [
           "https://theprobablyproject.wordpress.com/2026/11/21/shanklin-newsletter-issue-1-hello-everyone-this-is-corbin/",
-          "https://theprobablyproject.wordpress.com/2026/12/05/shanklin-newsletter-issue-2-look-what-weve-been-building/"
+          "https://theprobablyproject.wordpress.com/2026/12/05/shanklin-newsletter-issue-2-look-what-weve-been-building/",
+          "https://theprobablyproject-cloud.github.io/stories/shanklin-newsletter-issue-3-work-behind-work.html"
         ],
         "relatedEditorialNodes": [
           "ewn_cb20261221000017"
