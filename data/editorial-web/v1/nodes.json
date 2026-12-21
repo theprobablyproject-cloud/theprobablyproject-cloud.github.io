@@ -1964,6 +1964,24 @@
         "https://titan-comics.com/pages/privacy/",
         "https://titanbooks.com/help/page/about-us/"
       ]
+    },
+    {
+      "id": "ewn_omega20261221000002",
+      "name": "Titan Entertainment Group",
+      "nodeType": "Organization",
+      "primaryDomain": "Publishing / Comics",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/titan-entertainment-group.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Titan Entertainment Group is the London-based independent entertainment group encompassing Titan Books, Titan Comics and Magazines, Titan Merchandise and the UK Forbidden Planet retail chain.",
+      "descriptionSourceUrls": [
+        "https://titanbooks.com/help/page/about-us/",
+        "https://media.titanbooks.com/rights/guides/files/illustrated_lbf25_lowres.pdf"
+      ]
     }
   ]
 }
