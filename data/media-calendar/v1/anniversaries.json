@@ -725,6 +725,122 @@
           "url": "https://movies.disney.com/pirates-of-the-caribbean-at-worlds-end"
         }
       ]
+    },
+    {
+      "id": "2017-logan-film-release",
+      "workId": "logan-2017",
+      "title": "Logan",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2017-03-03",
+      "dateType": "wide_theatrical",
+      "territory": "UNKNOWN",
+      "publisher": "20th Century Fox",
+      "summary": "20th Century Studios' official film page lists March 3, 2017 as the release date; territory is not stated on the page, so no regional scope is inferred.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "20th Century Studios — official Logan film page and release date",
+          "url": "https://www.20thcenturystudios.com/movies/Logan"
+        }
+      ]
+    },
+    {
+      "id": "2017-coco-us-theatrical-release",
+      "workId": "coco-2017",
+      "title": "Coco — U.S. theatrical release",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2017-11-22",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Walt Disney Pictures / Pixar",
+      "summary": "Disney's official video listing describes November 22 as the day of the film's U.S. release; this is distinct from earlier international theatrical dates.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Disney Video — Coco VR trailer and U.S. release-date statement",
+          "url": "https://video.disney.com/coco-vr-trailer-55b487ff4f2c27cf2bb99b82"
+        }
+      ]
+    },
+    {
+      "id": "2017-super-mario-odyssey-us-switch-release",
+      "workId": "super-mario-odyssey-2017",
+      "title": "Super Mario Odyssey — U.S. Nintendo Switch release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch game release",
+      "originalReleaseDate": "2017-10-27",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo Switch",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official U.S. product page lists October 27, 2017 as the release date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official U.S. product release date",
+          "url": "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+        }
+      ]
+    },
+    {
+      "id": "2017-splatoon-2-us-switch-release",
+      "workId": "splatoon-2-2017",
+      "title": "Splatoon 2 — U.S. Nintendo Switch release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch game release",
+      "originalReleaseDate": "2017-07-21",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo Switch",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official U.S. product page lists July 21, 2017 as the release date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official U.S. product release date",
+          "url": "https://www.nintendo.com/us/store/products/splatoon-2-105635/"
+        }
+      ]
+    },
+    {
+      "id": "2007-transformers-paramount-film-release",
+      "workId": "transformers-2007",
+      "title": "Transformers",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2007-07-03",
+      "dateType": "wide_theatrical",
+      "territory": "UNKNOWN",
+      "publisher": "Paramount Pictures",
+      "summary": "Paramount's 2007 third-quarter filing identifies July 3, 2007 as the film's theatrical release date. The filing does not identify territory in that sentence, so the record leaves territory unspecified.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Paramount — 2007 third-quarter filing identifying the July 3 Transformers release",
+          "url": "https://ir.paramount.com/static-files/51d87638-a04a-4843-9f75-2015ba31bd12"
+        }
+      ]
+    },
+    {
+      "id": "2007-shrek-the-third-us-theatrical-release",
+      "workId": "shrek-the-third-2007",
+      "title": "Shrek the Third — U.S. theatrical release",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2007-05-18",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "DreamWorks Animation / Paramount Pictures",
+      "summary": "A contemporaneous Microsoft press release lists May 18, 2007 as the movie release date in its U.S. entertainment release schedule context.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Microsoft — official May 2007 release schedule listing Shrek the Third's movie release date",
+          "url": "https://news.microsoft.com/source/2007/05/10/xbox-360-has-movie-fans-seeing-stars/"
+        }
+      ]
     }
   ]
 }
