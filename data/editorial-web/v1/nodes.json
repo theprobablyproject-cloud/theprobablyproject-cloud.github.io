@@ -2219,6 +2219,26 @@
       "descriptionSourceUrls": [
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
       ]
+    },
+    {
+      "id": "ewn_cb20261221000019",
+      "name": "Forever Strong (2008)",
+      "nodeType": "Film",
+      "primaryDomain": "Film / Television",
+      "canonicalUrl": "https://catalog.afi.com/Film/65572-FOREVER-STRONG",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "American sports drama following Arizona rugby player Rick Penning as he enters a Salt Lake City youth detention program and joins Utah's Highland Rugby team under coach Larry Gelwix. The screenplay draws on multiple real Highland Rugby experiences and the coach's program, but dramatizes and combines events rather than recounting one season. Directed by Ryan Little, written by David Pliler, and starring Sean Faris, Gary Cole, Sean Astin and Neal McDonough.",
+      "descriptionSourceUrls": [
+        "https://catalog.afi.com/Film/65572-FOREVER-STRONG",
+        "https://magazine.byu.edu/article/forever-strong/",
+        "https://usrugbyfoundation.org/hall-of-fame-members/larry-gelwix",
+        "https://www.deseret.com/2008/9/26/20276598/forever-strong/"
+      ]
     }
   ]
 }
