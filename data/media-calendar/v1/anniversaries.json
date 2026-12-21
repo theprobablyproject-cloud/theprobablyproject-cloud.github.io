@@ -519,26 +519,6 @@
       ]
     },
     {
-      "id": "2007-call-of-duty-4-us-retail-release",
-      "workId": "call-of-duty-4-modern-warfare-2007",
-      "title": "Call of Duty 4: Modern Warfare",
-      "medium": "Video Games",
-      "subtype": "U.S. retail release",
-      "originalReleaseDate": "2007-11-06",
-      "dateType": "game_release",
-      "territory": "US",
-      "platform": "Multi-platform",
-      "publisher": "Activision",
-      "summary": "Activision's November 6 announcement says the game was available at retail outlets nationwide; the record follows the publisher's dated availability statement.",
-      "verificationStatus": "confirmed",
-      "sources": [
-        {
-          "label": "Activision — official release announcement",
-          "url": "https://investor.activision.com/news-releases/news-release-details/call-dutyr-4-modern-warfaretm-now-available"
-        }
-      ]
-    },
-    {
       "id": "2007-uncharted-drakes-fortune-north-american-release",
       "workId": "uncharted-drakes-fortune-2007",
       "title": "Uncharted: Drake's Fortune",
