@@ -417,7 +417,7 @@ Do not rebuild the system or change unrelated components. Report what is confirm
 <section class="green-section" id="video-arm">
 <p class="green-kicker">14 / THE VIDEO PRODUCTION ARM</p><h2>From source assets to a finished, hosted video.</h2>
 <p>The Probably Project can produce and edit short-form video without relying on a paid video-generation subscription. The first verified route combines preserved source media, local FFmpeg editing, FFprobe quality checks and public Cloudinary delivery. This section records the actual workflow, including the failed approach that taught us what to avoid.</p>
-<div class="green-note"><strong>Proof of concept:</strong> two distinct MP4s are hosted on the existing Cloudinary Free account and embedded below using native browser video controls. This is a live website-hosting test, not a claim that every browser or device has passed playback QA.</div>
+<div class="green-note"><strong>Proof of concept:</strong> three distinct MP4s are hosted on the existing Cloudinary Free account and embedded below using native browser video controls. This is a live website-hosting test, not a claim that every browser or device has passed playback QA.</div>
 <div class="green-video-grid">
 <article class="green-video-card">
 <p class="green-kicker">01 / FINISHED RENDER</p><h3>Batman Visual Montage</h3>
@@ -451,7 +451,7 @@ Do not rebuild the system or change unrelated components. Report what is confirm
 <li>The initial FFmpeg xfade chain failed during frame-rate negotiation with an invalid 1/0 rate. We replaced it with individual fade-in/fade-out segments and concat; the corrected render passed every recorded check.</li>
 <li>Everygen's native video-generation/export route returned NO_SUBSCRIPTION / HTTP 402 and required a paid plan. We excluded it rather than breach the $0.00 ceiling.</li>
 <li>The local Dropbox upload adapter could not accept an arbitrary runtime path, and the Google Drive upload route needed an unavailable S3-backed file key. These were delivery-handoff limitations, not render failures.</li>
-<li>A separate Omega brand-ident edit test successfully demonstrated trimming, contrast/saturation adjustment, a lower-third overlay, fades and a synthesized three-tone audio bed. Those ident files were not located in the Dropbox Video folder during this hosting pass, so they are documented in the production record but are not embedded here.</li>
+<li>A separate Omega brand-ident edit test successfully demonstrated trimming, contrast/saturation adjustment, a lower-third overlay, fades and a synthesized three-tone audio bed. The original silent ident, edited silent ident and edited-with-audio ident are all documented as successfully rendered and decoded. Their MP4 binaries were not recovered from the currently available Dropbox or Library sources in this pass, so they are not embedded until the actual files are recovered.</li>
 </ul>
 <h3>The repeatable production loop</h3>
 <ol>
