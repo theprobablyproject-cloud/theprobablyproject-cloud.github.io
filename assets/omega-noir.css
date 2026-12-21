@@ -52,3 +52,7 @@ body[data-page="calendar"] .calendar-controls input::placeholder {
   color: var(--omega-royal-purple);
   opacity: .78;
 }
+
+
+/* Flight 02: keep retired legacy header search forms hidden during page initialization. */
+.site-header .global-search{display:none!important}
