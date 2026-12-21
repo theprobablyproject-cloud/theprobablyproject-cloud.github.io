@@ -1644,6 +1644,57 @@
         "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
         "https://www.fantagraphics.com/products/cutting-season"
       ]
+    },
+    {
+      "id": "ewc_omega20261221000001",
+      "label": "Titan Comics — division of → Titan Entertainment Group",
+      "from": "ewn_omega20261221000001",
+      "to": "ewn_omega20261221000002",
+      "relationshipType": "Division of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "sourceUrls": [
+        "https://titanbooks.com/help/page/about-us/",
+        "https://titan-comics.com/about/"
+      ]
+    },
+    {
+      "id": "ewc_omega20261221000002",
+      "label": "Titan Books — division of → Titan Entertainment Group",
+      "from": "ewn_omega20261221000003",
+      "to": "ewn_omega20261221000002",
+      "relationshipType": "Division of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "sourceUrls": [
+        "https://titanbooks.com/help/page/about-us/",
+        "https://titan-comics.com/about/"
+      ]
+    },
+    {
+      "id": "ewc_omega20261221000003",
+      "label": "Titan Manga — imprint of → Titan Comics",
+      "from": "ewn_cb20261220000007",
+      "to": "ewn_omega20261221000001",
+      "relationshipType": "Imprint of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "sourceUrls": [
+        "https://titanbooks.com/help/page/about-us/",
+        "https://titan-comics.com/about/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
