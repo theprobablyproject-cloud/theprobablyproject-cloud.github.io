@@ -2630,6 +2630,39 @@
         ],
         "rightsBasis": null
       }
+    },
+    {
+      "id": "explore:creators:toryumon-takeda",
+      "source": {
+        "system": "Explore",
+        "id": "Toryumon Takeda"
+      },
+      "recordType": "Creator",
+      "title": "Toryumon Takeda",
+      "summary": "Japanese manga artist, writer and illustrator of Badducks. Publisher and distributor records credit Takeda in both writing and illustration roles on the English-language volumes.",
+      "canonicalRoute": "/nodes/toryumon-takeda.html",
+      "subjectIds": [
+        "ewn_cb20261221000013"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Manga",
+        "Creator profile"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Creators",
+        "Manga",
+        "Badducks"
+      ],
+      "publicationStatus": "Public Explore entry",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "Editorial Web creator profile",
+        "rightsBasis": null
+      }
     }
   ]
 }
