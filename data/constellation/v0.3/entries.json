@@ -199,31 +199,161 @@
       "status": "Partially verified · imprint identity and 2022 launch supported",
       "title": "Titan Manga",
       "editorialWebIds": [
+        "ewn_cb20261220000007",
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01"
+      ]
+    },
+    {
+      "entryType": "Publication",
+      "id": "con_7641789541fe07f7",
+      "publicRoute": "/nodes/legendary-witch-oppressed-princess-vol-1.html",
+      "publicSummary": "The first English-language Titan Manga paperback volume of the fantasy manga adaptation by Touko Amekawa and Nae Serizawa. This edition-level record connects to the franchise guide and Titan Manga imprint profile.",
+      "status": "Verified bibliographic identity · scheduled U.S. release Dec. 22, 2026",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
         "ewn_cb20261220000007"
       ]
     },
     {
-      "entryType": "Organization",
-      "id": "con_cb20261221000009",
-      "publicRoute": "/nodes/fantagraphics.html",
-      "publicSummary": "Fantagraphics is an independent comics and graphic-novel publisher founded in 1976 by Gary Groth and Michael Catron. Its catalog spans alternative and auteurist comics, international work, graphic journalism, and archival editions.",
-      "status": "Verified · public publisher identity, founding history, and publishing scope supported; legal entity and ownership not asserted",
-      "title": "Fantagraphics",
+      "entryType": "Series / Franchise",
+      "id": "con_261a2705e8404acb",
+      "publicRoute": "/nodes/legendary-witch-oppressed-princess-franchise.html",
+      "publicSummary": "Franchise guide connecting Touko Amekawa's original light-novel property, its manga adaptation, the English-language Volume 1 edition and Titan Manga as the English-language manga imprint.",
+      "status": "Partially verified · property, creators and English editions supported",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess",
       "editorialWebIds": [
-        "ewn_cb20261221000009",
-        "ewn_cb20261221000010"
+        "ewn_20261220lwfranchise01",
+        "ewn_20261220000002",
+        "ewn_cb20261220000007"
       ]
     },
     {
-      "entryType": "Creative Work",
-      "id": "con_cb20261221000010",
-      "title": "The World Is An After-Image",
-      "publicRoute": "/nodes/the-world-is-an-after-image.html",
-      "publicSummary": "A 128-page hardcover graphic novel by Bhanu Pratap, published by Fantagraphics. Publisher-listed on sale January 26, 2027; linked to the Fantagraphics publisher node.",
-      "status": "Published · publisher metadata verified · scheduled release January 26, 2027",
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-cover",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-cover",
+      "publicSummary": "The front cover of The Legendary Witch Is Reborn as an Oppressed Princess, Volume 1, published by Titan Manga.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Cover",
       "editorialWebIds": [
-        "ewn_cb20261221000010",
-        "ewn_cb20261221000009"
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-interior-01",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-interior-01",
+      "publicSummary": "Publisher-supplied interior manga artwork from Titan Manga's Volume 1.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Interior Artwork 01",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-interior-02",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-interior-02",
+      "publicSummary": "Publisher-supplied interior manga artwork from Titan Manga's Volume 1.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Interior Artwork 02",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-interior-03",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-interior-03",
+      "publicSummary": "Publisher-supplied interior manga artwork from Titan Manga's Volume 1.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Interior Artwork 03",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-interior-04",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-interior-04",
+      "publicSummary": "Publisher-supplied interior manga artwork from Titan Manga's Volume 1.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Interior Artwork 04",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-interior-05",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-interior-05",
+      "publicSummary": "Publisher-supplied interior manga artwork from Titan Manga's Volume 1.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Interior Artwork 05",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image",
+      "id": "image:legendary-witch-vol-1-interior-06",
+      "publicRoute": "/image-vault.html#legendary-witch-vol-1-interior-06",
+      "publicSummary": "Publisher-supplied interior manga artwork from Titan Manga's Volume 1.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1: Interior Artwork 06",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "entryType": "Image Gallery",
+      "id": "image:legendary-witch-volume-1-gallery",
+      "publicRoute": "/image-vault.html#legendary-witch-volume-1-gallery",
+      "publicSummary": "A six-image responsive carousel of Titan Manga Volume 1 interior artwork, linked from the franchise guide. The cover remains a separate featured Image Vault asset.",
+      "status": "Public Image Vault entry · Titan Manga Volume 1 title-specific editorial permission",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Volume 1 Gallery",
+      "editorialWebIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "id": "con_20261220000012",
+      "entryType": "Person",
+      "title": "Rodolfo Santullo",
+      "publicRoute": "/nodes/rodolfo-santullo.html",
+      "publicSummary": "Mexican-born Uruguayan writer, journalist and comics editor. Selected graphic-novel credits and the Zorro Annual #1 writing credit are supported by publisher and rights-agency sources.",
+      "status": "Verified · professional identity and selected credits supported",
+      "editorialWebIds": [
+        "ewn_20261220000009"
+      ]
+    },
+    {
+      "id": "con_20261220000013",
+      "entryType": "Publication",
+      "title": "Zorro Annual #1",
+      "publicRoute": "/nodes/zorro-annual-1.html",
+      "publicSummary": "2026 one-shot from IDW Publishing and Alien Books. Its new lead story is written by Rodolfo Santullo and illustrated by Matías Bergara and Magenta King.",
+      "status": "Verified · publisher/distributor metadata and credits supported",
+      "editorialWebIds": [
+        "ewn_20261220000003"
       ]
     }
   ],
