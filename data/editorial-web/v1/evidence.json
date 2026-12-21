@@ -1718,6 +1718,34 @@
       "confidence": "Moderate",
       "lastChecked": "2026-12-21",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000026",
+      "title": "Deseret News — Larry Gelwix the real 'Forever Strong' coach; composite story foundation",
+      "sourceType": "Contemporary Reporting / Interview",
+      "authorOrganization": "Deseret News / Doug Robinson",
+      "publicationDate": "2008-10-07",
+      "sourceUrls": [
+        "https://www.deseret.com/2008/10/7/20380136/larry-gelwix-the-real-forever-strong-coach/"
+      ],
+      "evidenceLevel": "Reputable Journalism",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000027",
+      "title": "Time Out — Forever Strong contemporary film review",
+      "sourceType": "Contemporary Film Review",
+      "authorOrganization": "Time Out / Stephen Garrett",
+      "publicationDate": "2008-09-23",
+      "sourceUrls": [
+        "https://www.timeout.com/movies/forever-strong"
+      ],
+      "evidenceLevel": "Reputable Journalism",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
