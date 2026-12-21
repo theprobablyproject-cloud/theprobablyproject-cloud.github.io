@@ -2832,6 +2832,53 @@
           "ewn_cb20261221000017"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261221000016",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261221000016"
+      },
+      "recordType": "Organization",
+      "title": "The Illuminerdi",
+      "summary": "A digital entertainment-news publication and media organization covering geek and pop culture, including television, movies and video games.",
+      "canonicalRoute": "/nodes/the-illuminerdi.html",
+      "subjectIds": [
+        "ewn_cb20261221000021"
+      ],
+      "aliases": [
+        "theilluminerdi.com"
+      ],
+      "medium": [
+        "Entertainment Journalism",
+        "Film & Television",
+        "Video Games",
+        "Pop Culture"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Media Organization",
+        "Entertainment News",
+        "Digital Publication",
+        "Pop Culture",
+        "Film & Television",
+        "Video Games"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261221000016",
+        "canonicalUrl": "https://www.linkedin.com/company/theilluminerdi",
+        "sourceUrls": [
+          "https://www.linkedin.com/company/theilluminerdi",
+          "https://muckrack.com/corbin-shanklin/articles",
+          "https://muckrack.com/joe-deckelmeier/articles"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000021"
+        ]
+      }
     }
   ]
 }
