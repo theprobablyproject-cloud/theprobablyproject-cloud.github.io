@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A practical guide to checking claims, calculations, files, permissions and public results before relying on or releasing them.">
+<meta name="description" content="Learn to distinguish an idea, a test, a bounded result and a production-ready capability.">
 <meta name="theme-color" content="#19161F">
-<title>Chapter 8 — Quality Control and Verification | The Omega Blueprint</title>
+<title>Chapter 8 — Capability Is Not the Same as a Claim | The Omega Blueprint</title>
 <link rel="stylesheet" href="/assets/omega-noir.css">
 <script type="module" src="/assets/omega-noir.js"></script>
 <style>
@@ -41,201 +41,28 @@
 </header>
 <main id="main-content">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/projects.html">TPP Studios</a></li><li><a href="/omega-blueprint.html">The Omega Blueprint</a></li><li><span aria-current="page">Chapter 8</span></li></ol></nav>
-<section class="page-hero"><p class="eyebrow">THE OMEGA BLUEPRINT / VOLUME ONE / CHAPTER 08</p><h1>Quality Control and Verification</h1><p class="page-deck">A practical guide to checking claims, calculations, files, permissions and public results before relying on or releasing them.</p></section>
-<article class="chapter-shell">
-<p class="chapter-edition"><strong>Developmental reader edition.</strong> This chapter teaches a proportionate verification routine. The goal is not to check everything endlessly; it is to gather the right evidence for the consequences of being wrong.</p>
-<div class="chapter-meta"><span>VOLUME ONE / THE OPERATING SYSTEM</span><span>CHAPTER 08</span><span>EVIDENCE & REVIEW</span></div>
-<div class="chapter-prose">
-<p>When an AI assistant returns a polished answer, a finished document or a message saying that a task is complete, it is tempting to treat the work as finished. Resist that temptation. A convincing result and a verified result are not the same thing.</p>
-<p>Quality control is the process of checking whether work meets the standard you set. Verification is the act of gathering evidence that a specific claim, file, action or outcome is real. You need both. A page can be factually accurate but difficult to use. A spreadsheet can look tidy while containing a broken formula. A deployment can report success while the page itself still has a bad link or missing image.</p>
-<p>This chapter gives you a practical way to check work without turning every small task into an investigation. The key is to decide what must be true, identify the evidence that would prove it and inspect the result at the place where it actually matters.</p>
-
-<h2>1. Define “done” before you begin</h2>
-<p>If you do not define the standard in advance, it is easy to move the goalposts—or to accept something because it looks finished. A completion test should describe observable conditions, not feelings.</p>
-<p>Compare these statements:</p>
-<ul>
-<li><strong>Weak:</strong> “The chapter looks good.”</li>
-<li><strong>Stronger:</strong> “The page has the approved title, all required sections, a working previous and next link, a completed exercise and checkpoint, and no missing text.”</li>
-<li><strong>Weak:</strong> “The research is accurate.”</li>
-<li><strong>Stronger:</strong> “Every factual claim marked as important has a source that directly supports it; conflicts are recorded; unsupported claims are removed or labeled.”</li>
-</ul>
-<p>Use the workflow from Chapter Six to add a completion test to each important stage. A task may have several standards: one for content, one for format, one for permissions and one for the final result.</p>
-<div class="instruction"><h3>The completion test</h3>
-<p>Write each requirement so that another person could answer yes or no after inspecting the work. Avoid standards such as “professional,” “perfect” or “high quality” unless you define the observable features that those words mean in this project.</p></div>
-<p>Do not add every imaginable check. Focus on the requirements that protect the purpose of the work, the people affected by it and the integrity of the final result.</p>
-
-<h2>2. Match the depth of verification to the risk</h2>
-<p>Not every task needs the same level of review. A misspelled label in a private draft is inconvenient. An incorrect public claim, broken payment instruction or accidental deletion can be much more serious.</p>
-<p>Use a simple risk assessment:</p>
-<ul>
-<li><strong>Low consequence:</strong> a reversible formatting choice, a private brainstorm or a temporary label. A quick visual check may be enough.</li>
-<li><strong>Moderate consequence:</strong> a research summary, a calculation used in planning, a shared document or a draft that another person will rely on. Check the source material and recalculate or compare important details.</li>
-<li><strong>High consequence:</strong> public claims, legal or financial information, sensitive personal data, access changes, rights decisions, publication, deletion or irreversible actions. Require direct evidence, independent review where appropriate and explicit human approval.</li>
-</ul>
-<p>Consider three dimensions: how likely a mistake is, how much harm it could cause and how difficult it would be to reverse. A task that is easy to undo may need less review than one that affects the public or destroys the only copy of a file.</p>
-<p>Verification is not a ritual. It is a proportionate response to risk. Spend the most attention where errors matter most.</p>
-
-<h2>3. Separate claims from evidence</h2>
-<p>AI-generated writing can blur the difference between a statement and the support for that statement. To check research, break the work into individual claims and connect each important claim to evidence.</p>
-<p>For each claim, ask:</p>
-<ol>
-<li>What exactly is being asserted?</li>
-<li>Which source is supposed to support it?</li>
-<li>Does the source actually say that, or does it merely discuss a related subject?</li>
-<li>Is the source authoritative for this kind of claim?</li>
-<li>Is the information current enough for the purpose?</li>
-<li>Does another reliable source disagree?</li>
-<li>Does the wording overstate what the evidence establishes?</li>
-</ol>
-<p>A source can be real and still fail to support the sentence attached to it. A search result snippet is not the same as reading the underlying page. A quotation copied without its surrounding context can be misleading. A source that supports a date may not support a conclusion about motive or causation.</p>
-<p>Keep a distinction between direct evidence and interpretation. If a source says a project launched in a particular year, that may support the date. It does not automatically prove why the people involved made the decision. Make the scope of each claim match the evidence.</p>
-<div class="instruction"><h3>A simple evidence record</h3>
-<ul>
-<li><strong>Claim:</strong> the exact sentence or fact being checked.</li>
-<li><strong>Evidence:</strong> the source passage, data point or observed result.</li>
-<li><strong>Source identity:</strong> title, author or organization, date and stable link or file reference.</li>
-<li><strong>Assessment:</strong> supported, partly supported, contradicted or not established.</li>
-<li><strong>Action:</strong> keep, revise, qualify, investigate or remove.</li>
-</ul></div>
-
-<h2>4. Verify calculations and structured information</h2>
-<p>A calculation should be checked with the underlying numbers and a method you can explain. Do not accept a result merely because it has several decimal places or appears in a formatted table.</p>
-<p>For important calculations:</p>
-<ol>
-<li>Confirm the inputs and their units.</li>
-<li>Write down the formula or operation being used.</li>
-<li>Recalculate independently, using a calculator or a second method when appropriate.</li>
-<li>Check rounding, dates, time zones, percentages and whether values were counted twice.</li>
-<li>Compare the result with a reasonable range or a known reference point.</li>
-<li>Keep the inputs and method with the result so it can be reproduced.</li>
-</ol>
-<p>For a list or database, check the structure as well as individual values. Are required fields present? Are identifiers unique where they should be? Do relationships point to the right records? Are dates consistently formatted? Did a transformation accidentally drop entries or duplicate them?</p>
-<p>Sampling can be useful for large collections, but it is not proof that every record is correct. If completeness matters, compare counts or identifiers before and after the change. For high-impact records, inspect every relevant entry.</p>
-<p>When a result is important, ask the assistant to show the formula, assumptions and source values—not just the answer. Then check those inputs yourself.</p>
-
-<h2>5. Inspect the actual file, not just the description</h2>
-<p>A statement such as “I updated the document” tells you what someone says happened. It does not prove that the right file changed, that the original was preserved or that the finished file opens correctly.</p>
-<p>For important files, check:</p>
-<ul>
-<li><strong>Identity:</strong> Is this the correct file, folder, page or record?</li>
-<li><strong>Version:</strong> Is it the intended current version, and is the source version preserved?</li>
-<li><strong>Completeness:</strong> Are all expected sections, rows, images or attachments present?</li>
-<li><strong>Integrity:</strong> Does the file open, and is the content readable rather than corrupted or truncated?</li>
-<li><strong>Change scope:</strong> Did only the approved parts change?</li>
-<li><strong>Recovery:</strong> Is there a known-good copy, history or export if the result is wrong?</li>
-</ul>
-<p>For a document, read the changed sections in context. For a spreadsheet, inspect formulas and totals, not just the displayed values. For an image, check the actual asset and its intended use. For a website, open the page itself and test its links and layout.</p>
-<p>A filename is not proof of identity. When two files have similar names, use the folder, date, version or other reliable identifier to confirm which one you are inspecting.</p>
-
-<h2>6. Check links, navigation and public pages</h2>
-<p>A public page has to work for the reader, not just for the person who created it. A source file can be valid while the published page has a broken link, an incorrect destination or a layout problem on a phone.</p>
-<p>Use a release check that includes:</p>
-<ol>
-<li>Open the exact public address that readers will use.</li>
-<li>Confirm the page title and main content match the approved version.</li>
-<li>Follow every important navigation link, including previous, next and return-to-index links.</li>
-<li>Check images, downloads and embedded material; confirm they load and have appropriate descriptions.</li>
-<li>Try the page at a narrow mobile width as well as a desktop width.</li>
-<li>Check that the page can be read without relying on color alone, that headings are meaningful and that controls have clear labels.</li>
-<li>Confirm that the page is public only if it is meant to be public.</li>
-<li>Record the address and the date you checked it.</li>
-</ol>
-<p>Do not confuse a successful upload or deployment with a successful reader experience. A platform can accept the files while a link still points to the wrong place. A desktop layout can look fine while text overflows on a phone. Check the result in the environment where it will be used.</p>
-
-<h2>7. Verify permissions, rights and privacy</h2>
-<p>Quality includes whether you are allowed to use the material and whether you have handled information responsibly. A technically correct page can still be wrong to publish.</p>
-<p>Before sharing or releasing content, check:</p>
-<ul>
-<li><strong>Ownership and permission:</strong> Do you own the material, have permission to use it or have a defensible basis for the intended use?</li>
-<li><strong>Attribution:</strong> Are credit, source and license requirements followed?</li>
-<li><strong>Personal information:</strong> Does the work expose private details that are unnecessary for its purpose?</li>
-<li><strong>Access:</strong> Are files shared with the intended people and no wider audience than necessary?</li>
-<li><strong>AI and provider terms:</strong> Do the relevant terms allow the planned use, and have you avoided submitting secrets or unrelated sensitive information?</li>
-<li><strong>Audience:</strong> Is the content suitable for the people who will receive it?</li>
-</ul>
-<p>Do not treat the presence of an image in a folder, a search result or an AI-generated draft as proof that it is cleared for every use. Record the source and permission status. If rights are unclear, hold the asset or replace it with material you can use confidently.</p>
-<p>For sensitive or high-stakes material, involve an appropriately qualified human reviewer. An AI assistant can help organize the questions, but it cannot grant legal rights or replace professional judgment.</p>
-
-<h2>8. Use independent checks for important claims</h2>
-<p>Asking the same assistant to review its own answer can catch obvious omissions, but it is not independent verification. The second pass may repeat the same assumption or error.</p>
-<p>For important claims, seek a different kind of evidence:</p>
-<ul>
-<li>Open the original source rather than relying on a summary of it.</li>
-<li>Recalculate a number rather than asking the same model to confirm it.</li>
-<li>Compare a file with a known-good version or change history.</li>
-<li>Ask a knowledgeable person to review a high-consequence decision.</li>
-<li>Test a public page in a separate browser or device when possible.</li>
-<li>Use a second source that is genuinely independent, not a copy of the first report.</li>
-</ul>
-<p>Independent does not simply mean “another website.” Many pages repeat the same press release or database entry. Trace the information back to its original source when the distinction matters.</p>
-<p>For low-risk work, a second pass by the assistant may be a useful quality check. Label it as a review, not proof. The level of confidence should come from the evidence and the method, not from how many times the same answer is repeated.</p>
-
-<h2>9. Keep a record of what was checked</h2>
-<p>A useful verification record is short enough that people will actually keep it. It should tell the next person what was checked, what evidence was used, what remains uncertain and who approved the result.</p>
-<div class="prompt-card"><p>COMMAND DESK / THE VERIFICATION RECORD</p><pre>Item or release:
-Version or identifier:
-Requirement being checked:
-Evidence inspected:
-Method used:
-Result: PASS / NEEDS REPAIR / BLOCKED
-Unresolved issues:
-Changes made:
-Reviewer:
-Approval decision:
-Date checked:
-Where the source and recovery copy live:</pre></div>
-<p>Do not mark a check as passed because it was attempted. “Link checked” is not the same as “link works.” “File uploaded” is not the same as “file opens and contains the correct content.” Record the observed result.</p>
-<p>Use status words consistently. <strong>Pass</strong> means the requirement was checked and met. <strong>Needs repair</strong> means a known problem remains. <strong>Blocked</strong> means the check could not be completed because something required is missing. If a check was not performed, say so; do not quietly treat it as a pass.</p>
-
-<h2>10. Worked example: checking an Omega Blueprint chapter release</h2>
-<p>When a new chapter is prepared for The Probably Project, the work is not complete just because the HTML file exists or a publishing platform reports a successful deployment. The release needs checks at several levels.</p>
-<ol>
-<li><strong>Content:</strong> compare the published chapter with the approved manuscript. Confirm that all sections, prompts, examples, exercises and checkpoints are present.</li>
-<li><strong>Structure:</strong> confirm the title, chapter number, breadcrumbs, previous and next navigation and return-to-book link.</li>
-<li><strong>Source integrity:</strong> confirm that only the intended files changed and that earlier chapters and shared assets were preserved.</li>
-<li><strong>Repository release:</strong> confirm the intended changes reached the primary source and the mirror, and compare the relevant files rather than assuming they match.</li>
-<li><strong>Hosting result:</strong> confirm that the production deployment completed and that the production address points to the expected release.</li>
-<li><strong>Reader experience:</strong> open the actual page, test the links, inspect the content and check the layout on a phone.</li>
-<li><strong>Record:</strong> preserve the commit or release identifier, the page address, the checks performed and any remaining limitation.</li>
-</ol>
-<p>These checks answer different questions. Matching repository files do not prove that the hosting service has deployed them. A successful deployment does not prove that the reader-facing page is usable. A page that opens does not prove every factual claim in it is correct.</p>
-<p>For a smaller project, the same method can be scaled down. Before sharing a class presentation, open the exported file and check the slides. Before sending a budget, recalculate its totals. Before publishing a community announcement, confirm the date, address and intended audience. The point is to inspect the actual result against the promise you made.</p>
-
-<h2>11. Field exercise: build a verification routine</h2>
-<p>Choose one deliverable from your project. Use a draft or sample if the real item is sensitive or difficult to reverse.</p>
-<ol>
-<li>Write five to ten observable requirements that define a successful result.</li>
-<li>For each requirement, name the evidence that could prove it.</li>
-<li>Rate the consequence of a mistake as low, moderate or high.</li>
-<li>Choose a check that is proportionate to that consequence.</li>
-<li>Perform the checks on the actual file, record, calculation or public result.</li>
-<li>Mark each requirement pass, needs repair, blocked or not checked.</li>
-<li>Repair the issues you can safely fix, preserving the original and recording the changes.</li>
-<li>Repeat the failed checks after repair. Do not assume the correction worked.</li>
-<li>Write a short verification record and identify any remaining uncertainty.</li>
-<li>Ask whether the routine caught a meaningful problem. Improve the checklist if it did not.</li>
-</ol>
-<p>If you discover a problem, the exercise has done its job. A checklist that catches an error before release is more valuable than one that produces a perfect-looking green status without inspecting anything.</p>
-
-<div class="checkpoint">
-<p class="eyebrow">CHAPTER CHECKPOINT / 08</p><h3>You are ready to move on when…</h3>
-<ul>
-<li>Your definition of done uses observable requirements.</li>
-<li>You can explain why a task receives a light, moderate or intensive review.</li>
-<li>Important claims are connected to evidence that actually supports them.</li>
-<li>Calculations, structured records and files are checked using their underlying inputs.</li>
-<li>Public pages are inspected at their real destination, including links and mobile use.</li>
-<li>Permissions, rights and privacy are included in the quality standard.</li>
-<li>High-consequence results receive an independent check or qualified human review where appropriate.</li>
-<li>Your verification record distinguishes a passed check from an attempted or blocked check.</li>
-</ul>
-<p><strong>Trust is earned by evidence.</strong> A polished result can be a useful beginning, but the work is ready only when the requirements have been checked and the remaining uncertainty is understood.</p>
-</div>
-<h2>What comes next</h2>
-<p>Chapters Seven and Eight taught you how to assign work and check the result. Chapter Nine will look at what happens when a process repeats: how to introduce automation carefully, preserve continuity, recognize failure and recover without losing control of the project.</p>
-</div>
-<nav class="chapter-pagination" aria-label="Chapter navigation"><a href="/omega-blueprint/chapter-07.html">← Previous: Chapter 7</a><span>Chapter 8 of 10</span><a href="/omega-blueprint/chapter-09.html">Next: Chapter 9 — Automation, Continuity and Recovery →</a></nav>
-</article></main>
-<footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/discover.html">Discover</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/services.html">Services</a><a href="/calendar.html">Media Calendar</a><a href="/creators.html">Creators</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="mailto:theprobablyproject@gmail.com">Contact</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
+<section class="page-hero"><p class="eyebrow">THE OMEGA BLUEPRINT / VOLUME ONE / CHAPTER 08</p><h1>Capability Is Not the Same as a Claim</h1><p class="page-deck">Learn to distinguish an idea, a test, a bounded result and a production-ready capability.</p></section><article class="chapter-shell"><p class="chapter-edition"><strong>Omega Blueprint v2.0 — reader edition.</strong> Plain-language guidance and evidence-led field lessons. Detailed implementation references remain in the optional technical companion, Omega Blueprint Green.</p><div class="chapter-meta"><span>VOLUME ONE</span><span>CHAPTER 08</span><span>THE OMEGA BLUEPRINT</span></div><div class="chapter-prose"><p>An AI system can describe a feature convincingly. A connected account can make a tool appear ready. A successful test can create the impression that the whole workflow works. None of those things is enough by itself.</p>
+<p>The question is not whether a capability sounds possible. The question is what the system has actually demonstrated.</p>
+<h2>Separate design, access, test, and production</h2>
+<p>A useful capability report distinguishes several states:</p>
+<ul><li><b>Proposed:</b> someone has described the intended behavior.</li><li><b>Configured:</b> the settings or workflow have been created.</li><li><b>Connected:</b> the service can be reached with the available permissions.</li><li><b>Tested:</b> a defined test has been run and its result recorded.</li><li><b>Accepted within scope:</b> the test met its stated criteria, with limits clearly named.</li><li><b>Production-ready:</b> the current version has passed the required operational, safety, and recovery checks for its intended use.</li><li><b>Held or unavailable:</b> the action is not approved or cannot currently be performed.</li><li><b>Unknown:</b> the evidence is insufficient.</li></ul>
+<p>These states are not interchangeable. A connected account does not prove a workflow is safe. A successful test on an older version does not certify the current version. A draft is not a sent message. A deployed page is not proof that every visitor can see it correctly.</p>
+<h2>Write the test before running it</h2>
+<p>A good test names the exact behavior, the source and destination, the expected result, and the failure conditions. It also says what the test does not cover.</p>
+<p>For example, a read-only mission might test whether the assistant can retrieve records from several connected services, compare them, and produce a linked closeout. Passing that test demonstrates the tested retrieval and reconciliation path. It does not prove the assistant can write records, schedule future work, or operate without a person.</p>
+<p>Project Omega's first mission loop passed with a scope limit. The cockpit-readiness review accepted limited use but kept a persistent autonomous runtime at NO-GO because the necessary persistent queue, event bus, scheduler, and universal executor had not been evidenced.</p>
+<p>That is a useful result, not an embarrassment. The report says exactly what worked and what remained unproven.</p>
+<h2>Measure the current version</h2>
+<p>Capabilities change. Permissions expire. Providers alter their interfaces. A workflow can be repaired, but a repair can introduce a new defect. The evidence should identify the version, date, environment, and exact test.</p>
+<p>If the current version has not been tested, say so. Do not borrow a green result from an earlier version and apply it to the new one.</p>
+<h2>Use evidence that matches the claim</h2>
+<p>A screenshot can show what appeared on a screen. A source file can show what was written. A deployment record can show that a deployment succeeded. A public route check can show that a page responded. Each piece proves something different.</p>
+<p>For important work, combine the right checks: inspect the source, read back the destination, compare the expected content, and verify the result in the environment where it will be used. State what could not be checked.</p>
+<h2>What this chapter establishes</h2>
+<p>Trustworthy capability reporting is precise. It does not turn a pilot into production, a connection into permission, or a design into a working feature. It gives readers enough information to decide what the system can safely do now.</p>
+<h3>Reader exercise — Audit one capability claim</h3>
+<p>Choose a claim such as “the assistant can publish,” “the backup is complete,” or “the workflow is automated.” Identify the exact version, test, evidence, scope, and untested conditions. Rewrite the claim so it says only what the evidence supports.</p>
+<p><b>Source notes:</b> Flight 08.44; Flight 08.61; Flight 09.17; capability loadout and evidence ledger. All status claims must be dated and bounded.</p>
+</div><nav class="chapter-pagination"><a href="/omega-blueprint.html">← Back to the book</a><span>Chapter 8 of 16</span><a href="/omega-blueprint/chapter-09.html">Next chapter →</a></nav></article></main><footer class="site-footer"><div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div><nav aria-label="Footer navigation"><a href="/archive.html">Story Archive</a><a href="/discover.html">Discover</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/services.html">Services</a><a href="/calendar.html">Media Calendar</a><a href="/creators.html">Creators</a><a href="/portfolio/corbin-shanklin/">Portfolio</a><a href="/about.html">About</a><a href="mailto:theprobablyproject@gmail.com">Contact</a></nav><p class="footer-note">INDEPENDENT PUBLICATION</p></div><div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div></footer>
 </body>
 </html>
