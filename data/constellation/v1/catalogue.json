@@ -2462,6 +2462,39 @@
           "ewn_cb20261220000007"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261221000009",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261221000009"
+      },
+      "recordType": "Organization",
+      "title": "Fantagraphics",
+      "summary": "Fantagraphics is an independent comics and graphic-novel publisher founded in 1976 by Gary Groth and Michael Catron. Its catalog spans alternative and auteurist comics, international work, graphic journalism, and archival editions.",
+      "canonicalRoute": "/nodes/fantagraphics.html",
+      "subjectIds": [
+        "ewn_cb20261221000009"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Graphic Novels",
+        "Publishing"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Publisher",
+        "Independent Comics",
+        "Graphic Novels",
+        "Archival Editions"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261221000009"
+      }
     }
   ]
 }
