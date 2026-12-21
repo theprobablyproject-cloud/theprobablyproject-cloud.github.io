@@ -2199,6 +2199,139 @@
       ],
       "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_01",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_e1a476479757bea6",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Bruce Wayne / Batman",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_02",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_6f4b2d91a8c7e305",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Dick Grayson / Nightwing",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_03",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_4f8736568d60475a",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Jason Todd / Red Hood",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_04",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_9b3e7a61c4d820f5",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Tim Drake / Robin III",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_05",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_2e6f4a8c1d9b7305",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Damian Wayne / Robin",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_06",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_ed9d2afb07107764",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Gan / Robin (White Knight)",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_mbb20261221000018_07",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_8f8cf4f282f96c9e",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "label": "Moving Beyond the Bat — references — Sasha / Scarlet",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_cb20261221000018"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ],
   "schemaVersion": "1.0.0"
