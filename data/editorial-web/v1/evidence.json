@@ -1610,6 +1610,19 @@
       "sourceUrls": [
         "https://www.prnewswire.com/news-releases/new-nickelodeon-series-premieres-with-a-big-time-rush-of-comedy-and-music-on-monday-jan-18-at-830-pm-etpt-80705677.html"
       ]
+    },
+    {
+      "id": "ewe_cb20261221000005",
+      "title": "Moving Beyond the Bat — v1.6 author-confirmed manuscript and developmental reader-facing edition",
+      "sourceType": "Author-Confirmed Manuscript / First-Party Reader Edition",
+      "authorOrganization": "Corbin Shanklin / The Probably Project",
+      "evidenceLevel": "Primary / First-Party",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
