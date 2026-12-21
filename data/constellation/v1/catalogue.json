@@ -1860,6 +1860,235 @@
       "provenance": {
         "sourceRecordId": "con_cb20261220000007"
       }
+    },
+    {
+      "id": "image:skg-approved-replacement-portrait",
+      "source": {
+        "system": "Image Vault",
+        "id": "skg-approved-replacement-portrait"
+      },
+      "recordType": "Image",
+      "title": "Stephen Kramer Glickman — approved replacement portrait",
+      "summary": "Agency-supplied replacement publicity portrait from Joe Flaherty / Innovative Artists. Preserved in the Image Vault as a visual reference for The Probably Project’s forthcoming or updated editorial coverage.",
+      "canonicalRoute": "/image-vault.html#skg-approved-replacement-portrait",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Replacement portrait supplied by Joe Flaherty / Innovative Artists on 5 December 2026. The master Image Vault catalog records the agency-supplied image as separately hosted for the public gallery.",
+        "relatedStory": "/editorial-web.html#node-ewn_cb20261213000003"
+      }
+    },
+    {
+      "id": "image:skg-approved-graphic-01",
+      "source": {
+        "system": "Image Vault",
+        "id": "skg-approved-graphic-01"
+      },
+      "recordType": "Image",
+      "title": "Stephen Kramer Glickman — approved graphic 01",
+      "summary": "One of five graphics Joe Flaherty described as approved graphics from Stephen Kramer Glickman. This public Image Vault record links the visual asset to Glickman’s verified catalogue entry.",
+      "canonicalRoute": "/image-vault.html#skg-approved-graphic-01",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Approved graphics supplied by Joe Flaherty / Innovative Artists on 5 December 2026; public-gallery hosting recorded in the master Image Vault catalog.",
+        "relatedStory": "/editorial-web.html#node-ewn_cb20261213000003"
+      }
+    },
+    {
+      "id": "image:skg-approved-graphic-02",
+      "source": {
+        "system": "Image Vault",
+        "id": "skg-approved-graphic-02"
+      },
+      "recordType": "Image",
+      "title": "Stephen Kramer Glickman — approved graphic 02",
+      "summary": "One of five graphics Joe Flaherty described as approved graphics from Stephen Kramer Glickman. This public Image Vault record links the visual asset to Glickman’s verified catalogue entry.",
+      "canonicalRoute": "/image-vault.html#skg-approved-graphic-02",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Approved graphics supplied by Joe Flaherty / Innovative Artists on 5 December 2026; public-gallery hosting recorded in the master Image Vault catalog.",
+        "relatedStory": "/editorial-web.html#node-ewn_cb20261213000003"
+      }
+    },
+    {
+      "id": "image:skg-approved-graphic-03",
+      "source": {
+        "system": "Image Vault",
+        "id": "skg-approved-graphic-03"
+      },
+      "recordType": "Image",
+      "title": "Stephen Kramer Glickman — approved graphic 03",
+      "summary": "One of five graphics Joe Flaherty described as approved graphics from Stephen Kramer Glickman. This public Image Vault record links the visual asset to Glickman’s verified catalogue entry.",
+      "canonicalRoute": "/image-vault.html#skg-approved-graphic-03",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Approved graphics supplied by Joe Flaherty / Innovative Artists on 5 December 2026; public-gallery hosting recorded in the master Image Vault catalog.",
+        "relatedStory": "/editorial-web.html#node-ewn_cb20261213000003"
+      }
+    },
+    {
+      "id": "image:skg-approved-graphic-04",
+      "source": {
+        "system": "Image Vault",
+        "id": "skg-approved-graphic-04"
+      },
+      "recordType": "Image",
+      "title": "Stephen Kramer Glickman — approved graphic 04",
+      "summary": "One of five graphics Joe Flaherty described as approved graphics from Stephen Kramer Glickman. This public Image Vault record links the visual asset to Glickman’s verified catalogue entry.",
+      "canonicalRoute": "/image-vault.html#skg-approved-graphic-04",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Approved graphics supplied by Joe Flaherty / Innovative Artists on 5 December 2026; public-gallery hosting recorded in the master Image Vault catalog.",
+        "relatedStory": "/editorial-web.html#node-ewn_cb20261213000003"
+      }
+    },
+    {
+      "id": "image:skg-approved-graphic-05",
+      "source": {
+        "system": "Image Vault",
+        "id": "skg-approved-graphic-05"
+      },
+      "recordType": "Image",
+      "title": "Stephen Kramer Glickman — approved graphic 05",
+      "summary": "One of five graphics Joe Flaherty described as approved graphics from Stephen Kramer Glickman. This public Image Vault record links the visual asset to Glickman’s verified catalogue entry.",
+      "canonicalRoute": "/image-vault.html#skg-approved-graphic-05",
+      "subjectIds": [
+        "ewn_cb20261213000003"
+      ],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Approved graphics supplied by Joe Flaherty / Innovative Artists on 5 December 2026; public-gallery hosting recorded in the master Image Vault catalog.",
+        "relatedStory": "/editorial-web.html#node-ewn_cb20261213000003"
+      }
+    },
+    {
+      "id": "image:gage-denys-cowan",
+      "source": {
+        "system": "Image Vault",
+        "id": "gage-denys-cowan"
+      },
+      "recordType": "Image",
+      "title": "Denys Cowan — portrait by Gage Skidmore",
+      "summary": "Portrait of comic-book artist Denys Cowan by photographer Gage Skidmore. The image is linked to The Probably Project’s Denys Cowan feature, which is scheduled for an image update. Photographer credit: Gage Skidmore.",
+      "canonicalRoute": "/image-vault.html#gage-denys-cowan",
+      "subjectIds": [],
+      "aliases": [],
+      "medium": [
+        "Image",
+        "Publicity & Press"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Image Vault",
+        "Publicity & Press",
+        "Editorial coverage forthcoming"
+      ],
+      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
+        "rightsBasis": "Gage Skidmore's affirmative permission for the identified Denys Cowan photograph is recorded in the master Image Vault catalog and email thread dated 2 December 2026; photographer credit retained.",
+        "relatedStory": "/stories/denys-cowan-artistry.html"
+      }
     }
   ]
 }
