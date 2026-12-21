@@ -2167,6 +2167,38 @@
       ],
       "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210032",
+      "from": "ewn_27f755790aeec292",
+      "to": "ewn_f2577dcacb49fcc7",
+      "label": "Michael Washington Lane — Character of — DC Comics",
+      "relationshipType": "Character of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2016/04/18/the-dctv-secrets-of-gotham-ep-2-18-pinewood"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210033",
+      "from": "ewn_cb20261215000002",
+      "to": "ewn_d127dcb6ea547235",
+      "label": "DC Studios — Developing adaptation of — Mister Miracle",
+      "relationshipType": "Developing adaptation of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2025/06/12/warner-bros-animation-and-dc-studios-announce-series-greenlight-for-mister-miracle"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ],
   "schemaVersion": "1.0.0"
