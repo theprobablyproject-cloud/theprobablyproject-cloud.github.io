@@ -1465,6 +1465,90 @@
           "url": "https://store.steampowered.com/app/555880/Sairento_VR/"
         }
       ]
+    },
+    {
+      "id": "2016-smap-25-years-album-release",
+      "workId": "smap-25-years-2016",
+      "title": "SMAP 25 YEARS",
+      "medium": "Music",
+      "subtype": "Three-disc greatest-hits compilation",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "album_release",
+      "territory": "JP",
+      "publisher": "Victor Entertainment",
+      "creator": "SMAP",
+      "summary": "Three-disc retrospective compilation marking 25 years of SMAP. A major Japanese pop release whose later recognition included a place among Japan’s 2016 million-selling albums.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "STARTO — official discography",
+          "url": "https://starto.jp/s/p/discography/VICL-64693_5?lang=en"
+        },
+        {
+          "label": "Victor Entertainment — official discography",
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A002763/VICL-64696.html"
+        },
+        {
+          "label": "RIAJ — 2016 million-selling titles",
+          "url": "https://adm.riaj.or.jp/sites/default/files/2025-06/RIAJ2017E.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "id": "2016-dempagumi-wwdbest-album-release",
+      "workId": "dempagumi-wwdbest-2016",
+      "title": "Dempagumi.inc — WWDBEST 〜電波良好！〜",
+      "medium": "Music",
+      "subtype": "Three-disc best-of album",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "album_release",
+      "territory": "JP",
+      "publisher": "TOY’S FACTORY",
+      "creator": "Dempagumi.inc",
+      "summary": "Three-disc best-of album from Dempagumi.inc, a group closely associated with Akihabara idol culture and the wider anime, games, and otaku scene.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Dempagumi.inc — official discography",
+          "url": "https://dempagumi.tokyo/discography/tfcc-86580/"
+        },
+        {
+          "label": "TOY’S FACTORY — official discography",
+          "url": "https://www.toysfactory.co.jp/sp/artist/dempagumi/disco/1614"
+        },
+        {
+          "label": "Dempagumi.inc — official artist profile",
+          "url": "https://dempagumi.tokyo/profile/english/"
+        }
+      ]
+    },
+    {
+      "id": "2016-quartet-night-gods-star-single-release",
+      "workId": "quartet-night-gods-star-2016",
+      "title": "QUARTET NIGHT — God’s S.T.A.R.",
+      "medium": "Music",
+      "subtype": "Anime-related single / four-track CD",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "single_release",
+      "territory": "JP",
+      "publisher": "King Records",
+      "creator": "QUARTET NIGHT",
+      "summary": "Four-track CD single from the fictional idol unit QUARTET NIGHT in the Uta no Prince-sama franchise, connecting anime, character music, and Japanese pop.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "CDJapan — release listing",
+          "url": "https://www.cdjapan.co.jp/product/KICM-3318"
+        },
+        {
+          "label": "Apple Music — album listing",
+          "url": "https://music.apple.com/us/album/gods-s-t-a-r/1182850806?i=1182851082"
+        },
+        {
+          "label": "King Records — official music video",
+          "url": "https://www.youtube.com/watch?v=LPxFvmrmyl0"
+        }
+      ]
     }
   ]
 }
