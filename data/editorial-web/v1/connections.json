@@ -1966,6 +1966,159 @@
       "sourceUrls": [
         "https://rippaverse.com/creator/carrow-brown/"
       ]
+    },
+    {
+      "id": "ewc_repair202612210020",
+      "from": "ewn_cb20261214000006",
+      "to": "ewn_bd49f5a4a8e37ac6",
+      "label": "Danielle Fuller — Creator of — Onyx Rayne",
+      "relationshipType": "Creator of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/danielle-fuller.html",
+        "https://globalcomix.com/c/onyx-rayne"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210021",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_e9774a0413173dd3",
+      "label": "Jason Todd — Featured in — A Death in the Family — Batman #426–429",
+      "relationshipType": "Featured in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood",
+        "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210022",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_9cdfc1b9dbba3482",
+      "label": "Jason Todd — Featured in — Batman and Robin (2009) #1–6, #24–25",
+      "relationshipType": "Featured in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood",
+        "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210023",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_1e0737c825a1dddd",
+      "label": "Jason Todd — Featured in — Robin War",
+      "relationshipType": "Featured in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood",
+        "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210024",
+      "from": "ewn_f2577dcacb49fcc7",
+      "to": "ewn_1e0737c825a1dddd",
+      "label": "DC Comics — Published — Robin War",
+      "relationshipType": "Published",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/",
+        "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210025",
+      "from": "ewn_f2577dcacb49fcc7",
+      "to": "ewn_62ab7872426bd35e",
+      "label": "DC Comics — Published — Batman: War Games",
+      "relationshipType": "Published",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/",
+        "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-one"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210026",
+      "from": "ewn_f2577dcacb49fcc7",
+      "to": "ewn_e9774a0413173dd3",
+      "label": "DC Comics — Published — A Death in the Family — Batman #426–429",
+      "relationshipType": "Published",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/",
+        "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210027",
+      "from": "ewn_f2577dcacb49fcc7",
+      "to": "ewn_9cdfc1b9dbba3482",
+      "label": "DC Comics — Published — Batman and Robin (2009) #1–6, #24–25",
+      "relationshipType": "Published",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/",
+        "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210028",
+      "from": "ewn_1314470270eb3491",
+      "to": "ewn_71df94428b79651f",
+      "label": "James Bond (Eon cinematic franchise) — Includes — On Her Majesty's Secret Service (1969 film)",
+      "relationshipType": "Includes",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.007.com/",
+        "https://www.007.com/film/on-her-majestys-secret-service/"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ],
   "schemaVersion": "1.0.0"
