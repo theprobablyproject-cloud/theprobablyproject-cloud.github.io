@@ -1,0 +1,1470 @@
+{
+  "records": [
+    {
+      "authorOrganization": "Encyclopaedia Iranica; The Metropolitan Museum of Art; Islam Museum",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "id": "ewe_79b82301bb8f4a3b",
+      "lastChecked": "2026-11-29",
+      "publicationDate": "2026-11-29",
+      "sourceType": "Specialist Reference",
+      "sourceUrls": [
+        "https://www.iranicaonline.org/articles/azod-al-dawla-abu-soja/",
+        "https://www.metmuseum.org/it/toah/hd/isru/hd_isru.htm",
+        "https://www.islam.museum/en/time-browser/s/person/adud-al-dawla/"
+      ],
+      "title": "Adud al-Dawla — Buyid ruler and son of Rukn al-Dawla",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_ac74105aa45020da",
+      "title": "BackWordz official band roster — Eric July lead vocals",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "BackWordz",
+      "sourceUrls": [
+        "https://backwordzmusic.com/the-movement-3/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_58731dd3fff9a726",
+      "title": "Billy Ireland Cartoon Library & Museum staff directory — Jenny Robb and Wendy Pflug",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "The Ohio State University Libraries",
+      "sourceUrls": [
+        "https://cartoons.osu.edu/about/staff-directory"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_7ddf4e8aed2b28b1",
+      "title": "Browne Popular Culture Library directory — Sasha Kim and Tyne Lowe",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Bowling Green State University Libraries",
+      "sourceUrls": [
+        "https://www.bgsu.edu/library/pcl/contact.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_715d0f4b55726bdf",
+      "title": "Chuck Dixon Biographical Interview — Comic Book Historians (2020)",
+      "sourceType": "Creator / Editor Interview or AMA",
+      "authorOrganization": "Alex Grand & Jim Thompson / Comic Book Historians",
+      "publicationDate": "2020-07-13",
+      "sourceUrls": [
+        "https://comicbookhistorians.com/chuck-dixon-crime-comics-writer-with-alex-grand-jim-thompson/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_10ff6adb3cce0db8",
+      "title": "Columbia official profile — Karen Green",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Columbia University Libraries",
+      "sourceUrls": [
+        "https://library.columbia.edu/about/staff/klg19.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_7ca0ee12707ef997",
+      "title": "Crew United — Wonders of the Sea 3D credits",
+      "sourceType": "Industry Credit Listing",
+      "authorOrganization": "Crew United",
+      "sourceUrls": [
+        "https://www.crew-united.com/en/Wonders-of-the-Sea-3D__254537.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Industry / Secondary"
+    },
+    {
+      "authorOrganization": "The Metropolitan Museum of Art; Oxford University Press; Crusades Research Atlas",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "id": "ewe_d94802a89eb795b2",
+      "lastChecked": "2026-11-29",
+      "publicationDate": "2026-11-29",
+      "sourceType": "Specialist Reference",
+      "sourceUrls": [
+        "https://www.metmuseum.org/de/toah/ht/07/wae",
+        "https://doi.org/10.1093/oso/9780190937805.003.0012",
+        "https://crusadesatlas.org/en"
+      ],
+      "title": "Crusades chronology — Jerusalem 1099 and 1187; Templar order timeline",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_a09c6b6eea4760d1",
+      "title": "DC — Exclusive: WildStorm Expands with Michael Cray (2017)",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC Comics (Tim Beedle)",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2017/07/13/exclusive-wild-storm-expands-with-michael-cray"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_d144b3c940bd4882",
+      "title": "DC — The Jim Lee Interview (2016): WildStorm's identity and universe",
+      "sourceType": "Creator / Editor Interview or AMA",
+      "authorOrganization": "DC / Direct Currents interview with Jim Lee",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2016/11/21/the-jim-lee-interview"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_2bd8be61016c85d9",
+      "title": "DC — Warren Ellis / WildStorm universe return announcement (2016)",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC Comics",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2016/10/04/warren-ellis-wildstorm-universe-return-to-dc"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_c80802a51c67da21",
+      "title": "DC editorial history — Azrael's introduction in Batman: Sword of Azrael",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "DC (Meg Downey)",
+      "publicationDate": "2016-09-14",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2016/09/14/send-in-the-replacements-four-others-who-have-worn-the-cowl"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_4ef7d3bb0edf43b2",
+      "title": "DC official DEATHBLOW #1 (2006) page",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC Comics",
+      "sourceUrls": [
+        "https://www.dc.com/comics/deathblow-2006/deathblow-1"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_62eb2d0c31303bf7",
+      "title": "DC official issue page — Richard Dragon #11 (2004 series)",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/comics/richard-dragon-2004/richard-dragon-11"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_7dca3fbf0b494d39",
+      "title": "DC official issue page — Richard Dragon #7 (2004 series)",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/comics/richard-dragon-2004/richard-dragon-7"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_5da841c4b1c0c14e",
+      "title": "DC official product page — Batman: Sword of Azrael (1992)",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/graphic-novels/batman-sword-of-azrael-1992/batman-sword-of-azrael"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_9d0d339cb3e220fd",
+      "title": "DC Universe Infinite — Deathblow #1 (1993) issue record",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "DC Universe Infinite / DC",
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/deathblow-1993-1/f6f3b5ba-0af7-4b2e-a31f-e500b683d41a/cc-spotlight-jim-lee"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_cbc66b4dff728268",
+      "title": "DC Universe Infinite — Deathblow #1 (2006) issue record",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "DC Universe Infinite / DC",
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/deathblow-2006-2008-1/ef9d16bb-3f88-4aff-a685-ef4d06971613/c"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_afc2c6ad80ac77c4",
+      "title": "DC Universe Infinite — Worldstorm #1 (2006)",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "DC Universe Infinite / DC",
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/worldstorm-2006-1/f7fa4ea8-9c2d-42d3-bf4d-94e251266057"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_8fae60c563d2ccbd",
+      "title": "Deathblow (DC/WildStorm, 2006) #1 — issue credits and staff",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/329722/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_3205da79221fd3ea",
+      "title": "Eric July official biography — formation of BackWordz",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Eric July",
+      "sourceUrls": [
+        "https://ericdjuly.com/about/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "authorOrganization": "Top Comics; Modern & Contemporary France; Screen Daily",
+      "confidence": "High",
+      "evidenceLevel": "Secondary / Commentary",
+      "id": "ewe_fba2e65614d831e2",
+      "lastChecked": "2026-11-29",
+      "publicationDate": "2026-11-29",
+      "sourceType": "Specialist Reference",
+      "sourceUrls": [
+        "https://topcomics.fr/20-persos-francais-les-plus-connus-comics",
+        "https://doi.org/10.1080/09639489.2018.1555521",
+        "https://www.screendaily.com/news/frances-forgotten-comic-book-super-heroes-set-for-marvel-style-revival-exclusive/5170924.article"
+      ],
+      "title": "French superhero history — Peregrine and the broader French comics tradition",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_d02975b0ff63f918",
+      "title": "GCD — Robin (1991 series) #4",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/49452/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_8d8387af62a583c0",
+      "title": "GCD — Robin (1991 series) #5",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/49570/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_d94cc682b8e75dd2",
+      "title": "GCD — Robin (1993 series) #34",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/59359/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_6f075710ecfe93e4",
+      "title": "GCD — Robin II (1991 series) #2",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/1635695/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-25"
+    },
+    {
+      "id": "ewe_76c87cc0565ae4bb",
+      "title": "Grand Comics Database series creator listing — Batman: Sword of Azrael",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/series/9987/details/creators/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_42d241e76948cb1a",
+      "title": "Hollywood International Film Exchange — Air Strike / Unbreakable Spirit crew credits",
+      "sourceType": "Industry Credit Listing",
+      "authorOrganization": "Hollywood International Film Exchange",
+      "sourceUrls": [
+        "https://www.hi-fex.com/portfolio/unbreakable-spirit"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Industry / Secondary"
+    },
+    {
+      "id": "ewe_9a501222e4f4188f",
+      "title": "Indiegogo — The French Baron two-book plan, creative credits and pledge-manager status",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Vincent Shade / TFB Comics LLC",
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Primary / Direct"
+    },
+    {
+      "authorOrganization": "Vincent Shade / TFB Comics LLC",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "id": "ewe_b4ed0815be575a3c",
+      "lastChecked": "2026-11-29",
+      "publicationDate": "2026-11-29",
+      "sourceType": "Primary Artifact",
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ],
+      "title": "Indiegogo — The French Baron: characters, two-book plan and stretch goals",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_adc74aca472a2306",
+      "title": "Indiegogo campaign / pledge page — The French Baron: A Graphic Novel by Chuck Dixon",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Vincent Shade / TFB Comics LLC",
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-06",
+      "evidenceLevel": "Primary / Direct"
+    },
+    {
+      "id": "ewe_4d42d7892d4909b0",
+      "title": "Kickstarter — The French Baron campaign funding and update index",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Vincent Vladimir Shade / Kickstarter",
+      "publicationDate": "2026-06-18",
+      "sourceUrls": [
+        "https://www.kickstarter.com/projects/thefrenchbaron/the-french-baron",
+        "https://www.kickstarter.com/projects/thefrenchbaron/the-french-baron/faqs"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Primary / Direct"
+    },
+    {
+      "authorOrganization": "Vincent Vladimir Shade / Kickstarter campaign",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "id": "ewe_7b0a0e0b0b9bdfe8",
+      "lastChecked": "2026-11-29",
+      "publicationDate": "2026-11-29",
+      "sourceType": "Official Statement / Announcement",
+      "sourceUrls": [
+        "https://www.kickstarter.com/projects/thefrenchbaron/the-french-baron/faqs"
+      ],
+      "title": "Kickstarter FAQ — historical license and AI-authorship statement",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_c8cf1db217f6b945",
+      "title": "Metacritic — The Watcher (2000) credits",
+      "sourceType": "Industry Credit Listing",
+      "authorOrganization": "Metacritic",
+      "sourceUrls": [
+        "https://www.metacritic.com/movie/the-watcher/credits/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Industry / Secondary"
+    },
+    {
+      "id": "ewe_2b840a7d033aaee8",
+      "title": "Official Skrillex artist-channel upload — “Reptile's Theme”",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Skrillex artist channel / WaterTower Music delivery",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=l4ciFmOCqIE"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_eb84854afaead213",
+      "title": "Plex — Fields of Gold (2023) full cast and crew credits",
+      "sourceType": "Industry Credit Listing",
+      "authorOrganization": "Plex",
+      "sourceUrls": [
+        "https://watch.plex.tv/en-GB/movie/fields-of-gold-2023/credits"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Industry / Secondary"
+    },
+    {
+      "id": "ewe_d42fcdbe21b4912f",
+      "title": "Popular Monster (2019 single) — Qobuz release and track-credit metadata",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Qobuz (licensed music service metadata)",
+      "publicationDate": "2019-11-20",
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_c4fe5842e565d490",
+      "title": "Rippaverse official creator profile — Eric July",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/creator/eric-july/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_b1fd985c0fb510bf",
+      "title": "SDSU official profile — Pamela Jackson",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "San Diego State University Library",
+      "sourceUrls": [
+        "https://library2.sdsu.edu/people/pamela-jackson"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_52fdbdad33b7480b",
+      "title": "The French Baron official website — creator biography and original IP credits",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "French Baron / Jean-François Cavelier",
+      "sourceUrls": [
+        "https://www.frenchbaron.com/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-06",
+      "evidenceLevel": "Primary / Direct"
+    },
+    {
+      "id": "ewe_5325cdd86fefc505",
+      "title": "The Metropolitan Museum of Art — David Kraemer, Maimonides and Jerusalem",
+      "sourceType": "Museum Publication",
+      "authorOrganization": "David Kraemer / The Metropolitan Museum of Art",
+      "sourceUrls": [
+        "https://resources.metmuseum.org/resources/metpublications/pdf/Jerusalem_1000_1400_Every_People_Under_Heaven.pdf"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-07",
+      "evidenceLevel": "Institutional / Scholarly"
+    },
+    {
+      "authorOrganization": "The Metropolitan Museum of Art",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "id": "ewe_313d509d6fae5715",
+      "lastChecked": "2026-11-29",
+      "publicationDate": "2026-11-29",
+      "sourceType": "Specialist Reference",
+      "sourceUrls": [
+        "https://www.metmuseum.org/essays/maimonides-and-jerusalem"
+      ],
+      "title": "The Metropolitan Museum of Art — Maimonides and Jerusalem",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_e4a0782de9e339da",
+      "title": "University of Michigan official profile — David S. Carter",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "University of Michigan Library",
+      "sourceUrls": [
+        "https://www.lib.umich.edu/users/superman/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_63b5ed3c04a375dd",
+      "title": "Warner Bros. Games official Mortal Kombat 1 FAQ",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Warner Bros. Games",
+      "sourceUrls": [
+        "https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/16726930433939-Mortal-Kombat-1-FAQ"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_2d050f4c09507137",
+      "title": "WashU Libraries official staff directory — Andrea Degener",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Washington University in St. Louis Libraries",
+      "sourceUrls": [
+        "https://library.washu.edu/directory/page/3/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_bc32a518a205be48",
+      "title": "WaterTower Music official release page — Mortal Kombat: Songs Inspired by the Warriors",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "WaterTower Music",
+      "publicationDate": "2011-04-05",
+      "sourceUrls": [
+        "https://www.watertower-music.com/release/mortal-kombat-songs-inspired-by-the-warriors/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-11-24"
+    },
+    {
+      "id": "ewe_74fa3e76a1217c22",
+      "title": "DC official Red Hood profile and Robin history — Jason Todd identity and first appearance",
+      "sourceType": "Official Character Profile / Editorial History",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood",
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+        "https://www.dc.com/blog/2019/04/02/batman-a-history-of-heroics-1980s-1990s"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "id": "ewe_319d803a292e23be",
+      "title": "DC official Batman: Second Chances collected-edition listing and editorial reading guides",
+      "sourceType": "Official Product Listing / Editorial History",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/graphic-novels/batman-second-chances",
+        "https://www.dc.com/blog/2016/09/12/through-the-years-five-batman-graphic-novels-to-get-you-started",
+        "https://www.dc.com/blog/2025-09-09/the-real-jason-todd-a-red-hood-reading-guide"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "id": "ewe_1bba9fa7332aa5db",
+      "title": "DC official Batman: War Games collected-edition listings",
+      "sourceType": "Official Product Listings",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-act-1",
+        "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-act-2",
+        "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-act-3",
+        "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-one",
+        "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-two"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "id": "ewe_67aaef98932f6e76",
+      "title": "DC official listing — Batman and Robin #4 / Scarlet as Red Hood's sidekick",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC Comics",
+      "publicationDate": "2009-09-16",
+      "sourceUrls": [
+        "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "id": "ewe_43cd8b316fc1640b",
+      "title": "Grand Comics Database — Batman and Robin #4 character indexing",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "publicationDate": "2009-09-16",
+      "sourceUrls": [
+        "https://www.comics.org/issue/676602/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "evidenceLevel": "Secondary / Commentary",
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "id": "ewe_7c1e34ec156b3cfe",
+      "title": "DC official listing — Batman: White Knight Presents: Red Hood #1 / Gan",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC Comics",
+      "publicationDate": "2022-08-02",
+      "sourceUrls": [
+        "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-1",
+        "https://www.dc.com/blog/2022/04/14/the-white-knight-universe-is-expanding"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "id": "ewe_e0be6e13fb9e1790",
+      "title": "DC — Batman official character profile: Bruce Wayne identity, origin, abilities and family relationships",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_5792a13ec543bffd",
+      "title": "DC — Alfred Pennyworth official character profile: Bruce Wayne's guardian and confidant",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/alfred-pennyworth"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_f4650e2856b27fb6",
+      "title": "DC — James Gordon official character profile: Batman's ally and friend",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/james-gordon"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_8edfe98cce7c450a",
+      "title": "DC — The Evolution of Batman's Origin: continuity and retelling variations",
+      "sourceType": "Official Publisher Historical Overview",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2023/09/13/the-evolution-of-batman-s-origin"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_9b6d2f4a1c8e7305",
+      "title": "DC official Nightwing and Robin profiles — Dick Grayson identity, mentorship and mantle transition",
+      "sourceType": "Official Character Profile / Editorial History",
+      "authorOrganization": "DC Comics",
+      "sourceUrls": [
+        "https://www.dc.com/characters/nightwing",
+        "https://www.dc.com/characters/robin",
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_9b6d2f4a1c8e7306",
+      "title": "Grand Comics Database — Dick Grayson / Robin identity and publication chronology",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/character/144/",
+        "https://www.comics.org/character/12/",
+        "https://www.dcuniverseinfinite.com/comics/book/detective-comics-1937-38/bbe01ec4-d9c9-4ac5-9e9e-ef2719aff731"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Secondary / Commentary"
+    },
+    {
+      "id": "ewe_2e6f4a8c1d9b7401",
+      "title": "DC — Damian Wayne official character profile: parentage, League of Assassins upbringing and Robin identity",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/damian-wayne"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_2e6f4a8c1d9b7402",
+      "title": "DC — Recommended Robin: Six Essential Damian Wayne Stories — Dick Grayson mentorship and partnership",
+      "sourceType": "Official Editorial History",
+      "authorOrganization": "DC / Donovan Morgan Grant",
+      "publicationDate": "2023-05-11",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_2e6f4a8c1d9b7403",
+      "title": "DC — Robin Revealed: Fun Facts About the Boy (and Girl) Wonder — Robin mantle succession",
+      "sourceType": "Official Editorial History",
+      "authorOrganization": "DC",
+      "publicationDate": "2021-11-17",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-10",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261211d01a0001",
+      "title": "DC official Tim Drake character profile — identity and Robin role",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/tim-drake"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-11",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261211d01a0002",
+      "title": "Grand Comics Database — Batman #436 and Batman #442 issue records",
+      "sourceType": "Specialist Reference",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/1623237/",
+        "https://www.comics.org/issue/47220/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-11",
+      "evidenceLevel": "Secondary / Bibliographic"
+    },
+    {
+      "id": "ewe_2026121200000001",
+      "title": "DC official Red Hood #2 and creator interview — Jason Todd mentors Gan in White Knight continuity",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "DC Comics",
+      "publicationDate": "2022-08-23",
+      "sourceUrls": [
+        "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-2",
+        "https://www.dc.com/blog/2022/08/23/sean-murphy-and-clay-mc-cormack-on-building-white-knights-bat-family"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_2026121200000002",
+      "title": "DC official Cassandra Cain profile — identity, origin, first appearance and Bruce Wayne mentorship",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/cassandra-cain"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_2026121200000003",
+      "title": "DC editorial retrospective — Cassandra Cain and Stephanie Brown relationship, Batgirl mantle and mutual support",
+      "sourceType": "Official Editorial Feature",
+      "authorOrganization": "DC",
+      "publicationDate": "2018-05-29",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2018/05/29/relationship-roundup-stephanie-brown-and-cassandra-cain"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_2026121200000004",
+      "title": "DC official Batgirl #1 (2024) listing — Lady Shiva identified as Cassandra Cain's mother",
+      "sourceType": "Official Issue Listing / Publisher Synopsis",
+      "authorOrganization": "DC",
+      "publicationDate": "2024-11-06",
+      "sourceUrls": [
+        "https://www.dc.com/comics/batgirl-2024/batgirl-1"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_2026121200000005",
+      "title": "Grand Comics Database — Cassandra Cain character identity index",
+      "sourceType": "Specialist Character Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/character/4300/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Specialist Catalog / Secondary"
+    },
+    {
+      "id": "ewe_2026121200000006",
+      "title": "Grand Comics Database — Red Hood and the Outlaws (2016) #15 story-character index",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/1742306/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Specialist Catalog / Secondary"
+    },
+    {
+      "id": "ewe_cb20261212000001",
+      "title": "Rippaverse official creator profile — Carrow Brown",
+      "sourceType": "Official Creator Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/creator/carrow-brown/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer designation, Executive Assistant to Eric July and Assistant Editor-in-Chief roles; selected comic and novel listings."
+    },
+    {
+      "id": "ewe_cb20261212000002",
+      "title": "Carrow Brown official author profile — biography and public pen name",
+      "sourceType": "First-party Author Profile",
+      "authorOrganization": "Carrow Brown",
+      "sourceUrls": [
+        "https://carrowbrown.com/about-carrow-brown/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "First-party creator source",
+      "claimScope": "Author's public description of her comic writing and narrative work; confirms use of the Carrow Brown and Faye Black bylines."
+    },
+    {
+      "id": "ewe_cb20261212000003",
+      "title": "Fine Print — Faye Black author listing",
+      "sourceType": "First-party Product Listing",
+      "authorOrganization": "Carrow Brown",
+      "sourceUrls": [
+        "https://carrowbrown.com/product/fine-print/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "First-party creator source",
+      "claimScope": "Fine Print is explicitly listed by the author site as by Faye Black."
+    },
+    {
+      "id": "ewe_cb20261212000004",
+      "title": "Dirty Deeds #1 — official Rippaverse collection page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/collections/dirty-deeds-1/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Evan Scale interior art/color and Invisible Art Studio lettering."
+    },
+    {
+      "id": "ewe_cb20261212000005",
+      "title": "Dirty Deeds #2 — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/dirty-deeds-2/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Evan Scale art and Invisible Art Studio lettering."
+    },
+    {
+      "id": "ewe_cb20261212000006",
+      "title": "RippaZine #3 — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/rippazine-3/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Carrow Brown writes the Dirty Deeds short story; the publisher credits Evan Scale for art and Marco Lesko for colors."
+    },
+    {
+      "id": "ewe_cb20261212000007",
+      "title": "Smuggler’s Stitch — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/smugglers-stitch/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Igor Teixeira art and Pedro Estouco colors."
+    },
+    {
+      "id": "ewe_cb20261212000008",
+      "title": "Twin Tricks — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/twin-tricks/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Eric Ninaltowski art and Invisible Art Studio lettering."
+    },
+    {
+      "id": "ewe_cb20261212000009",
+      "title": "Yaira: Frost & Ruin — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/yaira-frost-ruin/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Co-writing credit to Eric July and Carrow Brown; Will Conrad interior art and Invisible Art Studio lettering."
+    },
+    {
+      "id": "ewe_cb20261212000010",
+      "title": "Saoirse: Exclave #1 — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/saoirse-exclave-1/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Eric July creation credit and Jack Jadson interior art."
+    },
+    {
+      "id": "ewe_cb20261212000011",
+      "title": "Saoirse: Exclave #2 — official Rippaverse campaign page",
+      "sourceType": "Official Campaign Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/campaign/saoirse-exclave-2/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Eric July creation credit and Jack Jadson interior art."
+    },
+    {
+      "id": "ewe_cb20261212000012",
+      "title": "Fontaino: Exclave #1 — official Rippaverse product page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/fontaino-exclave-1/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Writer credit to Carrow Brown; Eric July creation credit, Lucas Assis art and Pedro Estouco colors."
+    },
+    {
+      "id": "ewe_cb20261212000013",
+      "title": "Dirty Deeds: Jail Break — official Rippaverse book page",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/product/dirty-deeds-jail-break/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Carrow Brown is credited as writer; Max Bertolini is credited for cover art. Publisher currently lists the book as forthcoming."
+    },
+    {
+      "id": "ewe_cb20261212000014",
+      "title": "Evan Scale — official Rippaverse creator profile",
+      "sourceType": "Official Creator Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/creator/evan-scale/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse states Evan Scale was hand-picked by Carrow Brown to create Dirty Deeds and served as sequential artist and original concept artist for much of the crew and ship."
+    },
+    {
+      "id": "ewe_cb20261212000015",
+      "title": "Arad Karr — official Rippaverse character creator attribution",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/characters/arad-karr/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse lists Carrow Brown and Evan Scale jointly as creators of Arad Karr."
+    },
+    {
+      "id": "ewe_cb20261212000016",
+      "title": "Beatles — official Rippaverse character creator attribution",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/characters/beatles/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse lists Carrow Brown and Evan Scale jointly as creators of Beatles."
+    },
+    {
+      "id": "ewe_cb20261212000017",
+      "title": "Felsiar — official Rippaverse character creator attribution",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/characters/felsiar/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse lists Carrow Brown and Evan Scale jointly as creators of Felsiar."
+    },
+    {
+      "id": "ewe_cb20261212000018",
+      "title": "Rin’lyn — official Rippaverse character creator attribution",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/characters/rinlyn/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse lists Carrow Brown and Evan Scale jointly as creators of Rin’lyn."
+    },
+    {
+      "id": "ewe_cb20261212000019",
+      "title": "Spingy — official Rippaverse character creator attribution",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/characters/spingy/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse lists Carrow Brown and Evan Scale jointly as creators of Spingy."
+    },
+    {
+      "id": "ewe_cb20261212000020",
+      "title": "Sulia Karr — official Rippaverse character creator attribution",
+      "sourceType": "Official Character Profile",
+      "authorOrganization": "Rippaverse",
+      "sourceUrls": [
+        "https://rippaverse.com/characters/sulia-karr/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-12",
+      "evidenceLevel": "Primary publisher source",
+      "claimScope": "Rippaverse lists Carrow Brown and Evan Scale jointly as creators of Sulia Karr."
+    },
+    {
+      "id": "ewe_cb20261213000001",
+      "title": "Stephen Kramer Glickman — official artist website and channel",
+      "sourceType": "Official Artist Source",
+      "authorOrganization": "Stephen Kramer Glickman — official channels",
+      "sourceUrls": [
+        "https://stephenkramerglickman.com/",
+        "https://www.youtube.com/@OfficialStephenKramerGlickman"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "Primary / Official"
+    },
+    {
+      "id": "ewe_cb20261213000002",
+      "title": "Rhinestone Monster — streaming catalogue listing and seven-track sequence",
+      "sourceType": "Primary Music Catalogue",
+      "authorOrganization": "Spotify; Amazon Music",
+      "publicationDate": "2026-12-04",
+      "sourceUrls": [
+        "https://open.spotify.com/embed/album/0Bxs7pWQZhImhXxcNRiLZV",
+        "https://music.amazon.com/albums/B0HM53RV51"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "Primary Platform Catalogue"
+    },
+    {
+      "id": "ewe_cb20261213000003",
+      "title": "Stephen Kramer Glickman — Rhinestone Monster interview",
+      "sourceType": "Artist Interview",
+      "authorOrganization": "Starry Mag",
+      "publicationDate": "2026-11-16",
+      "sourceUrls": [
+        "https://starrymag.com/stephen-kramer-glickman-rhinestone-monster/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "First-party Statement / Independent Editorial"
+    },
+    {
+      "id": "ewe_cb20261213000004",
+      "title": "Stephen Kramer Glickman — first studio album and Big Time Rush tour interview",
+      "sourceType": "Artist Interview",
+      "authorOrganization": "Ouch Magazine",
+      "publicationDate": "2026-12-03",
+      "sourceUrls": [
+        "https://ouchmagazine.com/blogs/features/stephen-kramer-glickman-from-sold-out-tours-w-big-time-rush-to-first-ever-studio-album"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "First-party Statement / Independent Editorial"
+    },
+    {
+      "id": "ewe_cb20261213000005",
+      "title": "Stephen Kramer Glickman — music and performance interview",
+      "sourceType": "Artist Interview",
+      "authorOrganization": "VENTS Magazine",
+      "publicationDate": "2026-10-14",
+      "sourceUrls": [
+        "https://ventsmagazine.com/2026/10/14/interview-stephen-kramer-glickman/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "First-party Statement / Independent Editorial"
+    },
+    {
+      "id": "ewe_cb20261213000006",
+      "title": "Stephen Kramer Glickman — music catalogue profile (Apple Music artist ID 1543566510)",
+      "sourceType": "Specialist Music Catalogue",
+      "authorOrganization": "Apple Music",
+      "sourceUrls": [
+        "https://music.apple.com/us/artist/stephen-kramer-glickman/1543566510"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "Specialist Music Catalogue"
+    },
+    {
+      "id": "ewe_cb20261213000007",
+      "title": "Stephen Kramer Glickman — comedy and spoken-word catalogue profile (Apple Music artist ID 518416544)",
+      "sourceType": "Specialist Music Catalogue",
+      "authorOrganization": "Apple Music",
+      "sourceUrls": [
+        "https://music.apple.com/us/artist/stephen-kramer-glickman/518416544"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "Specialist Music Catalogue"
+    },
+    {
+      "id": "ewe_cb20261213000008",
+      "title": "Comedian Stephen Glickman brings laughter during pandemic",
+      "sourceType": "Independent Editorial",
+      "authorOrganization": "Jewish Journal",
+      "sourceUrls": [
+        "https://jewishjournal.com/culture/arts/313163/comedian-stephen-glickman-brings-laughter-during-pandemic/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-13",
+      "evidenceLevel": "Independent Editorial"
+    },
+    {
+      "id": "ewe_20261220000003",
+      "title": "Zorro Annual #1 Cover A — official distributor bibliographic listing",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "Penguin Random House Comics Retail",
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=73238818454500111"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000004",
+      "title": "Zorro Annual #1 — Zorro Productions first-party announcement",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Zorro Productions",
+      "publicationDate": "2026-10-02",
+      "sourceUrls": [
+        "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000005",
+      "title": "Alien Books December 2026 upcoming-release schedule — Zorro Annual #1",
+      "sourceType": "Official Publisher Release Schedule",
+      "authorOrganization": "Alien Books",
+      "sourceUrls": [
+        "https://www.alienbooks.com/upcoming-releases"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000006",
+      "title": "Badducks — official Alien Books series page",
+      "sourceType": "Official Publisher Series Page",
+      "authorOrganization": "Alien Books",
+      "sourceUrls": [
+        "https://www.alienbooks.com/manga-or-badducks"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000007",
+      "title": "BADDUCKS — Alien Books four-volume series announcement",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Alien Books",
+      "publicationDate": "2025-07-21",
+      "sourceUrls": [
+        "https://www.alienbooks.com/news-new-projects-and-logo"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000008",
+      "title": "Alien Books upcoming-release schedule — Badducks Vol. 2 and Vol. 3",
+      "sourceType": "Official Publisher Release Schedule",
+      "authorOrganization": "Alien Books",
+      "sourceUrls": [
+        "https://www.alienbooks.com/upcoming-releases"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000009",
+      "title": "Badducks Vol. 2 — Penguin Random House Comics Retail catalog listing",
+      "sourceType": "Official Distributor Catalog",
+      "authorOrganization": "Penguin Random House Comics Retail",
+      "sourceUrls": [
+        "https://prhcomics.com/wp-content/uploads/2026/09/2026_October_PRH-Panels-Catalog-PDF-.pdf"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000010",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess Vol. 1 — official distributor creator credits",
+      "sourceType": "Official Distributor Catalog",
+      "authorOrganization": "Penguin Random House Comics Retail",
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "evidenceLevel": "Primary / Official"
+    },
+    {
+      "id": "ewe_20261220000011",
+      "title": "Touko Amekawa — first-party announcement of the English-language comic edition",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Touko Amekawa",
+      "publicationDate": "2026-03-27",
+      "sourceUrls": [
+        "https://note.com/ameame_honey/n/na23ed3f21050"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "evidenceLevel": "Primary / Direct"
+    },
+    {
+      "id": "ewe_20261220000012",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess Vol. 2 — official Titan Comics creator credits",
+      "sourceType": "Official Publisher Product Page",
+      "authorOrganization": "Titan Comics / Titan Manga",
+      "sourceUrls": [
+        "https://titan-comics.com/manga/2588-the-legendary-witch-is-reborn-as-an-oppressed-prin/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "evidenceLevel": "Primary / Official"
+    },
+    {
+      "id": "ewe_20261220000013",
+      "title": "Zorro Annual #1 — official distributor credits and publication details",
+      "sourceType": "Official Distributor Catalog Listing",
+      "authorOrganization": "Penguin Random House Comics Retail",
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=73238818454500111",
+        "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000014",
+      "title": "Rodolfo Santullo — professional biography and selected graphic-novel credits",
+      "sourceType": "Publisher / Rights Agency Biography",
+      "authorOrganization": "Scenic Rights; Simon & Schuster; Editorial Antu",
+      "sourceUrls": [
+        "https://www.scenicrights.com/en/author/rodolfo-santullo/",
+        "https://www.simonandschuster.com/authors/Rodolfo-Santullo/192083183",
+        "https://antueditorial.com/writer/rodolfo-santullo/"
+      ],
+      "evidenceLevel": "Publisher / Professional Biography",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}
