@@ -1532,13 +1532,13 @@
     {
       "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sea-mop.html",
       "id": "ewn_cb20261220000001",
-      "identityNature": "Original TPP Creative Work",
-      "lastVerified": "2026-12-20",
+      "identityNature": "Original TPP Video Game Project",
+      "lastVerified": "2026-12-21",
       "name": "SEA-MOP",
-      "nodeType": "Creative Work",
+      "nodeType": "Video Game / Original Game Project",
       "primaryDomain": "Games & Interactive Media",
       "verificationStatus": "Verified",
-      "description": "SEA-MOP is an original Probably Project creature-raising RPG concept focused on companionship, exploration and a living digital wilderness. It is in concept development; no platform or release date has been announced.",
+      "description": "SEA-MOP is The Probably Project’s original single-player creature-raising RPG / virtual-pet hybrid, centered on one primary companion exploring a connected digital wilderness. It remains in concept and design development; no platform or release date has been announced.",
       "descriptionSourceUrls": [
         "https://theprobablyproject-cloud.github.io/sea-mop.html"
       ]
@@ -2200,6 +2200,25 @@
       ],
       "layerIds": [
         "ewl_6b9256bba4f61c78"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000018",
+      "name": "Moving Beyond the Bat: An Exploration of Paternal Responsibility Within the Dynamic Duo",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Literature & Publishing / Comics Ethics",
+      "layerIds": [
+        "ewl_d565011825d589c1",
+        "ewl_6b9256bba4f61c78"
+      ],
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+      "description": "A book-length critical study of paternal responsibility, mentorship, agency, succession and the Robin identity within Batman-related comics and screen continuities. It is structured in five parts, 11 chapters, a conclusion and Works Cited. The public reader-facing edition is developmental and remains distinct from the canonical manuscript and its review history. The work is a research starting point; claims about fictional continuity and real-world scholarship must be scoped to cited evidence.",
+      "descriptionSourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+        "https://theprobablyproject-cloud.github.io/projects.html"
       ]
     }
   ]
