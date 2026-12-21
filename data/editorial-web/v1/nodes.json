@@ -1697,6 +1697,36 @@
         "ewn_20261220000002",
         "ewn_cb20261220000007"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/alien-books.html",
+      "id": "ewn_cb20261221000008",
+      "identityNature": "Real-world / Publishing organization",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8",
+        "ewl_5e8711009e352663"
+      ],
+      "name": "Alien Books",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics / Manga",
+      "verificationStatus": "Partially Verified",
+      "description": "Alien Books is a comics, graphic novel and manga publisher. Public sources document its publishing identity, its 2023 partnership with Valiant Entertainment, and its 2025 strategic publishing and distribution partnership with IDW Publishing. TPP coverage includes Badducks and Zorro Annual #1. The exact legal entity name and corporate structure are not established by the reviewed sources.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/home-copy-awzMjOBIkFgCKTCW8Dhgi",
+        "https://www.alienbooks.com/alien-books",
+        "https://www.alienbooks.com/news-alien-books-and-idw-announce-strategic-publishing-deal",
+        "https://idwpublishing.com/blogs/news/alien-books-and-idw-publishing-announce-strategic-publishing-deal",
+        "https://valiantentertainment.com/2023/06/28/valiant-entertainment-and-alien-books-partner-to-expand-publishing-plan-for-the-valiant-universe/",
+        "https://www.alienbooks.com/manga-or-badducks"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220000004",
+        "ewn_20261220000005",
+        "ewn_20261220000006",
+        "ewn_20261220000003",
+        "ewn_cb20261220000007"
+      ]
     }
   ]
 }
