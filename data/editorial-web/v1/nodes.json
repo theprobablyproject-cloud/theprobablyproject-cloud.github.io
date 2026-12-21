@@ -1568,7 +1568,7 @@
       ]
     },
     {
-      "id": "ewn_20261220000003",
+      "id": "ewn_20261220000008",
       "name": "Sonic the Hedgehog 4",
       "nodeType": "Film",
       "primaryDomain": "Film / Television",
@@ -1860,6 +1860,42 @@
         "ewn_20261220000004",
         "ewn_20261220000005",
         "ewn_20261220000006"
+      ]
+    },
+    {
+      "id": "ewn_20261220000003",
+      "name": "Zorro Annual #1",
+      "nodeType": "Creative Work / Comic Publication",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://prhcomics.com/book/?isbn=73238818454500111",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_4846d0f99c766015"
+      ],
+      "description": "A 48-page T+ one-shot published by IDW Publishing and Alien Books, on sale December 16, 2026. The new lead story is written by Rodolfo Santullo and illustrated by Matías Bergara and Magenta King; the annual also includes a classic Zorro short story by Alex Toth. This node represents the specific annual publication, not the wider Zorro franchise.",
+      "descriptionSourceUrls": [
+        "https://prhcomics.com/book/?isbn=73238818454500111",
+        "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+      ]
+    },
+    {
+      "id": "ewn_20261220000009",
+      "name": "Rodolfo Santullo",
+      "nodeType": "Person",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://www.scenicrights.com/en/author/rodolfo-santullo/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Mexican-born Uruguayan writer, journalist, comic-book scriptwriter, screenwriter and comics editor. His graphic-novel work includes Cena con amigos, Dengue, Far South, Los últimos días del Graf Spee, Valizas and El Dormilón. His graphic-novel script for Cena con amigos received the Solano López Prize for best writing. He has collaborated with artists including Matías Bergara and directs Grupo Belerofonte.",
+      "descriptionSourceUrls": [
+        "https://www.scenicrights.com/en/author/rodolfo-santullo/",
+        "https://www.simonandschuster.com/authors/Rodolfo-Santullo/192083183",
+        "https://antueditorial.com/writer/rodolfo-santullo/"
       ]
     }
   ]
