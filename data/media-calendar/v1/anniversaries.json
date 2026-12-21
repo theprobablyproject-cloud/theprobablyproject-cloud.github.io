@@ -841,6 +841,66 @@
           "url": "https://news.microsoft.com/source/2007/05/10/xbox-360-has-movie-fans-seeing-stars/"
         }
       ]
+    },
+    {
+      "id": "2017-fire-emblem-warriors-uk-switch-release",
+      "workId": "fire-emblem-warriors-2017",
+      "title": "Fire Emblem Warriors — UK Nintendo Switch release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch game release",
+      "originalReleaseDate": "2017-10-20",
+      "dateType": "game_release",
+      "territory": "UK",
+      "platform": "Nintendo Switch",
+      "publisher": "Nintendo / Koei Tecmo Games",
+      "summary": "Nintendo UK's official product page lists 20 October 2017 as the Nintendo Switch release date. This is recorded as a UK release milestone, not a worldwide date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo UK — Fire Emblem Warriors official product page and release date",
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fire-Emblem-Warriors-1175315.html"
+        }
+      ]
+    },
+    {
+      "id": "2017-xenoblade-chronicles-2-us-switch-release",
+      "workId": "xenoblade-chronicles-2-2017",
+      "title": "Xenoblade Chronicles 2 — U.S. Nintendo Switch release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch game release",
+      "originalReleaseDate": "2017-12-01",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo Switch",
+      "publisher": "Nintendo / Monolith Soft",
+      "summary": "Nintendo's official U.S. product page lists December 1, 2017 as the release date for the Nintendo Switch game.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo U.S. — Xenoblade Chronicles 2 official product listing and release date",
+          "url": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-2-and-xenoblade-chronicles-2-expansion-pass-bundle-switch/"
+        }
+      ]
+    },
+    {
+      "id": "2007-god-of-war-ii-na-ps2-release",
+      "workId": "god-of-war-ii-2007",
+      "title": "God of War II — North American PlayStation 2 release",
+      "medium": "Video Games",
+      "subtype": "PlayStation 2 game release",
+      "originalReleaseDate": "2007-03-13",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "PlayStation 2",
+      "publisher": "Sony Computer Entertainment",
+      "summary": "Sony's official investor information lists March 13, 2007 as the North American release date for God of War II. The record preserves the stated North American scope.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Sony — God of War franchise sales and North American title release-date table",
+          "url": "https://www.sony.com/en/SonyInfo/IR/news/120605_05.pdf"
+        }
+      ]
     }
   ]
 }
