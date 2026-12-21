@@ -1104,6 +1104,246 @@
           "url": "https://investor.activision.com/node/17326"
         }
       ]
+    },
+    {
+      "id": "2017-persona-5-west-ps3-ps4-release",
+      "workId": "persona-5-2017",
+      "title": "Persona 5 — Western PlayStation release",
+      "medium": "Video Games",
+      "subtype": "PlayStation 3 and PlayStation 4 game release",
+      "originalReleaseDate": "2017-04-04",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "PlayStation 3, PlayStation 4",
+      "publisher": "Atlus / Deep Silver",
+      "summary": "Western PlayStation release date announced by Atlus PR Manager John Hardin; distinct from the earlier Japanese 2016 release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Atlus PR Manager — North American release date announcement, via PlayStation Blog",
+          "url": "https://blog.playstation.com/2016/11/16/persona-5-launches-in-the-west-april-4-2017/"
+        }
+      ]
+    },
+    {
+      "id": "2017-mass-effect-andromeda-north-america-game-release",
+      "workId": "mass-effect-andromeda-2017",
+      "title": "Mass Effect: Andromeda — North America release",
+      "medium": "Video Games",
+      "subtype": "Multi-platform game release",
+      "originalReleaseDate": "2017-03-21",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "PC, PlayStation 4, Xbox One",
+      "publisher": "Electronic Arts / BioWare",
+      "summary": "BioWare's announced North American launch date; recorded separately from the European March 23 release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "BioWare — official release-date announcement",
+          "url": "https://www.ea.com/games/mass-effect/mass-effect-andromeda/news/mass-effect-andromeda-release-date"
+        }
+      ]
+    },
+    {
+      "id": "2017-mass-effect-andromeda-europe-game-release",
+      "workId": "mass-effect-andromeda-2017",
+      "title": "Mass Effect: Andromeda — Europe release",
+      "medium": "Video Games",
+      "subtype": "Multi-platform game release",
+      "originalReleaseDate": "2017-03-23",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "PC, PlayStation 4, Xbox One",
+      "publisher": "Electronic Arts / BioWare",
+      "summary": "BioWare's announced European launch date; recorded separately from the North American March 21 release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "BioWare — official release-date announcement",
+          "url": "https://www.ea.com/games/mass-effect/mass-effect-andromeda/news/mass-effect-andromeda-release-date"
+        }
+      ]
+    },
+    {
+      "id": "2007-super-mario-galaxy-japan-wii-release",
+      "workId": "super-mario-galaxy-2007",
+      "title": "Super Mario Galaxy — Japan Wii release",
+      "medium": "Video Games",
+      "subtype": "Wii game release",
+      "originalReleaseDate": "2007-11-01",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "Wii",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule lists the Japan release; separate from the existing U.S. November 12 milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-super-mario-galaxy-europe-wii-release",
+      "workId": "super-mario-galaxy-2007",
+      "title": "Super Mario Galaxy — Europe Wii release",
+      "medium": "Video Games",
+      "subtype": "Wii game release",
+      "originalReleaseDate": "2007-11-16",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Wii",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule lists the Europe release; separate from the existing U.S. November 12 milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-mario-party-ds-japan-release",
+      "workId": "mario-party-ds-2007",
+      "title": "Mario Party DS — Japan release",
+      "medium": "Video Games",
+      "subtype": "Nintendo DS game release",
+      "originalReleaseDate": "2007-11-08",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "Nintendo DS",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule lists the Japan release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-mario-party-ds-us-release",
+      "workId": "mario-party-ds-2007",
+      "title": "Mario Party DS — U.S. release",
+      "medium": "Video Games",
+      "subtype": "Nintendo DS game release",
+      "originalReleaseDate": "2007-11-19",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo DS",
+      "publisher": "Nintendo",
+      "summary": "U.S. Nintendo DS release date, retained as a distinct regional milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo of America — Mario Party DS release information",
+          "url": "https://www.nintendo.com/us/store/products/mario-party-ds-ds/"
+        }
+      ]
+    },
+    {
+      "id": "2007-mario-party-ds-europe-release",
+      "workId": "mario-party-ds-2007",
+      "title": "Mario Party DS — Europe release",
+      "medium": "Video Games",
+      "subtype": "Nintendo DS game release",
+      "originalReleaseDate": "2007-11-23",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Nintendo DS",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule lists the Europe release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-phantom-hourglass-japan-release",
+      "workId": "the-legend-of-zelda-phantom-hourglass-2007",
+      "title": "The Legend of Zelda: Phantom Hourglass — Japan release",
+      "medium": "Video Games",
+      "subtype": "Nintendo DS game release",
+      "originalReleaseDate": "2007-06-23",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "Nintendo DS",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule records the Japan release date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-phantom-hourglass-us-release",
+      "workId": "the-legend-of-zelda-phantom-hourglass-2007",
+      "title": "The Legend of Zelda: Phantom Hourglass — U.S. release",
+      "medium": "Video Games",
+      "subtype": "Nintendo DS game release",
+      "originalReleaseDate": "2007-10-01",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo DS",
+      "publisher": "Nintendo",
+      "summary": "Nintendo of America's U.S. release date, recorded separately from the Japan and Europe milestones.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo of America — official game release information",
+          "url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-phantom-hourglass-ds/"
+        }
+      ]
+    },
+    {
+      "id": "2007-phantom-hourglass-europe-release",
+      "workId": "the-legend-of-zelda-phantom-hourglass-2007",
+      "title": "The Legend of Zelda: Phantom Hourglass — Europe release",
+      "medium": "Video Games",
+      "subtype": "Nintendo DS game release",
+      "originalReleaseDate": "2007-10-19",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Nintendo DS",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule records the Europe release date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-metroid-prime-3-corruption-europe-release",
+      "workId": "metroid-prime-3-corruption-2007",
+      "title": "Metroid Prime 3: Corruption — Europe release",
+      "medium": "Video Games",
+      "subtype": "Wii game release",
+      "originalReleaseDate": "2007-10-26",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Wii",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official regional launch schedule records the Europe release date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official regional launch schedule",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
+        }
+      ]
     }
   ]
 }
