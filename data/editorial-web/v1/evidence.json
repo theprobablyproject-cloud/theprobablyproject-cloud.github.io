@@ -1746,6 +1746,85 @@
       "confidence": "High",
       "lastChecked": "2026-12-21",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000028",
+      "title": "AFI Catalog — Forever Strong (2008) production credit for T.C. Christensen",
+      "sourceType": "Official Film Catalog / Production Credits",
+      "authorOrganization": "American Film Institute",
+      "sourceUrls": [
+        "https://catalog.afi.com/Film/65572-FOREVER-STRONG"
+      ],
+      "evidenceLevel": "Official / Institutional",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000029",
+      "title": "American Cinematographer — ASC Close-Up: T.C. Christensen",
+      "sourceType": "Professional Society Interview",
+      "authorOrganization": "American Society of Cinematographers",
+      "publicationDate": "2018-12-04",
+      "sourceUrls": [
+        "https://theasc.com/article/asc-close-up-t-c-christensen/"
+      ],
+      "evidenceLevel": "Professional Society / Primary Interview",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000030",
+      "title": "T.C. Christensen — TCDP Cinematography official website and reel",
+      "sourceType": "Official Artist Website",
+      "authorOrganization": "TCDP Cinematography",
+      "sourceUrls": [
+        "https://tc-dp.com/"
+      ],
+      "evidenceLevel": "Official / First-party",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000031",
+      "title": "BYUtv — Latter-Day Profiles: T.C. Christensen",
+      "sourceType": "Broadcaster Profile",
+      "authorOrganization": "BYUtv",
+      "sourceUrls": [
+        "https://www.byutv.org/8766b012-5f00-449b-ad52-36be1f26714d/tc-christensen"
+      ],
+      "evidenceLevel": "Broadcaster / Institutional",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000032",
+      "title": "Rotten Tomatoes — Forever Strong cast and crew credit",
+      "sourceType": "Film Catalogue / Cast and Crew",
+      "authorOrganization": "Rotten Tomatoes",
+      "sourceUrls": [
+        "https://www.rottentomatoes.com/m/10010155-forever_strong/cast-and-crew"
+      ],
+      "evidenceLevel": "Specialist Catalogue / Secondary",
+      "confidence": "High",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261221000033",
+      "title": "Fandango — T.C. Christensen selected filmography",
+      "sourceType": "Filmography Catalogue",
+      "authorOrganization": "Fandango",
+      "sourceUrls": [
+        "https://www.fandango.com/people/tc-christensen-120709/film-credits"
+      ],
+      "evidenceLevel": "Specialist Catalogue / Secondary",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-21",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
