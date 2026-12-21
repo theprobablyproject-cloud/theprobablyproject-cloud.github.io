@@ -2493,7 +2493,56 @@
       "publicationStatus": "Published Editorial Web node",
       "publicEligibility": "approved-public-index",
       "provenance": {
-        "sourceRecordId": "con_cb20261221000009"
+        "sourceRecordId": "con_cb20261221000009",
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000010"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261221000010",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261221000010"
+      },
+      "recordType": "Creative Work",
+      "title": "The World Is An After-Image",
+      "summary": "A 128-page hardcover graphic novel by Bhanu Pratap, published by Fantagraphics. The publisher lists January 26, 2027 as the on-sale date; a verified Published by relationship links this title to the Fantagraphics organization node.",
+      "canonicalRoute": "/nodes/the-world-is-an-after-image.html",
+      "subjectIds": [
+        "ewn_cb20261221000010"
+      ],
+      "aliases": [
+        "World Is an After-Image",
+        "The World Is An After-Image HC"
+      ],
+      "medium": [
+        "Comics",
+        "Graphic Novels"
+      ],
+      "date": "2027-01-26",
+      "dateType": "scheduled publication",
+      "tags": [
+        "Graphic Novel",
+        "Fantagraphics",
+        "Bhanu Pratap",
+        "Body Horror",
+        "Romance"
+      ],
+      "publicationStatus": "Published Editorial Web node · scheduled release 2027-01-26",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261221000010",
+        "canonicalUrl": "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
+        "sourceUrls": [
+          "https://www.fantagraphics.com/collections/coming-soon/products/the-world-is-an-after-image",
+          "https://www.fantagraphics.com/collections/bhanu-pratap",
+          "https://www.tcj.com/a-lot-of-my-comics-are-fart-jokes-an-interview-with-bhanu-pratap/",
+          "https://weeklypulllist.com/product-page?slug=world-is-an-after-image-hc-mr-63966"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000009"
+        ]
       }
     }
   ]
