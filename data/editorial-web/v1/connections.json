@@ -1561,6 +1561,26 @@
         "https://prhcomics.com/book/?isbn=73238818454500111",
         "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
       ]
+    },
+    {
+      "id": "ewc_20261220000006",
+      "from": "ewn_20261220000010",
+      "to": "ewn_20261220000003",
+      "relationshipType": "Illustrated by",
+      "direction": "from_to",
+      "label": "Matías Bergara — interior artist on → Zorro Annual #1",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "evidenceIds": [
+        "ewe_20261220000015"
+      ],
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=73238818454500111",
+        "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
