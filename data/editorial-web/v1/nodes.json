@@ -2152,6 +2152,37 @@
       "relatedNodeIds": [
         "ewn_cb20261213000003"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-question-vic-sage.html",
+      "id": "ewn_cb20261214000009",
+      "identityNature": "Fictional",
+      "lastVerified": "2026-12-21",
+      "name": "The Question — Vic Sage",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Fictional Character",
+      "verificationStatus": "Partially Verified",
+      "description": "Vic Sage (Charles Victor Szasz) is the original Charlton Comics and later DC Comics incarnation of the Question: an investigative journalist and vigilante created by Steve Ditko. The character debuted in a seven-page story in Blue Beetle (Charlton, 1967 series) #1. DC's official timeline confirms the pseudoderm mask and Aristotle “Tot” Rodor connection. Open continuity and issue-level questions remain disclosed in the profile.",
+      "descriptionSourceUrls": [
+        "https://www.comics.org/issue/21015/",
+        "https://www.comics.org/character/6239/",
+        "https://static.dc.com/2025-09/Timeline%20Part%20Two.pdf#page=8"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/gustavo-rocque.html",
+      "id": "ewn_cb20261221000001",
+      "identityNature": "Fictional",
+      "lastVerified": "2026-12-21",
+      "name": "Gustavo Rocque",
+      "nodeType": "Character",
+      "primaryDomain": "Film & Television",
+      "verificationStatus": "Partially Verified",
+      "description": "Gustavo Rocque is the fictional record executive in Nickelodeon's Big Time Rush, portrayed by Stephen Kramer Glickman. Paramount's official series catalogue identifies Glickman in the role, and Nickelodeon's launch announcement describes Gustavo as the eccentric record executive who discovers Kendall Knight. The node remains partially verified because the deeper performance and character chronology are not fully documented here.",
+      "descriptionSourceUrls": [
+        "https://paramountglobalcontent.com/title/big-time-rush",
+        "https://www.prnewswire.com/news-releases/new-nickelodeon-series-premieres-with-a-big-time-rush-of-comedy-and-music-on-monday-jan-18-at-830-pm-etpt-80705677.html"
+      ]
     }
   ]
 }
