@@ -357,16 +357,14 @@
       ]
     },
     {
+      "id": "con_20261220000014",
       "entryType": "Person",
-      "id": "con_cb20261221000014",
-      "title": "Bhanu Pratap",
-      "publicRoute": "/nodes/bhanu-pratap.html",
-      "publicSummary": "Indian cartoonist and comic artist, also identified as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
-      "status": "Verified · public creator identity and selected publication history supported",
+      "title": "Matías Bergara",
+      "publicRoute": "/nodes/matias-bergara.html",
+      "publicSummary": "Uruguayan comics artist, illustrator and writer. Selected publisher-supported credits include Coda, Step by Bloody Step and DC work; Penguin Random House credits him as an interior artist on the new lead story in Zorro Annual #1.",
+      "status": "Verified · professional identity and selected publisher credits supported",
       "editorialWebIds": [
-        "ewn_cb20261221000014",
-        "ewn_cb20261221000010",
-        "ewn_cb20261221000009"
+        "ewn_20261220000010"
       ]
     }
   ],
