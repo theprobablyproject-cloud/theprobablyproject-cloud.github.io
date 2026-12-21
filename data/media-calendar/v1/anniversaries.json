@@ -273,6 +273,396 @@
           "url": "https://www.apple.com/newsroom/2007/06/26Apple-and-AT-T-Announce-iTunes-Activation-and-Sync-for-iPhone/"
         }
       ]
+    },
+    {
+      "id": "2017-get-out-us-theatrical-release",
+      "workId": "get-out-2017",
+      "title": "Get Out",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2017-02-24",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Universal Pictures",
+      "summary": "U.S. theatrical release date; this record does not claim to identify an earlier festival or preview screening.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "AFI Catalog — U.S. release date and country",
+          "url": "https://catalog.afi.com/Film/70923-GET-OUT"
+        },
+        {
+          "label": "Universal Pictures Canada — official theatrical trailer",
+          "url": "https://www.youtube.com/watch?v=shuJ-D3iFN0"
+        }
+      ]
+    },
+    {
+      "id": "2017-nier-automata-japan-ps4-release",
+      "workId": "nier-automata-2017",
+      "title": "NieR:Automata — Japan PS4 release",
+      "medium": "Video Games",
+      "subtype": "PlayStation 4 game release",
+      "originalReleaseDate": "2017-02-23",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "PlayStation 4",
+      "publisher": "Square Enix",
+      "summary": "Earliest listed regional release in Square Enix's platform-and-territory schedule; later North American, European and PC dates remain separate milestones.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Square Enix — official platform and territory release schedule",
+          "url": "https://www.jp.square-enix.com/company/ja/news/2017/html/6adb0c6c019f216c3c537172483f6c4724646a8b.html"
+        }
+      ]
+    },
+    {
+      "id": "2017-twin-peaks-the-return-us-broadcast-premiere",
+      "workId": "twin-peaks-the-return-2017",
+      "title": "Twin Peaks: The Return — U.S. broadcast premiere",
+      "medium": "Television",
+      "subtype": "Limited event series broadcast premiere",
+      "originalReleaseDate": "2017-05-21",
+      "dateType": "broadcast_premiere",
+      "territory": "US",
+      "publisher": "Showtime",
+      "summary": "Two-part U.S. broadcast premiere. Showtime made parts 3 and 4 available immediately afterward through streaming/on-demand; those platform events are not merged into this broadcast milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Showtime / Paramount Press Express — premiere and streaming details",
+          "url": "https://www.paramountpressexpress.com/showtime/releases/?view=47197"
+        }
+      ]
+    },
+    {
+      "id": "2017-mister-miracle-1-us-comic-on-sale",
+      "workId": "mister-miracle-2017",
+      "title": "Mister Miracle #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-08-09",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "Debut issue of the 2017 Tom King and Mitch Gerads Mister Miracle series; distinct from the character's 1971 first appearance.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/mister-miracle-2017/mister-miracle-1"
+        }
+      ]
+    },
+    {
+      "id": "2017-pubg-pc-steam-early-access",
+      "workId": "pubg-2017",
+      "title": "PLAYERUNKNOWN'S BATTLEGROUNDS — PC Steam Early Access",
+      "medium": "Video Games",
+      "subtype": "PC Steam Early Access launch",
+      "originalReleaseDate": "2017-03-23",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC / Steam Early Access",
+      "publisher": "PUBG Corporation",
+      "summary": "Developer-published Steam announcement marks the start of PC Early Access; this is separate from the later PC 1.0 launch and Xbox Game Preview.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "PUBG developer — official Steam Early Access release announcement",
+          "url": "https://store.steampowered.com/oldnews/28345"
+        }
+      ]
+    },
+    {
+      "id": "2017-pubg-pc-1-0-launch",
+      "workId": "pubg-2017",
+      "title": "PLAYERUNKNOWN'S BATTLEGROUNDS — PC 1.0 launch",
+      "medium": "Video Games",
+      "subtype": "PC 1.0 full launch",
+      "originalReleaseDate": "2017-12-20",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC",
+      "publisher": "PUBG Corporation",
+      "summary": "Developer announcement marks the PC version's exit from Early Access and launch of version 1.0; this date is not applied to the later Xbox full release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "PUBG developer — official PC 1.0 launch announcement",
+          "url": "https://store.steampowered.com/news/posts/?appids=578080&enddate=1515651066&feed=steam_community_announcements"
+        }
+      ]
+    },
+    {
+      "id": "2017-cuphead-pc-steam-release",
+      "workId": "cuphead-2017",
+      "title": "Cuphead — PC / Steam release",
+      "medium": "Video Games",
+      "subtype": "PC Steam game release",
+      "originalReleaseDate": "2017-09-29",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC / Steam",
+      "publisher": "Studio MDHR",
+      "summary": "Studio MDHR's official Steam product listing records the PC release date; no territory is inferred from the store page.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Studio MDHR / Steam — official product release date",
+          "url": "https://store.steampowered.com/app/268910/Cuphead/"
+        }
+      ]
+    },
+    {
+      "id": "2017-fortnite-founder-early-access",
+      "workId": "fortnite-save-the-world-2017",
+      "title": "Fortnite — Founder Head Start access",
+      "medium": "Video Games",
+      "subtype": "Founder-only early access",
+      "originalReleaseDate": "2017-07-21",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "Fortnite / Save the World",
+      "publisher": "Epic Games",
+      "summary": "Epic confirmed Founders and invited Founder’s Pack recipients could begin playing on this date; the wider paid Early Access opening is a separate July 25 milestone.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Epic Games — The Early Access Season Has Begun",
+          "url": "https://www.fortnite.com/news/the-early-access-season-has-begun?lang=en-US"
+        }
+      ]
+    },
+    {
+      "id": "2017-fortnite-save-the-world-early-access",
+      "workId": "fortnite-save-the-world-2017",
+      "title": "Fortnite — wider Save the World Early Access",
+      "medium": "Video Games",
+      "subtype": "Paid Early Access launch",
+      "originalReleaseDate": "2017-07-25",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "Fortnite / Save the World",
+      "publisher": "Epic Games",
+      "summary": "Wider paid Early Access opening, distinct from the July 21 Founder Head Start access.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Epic Games — Build, Explore, Craft and Fight on July 25",
+          "url": "https://www.fortnite.com/news/build-explore-craft-and-fight-on-july-25?lang=en-US"
+        }
+      ]
+    },
+    {
+      "id": "2017-batman-white-knight-1-us-comic-on-sale",
+      "workId": "batman-white-knight-2017",
+      "title": "Batman: White Knight #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-10-04",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "Debut issue of Sean Murphy's seven-issue alternate-continuity miniseries; not a Red Hood publication-spine entry.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/batman-white-knight-2017/batman-white-knight-1"
+        }
+      ]
+    },
+    {
+      "id": "2007-bioshock-pc-steam-release",
+      "workId": "bioshock-2007",
+      "title": "BioShock — PC / Steam release",
+      "medium": "Video Games",
+      "subtype": "PC Steam game release",
+      "originalReleaseDate": "2007-08-21",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC / Steam",
+      "publisher": "2K",
+      "summary": "Official 2K/Steam product release marker. The Steam listing does not itself specify a territory, so none is inferred.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "2K Games — official E3 product availability announcement",
+          "url": "https://ir.take2games.com/static-files/aa5f58df-bcb9-45be-bfb6-3909c852c397#page=1"
+        },
+        {
+          "label": "2K / Steam — official product release date",
+          "url": "https://store.steampowered.com/app/7670/"
+        }
+      ]
+    },
+    {
+      "id": "2007-team-fortress-2-pc-steam-release",
+      "workId": "team-fortress-2-2007",
+      "title": "Team Fortress 2 — PC / Steam release",
+      "medium": "Video Games",
+      "subtype": "PC Steam game release",
+      "originalReleaseDate": "2007-10-10",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC / Steam",
+      "publisher": "Valve",
+      "summary": "Valve's official Steam store lists October 10, 2007 as the release date; territory is not inferred.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Valve / Steam — official product release date",
+          "url": "https://store.steampowered.com/app/440/Team_Fortress_2/"
+        }
+      ]
+    },
+    {
+      "id": "2007-call-of-duty-4-us-retail-release",
+      "workId": "call-of-duty-4-modern-warfare-2007",
+      "title": "Call of Duty 4: Modern Warfare",
+      "medium": "Video Games",
+      "subtype": "U.S. retail release",
+      "originalReleaseDate": "2007-11-06",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Multi-platform",
+      "publisher": "Activision",
+      "summary": "Activision's November 6 announcement says the game was available at retail outlets nationwide; the record follows the publisher's dated availability statement.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Activision — official release announcement",
+          "url": "https://investor.activision.com/news-releases/news-release-details/call-dutyr-4-modern-warfaretm-now-available"
+        }
+      ]
+    },
+    {
+      "id": "2007-uncharted-drakes-fortune-north-american-release",
+      "workId": "uncharted-drakes-fortune-2007",
+      "title": "Uncharted: Drake's Fortune",
+      "medium": "Video Games",
+      "subtype": "North American PlayStation 3 release",
+      "originalReleaseDate": "2007-11-19",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "PlayStation 3",
+      "publisher": "Sony Computer Entertainment",
+      "summary": "Sony's announcement confirms immediate North American availability on November 19; later Japan and Europe dates remain separate.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Sony Computer Entertainment America — immediate North American availability",
+          "url": "https://sony.mediaroom.com/2007-11-19-Uncharted-Drakes-Fortune-Exclusive-to-PLAYSTATION-3-Puts-Next-Generation-Gaming-on-the-Map-This-2007-Holiday-Season"
+        },
+        {
+          "label": "PlayStation Blog — November 19 launch date",
+          "url": "https://blog.playstation.com/2007/11/12/uncharted-drakes-fortune-launch-date-november-19th/"
+        }
+      ]
+    },
+    {
+      "id": "2007-super-mario-galaxy-us-release",
+      "workId": "super-mario-galaxy-2007",
+      "title": "Super Mario Galaxy",
+      "medium": "Video Games",
+      "subtype": "Wii game release",
+      "originalReleaseDate": "2007-11-12",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Wii",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official U.S. Mario history lists November 12, 2007 for the Wii release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official Mario history",
+          "url": "https://www.nintendo.com/us/explore/characters/mario/history/"
+        }
+      ]
+    },
+    {
+      "id": "2007-crysis-pc-release",
+      "workId": "crysis-2007",
+      "title": "Crysis — PC release",
+      "medium": "Video Games",
+      "subtype": "PC game release",
+      "originalReleaseDate": "2007-11-16",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC",
+      "publisher": "Electronic Arts",
+      "summary": "EA's official product page lists November 16, 2007 as the release date; no territory is inferred from the page.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Electronic Arts — official Crysis product page and release date",
+          "url": "https://www.ea.com/games/crysis/crysis"
+        }
+      ]
+    },
+    {
+      "id": "2007-assassins-creed-original-game-launch",
+      "workId": "assassins-creed-2007",
+      "title": "Assassin's Creed — original game launch",
+      "medium": "Video Games",
+      "subtype": "Original game launch",
+      "originalReleaseDate": "2007-11-13",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "Console release",
+      "publisher": "Ubisoft",
+      "summary": "Ubisoft's official 15th-anniversary retrospective confirms the franchise began with the original Assassin's Creed launch on November 13, 2007; the retrospective does not specify a single territory.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Ubisoft — official 15th-anniversary retrospective",
+          "url": "https://news.ubisoft.com/en-gb/article/4e9KdRlYOzhkqT6iGahh5E/assassins-creed-kicks-off-15th-anniversary-celebration-with-assassins-creed-origins-update-and-free-weekend"
+        }
+      ]
+    },
+    {
+      "id": "2007-zodiac-us-theatrical-release",
+      "workId": "zodiac-2007",
+      "title": "Zodiac",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2007-03-02",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Paramount Pictures / Warner Bros. Pictures",
+      "summary": "AFI's institutional film record lists March 2, 2007 as the U.S. release date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "AFI — Zodiac release date and U.S. country record",
+          "url": "https://watch.afi.com/movie/zodiac"
+        },
+        {
+          "label": "AFI Catalog — production and premiere record",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/64556"
+        }
+      ]
+    },
+    {
+      "id": "2007-simpsons-movie-au-nz-theatrical-release",
+      "workId": "the-simpsons-movie-2007",
+      "title": "The Simpsons Movie — Australia / New Zealand theatrical release",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2007-07-27",
+      "dateType": "wide_theatrical",
+      "territory": "MULTI_REGION",
+      "publisher": "20th Century Fox",
+      "summary": "The official 20th Century Studios Family Australia/New Zealand page lists July 27, 2007 as the regional release date; this entry records that regional listing, not a worldwide release claim.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "20th Century Studios Family Australia / New Zealand — release date",
+          "url": "https://family.20thcenturystudios.com.au/movies/the-simpsons-movie"
+        }
+      ]
     }
   ]
 }
