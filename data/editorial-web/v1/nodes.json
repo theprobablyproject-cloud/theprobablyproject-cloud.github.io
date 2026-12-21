@@ -1562,7 +1562,9 @@
       ],
       "relatedNodeIds": [
         "ewn_cb20261220000007",
-        "ewn_20261220lwfranchise01"
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261221000010",
+        "ewn_cb20261221000011"
       ]
     },
     {
@@ -1695,7 +1697,9 @@
       ],
       "relatedNodeIds": [
         "ewn_20261220000002",
-        "ewn_cb20261220000007"
+        "ewn_cb20261220000007",
+        "ewn_cb20261221000010",
+        "ewn_cb20261221000011"
       ]
     },
     {
@@ -1774,6 +1778,31 @@
       ],
       "relatedNodeIds": [
         "ewn_cb20261221000009"
+      ]
+    },
+    {
+      "id": "ewn_cb20261221000011",
+      "name": "Nae Serizawa",
+      "nodeType": "Person",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/nae-serizawa.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Nae Serizawa is the manga artist credited as illustrator of The Legendary Witch Is Reborn as an Oppressed Princess, Volume 1. Titan Comics also lists Serizawa as artist on the subsequent volume; original character designs are separately credited to Kuroyuki.",
+      "descriptionSourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382",
+        "https://www.penguinrandomhouse.com/books/840688/the-legendary-witch-is-reborn-as-an-oppressed-princess-vol1-by-written-by-touko-amekawa/9781787749382/",
+        "https://titan-comics.com/manga/2588-the-legendary-witch-is-reborn-as-an-oppressed-prin/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220lwfranchise01",
+        "ewn_20261220000002",
+        "ewn_cb20261221000010"
       ]
     }
   ]
