@@ -1,1 +1,278 @@
-{"schemaVersion":"1.0","dataset":"TPP Anniversary Calendar","status":"RESEARCH_PIPELINE_ESTABLISHED","priorityDecades":[10,20,30,40,50],"primaryPriorities":[10,20],"researchTargets":[{"years":10,"sourceYear":2017,"targetYear":2027,"priority":"PRIMARY"},{"years":20,"sourceYear":2007,"targetYear":2027,"priority":"PRIMARY"},{"years":30,"sourceYear":1997,"targetYear":2027,"priority":"SELECTIVE"},{"years":40,"sourceYear":1987,"targetYear":2027,"priority":"SELECTIVE"},{"years":50,"sourceYear":1977,"targetYear":2027,"priority":"SELECTIVE"}],"records":[]}
+{
+  "schemaVersion": "1.0",
+  "dataset": "TPP Anniversary Calendar",
+  "status": "RESEARCH_PIPELINE_ESTABLISHED",
+  "priorityDecades": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "primaryPriorities": [
+    10,
+    20
+  ],
+  "researchTargets": [
+    {
+      "years": 10,
+      "sourceYear": 2017,
+      "targetYear": 2027,
+      "priority": "PRIMARY"
+    },
+    {
+      "years": 20,
+      "sourceYear": 2007,
+      "targetYear": 2027,
+      "priority": "PRIMARY"
+    },
+    {
+      "years": 30,
+      "sourceYear": 1997,
+      "targetYear": 2027,
+      "priority": "SELECTIVE"
+    },
+    {
+      "years": 40,
+      "sourceYear": 1987,
+      "targetYear": 2027,
+      "priority": "SELECTIVE"
+    },
+    {
+      "years": 50,
+      "sourceYear": 1977,
+      "targetYear": 2027,
+      "priority": "SELECTIVE"
+    }
+  ],
+  "records": [
+    {
+      "id": "2017-the-wild-storm-1-us-comic-on-sale",
+      "workId": "the-wild-storm-2017",
+      "title": "The Wild Storm #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-02-15",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "Debut issue of Warren Ellis and Jon Davis-Hunt's 2017 WildStorm relaunch.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/the-wild-storm-2017/the-wild-storm-1"
+        }
+      ]
+    },
+    {
+      "id": "2017-wildstorm-michael-cray-1-us-comic-on-sale",
+      "workId": "wildstorm-michael-cray-2017",
+      "title": "WildStorm: Michael Cray #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-10-11",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "First issue of the 2017 Michael Cray solo spinoff series.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/wildstorm-michael-cray-2017/wildstorm-michael-cray-1"
+        }
+      ]
+    },
+    {
+      "id": "2017-red-hood-and-the-outlaws-6-us-comic-on-sale",
+      "workId": "red-hood-and-the-outlaws-2016",
+      "title": "Red Hood and the Outlaws #6",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-01-11",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "Final issue of the opening Dark Trinity arc; DC lists its U.S. on-sale date as January 11, 2017.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and on-sale date",
+          "url": "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-6"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Existing TPP Editorial Web issue record",
+          "href": "https://app.notion.com/p/42426e12f4ec81b3b90ae57a4bab676f"
+        }
+      ]
+    },
+    {
+      "id": "2017-red-hood-and-the-outlaws-16-us-comic-on-sale",
+      "workId": "red-hood-and-the-outlaws-2016",
+      "title": "Red Hood and the Outlaws #16",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-11-08",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "Issue #16; the 2017 U.S. on-sale date is distinct from its later January 2018 cover date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and on-sale date",
+          "url": "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-16"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Existing TPP Editorial Web issue record",
+          "href": "https://app.notion.com/p/42426e12f4ec8143845dc6825266a3d2"
+        }
+      ]
+    },
+    {
+      "id": "2017-red-hood-and-the-outlaws-17-us-comic-on-sale",
+      "workId": "red-hood-and-the-outlaws-2016",
+      "title": "Red Hood and the Outlaws #17",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-12-13",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "summary": "Issue #17; its February 2018 cover date does not change the December 13, 2017 U.S. on-sale cohort.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and on-sale date",
+          "url": "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-17"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Existing TPP Editorial Web issue record",
+          "href": "https://app.notion.com/p/42426e12f4ec812e8014db7cf0651087"
+        }
+      ]
+    },
+    {
+      "id": "2007-ratatouille-us-theatrical-release",
+      "workId": "ratatouille-2007",
+      "title": "Ratatouille",
+      "medium": "Movies",
+      "subtype": "Animated feature film",
+      "originalReleaseDate": "2007-06-29",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Pixar / Walt Disney Pictures",
+      "summary": "U.S. theatrical release of Pixar's animated feature; its Los Angeles world premiere was a separate event on June 22, 2007.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Disney Movies — release date",
+          "url": "https://movies.disney.com/ratatouille/"
+        },
+        {
+          "label": "AFI Catalog — release and premiere dates",
+          "url": "https://catalog.afi.com/Film/55185-RATATOUILLE"
+        },
+        {
+          "label": "Pixar — 2007 release chronology",
+          "url": "https://www.pixar.com/our-story"
+        }
+      ]
+    },
+    {
+      "id": "2007-halo-3-multi-region-game-release",
+      "workId": "halo-3-2007",
+      "title": "Halo 3",
+      "medium": "Video Games",
+      "subtype": "Xbox 360 game release",
+      "originalReleaseDate": "2007-09-25",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Xbox 360",
+      "publisher": "Microsoft Game Studios",
+      "summary": "Microsoft announced the worldwide launch beginning September 25, 2007; its announcement separately notes Europe began September 26.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Microsoft — worldwide release announcement",
+          "url": "https://news.microsoft.com/source/2007/05/15/halo-3-to-make-entertainment-history-on-sept-25/"
+        },
+        {
+          "label": "Xbox Wire — September 25 release date",
+          "url": "https://news.xbox.com/en-us/2007/05/16/halo-3-coming-september25th/"
+        }
+      ]
+    },
+    {
+      "id": "2007-portal-steam-pc-game-release",
+      "workId": "portal-2007",
+      "title": "Portal",
+      "medium": "Video Games",
+      "subtype": "PC / Steam game release",
+      "originalReleaseDate": "2007-10-10",
+      "dateType": "game_release",
+      "territory": "UNKNOWN",
+      "platform": "PC / Steam",
+      "publisher": "Valve",
+      "summary": "Valve's official Steam store lists October 10, 2007 as the game's release date; territory is not inferred from the store listing.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Valve / Steam — official store release date",
+          "url": "https://store.steampowered.com/app/400/Portal/"
+        }
+      ]
+    },
+    {
+      "id": "2007-mass-effect-north-american-game-release",
+      "workId": "mass-effect-2007",
+      "title": "Mass Effect",
+      "medium": "Video Games",
+      "subtype": "Xbox 360 retail release",
+      "originalReleaseDate": "2007-11-20",
+      "dateType": "game_release",
+      "territory": "MULTI_REGION",
+      "platform": "Xbox 360",
+      "publisher": "Microsoft Game Studios / BioWare",
+      "summary": "Microsoft's launch announcement confirms retail availability in North America on November 20, 2007; worldwide rollout is described separately without a country-by-country date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Microsoft — North American launch announcement",
+          "url": "https://news.microsoft.com/source/2007/11/20/gamer-excitement-reaches-galactic-proportions-as-mass-effect-touches-down-today-on-retail-shelves-in-north-america/"
+        }
+      ]
+    },
+    {
+      "id": "2007-iphone-us-product-launch",
+      "workId": "iphone-first-generation-2007",
+      "title": "Original iPhone U.S. launch",
+      "medium": "Entertainment Technology",
+      "subtype": "First-generation mobile phone product launch",
+      "originalReleaseDate": "2007-06-29",
+      "dateType": "product_launch",
+      "territory": "US",
+      "platform": "Apple iPhone (first generation)",
+      "publisher": "Apple",
+      "summary": "The first-generation iPhone went on sale in the United States on June 29, 2007; this records the U.S. product launch, not later international availability.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Newsroom — U.S. retail launch",
+          "url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/"
+        },
+        {
+          "label": "Apple Newsroom — product availability",
+          "url": "https://www.apple.com/newsroom/2007/06/26Apple-and-AT-T-Announce-iTunes-Activation-and-Sync-for-iPhone/"
+        }
+      ]
+    }
+  ]
+}
