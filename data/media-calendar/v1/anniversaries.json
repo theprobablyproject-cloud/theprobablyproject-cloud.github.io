@@ -1344,6 +1344,303 @@
           "url": "https://www.nintendo.co.jp/ir/pdf/2008/080125e.pdf"
         }
       ]
+    },
+    {
+      "id": "2016-assassins-creed-us-theatrical-release",
+      "workId": "assassins-creed-film-2016",
+      "title": "Assassin’s Creed",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "20th Century Fox",
+      "summary": "U.S. theatrical release of the film adaptation of Ubisoft’s video-game franchise, starring Michael Fassbender. This records the U.S. theatrical date, not an earlier premiere or another territory’s release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "IMDb — release information",
+          "url": "https://www.imdb.com/title/tt2094766/"
+        },
+        {
+          "label": "Box Office Mojo — release information",
+          "url": "https://www.boxofficemojo.com/title/tt2094766/"
+        }
+      ]
+    },
+    {
+      "id": "2016-sing-us-theatrical-release",
+      "workId": "sing-2016",
+      "title": "Sing",
+      "medium": "Movies",
+      "subtype": "Animated feature film theatrical release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Universal Pictures / Illumination",
+      "summary": "U.S. theatrical release of Illumination’s animated musical comedy. The anniversary entry preserves the U.S. theatrical date and does not conflate it with international release dates.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Box Office Mojo — release information",
+          "url": "https://www.boxofficemojo.com/title/tt3470600/"
+        }
+      ]
+    },
+    {
+      "id": "2016-passengers-us-theatrical-release",
+      "workId": "passengers-2016",
+      "title": "Passengers",
+      "medium": "Movies",
+      "subtype": "Science-fiction feature film theatrical release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "wide_theatrical",
+      "territory": "US",
+      "publisher": "Columbia Pictures",
+      "summary": "U.S. theatrical release of the science-fiction film starring Jennifer Lawrence and Chris Pratt. This records the U.S. theatrical date rather than a festival or international release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Box Office Mojo — release information",
+          "url": "https://www.boxofficemojo.com/title/tt1355644/"
+        }
+      ]
+    },
+    {
+      "id": "2016-geometry-dash-world-ios-release",
+      "workId": "geometry-dash-world-2016",
+      "title": "Geometry Dash World",
+      "medium": "Video Games",
+      "subtype": "iOS game release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "iOS",
+      "publisher": "RobTop Games",
+      "summary": "Initial iOS release of the rhythm-platform game. This entry is specifically the iOS milestone; Android availability may have a different date.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple App Store — Geometry Dash World",
+          "url": "https://apps.apple.com/us/app/geometry-dash-world/id1112307917"
+        }
+      ]
+    },
+    {
+      "id": "2016-angry-birds-blast-ios-release",
+      "workId": "angry-birds-blast-2016",
+      "title": "Angry Birds Blast",
+      "medium": "Video Games",
+      "subtype": "iOS game release",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "iOS",
+      "publisher": "Rovio Entertainment",
+      "summary": "Initial iOS release of Rovio’s Angry Birds puzzle game. This is the iOS release milestone; Rovio’s worldwide-launch announcement followed on December 22, 2016.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Rovio — official website and release information",
+          "url": "https://www.rovio.com/"
+        }
+      ]
+    },
+    {
+      "id": "2016-sairento-vr-windows-early-access",
+      "workId": "sairento-vr-2016",
+      "title": "Sairento VR (Early Access)",
+      "medium": "Video Games",
+      "subtype": "Windows Early Access launch",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "early_access_release",
+      "territory": "UNKNOWN",
+      "platform": "Windows PC / Steam",
+      "publisher": "Mixed Realms",
+      "summary": "Windows Early Access launch of the cyber-ninja VR action game. This marks the Early Access release only, not the full release, which followed in 2018.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Steam — Sairento VR",
+          "url": "https://store.steampowered.com/app/555880/Sairento_VR/"
+        }
+      ]
+    },
+    {
+      "id": "2016-smap-25-years-album-release",
+      "workId": "smap-25-years-2016",
+      "title": "SMAP 25 YEARS",
+      "medium": "Music",
+      "subtype": "Three-disc greatest-hits compilation",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "album_release",
+      "territory": "JP",
+      "publisher": "Victor Entertainment",
+      "creator": "SMAP",
+      "summary": "Three-disc retrospective compilation marking 25 years of SMAP. A major Japanese pop release whose later recognition included a place among Japan’s 2016 million-selling albums.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "STARTO — official discography",
+          "url": "https://starto.jp/s/p/discography/VICL-64693_5?lang=en"
+        },
+        {
+          "label": "Victor Entertainment — official discography",
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A002763/VICL-64696.html"
+        },
+        {
+          "label": "RIAJ — 2016 million-selling titles",
+          "url": "https://adm.riaj.or.jp/sites/default/files/2025-06/RIAJ2017E.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "id": "2016-dempagumi-wwdbest-album-release",
+      "workId": "dempagumi-wwdbest-2016",
+      "title": "Dempagumi.inc — WWDBEST 〜電波良好！〜",
+      "medium": "Music",
+      "subtype": "Three-disc best-of album",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "album_release",
+      "territory": "JP",
+      "publisher": "TOY’S FACTORY",
+      "creator": "Dempagumi.inc",
+      "summary": "Three-disc best-of album from Dempagumi.inc, a group closely associated with Akihabara idol culture and the wider anime, games, and otaku scene.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Dempagumi.inc — official discography",
+          "url": "https://dempagumi.tokyo/discography/tfcc-86580/"
+        },
+        {
+          "label": "TOY’S FACTORY — official discography",
+          "url": "https://www.toysfactory.co.jp/sp/artist/dempagumi/disco/1614"
+        },
+        {
+          "label": "Dempagumi.inc — official artist profile",
+          "url": "https://dempagumi.tokyo/profile/english/"
+        }
+      ]
+    },
+    {
+      "id": "2016-quartet-night-gods-star-single-release",
+      "workId": "quartet-night-gods-star-2016",
+      "title": "QUARTET NIGHT — God’s S.T.A.R.",
+      "medium": "Music",
+      "subtype": "Anime-related single / four-track CD",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "single_release",
+      "territory": "JP",
+      "publisher": "King Records",
+      "creator": "QUARTET NIGHT",
+      "summary": "Four-track CD single from the fictional idol unit QUARTET NIGHT in the Uta no Prince-sama franchise, connecting anime, character music, and Japanese pop.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "CDJapan — release listing",
+          "url": "https://www.cdjapan.co.jp/product/KICM-3318"
+        },
+        {
+          "label": "Apple Music — album listing",
+          "url": "https://music.apple.com/us/album/gods-s-t-a-r/1182850806?i=1182851082"
+        },
+        {
+          "label": "King Records — official music video",
+          "url": "https://www.youtube.com/watch?v=LPxFvmrmyl0"
+        }
+      ]
+    },
+    {
+      "id": "2016-batman-13-us-comic-on-sale",
+      "workId": "batman-2016",
+      "title": "Batman #13",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Tom King; Mikel Janín",
+      "summary": "U.S. on-sale date for Batman #13, written by Tom King with art by Mikel Janín. The issue concludes the “I Am Suicide” storyline involving Batman, Bane, and Psycho-Pirate.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — official issue page",
+          "url": "https://www.dc.com/comics/batman-2016/batman-13"
+        },
+        {
+          "label": "Graphic Policy — December 21, 2016 new releases",
+          "url": "https://graphicpolicy.com/2016/12/20/new-releases-12212016/"
+        }
+      ]
+    },
+    {
+      "id": "2016-justice-league-vs-suicide-squad-1-us-comic-on-sale",
+      "workId": "justice-league-vs-suicide-squad-2016",
+      "title": "Justice League vs. Suicide Squad #1",
+      "medium": "Comics",
+      "subtype": "Crossover event — single issue",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Joshua Williamson; Jason Fabok",
+      "summary": "U.S. on-sale date for the opening issue of DC Rebirth’s Justice League vs. Suicide Squad crossover event, written by Joshua Williamson with art by Jason Fabok.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — official issue page",
+          "url": "https://www.dc.com/comics/justice-league-vs-suicide-squad-2016/justice-league-vs-suicide-squad-1"
+        }
+      ]
+    },
+    {
+      "id": "2016-black-hammer-6-us-comic-on-sale",
+      "workId": "black-hammer-2016",
+      "title": "Black Hammer #6",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "Dark Horse Comics",
+      "creator": "Jeff Lemire; Dean Ormston; Dave Stewart",
+      "summary": "U.S. on-sale date for Black Hammer #6, written by Jeff Lemire, illustrated by Dean Ormston, and colored by Dave Stewart. The issue explores Madame Dragonfly and the Cabin of Horrors.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Grand Comics Database — issue record",
+          "url": "https://www.comics.org/issue/1660697/"
+        },
+        {
+          "label": "GoCollect — Dark Horse December 2016 solicitations",
+          "url": "https://gocollect.com/blog/dark-horse-december-2016-solicitations"
+        }
+      ]
+    },
+    {
+      "id": "2016-gamora-1-us-comic-on-sale",
+      "workId": "gamora-2016",
+      "title": "Gamora #1",
+      "medium": "Comics",
+      "subtype": "First issue — solo ongoing series",
+      "originalReleaseDate": "2016-12-21",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "Marvel Comics",
+      "creator": "Nicole Perlman; Marco Checchetto; Esad Ribić (cover)",
+      "summary": "U.S. on-sale date for the first issue of Gamora’s solo ongoing series, written by Nicole Perlman with art by Marco Checchetto and a cover by Esad Ribić.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "AIPT — Marvel preview and release details",
+          "url": "https://aiptcomics.com/2016/11/18/marvel-preview-gamora-1/"
+        },
+        {
+          "label": "Graphic Policy — issue preview",
+          "url": "https://graphicpolicy.com/2016/12/19/preview-gamora-1/"
+        }
+      ]
     }
   ]
 }
