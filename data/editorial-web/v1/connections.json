@@ -2119,6 +2119,54 @@
       ],
       "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210029",
+      "from": "ewn_d127dcb6ea547235",
+      "to": "ewn_f2577dcacb49fcc7",
+      "label": "Mister Miracle (Scott Free) — Character of — DC Comics",
+      "relationshipType": "Character of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/characters/mister-miracle"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210030",
+      "from": "ewn_fd5f3ba9c9eded69",
+      "to": "ewn_f2577dcacb49fcc7",
+      "label": "Joe Quesada — Artist for — DC Comics",
+      "relationshipType": "Artist for",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/talent/joe-quesada"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_repair202612210031",
+      "from": "ewn_fd5f3ba9c9eded69",
+      "to": "ewn_d094d2561a73e3e3",
+      "label": "Joe Quesada — Artist on — Batman: Sword of Azrael (1992)",
+      "relationshipType": "Artist on",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://www.dc.com/talent/joe-quesada"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ],
   "schemaVersion": "1.0.0"
