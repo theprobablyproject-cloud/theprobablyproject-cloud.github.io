@@ -1559,6 +1559,10 @@
       "descriptionSourceUrls": [
         "https://prhcomics.com/book/?isbn=9781787749382",
         "https://www.penguinrandomhouse.com/books/840688/the-legendary-witch-is-reborn-as-an-oppressed-princess-vol1-by-written-by-touko-amekawa/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261220000007",
+        "ewn_20261220lwfranchise01"
       ]
     },
     {
@@ -1670,6 +1674,28 @@
       "relatedNodeIds": [
         "ewn_20261220000002",
         "ewn_20261220lwfranchise01"
+      ]
+    },
+    {
+      "id": "ewn_20261220lwfranchise01",
+      "name": "The Legendary Witch Is Reborn as an Oppressed Princess",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics / Manga",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/legendary-witch-oppressed-princess-franchise.html",
+      "identityNature": "Fictional / Series & Franchise",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-20",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "A fantasy and reincarnation property by Touko Amekawa, with an original light-novel series and a manga adaptation illustrated by Nae Serizawa. This franchise-level record distinguishes the property from the individual English-language Titan Manga Volume 1 publication.",
+      "descriptionSourceUrls": [
+        "https://j-novel.club/series/the-legendary-witch-is-reborn-as-an-oppressed-princess",
+        "https://prhcomics.com/book/?isbn=9781787749382"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261220000002",
+        "ewn_cb20261220000007"
       ]
     }
   ]
