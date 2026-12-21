@@ -2841,32 +2841,40 @@
       },
       "recordType": "Organization",
       "title": "The Illuminerdi",
-      "summary": "The Illuminerdi is a digital entertainment-news outlet covering geek and pop culture, including television, movies, video games and related fandom subjects. Its historical public record includes website articles, podcasting and video programming; legal identity and current operating status remain unverified.",
+      "summary": "An entertainment-news and pop-culture media outlet with documented website, podcast, and video-channel activity. Its public profile describes coverage spanning television, movies, video games, and related fandom subjects.",
       "canonicalRoute": "/nodes/the-illuminerdi.html",
       "subjectIds": [
         "ewn_cb20261221000021"
       ],
-      "aliases": [],
+      "aliases": [
+        "theilluminerdi.com",
+        "TheIlluminerdi"
+      ],
       "medium": [
-        "Entertainment News",
+        "Entertainment Journalism",
         "Film & Television",
         "Comics",
         "Video Games",
-        "Anime",
-        "Fandom Culture"
+        "Pop Culture",
+        "Podcast",
+        "Digital Media"
       ],
       "date": null,
       "dateType": "",
       "tags": [
-        "Entertainment Media",
-        "Digital Publication",
+        "Organization",
+        "Media & Journalism",
         "Entertainment News",
-        "Pop Culture"
+        "Digital Publication",
+        "Pop Culture",
+        "Podcast",
+        "Video"
       ],
-      "publicationStatus": "Published Editorial Web node · identity verified; broader research partially verified",
+      "publicationStatus": "Published Editorial Web node",
       "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_cb20261221000021",
+        "canonicalUrl": "https://www.linkedin.com/company/theilluminerdi",
         "sourceUrls": [
           "https://www.linkedin.com/company/theilluminerdi",
           "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
@@ -2880,7 +2888,9 @@
           "https://prowly.com/profiles/journalists/bryce-west",
           "https://muckrack.com/brandon-wm/articles"
         ],
-        "relatedEditorialNodes": []
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000021"
+        ]
       }
     }
   ]
