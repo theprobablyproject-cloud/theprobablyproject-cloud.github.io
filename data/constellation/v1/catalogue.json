@@ -2069,7 +2069,9 @@
       "title": "Denys Cowan — portrait by Gage Skidmore",
       "summary": "Portrait of comic-book artist Denys Cowan by photographer Gage Skidmore. The image is linked to The Probably Project’s Denys Cowan feature, which is scheduled for an image update. Photographer credit: Gage Skidmore.",
       "canonicalRoute": "/image-vault.html#gage-denys-cowan",
-      "subjectIds": [],
+      "subjectIds": [
+        "ewn_cb20261214000007"
+      ],
       "aliases": [],
       "medium": [
         "Image",
@@ -2088,6 +2090,42 @@
         "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
         "rightsBasis": "Gage Skidmore's affirmative permission for the identified Denys Cowan photograph is recorded in the master Image Vault catalog and email thread dated 2 December 2026; photographer credit retained.",
         "relatedStory": "/stories/denys-cowan-artistry.html"
+      }
+    },
+    {
+      "id": "node:ewn_cb20261214000007",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cb20261214000007"
+      },
+      "recordType": "Node",
+      "title": "Denys Cowan",
+      "summary": "Comic-book artist, illustrator, animation producer and Milestone Media co-founder. Selected credits include The Question, Hardware, Static, Static Shock and The Boondocks; the profile distinguishes his documented roles from original-creator claims.",
+      "canonicalRoute": "/nodes/denys-cowan.html",
+      "subjectIds": [
+        "ewn_cb20261214000007"
+      ],
+      "aliases": [],
+      "medium": [
+        "Comics",
+        "Animation"
+      ],
+      "date": "2026-12-14",
+      "dateType": "last-verified",
+      "tags": [
+        "Comics Creator",
+        "Milestone Media"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.denyscowanart.com/about/",
+        "sourceUrls": [
+          "https://www.denyscowanart.com/about/",
+          "https://www.dc.com/talent/denys-cowan",
+          "https://www.ubcpress.ca/conversations-with-denys-cowan"
+        ],
+        "sourceRoute": "/nodes/denys-cowan.html"
       }
     }
   ]
