@@ -2199,6 +2199,38 @@
       ],
       "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_cb20261221000001",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_e1a476479757bea6",
+      "label": "Moving Beyond the Bat — References — Bruce Wayne / Batman",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_cb20261221000002",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_4f8736568d60475a",
+      "label": "Moving Beyond the Bat — References — Jason Todd",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ],
   "schemaVersion": "1.0.0"
