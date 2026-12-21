@@ -25,3 +25,30 @@ main{min-height:65vh}.breadcrumbs{padding:1.1rem var(--gutter) 0;max-width:var(-
 .button,.pathfinder-form button{background:#60309e;border-color:#60309e;color:#fff5e5}
 .button-secondary{background:transparent;color:#f0e5d1;border-color:#cbbba3}
 .button:hover,.pathfinder-form button:hover{background:#c5aaf4;color:#19161f;border-color:#c5aaf4}
+
+
+/* Omega visual refinement — dark royal-purple editorial and calendar text. */
+body[data-page="stories"] .directory-panel > .page-deck,
+body[data-page="image-vault"] .vault-intro > p,
+body[data-page="services"] .services-intro > .eyebrow,
+body[data-page="services"] .services-intro > h2,
+body[data-page="services"] .services-intro > p {
+  color: var(--omega-royal-purple);
+}
+
+/* Keep the services hero copy legible against its existing charcoal background. */
+body[data-page="services"] .page-hero .page-deck {
+  color: var(--omega-lavender);
+}
+
+/* Media Calendar search and filter labels, values, and prompts. */
+body[data-page="calendar"] .calendar-controls label,
+body[data-page="calendar"] .calendar-controls input,
+body[data-page="calendar"] .calendar-controls select,
+body[data-page="calendar"] .calendar-controls select option {
+  color: var(--omega-royal-purple);
+}
+body[data-page="calendar"] .calendar-controls input::placeholder {
+  color: var(--omega-royal-purple);
+  opacity: .78;
+}
