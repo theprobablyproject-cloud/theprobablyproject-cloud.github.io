@@ -1,0 +1,1567 @@
+{
+  "records": [
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_e318c5016f451fc2",
+      "id": "ewc_0a231328c111521a",
+      "label": "Andrea Degener — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_f7adea6542dbc9e1",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_2d050f4c09507137"
+      ],
+      "sourceUrls": [
+        "https://library.washu.edu/directory/page/3/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_d094d2561a73e3e3",
+      "id": "ewc_ae2ab30acda7a178",
+      "label": "Batman: Sword of Azrael (1992) — published by — DC Comics",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Published by",
+      "status": "Active",
+      "to": "ewn_f2577dcacb49fcc7",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_5da841c4b1c0c14e"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/graphic-novels/batman-sword-of-azrael-1992/batman-sword-of-azrael"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "from": "ewn_cef09c724f9843a6",
+      "id": "ewc_867fb4398ceeafb7",
+      "label": "Chuck Dixon — writer on → Richard Dragon (DC, 2004 series)",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_00b9183eb40c258b",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_7dca3fbf0b494d39",
+        "ewe_62eb2d0c31303bf7"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/comics/richard-dragon-2004/richard-dragon-7",
+        "https://www.dc.com/comics/richard-dragon-2004/richard-dragon-11"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "from": "ewn_cef09c724f9843a6",
+      "id": "ewc_7f741907961ee188",
+      "label": "Chuck Dixon — writer on → Robin (DC, 1991 series)",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_aa9a23c715028fdf",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d02975b0ff63f918",
+        "ewe_8d8387af62a583c0",
+        "ewe_715d0f4b55726bdf"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/49452/",
+        "https://www.comics.org/issue/49570/",
+        "https://comicbookhistorians.com/chuck-dixon-crime-comics-writer-with-alex-grand-jim-thompson/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "from": "ewn_cef09c724f9843a6",
+      "id": "ewc_9942df6d93b620d7",
+      "label": "Chuck Dixon — writer on → Robin (DC, 1993 series)",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_0316bb7d0f4671c4",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d94cc682b8e75dd2"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/59359/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "from": "ewn_cef09c724f9843a6",
+      "id": "ewc_f6c1077dd47b030e",
+      "label": "Chuck Dixon — writer on → Robin II: The Joker's Wild #2",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_347376d192743f04",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_6f075710ecfe93e4"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/1635695/"
+      ]
+    },
+    {
+      "id": "ewc_a3026bf0159b4feb",
+      "label": "Chuck Dixon — wrote → The French Baron",
+      "from": "ewn_cef09c724f9843a6",
+      "to": "ewn_9c1c4a734802433a",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_52fdbdad33b7480b",
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.frenchbaron.com/",
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_ba06cb6a5a23bef4",
+      "label": "Crew United lists Jean-François Cavelier as Associate Producer on → Wonders of the Sea (2017)",
+      "relationshipType": "Source-attributed credit",
+      "direction": "from_to",
+      "from": "ewn_1761c9545c50d920",
+      "to": "ewn_adeb6490072d2d37",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_7ca0ee12707ef997"
+      ],
+      "sourceUrls": [
+        "https://www.crew-united.com/en/Wonders-of-the-Sea-3D__254537.html"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_a2919fe161ee1549",
+      "id": "ewc_ddd5c050c4e7009f",
+      "label": "David S. Carter — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_f747b32298a4db7b",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_e4a0782de9e339da"
+      ],
+      "sourceUrls": [
+        "https://www.lib.umich.edu/users/superman/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_b8a90ee6a1a449fb",
+      "id": "ewc_72e19503db570130",
+      "label": "Deathblow (1993 series) → features → Michael Cray / Deathblow",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Features",
+      "status": "Active",
+      "to": "ewn_cf4fb4574fb535b9",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_9d0d339cb3e220fd"
+      ],
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/deathblow-1993-1/f6f3b5ba-0af7-4b2e-a31f-e500b683d41a/cc-spotlight-jim-lee"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_6a2e372e058336b3",
+      "id": "ewc_89e8fff9ccceae61",
+      "label": "Deathblow (2006 series) → features → Michael Cray / Deathblow",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Features",
+      "status": "Active",
+      "to": "ewn_cf4fb4574fb535b9",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_cbc66b4dff728268"
+      ],
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/deathblow-2006-2008-1/ef9d16bb-3f88-4aff-a685-ef4d06971613/c"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_6a2e372e058336b3",
+      "id": "ewc_221583bafefbe9ab",
+      "label": "Deathblow (2006 series) → part of → WildStorm",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Part of",
+      "status": "Active",
+      "to": "ewn_f01c04887276754f",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d144b3c940bd4882"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/blog/2016/11/21/the-jim-lee-interview"
+      ]
+    },
+    {
+      "confidence": "Moderate",
+      "direction": "contextual_non_causal",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_6a2e372e058336b3",
+      "id": "ewc_db6439ecf59970cd",
+      "label": "Deathblow (2006 series) → related work → Worldstorm #1 (2006)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Related work",
+      "status": "Active",
+      "to": "ewn_3f40fcb2c4adbfe5",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_afc2c6ad80ac77c4"
+      ],
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/worldstorm-2006-1/f7fa4ea8-9c2d-42d3-bf4d-94e251266057"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_571b430456451b07",
+      "id": "ewc_77f2c60efe53d24a",
+      "label": "Deathblow #1 (2006) → belongs to → Deathblow (2006 series)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Part of",
+      "status": "Active",
+      "to": "ewn_6a2e372e058336b3",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_cbc66b4dff728268"
+      ],
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/deathblow-2006-2008-1/ef9d16bb-3f88-4aff-a685-ef4d06971613/c"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_571b430456451b07",
+      "id": "ewc_6c066511e9c4fbde",
+      "label": "Deathblow #1 → Brian Azzarello (story script)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_dfb0311f2470ddc9",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_8fae60c563d2ccbd",
+        "ewe_4ef7d3bb0edf43b2"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/329722/",
+        "https://www.dc.com/comics/deathblow-2006/deathblow-1"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_571b430456451b07",
+      "id": "ewc_a0ba82139607c4fc",
+      "label": "Deathblow #1 → Carlos D'Anda (interior inks)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Other",
+      "status": "Active",
+      "to": "ewn_353575723d19493c",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_8fae60c563d2ccbd"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/329722/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_571b430456451b07",
+      "id": "ewc_6b1f260b8a2943a8",
+      "label": "Deathblow #1 → Carlos D'Anda (interior pencils)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Other",
+      "status": "Active",
+      "to": "ewn_353575723d19493c",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_8fae60c563d2ccbd",
+        "ewe_4ef7d3bb0edf43b2"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/329722/",
+        "https://www.dc.com/comics/deathblow-2006/deathblow-1"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_571b430456451b07",
+      "id": "ewc_2f3304cb6eb6b19b",
+      "label": "Deathblow #1 → Jim Lee (editorial foreword)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_461986dbb2ff4fe9",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_8fae60c563d2ccbd"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/329722/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_571b430456451b07",
+      "id": "ewc_ef01273fe59dd9ce",
+      "label": "Deathblow #1 → Rob Leigh (story lettering)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Other",
+      "status": "Active",
+      "to": "ewn_0c8138e6ea0b0192",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_8fae60c563d2ccbd"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/329722/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_fd39f5f50c40e6f7",
+      "id": "ewc_7f600ae485d128cb",
+      "label": "Eric July — member of / lead vocals — BackWordz",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Member of",
+      "status": "Active",
+      "to": "ewn_848923b857f05355",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_ac74105aa45020da",
+        "ewe_3205da79221fd3ea"
+      ],
+      "sourceUrls": [
+        "https://backwordzmusic.com/the-movement-3/",
+        "https://ericdjuly.com/about/"
+      ]
+    },
+    {
+      "id": "ewc_ba31d7b99172f943",
+      "label": "HI-FEX lists Jean-François Cavelier in the casting department on → Air Strike (2018)",
+      "relationshipType": "Source-attributed credit",
+      "direction": "from_to",
+      "from": "ewn_1761c9545c50d920",
+      "to": "ewn_2eb47126637d1f53",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_42d241e76948cb1a"
+      ],
+      "sourceUrls": [
+        "https://www.hi-fex.com/portfolio/unbreakable-spirit"
+      ]
+    },
+    {
+      "id": "ewc_a76a77120b05dd43",
+      "label": "Jean-François Cavelier — creator of → The French Baron",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "from": "ewn_1761c9545c50d920",
+      "to": "ewn_9c1c4a734802433a",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_52fdbdad33b7480b",
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.frenchbaron.com/",
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_1860fe21b6eb8e55",
+      "id": "ewc_7cdd28f812783876",
+      "label": "Jean-Paul Valley / Azrael — appears in — Batman: Sword of Azrael (1992)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Appears in",
+      "status": "Active",
+      "to": "ewn_d094d2561a73e3e3",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_5da841c4b1c0c14e",
+        "ewe_c80802a51c67da21"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/graphic-novels/batman-sword-of-azrael-1992/batman-sword-of-azrael",
+        "https://www.dc.com/blog/2016/09/14/send-in-the-replacements-four-others-who-have-worn-the-cowl"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_754cff6ad7429194",
+      "id": "ewc_3067b69cafa236db",
+      "label": "Jenny Robb — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_08969290df37908b",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_58731dd3fff9a726"
+      ],
+      "sourceUrls": [
+        "https://cartoons.osu.edu/about/staff-directory"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_3962dca91cd55dcd",
+      "id": "ewc_c758ec85bd93bbc3",
+      "label": "Karen Green — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_4d2498fe8def212d",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_10ff6adb3cce0db8"
+      ],
+      "sourceUrls": [
+        "https://library.columbia.edu/about/staff/klg19.html"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_f6569d61c570b4ac",
+      "id": "ewc_d0da36964832f804",
+      "label": "Kevin Nowlan — inker credit — Batman: Sword of Azrael (1992)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Created by",
+      "status": "Active",
+      "to": "ewn_d094d2561a73e3e3",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_76c87cc0565ae4bb",
+        "ewe_5da841c4b1c0c14e"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/series/9987/details/creators/",
+        "https://www.dc.com/graphic-novels/batman-sword-of-azrael-1992/batman-sword-of-azrael"
+      ]
+    },
+    {
+      "id": "ewc_b42c9da1cbcfe578",
+      "label": "Metacritic lists Jean-François Cavelier as Associate Producer / Distribution Executive on → The Watcher (2000)",
+      "relationshipType": "Source-attributed credit",
+      "direction": "from_to",
+      "from": "ewn_1761c9545c50d920",
+      "to": "ewn_a4115bc13c974624",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_c8cf1db217f6b945"
+      ],
+      "sourceUrls": [
+        "https://www.metacritic.com/movie/the-watcher/credits/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_cf4fb4574fb535b9",
+      "id": "ewc_21ead54446bdad25",
+      "label": "Michael Cray / Deathblow → appears in → Deathblow #1 (2006)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Appears in",
+      "status": "Active",
+      "to": "ewn_571b430456451b07",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_cbc66b4dff728268"
+      ],
+      "sourceUrls": [
+        "https://www.dcuniverseinfinite.com/comics/book/deathblow-2006-2008-1/ef9d16bb-3f88-4aff-a685-ef4d06971613/c"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_5f911a24d2097a15",
+      "id": "ewc_9100378d9148258c",
+      "label": "Mortal Kombat: Songs Inspired by the Warriors — references — Mortal Kombat franchise",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "References",
+      "status": "Active",
+      "to": "ewn_41cbaa091ba02664",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_bc32a518a205be48",
+        "ewe_63b5ed3c04a375dd"
+      ],
+      "sourceUrls": [
+        "https://www.watertower-music.com/release/mortal-kombat-songs-inspired-by-the-warriors/",
+        "https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/16726930433939-Mortal-Kombat-1-FAQ"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_338a2b56c961d3b2",
+      "id": "ewc_ddc3c6c7ab55299f",
+      "label": "Pamela Jackson — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_652a35cb770b2b11",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_b1fd985c0fb510bf"
+      ],
+      "sourceUrls": [
+        "https://library2.sdsu.edu/people/pamela-jackson"
+      ]
+    },
+    {
+      "id": "ewc_2d56284488415d16",
+      "label": "Plex lists Jean-François Cavelier as Associate Producer on → Fields of Gold (2023)",
+      "relationshipType": "Source-attributed credit",
+      "direction": "from_to",
+      "from": "ewn_1761c9545c50d920",
+      "to": "ewn_4741f18ca028dfa6",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "firstObserved": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_eb84854afaead213"
+      ],
+      "sourceUrls": [
+        "https://watch.plex.tv/en-GB/movie/fields-of-gold-2023/credits"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_2af21394f8b98a5e",
+      "label": "Popular Monster → Charles Massabo (co-producer)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Produced by",
+      "status": "Active",
+      "to": "ewn_5485e3adabd21b33",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_256629ccfe30c78c",
+      "label": "Popular Monster → Charles Massabo (engineering)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Recorded by",
+      "status": "Active",
+      "to": "ewn_5485e3adabd21b33",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_287f120be94d90b8",
+      "label": "Popular Monster → Falling In Reverse (performer)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Performed by",
+      "status": "Active",
+      "to": "ewn_a70f26094c00df9a",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_9edb274effb8e53a",
+      "label": "Popular Monster → Ronnie Radke (composer/lyricist)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_40f4716035b2f1f2",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_53436538ef509316",
+      "label": "Popular Monster → Ronnie Radke (producer)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Produced by",
+      "status": "Active",
+      "to": "ewn_40f4716035b2f1f2",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_ae7319a68025fd5b",
+      "label": "Popular Monster → Tyler Smyth (composer/lyricist)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_0b6beb9d12c32703",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_a921c8c76c399203",
+      "label": "Popular Monster → Tyler Smyth (engineering/mastering)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Recorded by",
+      "status": "Active",
+      "to": "ewn_0b6beb9d12c32703",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_10d4ab2fec50fb4d",
+      "id": "ewc_51bfee057dcad241",
+      "label": "Popular Monster → Tyler Smyth (producer)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Produced by",
+      "status": "Active",
+      "to": "ewn_0b6beb9d12c32703",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_d42fcdbe21b4912f"
+      ],
+      "sourceUrls": [
+        "https://www.qobuz.com/us-en/album/popular-monster-falling-in-reverse/jn7vcb1p3xoic"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_087cb16a597d036d",
+      "id": "ewc_1d4cce26ff7726f4",
+      "label": "Reptile's Theme — part of — Mortal Kombat: Songs Inspired by the Warriors",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Part of",
+      "status": "Active",
+      "to": "ewn_5f911a24d2097a15",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_bc32a518a205be48"
+      ],
+      "sourceUrls": [
+        "https://www.watertower-music.com/release/mortal-kombat-songs-inspired-by-the-warriors/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_087cb16a597d036d",
+      "id": "ewc_093166afbf9b1008",
+      "label": "Reptile's Theme — performed by — Skrillex",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Performed by",
+      "status": "Active",
+      "to": "ewn_27cf363deda650da",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_2b840a7d033aaee8"
+      ],
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=l4ciFmOCqIE"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_1c614dcc3c7e05f6",
+      "id": "ewc_b8e7bdef3576b5cb",
+      "label": "Rippaverse — founded by / created by — Eric July",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Founded by",
+      "status": "Active",
+      "to": "ewn_fd39f5f50c40e6f7",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_c4fe5842e565d490"
+      ],
+      "sourceUrls": [
+        "https://rippaverse.com/creator/eric-july/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_610c002955b2acc8",
+      "id": "ewc_3d00f065b1b88d39",
+      "label": "Sasha Kim — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_db54e14b9afd00bb",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_7ddf4e8aed2b28b1"
+      ],
+      "sourceUrls": [
+        "https://www.bgsu.edu/library/pcl/contact.html"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_0d1a784fbc6a305d",
+      "id": "ewc_4fb42d7c30483deb",
+      "label": "Sonny Moore — associated with — Skrillex",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_27cf363deda650da",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_2b840a7d033aaee8"
+      ],
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=l4ciFmOCqIE"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_0d1a784fbc6a305d",
+      "id": "ewc_2b2be4edd12a46bc",
+      "label": "Sonny Moore — written by — Reptile's Theme",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "to": "ewn_087cb16a597d036d",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_2b840a7d033aaee8"
+      ],
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=l4ciFmOCqIE"
+      ]
+    },
+    {
+      "id": "ewc_8675d56077900284",
+      "label": "The French Baron — adversary → Ibn Rukn a-Dawla / The Red Death",
+      "relationshipType": "Antagonist",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_f06e6b72fbde1143",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_fda2b9088f2f3a64",
+      "label": "The French Baron — campaign-announced volume → Book 1",
+      "relationshipType": "Announced volume",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_3da15e1a76d103e5",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_9a501222e4f4188f"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_38c1cbb1bb0e0857",
+      "label": "The French Baron — campaign-announced volume → The Red Death / Book 2",
+      "relationshipType": "Announced volume",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_ef0822668604cff2",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_9a501222e4f4188f"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_caf603d7bc03ab13",
+      "label": "The French Baron — campaign-listed character → Paul Cavelier",
+      "relationshipType": "Campaign-listed character",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_8e1bf2ddbd328e1c",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_a8225fb5b4759f9f",
+      "label": "The French Baron — campaign-listed character → Rabbi Moshe ben Maimon / The Sage",
+      "relationshipType": "Campaign-listed character",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_688d86ce59a16562",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_a0e42298939ba852",
+      "label": "The French Baron — campaign-listed character → Victoria English",
+      "relationshipType": "Campaign-listed character",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_afd1c92895a97837",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_bd4c27af7ddaca4b",
+      "label": "The French Baron — features → Guillaume Saint-Jacques de Montalent",
+      "relationshipType": "Protagonist",
+      "direction": "from_to",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_54ab2dcaf018d5c0",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-24",
+      "from": "ewn_7ad9bce345ad886c",
+      "id": "ewc_9597d406fe66cb78",
+      "label": "The Wild Storm: Michael Cray (2017 series) → part of → The Wild Storm (2017 relaunch)",
+      "lastVerified": "2026-11-24",
+      "relationshipType": "Part of",
+      "status": "Active",
+      "to": "ewn_429c95600c735f6c",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_2bd8be61016c85d9",
+        "ewe_a09c6b6eea4760d1"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/blog/2016/10/04/warren-ellis-wildstorm-universe-return-to-dc",
+        "https://www.dc.com/blog/2017/07/13/exclusive-wild-storm-expands-with-michael-cray"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_6833a410142ba0e3",
+      "id": "ewc_c1886f515c189978",
+      "label": "Tyne Lowe — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_db54e14b9afd00bb",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_7ddf4e8aed2b28b1"
+      ],
+      "sourceUrls": [
+        "https://www.bgsu.edu/library/pcl/contact.html"
+      ]
+    },
+    {
+      "id": "ewc_cc525cc7772481a1",
+      "label": "Vincent Shade — artist on → The French Baron",
+      "relationshipType": "Illustrated by",
+      "direction": "from_to",
+      "from": "ewn_7bd8fc7ae713508f",
+      "to": "ewn_9c1c4a734802433a",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-28",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_52fdbdad33b7480b"
+      ],
+      "sourceUrls": [
+        "https://www.frenchbaron.com/"
+      ]
+    },
+    {
+      "id": "ewc_357b1b10257d2e6a",
+      "label": "Vincent Vladimir Shade — Kickstarter campaign creator for → The French Baron",
+      "relationshipType": "Campaign creator for",
+      "direction": "from_to",
+      "from": "ewn_7bd8fc7ae713508f",
+      "to": "ewn_9c1c4a734802433a",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2024-12-19",
+      "lastVerified": "2026-12-07",
+      "evidenceIds": [
+        "ewe_4d42d7892d4909b0"
+      ],
+      "sourceUrls": [
+        "https://www.kickstarter.com/projects/thefrenchbaron/the-french-baron"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-11-26",
+      "from": "ewn_fbf193ece6a7ebef",
+      "id": "ewc_4d880092e8a15286",
+      "label": "Wendy Pflug — professional affiliation",
+      "lastVerified": "2026-11-26",
+      "relationshipType": "Associated with",
+      "status": "Active",
+      "to": "ewn_08969290df37908b",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_58731dd3fff9a726"
+      ],
+      "sourceUrls": [
+        "https://cartoons.osu.edu/about/staff-directory"
+      ]
+    },
+    {
+      "id": "ewc_71717720bec42d7c",
+      "label": "Jason Todd — first appeared in → Batman #357",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_d4d18c5e6f5c1a2a",
+      "relationshipType": "First appeared in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-09",
+      "lastVerified": "2026-12-09",
+      "evidenceIds": [
+        "ewe_74fa3e76a1217c22"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood",
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes"
+      ]
+    },
+    {
+      "id": "ewc_68c66d89c0d85b6d",
+      "label": "Batman: Second Chances — features → Jason Todd",
+      "from": "ewn_8f4e5fccc44a2d70",
+      "to": "ewn_4f8736568d60475a",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-09",
+      "lastVerified": "2026-12-09",
+      "evidenceIds": [
+        "ewe_319d803a292e23be"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/graphic-novels/batman-second-chances",
+        "https://www.dc.com/blog/2016/09/12/through-the-years-five-batman-graphic-novels-to-get-you-started"
+      ]
+    },
+    {
+      "id": "ewc_db3e8aa74664717f",
+      "label": "Sasha / Scarlet — sidekick to → Jason Todd / Red Hood",
+      "from": "ewn_8f8cf4f282f96c9e",
+      "to": "ewn_4f8736568d60475a",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-09",
+      "lastVerified": "2026-12-09",
+      "evidenceIds": [
+        "ewe_67aaef98932f6e76",
+        "ewe_43cd8b316fc1640b"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4",
+        "https://www.comics.org/issue/676602/"
+      ]
+    },
+    {
+      "id": "ewc_6d46c2b5df7a3b20",
+      "label": "Gan appears in Batman: White Knight Presents: Red Hood #1–2",
+      "from": "ewn_ed9d2afb07107764",
+      "to": "ewn_ab181a49a317e2d3",
+      "relationshipType": "Appears in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-09",
+      "lastVerified": "2026-12-09",
+      "evidenceIds": [
+        "ewe_7c1e34ec156b3cfe"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-1"
+      ]
+    },
+    {
+      "id": "ewc_a228208004f4afe3",
+      "label": "Bruce Wayne / Batman — guardian and former mentor of → Jason Todd / Red Hood",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "from": "ewn_e1a476479757bea6",
+      "to": "ewn_4f8736568d60475a",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-10",
+      "lastVerified": "2026-12-10",
+      "evidenceIds": [
+        "ewe_e0be6e13fb9e1790"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman"
+      ]
+    },
+    {
+      "id": "ewc_9b6d2f4a1c8e7305",
+      "label": "Dick Grayson — ward and protégé of → Bruce Wayne / Batman",
+      "from": "ewn_6f4b2d91a8c7e305",
+      "to": "ewn_e1a476479757bea6",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-10",
+      "lastVerified": "2026-12-10",
+      "evidenceIds": [
+        "ewe_9b6d2f4a1c8e7305"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/nightwing",
+        "https://www.dc.com/characters/robin"
+      ]
+    },
+    {
+      "id": "ewc_9b6d2f4a1c8e7306",
+      "label": "Dick Grayson — predecessor in the mainline Robin mantle to → Jason Todd / Red Hood",
+      "from": "ewn_6f4b2d91a8c7e305",
+      "to": "ewn_4f8736568d60475a",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-10",
+      "lastVerified": "2026-12-10",
+      "evidenceIds": [
+        "ewe_9b6d2f4a1c8e7305",
+        "ewe_9b6d2f4a1c8e7306"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/robin",
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+        "https://www.comics.org/character/144/"
+      ]
+    },
+    {
+      "id": "ewc_2e6f4a8c1d9b7301",
+      "label": "Bruce Wayne / Batman — father of → Damian Wayne",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "from": "ewn_e1a476479757bea6",
+      "to": "ewn_2e6f4a8c1d9b7305",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-10",
+      "lastVerified": "2026-12-10",
+      "evidenceIds": [
+        "ewe_e0be6e13fb9e1790",
+        "ewe_2e6f4a8c1d9b7401"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman",
+        "https://www.dc.com/characters/damian-wayne"
+      ]
+    },
+    {
+      "id": "ewc_2e6f4a8c1d9b7302",
+      "label": "Dick Grayson / Nightwing — mentored and partnered with → Damian Wayne / Robin",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "from": "ewn_6f4b2d91a8c7e305",
+      "to": "ewn_2e6f4a8c1d9b7305",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-10",
+      "lastVerified": "2026-12-10",
+      "evidenceIds": [
+        "ewe_2e6f4a8c1d9b7402",
+        "ewe_e0be6e13fb9e1790"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories",
+        "https://www.dc.com/characters/batman"
+      ]
+    },
+    {
+      "id": "ewc_2e6f4a8c1d9b7303",
+      "label": "Jason Todd / Red Hood — earlier Robin mantle holder (not immediate predecessor) → Damian Wayne",
+      "relationshipType": "Associated with",
+      "direction": "contextual_non_causal",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_2e6f4a8c1d9b7305",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-10",
+      "lastVerified": "2026-12-10",
+      "evidenceIds": [
+        "ewe_74fa3e76a1217c22",
+        "ewe_9b6d2f4a1c8e7305",
+        "ewe_2e6f4a8c1d9b7403"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+        "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+      ]
+    },
+    {
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "lastVerified": "2026-12-11",
+      "id": "ewc_20261211d01a0001",
+      "label": "Tim Drake — protégé of → Bruce Wayne / Batman",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "from": "ewn_9b3e7a61c4d820f5",
+      "to": "ewn_e1a476479757bea6",
+      "evidenceIds": [
+        "ewe_20261211d01a0001",
+        "ewe_74fa3e76a1217c22"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/tim-drake",
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes"
+      ]
+    },
+    {
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "lastVerified": "2026-12-11",
+      "id": "ewc_20261211d01a0002",
+      "label": "Tim Drake — followed → Jason Todd in the Robin mantle succession",
+      "relationshipType": "Associated with",
+      "direction": "contextual_non_causal",
+      "from": "ewn_9b3e7a61c4d820f5",
+      "to": "ewn_4f8736568d60475a",
+      "evidenceIds": [
+        "ewe_74fa3e76a1217c22",
+        "ewe_2e6f4a8c1d9b7403"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+        "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+      ]
+    },
+    {
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "lastVerified": "2026-12-11",
+      "id": "ewc_20261211d01a0003",
+      "label": "Tim Drake — preceded → Damian Wayne in the Robin mantle succession",
+      "relationshipType": "Associated with",
+      "direction": "contextual_non_causal",
+      "from": "ewn_9b3e7a61c4d820f5",
+      "to": "ewn_2e6f4a8c1d9b7305",
+      "evidenceIds": [
+        "ewe_2e6f4a8c1d9b7401",
+        "ewe_2e6f4a8c1d9b7403"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/damian-wayne",
+        "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+      ]
+    },
+    {
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "lastVerified": "2026-12-11",
+      "id": "ewc_20261211d01a0004",
+      "label": "Tim Drake — identified Dick Grayson as Nightwing and sought him as a Robin mentor",
+      "relationshipType": "Associated with",
+      "direction": "contextual_non_causal",
+      "from": "ewn_9b3e7a61c4d820f5",
+      "to": "ewn_6f4b2d91a8c7e305",
+      "evidenceIds": [
+        "ewe_9b6d2f4a1c8e7305",
+        "ewe_20261211d01a0002"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/nightwing",
+        "https://www.dc.com/blog/2015/06/24/robin-101-one-name-many-heroes",
+        "https://www.comics.org/issue/1623237/",
+        "https://www.comics.org/issue/47220/"
+      ]
+    },
+    {
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "lastVerified": "2026-12-11",
+      "id": "ewc_20261211d01a0005",
+      "label": "Chuck Dixon — writer on → The French Baron — Book 1",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "from": "ewn_cef09c724f9843a6",
+      "to": "ewn_3da15e1a76d103e5",
+      "evidenceIds": [
+        "ewe_52fdbdad33b7480b",
+        "ewe_adc74aca472a2306"
+      ],
+      "sourceUrls": [
+        "https://www.frenchbaron.com/",
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewc_2026121200000001",
+      "label": "Jason Todd (White Knight continuity) — mentors / trains → Gan / Robin",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_ed9d2afb07107764",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_2026121200000001",
+        "ewe_7c1e34ec156b3cfe"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/comics/batman-white-knight-presents-red-hood-2022/batman-white-knight-presents-red-hood-2",
+        "https://www.dc.com/blog/2022/08/23/sean-murphy-and-clay-mc-cormack-on-building-white-knights-bat-family"
+      ],
+      "firstObserved": "2026-12-12",
+      "lastVerified": "2026-12-12"
+    },
+    {
+      "id": "ewc_2026121200000002",
+      "label": "Cassandra Cain — mentored and trained by → Bruce Wayne / Batman",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "from": "ewn_5c4b2a91d7e6038f",
+      "to": "ewn_e1a476479757bea6",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "evidenceIds": [
+        "ewe_2026121200000002"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/cassandra-cain"
+      ]
+    },
+    {
+      "id": "ewc_2026121200000003",
+      "label": "Cassandra Cain — co-indexed in the same lead story as → Jason Todd / Red Hood",
+      "relationshipType": "Associated with",
+      "direction": "contextual_non_causal",
+      "from": "ewn_5c4b2a91d7e6038f",
+      "to": "ewn_4f8736568d60475a",
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "status": "Active",
+      "firstObserved": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "evidenceIds": [
+        "ewe_2026121200000006"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/1742306/"
+      ]
+    },
+    {
+      "id": "ewc_20261220000001",
+      "label": "Touko Amekawa — original author of → The Legendary Witch Is Reborn as an Oppressed Princess",
+      "from": "ewn_cb20261221000012",
+      "to": "ewn_20261220lwfranchise01",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "evidenceIds": [
+        "ewe_20261220000010",
+        "ewe_20261220000011"
+      ],
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382",
+        "https://note.com/ameame_honey/n/na23ed3f21050",
+        "https://j-novel.club/series/the-legendary-witch-is-reborn-as-an-oppressed-princess"
+      ]
+    },
+    {
+      "id": "ewc_20261220000002",
+      "label": "Touko Amekawa — author of → The Legendary Witch Is Reborn as an Oppressed Princess — Volume 1",
+      "from": "ewn_cb20261221000012",
+      "to": "ewn_20261220000002",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "evidenceIds": [
+        "ewe_20261220000010"
+      ],
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382"
+      ]
+    },
+    {
+      "id": "ewc_20261220000003",
+      "label": "Nae Serizawa — manga artist on → The Legendary Witch Is Reborn as an Oppressed Princess",
+      "from": "ewn_cb20261221000011",
+      "to": "ewn_20261220lwfranchise01",
+      "relationshipType": "Illustrated by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "evidenceIds": [
+        "ewe_20261220000010",
+        "ewe_20261220000012"
+      ],
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382",
+        "https://titan-comics.com/manga/2588-the-legendary-witch-is-reborn-as-an-oppressed-prin/"
+      ]
+    },
+    {
+      "id": "ewc_20261220000004",
+      "label": "Nae Serizawa — illustrator of → The Legendary Witch Is Reborn as an Oppressed Princess — Volume 1",
+      "from": "ewn_cb20261221000011",
+      "to": "ewn_20261220000002",
+      "relationshipType": "Illustrated by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "evidenceIds": [
+        "ewe_20261220000010"
+      ],
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787749382"
+      ]
+    },
+    {
+      "id": "ewc_20261220000005",
+      "from": "ewn_20261220000009",
+      "to": "ewn_20261220000003",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "label": "Rodolfo Santullo — writer on → Zorro Annual #1",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceIds": [
+        "ewe_20261220000013"
+      ],
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=73238818454500111",
+        "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+      ]
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}
