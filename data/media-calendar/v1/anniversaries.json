@@ -1641,6 +1641,34 @@
           "url": "https://graphicpolicy.com/2016/12/19/preview-gamora-1/"
         }
       ]
+    },
+    {
+      "id": "2006-009-1-daybreak-series-finale",
+      "workId": "009-1-2006",
+      "title": "009-1 — Daybreak",
+      "medium": "Television",
+      "subtype": "Anime series finale — Mission 12",
+      "originalReleaseDate": "2006-12-21",
+      "dateType": "series_finale_broadcast",
+      "territory": "JP",
+      "publisher": "TBS",
+      "creator": "Shotaro Ishinomori",
+      "summary": "Series finale of the 12-episode 009-1 anime, adapted from Shotaro Ishinomori’s manga. Mission 12, “Daybreak,” aired on TBS in Japan on December 21, 2006. This is a finale milestone, not a claim of a full-series review; 009-1 is a separate Ishinomori property, not a Cyborg 009 installment.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "TBS — official 009-1 episode schedule",
+          "url": "https://www.tbs.co.jp/anime/009-1/03story/story.html"
+        },
+        {
+          "label": "Google Play — 009-1 episode listing",
+          "url": "https://play.google.com/store/tv/show/009_1?id=ibFkMsRhAy0"
+        },
+        {
+          "label": "National Film Archive of Japan — screenplay database",
+          "url": "https://db.nkac.or.jp/en/kyakuhons/N02-21778-00"
+        }
+      ]
     }
   ]
 }
