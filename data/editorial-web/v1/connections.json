@@ -1695,6 +1695,261 @@
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
       ]
+    },
+    {
+      "from": "ewn_cb20261215000003",
+      "to": "ewn_cb20261215000004",
+      "label": "Infinite Horizons Arcade — related to — Infinite Realities Comics",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/infinite-horizons-arcade.html",
+        "https://theprobablyproject-cloud.github.io/nodes/infinite-realities-comics.html"
+      ],
+      "id": "ewc_repair202612210001",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261215000005",
+      "to": "ewn_fd39f5f50c40e6f7",
+      "label": "For Canon’s Sake — related to — Eric July",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/for-canon-sake.html",
+        "https://ericdjuly.com/about/"
+      ],
+      "id": "ewc_repair202612210002",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261215000005",
+      "to": "ewn_cb20261215000006",
+      "label": "For Canon’s Sake — related to — Rippaverse",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/for-canon-sake.html",
+        "https://theprobablyproject-cloud.github.io/nodes/rippaverse.html"
+      ],
+      "id": "ewc_repair202612210003",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261215000006",
+      "to": "ewn_fd39f5f50c40e6f7",
+      "label": "Rippaverse — related to — Eric July",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/rippaverse.html",
+        "https://ericdjuly.com/about/"
+      ],
+      "id": "ewc_repair202612210004",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_20261220000004",
+      "to": "ewn_cb20261221000013",
+      "label": "Badducks — related to — Toryumon Takeda",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks.html",
+        "https://theprobablyproject-cloud.github.io/nodes/toryumon-takeda.html"
+      ],
+      "id": "ewc_repair202612210005",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_20261220000005",
+      "to": "ewn_20261220000004",
+      "label": "Badducks — Volume 1 — related to — Badducks",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-1.html",
+        "https://theprobablyproject-cloud.github.io/nodes/badducks.html"
+      ],
+      "id": "ewc_repair202612210006",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_20261220000005",
+      "to": "ewn_cb20261221000013",
+      "label": "Badducks — Volume 1 — related to — Toryumon Takeda",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-1.html",
+        "https://theprobablyproject-cloud.github.io/nodes/toryumon-takeda.html"
+      ],
+      "id": "ewc_repair202612210007",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_20261220000006",
+      "to": "ewn_20261220000004",
+      "label": "Badducks — Volume 2 — related to — Badducks",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-2.html",
+        "https://theprobablyproject-cloud.github.io/nodes/badducks.html"
+      ],
+      "id": "ewc_repair202612210008",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_20261220000006",
+      "to": "ewn_20261220000005",
+      "label": "Badducks — Volume 2 — related to — Badducks — Volume 1",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-2.html",
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-1.html"
+      ],
+      "id": "ewc_repair202612210009",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_20261220000006",
+      "to": "ewn_cb20261221000013",
+      "label": "Badducks — Volume 2 — related to — Toryumon Takeda",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-2.html",
+        "https://theprobablyproject-cloud.github.io/nodes/toryumon-takeda.html"
+      ],
+      "id": "ewc_repair202612210010",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261221000008",
+      "to": "ewn_20261220000004",
+      "label": "Alien Books — related to — Badducks",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/alien-books.html",
+        "https://theprobablyproject-cloud.github.io/nodes/badducks.html"
+      ],
+      "id": "ewc_repair202612210011",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261221000008",
+      "to": "ewn_20261220000005",
+      "label": "Alien Books — related to — Badducks — Volume 1",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/alien-books.html",
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-1.html"
+      ],
+      "id": "ewc_repair202612210012",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261221000008",
+      "to": "ewn_20261220000006",
+      "label": "Alien Books — related to — Badducks — Volume 2",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/alien-books.html",
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-2.html"
+      ],
+      "id": "ewc_repair202612210013",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261221000008",
+      "to": "ewn_20261220000003",
+      "label": "Alien Books — related to — Zorro Annual #1",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/alien-books.html",
+        "https://prhcomics.com/book/?isbn=73238818454500111"
+      ],
+      "id": "ewc_repair202612210014",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "from": "ewn_cb20261221000008",
+      "to": "ewn_cb20261220000007",
+      "label": "Alien Books — related to — Titan Manga",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/alien-books.html",
+        "https://theprobablyproject-cloud.github.io/nodes/titan-manga.html"
+      ],
+      "id": "ewc_repair202612210015",
+      "direction": "from_to",
+      "relationshipType": "Related to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21"
     }
   ],
   "schemaVersion": "1.0.0"
