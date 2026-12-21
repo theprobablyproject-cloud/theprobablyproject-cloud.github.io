@@ -120,7 +120,7 @@ if(aq&&aout&&ad){
  $("#anniversary-prev")?.addEventListener("click",()=>moveAnniversary(-1));
  $("#anniversary-next")?.addEventListener("click",()=>moveAnniversary(1));
  $("#anniversary-today")?.addEventListener("click",()=>{ad.value=today;renderAnniversaries()});
- $("#anniversary-clear")?.addEventListener("click",()=>{aq.value="";am.value="";av.value="year";ad.value=(new Date().getFullYear()+1)+"-01-01";$$(".anniversary-age").forEach(x=>x.checked=true);renderAnniversaries()});
+ $("#anniversary-clear")?.addEventListener("click",()=>{aq.value="";am.value="";av.value="year";ad.value=new Date().getFullYear()+"-12-21";$$(".anniversary-age").forEach(x=>x.checked=true);renderAnniversaries()});
  [aq,am,av,ad,...$$(".anniversary-age")].forEach(x=>x.addEventListener("input",renderAnniversaries));
  fetch("/data/media-calendar/v1/anniversaries.json").then(r=>{if(!r.ok)throw Error("Anniversary data unavailable");return r.json()}).then(data=>{anniversaryRecords=(data.records||[]).filter(publicEligible);renderAnniversaries()}).catch(()=>{astatus.textContent="Anniversary records could not be loaded.";aempty.hidden=false});
 }
