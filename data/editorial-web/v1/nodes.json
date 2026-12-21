@@ -1945,6 +1945,25 @@
         "ewn_cb20261221000010",
         "ewn_cb20261221000009"
       ]
+    },
+    {
+      "id": "ewn_omega20261221000001",
+      "name": "Titan Comics",
+      "nodeType": "Organization",
+      "primaryDomain": "Publishing / Comics",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/titan-comics.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Titan Comics is the comics and graphic-novel publishing division of Titan Publishing Group Ltd, within Titan Entertainment Group. Its catalogue includes creator-owned and licensed comics, classic reprints and the Titan Manga imprint.",
+      "descriptionSourceUrls": [
+        "https://titan-comics.com/about/",
+        "https://titan-comics.com/pages/privacy/",
+        "https://titanbooks.com/help/page/about-us/"
+      ]
     }
   ]
 }
