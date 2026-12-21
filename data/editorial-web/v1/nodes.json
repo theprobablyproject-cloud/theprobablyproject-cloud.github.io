@@ -2001,6 +2001,29 @@
         "https://titanbooks.com/help/page/privacy-and-cookies/",
         "https://titanbooks.com/creators/titan-books/"
       ]
+    },
+    {
+      "id": "ewn_cb20261214000007",
+      "name": "Denys Cowan",
+      "nodeType": "Person",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://www.dc.com/talent/denys-cowan",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Denys Cowan is a comic-book artist and illustrator whose work includes DC Comics and Milestone Media, the independent comics company he co-founded with Dwayne McDuffie, Derek Dingle and Michael Davis. His selected comics credits include The Question, Hardware, Static, Detective Comics, Black Panther, Deathlok, and Power Man and Iron Fist. His animation work includes Static Shock and The Boondocks, alongside leadership in BET's animation division. Role descriptions are retained source by source rather than collapsed into one universal credit.",
+      "descriptionSourceUrls": [
+        "https://www.denyscowanart.com/about/",
+        "https://www.comic-con.org/awards/eisner-awards/hall-of-fame/",
+        "https://www.ubcpress.ca/conversations-with-denys-cowan",
+        "https://www.dc.com/talent/denys-cowan",
+        "https://www.dc.com/comics/nightwing-2016/nightwing-2016-144",
+        "https://awastudios.com/series/beast-mode-510/",
+        "https://www.comics.org/issue/42587/"
+      ]
     }
   ]
 }
