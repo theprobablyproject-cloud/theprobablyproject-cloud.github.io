@@ -43,6 +43,12 @@
       "sourceYear": 1977,
       "targetYear": 2027,
       "priority": "SELECTIVE"
+    },
+    {
+      "years": 30,
+      "sourceYear": 1996,
+      "targetYear": 2026,
+      "priority": "SELECTIVE"
     }
   ],
   "records": [
@@ -1727,6 +1733,87 @@
         {
           "label": "Anica — Japanese late-night schedule and 30-hour clock convention",
           "url": "https://anica.jp/anime/3211/happiness"
+        }
+      ]
+    },
+    {
+      "id": "1996-fighters-megamix-japan-saturn-release",
+      "workId": "fighters-megamix-1996",
+      "title": "Fighters Megamix — Japan Sega Saturn release",
+      "medium": "Video Games",
+      "subtype": "Sega Saturn game release",
+      "originalReleaseDate": "1996-12-21",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "Sega Saturn",
+      "publisher": "Sega",
+      "creator": "Sega AM2",
+      "summary": "Japanese Sega Saturn release of Sega AM2’s crossover 3D fighting game, bringing characters and elements from several Sega arcade properties together. This is the Japan release milestone; later North American and European dates are separate.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Ritsumeikan Center for Game Studies — physical package record",
+          "url": "https://collection.rcgs.jp/page/PACKAGE0002216"
+        },
+        {
+          "label": "MobyGames — release date and credits",
+          "url": "https://www.mobygames.com/game/14634/fighters-megamix/"
+        },
+        {
+          "label": "GameFAQs — regional release details",
+          "url": "https://gamefaqs.gamespot.com/saturn/197327-fighters-megamix/data"
+        }
+      ]
+    },
+    {
+      "id": "1996-snoopy-no-hajimete-no-otsukai-japan-game-boy-release",
+      "workId": "snoopy-no-hajimete-no-otsukai-1996",
+      "title": "Snoopy no Hajimete no Otsukai — Japan Game Boy release",
+      "medium": "Video Games",
+      "subtype": "Game Boy game release",
+      "originalReleaseDate": "1996-12-21",
+      "dateType": "game_release",
+      "territory": "JP",
+      "platform": "Game Boy",
+      "publisher": "Kemco",
+      "summary": "Japan-only Game Boy adventure/puzzle game in which Snoopy runs errands with a limited budget and backpack capacity. MobyGames and Buttonmasher list December 21, 1996 as the release date. The Game Boy Database separately lists January 1997 as its release date while recording December 21, 1996 as a production date; preserve that discrepancy rather than treating it as confirmation.",
+      "verificationStatus": "corroborated",
+      "sources": [
+        {
+          "label": "MobyGames — release date and publisher",
+          "url": "https://www.mobygames.com/game/246914/snoopy-no-hajimete-no-otsukai/"
+        },
+        {
+          "label": "Buttonmasher — release date, platform and territory",
+          "url": "https://buttonmasher.org/games/snoopy-no-hajimete-no-otsukai"
+        },
+        {
+          "label": "Game Boy Database — Japan production record",
+          "url": "https://www.game-boy-database.com/game--4052-JPN.html"
+        }
+      ]
+    },
+    {
+      "id": "1996-billboard-n64-holiday-retail-report-publication",
+      "workId": "billboard-holiday-multimedia-sales-slow-1996",
+      "title": "Billboard — “Holiday Multimedia Sales Slow; PC Growth Contracts; Games Move Briskly”",
+      "medium": "Video Games",
+      "subtype": "Trade-press industry report / magazine publication",
+      "originalReleaseDate": "1996-12-21",
+      "dateType": "publication_date",
+      "territory": "US",
+      "publisher": "Billboard",
+      "creator": "Brett Atwood",
+      "summary": "Billboard’s December 21, 1996 issue published a report documenting the Nintendo 64’s holiday retail supply crunch. The article says surveyed U.S. retailers were sold out of N64 hardware and Super Mario 64, describes Best Buy’s difficulty keeping stock available, and reports that Nintendo’s entry also helped lift PlayStation and Sega Saturn sales at some retailers. This is a dated industry-news publication milestone, not a video-game launch.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Billboard — December 21, 1996 issue, p. 43 (primary source)",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1996/BB-1996-12-21.pdf#page=41"
+        },
+        {
+          "label": "TIME — contemporary report on N64 holiday demand, Dec. 9, 1996",
+          "url": "https://time.com/archive/6730137/mario-plays-hard-to-get/"
         }
       ]
     }
