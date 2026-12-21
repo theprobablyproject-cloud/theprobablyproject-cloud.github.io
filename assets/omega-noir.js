@@ -44,12 +44,8 @@ function initNavigation(){
     }));
   });
   many(".footer-note").forEach(note=>note.textContent="THE PROBABLY PROJECT · INDEPENDENT PUBLICATION");
-  many(".global-search").forEach(form=>{
-    form.action="/constellation.html";
-    form.method="get";
-    const input=one('input[name="q"]',form);
-    if(input)input.placeholder="Search the site…";
-  });
+  // The site-wide header search was retired. Remove legacy copies from every page.
+  many(".site-header .global-search").forEach(form=>form.remove());
   if(!nav||!toggle)return;
   const close=()=>{
     toggle.setAttribute("aria-expanded","false");
