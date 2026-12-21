@@ -1669,6 +1669,66 @@
           "url": "https://db.nkac.or.jp/en/kyakuhons/N02-21778-00"
         }
       ]
+    },
+    {
+      "id": "2006-giniro-no-olynssis-silver-future-series-finale",
+      "workId": "giniro-no-olynssis-2006",
+      "title": "Gin’iro no Olynssis — Silver Future",
+      "medium": "Television",
+      "subtype": "Anime series finale — Episode 12",
+      "originalReleaseDate": "2006-12-21",
+      "dateType": "series_finale_broadcast_schedule_date",
+      "territory": "JP",
+      "publisher": "Toei Animation",
+      "creator": "Katsumi Tokoro (director); Yuichiro Takeda (series composition); Toei Animation",
+      "summary": "Episode 12, “Silver Future,” is the series finale of Toei Animation’s 12-episode science-fiction/mecha anime. Toei’s official episode page labels its broadcast date 2006/12/21. The broadcaster’s late-night slot is listed after 26:00, so the ordinary clock date falls after midnight; this entry follows Toei’s official schedule-date convention.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Toei Animation — official Episode 12 “Silver Future” page",
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/olynssis/episode/12/"
+        },
+        {
+          "label": "Toei Animation — official series page and episode list",
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/olynssis/"
+        },
+        {
+          "label": "Toei Animation — English series listing",
+          "url": "https://lineup.toei-anim.co.jp/en/tv/olynssis/"
+        }
+      ]
+    },
+    {
+      "id": "2006-happiness-the-magic-of-happiness-series-finale",
+      "workId": "happiness-2006-anime",
+      "title": "Happiness! — The Magic of Happiness",
+      "medium": "Television",
+      "subtype": "Anime series finale — Episode 12",
+      "originalReleaseDate": "2006-12-21",
+      "dateType": "series_finale_broadcast_schedule_date",
+      "territory": "JP",
+      "publisher": "Artland",
+      "creator": "Windmill (original visual novel); Hiroshi Hara (director); Artland (animation)",
+      "summary": "Episode 12, “The Magic of Happiness,” is the finale of the 12-episode Artland anime adapted from Windmill’s visual novel. TVmaze and BCDB list December 21, 2006, and Prime Video also uses December 21 in some regions. Japanese late-night schedules use a 30-hour clock, so a Thursday 25:55 slot is 01:55 Friday by ordinary clock time; this record follows the published schedule-date convention of December 21 and preserves the discrepancy.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "TVmaze — Episode 12 date and listing",
+          "url": "https://www.tvmaze.com/shows/19612/happiness"
+        },
+        {
+          "label": "BCDB — Chiba TV broadcast date, December 21, 2006",
+          "url": "https://www.bcdb.com/cartoon/310075-magic-of-happiness"
+        },
+        {
+          "label": "Prime Video — Episode 12 listing",
+          "url": "https://www.primevideo.com/detail/0J52I8D2NEWK7H5BCPUYJP4HQM"
+        },
+        {
+          "label": "Anica — Japanese late-night schedule and 30-hour clock convention",
+          "url": "https://anica.jp/anime/3211/happiness"
+        }
+      ]
     }
   ]
 }
