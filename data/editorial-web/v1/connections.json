@@ -2231,6 +2231,27 @@
       ],
       "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "ewc_cb20261221000003",
+      "label": "T.C. Christensen — cinematography by → Forever Strong (2008)",
+      "relationshipType": "Cinematography by",
+      "direction": "from_to",
+      "from": "ewn_cb20261221000020",
+      "to": "ewn_cb20261221000019",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_cb20261221000028",
+        "ewe_cb20261221000032"
+      ],
+      "sourceUrls": [
+        "https://catalog.afi.com/Film/65572-FOREVER-STRONG",
+        "https://www.rottentomatoes.com/m/10010155-forever_strong/cast-and-crew"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
