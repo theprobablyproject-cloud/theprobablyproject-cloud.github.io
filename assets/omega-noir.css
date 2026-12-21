@@ -55,4 +55,4 @@ body[data-page="calendar"] .calendar-controls input::placeholder {
 
 
 /* Flight 02: keep retired legacy header search forms hidden during page initialization. */
-.site-header .global-search{display:none!important}
+.global-search{display:none!important}
