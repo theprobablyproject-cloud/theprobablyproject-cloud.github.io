@@ -10,6 +10,7 @@ function initNavigation(){
     {key:"home",label:"Home",href:"/index.html"},
     {key:"stories",label:"Story Archive",href:"/archive.html"},
     {key:"discover",label:"Discover",href:"/discover.html"},
+    {key:"editorial-web",label:"Editorial Web",href:"/editorial-web.html"},
     {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
     {key:"image-vault",label:"Image Vault",href:"/image-vault.html"},
     {key:"studios",label:"TPP Studios",href:"/projects.html"},
