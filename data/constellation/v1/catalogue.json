@@ -1761,6 +1761,105 @@
         "sourceRoute": "/stories/seven-women-of-the-rippaverse.html",
         "sourcePage": "archive.html"
       }
+    },
+    {
+      "id": "constellation:con_7641789541fe07f7",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_7641789541fe07f7"
+      },
+      "recordType": "Publication",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess — Vol. 1",
+      "summary": "The first English-language Titan Manga paperback volume of the fantasy manga adaptation by Touko Amekawa and Nae Serizawa. This edition-level record connects to the franchise guide and Titan Manga imprint profile.",
+      "canonicalRoute": "/nodes/legendary-witch-oppressed-princess-vol-1.html",
+      "subjectIds": [
+        "ewn_20261220000002",
+        "ewn_20261220lwfranchise01",
+        "ewn_cb20261220000007"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Fantasy",
+        "Isekai",
+        "Titan Manga"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_7641789541fe07f7"
+      }
+    },
+    {
+      "id": "constellation:con_261a2705e8404acb",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_261a2705e8404acb"
+      },
+      "recordType": "Series / Franchise",
+      "title": "The Legendary Witch Is Reborn as an Oppressed Princess",
+      "summary": "Franchise guide connecting Touko Amekawa's original light-novel property, its manga adaptation, the English-language Volume 1 edition and Titan Manga as the English-language manga imprint.",
+      "canonicalRoute": "/nodes/legendary-witch-oppressed-princess-franchise.html",
+      "subjectIds": [
+        "ewn_20261220lwfranchise01",
+        "ewn_20261220000002",
+        "ewn_cb20261220000007"
+      ],
+      "aliases": [],
+      "medium": [
+        "Light Novel",
+        "Manga"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Fantasy",
+        "Isekai",
+        "Titan Manga",
+        "Franchise"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_261a2705e8404acb"
+      }
+    },
+    {
+      "id": "constellation:con_cb20261220000007",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261220000007"
+      },
+      "recordType": "Organization",
+      "title": "Titan Manga",
+      "summary": "Titan Manga is the English-language manga imprint of Titan Comics, launched in 2022. This node distinguishes the imprint from its parent publisher and the individual manga titles it publishes.",
+      "canonicalRoute": "/nodes/titan-manga.html",
+      "subjectIds": [
+        "ewn_cb20261220000007",
+        "ewn_20261220lwfranchise01",
+        "ewn_20261220000002"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga",
+        "Publishing"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Publisher",
+        "Imprint",
+        "Manga"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261220000007"
+      }
     }
   ]
 }
