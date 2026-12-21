@@ -2787,6 +2787,45 @@
           "ewn_cb20261221000009"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261221000015",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261221000015"
+      },
+      "recordType": "Publication",
+      "title": "The Shanklin Newsletter",
+      "summary": "The Probably Project's recurring editorial newsletter and column, bylined by Corbin Shanklin. Its first two documented editions were published in November and December 2026; Issue No. 2 is preserved as a deployed reconstruction, with the original manuscript and 22-item list unrecovered.",
+      "canonicalRoute": "/nodes/shanklin-newsletter.html",
+      "subjectIds": [
+        "ewn_cb20261221000017"
+      ],
+      "aliases": [],
+      "medium": [
+        "Editorial",
+        "Newsletter"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "The Probably Project",
+        "Newsletter",
+        "Recurring Column",
+        "Editorial"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261221000015",
+        "sourceUrls": [
+          "https://theprobablyproject.wordpress.com/2026/11/21/shanklin-newsletter-issue-1-hello-everyone-this-is-corbin/",
+          "https://theprobablyproject.wordpress.com/2026/12/05/shanklin-newsletter-issue-2-look-what-weve-been-building/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261221000017"
+        ]
+      }
     }
   ]
 }
