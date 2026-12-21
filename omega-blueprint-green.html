@@ -37,7 +37,14 @@
 .green-status{display:inline-block;font:.62rem var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:.2rem .4rem;border:1px solid var(--archive-tan);white-space:nowrap}
 .green-end{background:var(--obsidian);color:var(--parchment);padding:2rem;margin-top:2.5rem}
 .green-end p{color:var(--archive-tan);max-width:58rem}
-@media(max-width:720px){.green-grid{grid-template-columns:1fr}.green-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.green-section table{display:block;overflow-x:auto;white-space:normal}}
+.green-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:1.5rem 0}
+.green-video-card{border:1px solid var(--archive-tan);padding:1rem;background:rgba(183,167,141,.045)}
+.green-video-card h3{margin:.25rem 0 .45rem}
+.green-video-card p{font-size:.88rem}
+.green-video-frame{overflow:hidden;border:1px solid var(--archive-tan);background:#100e14;aspect-ratio:16/9}
+.green-video-frame video{display:block;width:100%;height:100%;object-fit:contain;background:#100e14}
+.green-video-meta{font:.62rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--obsidian);margin:.65rem 0 0}
+@media(max-width:720px){.green-grid{grid-template-columns:1fr}.green-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.green-section table{display:block;overflow-x:auto;white-space:normal}.green-video-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-page="studios">
@@ -83,6 +90,7 @@
 <li><a href="#diagnostics">Troubleshooting the Zord</a></li>
 <li><a href="#practice">Exercises and operating checklist</a></li>
 <li><a href="#status">Current capability map and open work</a></li>
+<li><a href="#video-arm">The video production arm: production, editing and hosting</a></li>
 </ol>
 </nav>
 
@@ -404,6 +412,55 @@ Do not rebuild the system or change unrelated components. Report what is confirm
 <tr><td>Live unified HUD / event bus</td><td>NOT ESTABLISHED</td><td>The current HUD is a manually refreshed summary. There is no certified universal event bus, global executor or real-time cockpit.</td></tr>
 </tbody></table>
 <p>These boundaries are part of the design, not embarrassing footnotes. A useful field manual should tell a reader where the machine works, where it needs a pilot, where it is still being built and where it must stop.</p>
+</section>
+
+<section class="green-section" id="video-arm">
+<p class="green-kicker">14 / THE VIDEO PRODUCTION ARM</p><h2>From source assets to a finished, hosted video.</h2>
+<p>The Probably Project can produce and edit short-form video without relying on a paid video-generation subscription. The first verified route combines preserved source media, local FFmpeg editing, FFprobe quality checks and public Cloudinary delivery. This section records the actual workflow, including the failed approach that taught us what to avoid.</p>
+<div class="green-note"><strong>Proof of concept:</strong> two distinct MP4s are hosted on the existing Cloudinary Free account and embedded below using native browser video controls. This is a live website-hosting test, not a claim that every browser or device has passed playback QA.</div>
+<div class="green-video-grid">
+<article class="green-video-card">
+<p class="green-kicker">01 / FINISHED RENDER</p><h3>Batman Visual Montage</h3>
+<p>A five-image, 17.5-second montage produced from preserved Probably Project artwork. The final H.264 file is 1920 × 1080 at 30 fps, with no audio.</p>
+<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="Batman Visual Montage, Flight 08.33, 17.5-second silent 1080p video"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813471/tpp-studios/video-production/omega-batman-visual-montage-flight-0833.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813471/tpp-studios/video-production/omega-batman-visual-montage-flight-0833.mp4">Open the MP4 directly.</a></video></div>
+<p class="green-video-meta">17.5 seconds · 1920 × 1080 · H.264 · 30 fps · Silent</p>
+</article>
+<article class="green-video-card">
+<p class="green-kicker">02 / HOSTING TEST</p><h3>First Video Upload Test</h3>
+<p>A representative 12-second MP4 from the December 15 Dropbox transfer tests. This verifies a second hosted video asset and a separate player instance.</p>
+<div class="green-video-frame"><video controls playsinline preload="metadata" aria-label="First Video Upload Test 01, 12-second 720p video"><source src="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813478/tpp-studios/video-production/omega-dropbox-first-video-test-01.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://res.cloudinary.com/c0ovhqie/video/upload/v1797813478/tpp-studios/video-production/omega-dropbox-first-video-test-01.mp4">Open the MP4 directly.</a></video></div>
+<p class="green-video-meta">12 seconds · 1280 × 720 · H.264 · 24 fps</p>
+</article>
+</div>
+<h3>What worked</h3>
+<ul>
+<li>Local FFmpeg and FFprobe provided a zero-cost production and editing route.</li>
+<li>Aspect-preserving scale and padding standardized artwork without cropping it.</li>
+<li>Per-clip fade-ins and fade-outs followed by concatenation produced a stable render.</li>
+<li>FFprobe inspection, full decode, representative frame extraction, visual contact-sheet review and SHA-256 recording gave us a verifiable output.</li>
+<li>Cloudinary's existing Free account accepted the verified MP4s and returned public HTTPS video URLs suitable for native HTML5 playback.</li>
+</ul>
+<h3>What failed — and what we changed</h3>
+<ul>
+<li>The initial FFmpeg xfade chain failed during frame-rate negotiation with an invalid 1/0 rate. We replaced it with individual fade-in/fade-out segments and concat; the corrected render passed every recorded check.</li>
+<li>Everygen's native video-generation/export route returned NO_SUBSCRIPTION / HTTP 402 and required a paid plan. We excluded it rather than breach the $0.00 ceiling.</li>
+<li>The local Dropbox upload adapter could not accept an arbitrary runtime path, and the Google Drive upload route needed an unavailable S3-backed file key. These were delivery-handoff limitations, not render failures.</li>
+<li>A separate Omega brand-ident edit test successfully demonstrated trimming, contrast/saturation adjustment, a lower-third overlay, fades and a synthesized three-tone audio bed. Those ident files were not located in the Dropbox Video folder during this hosting pass, so they are documented in the production record but are not embedded here.</li>
+</ul>
+<h3>The repeatable production loop</h3>
+<ol>
+<li>Confirm the goal, aspect ratio, duration, rights and destination.</li>
+<li>Preserve originals and create working copies.</li>
+<li>Normalize dimensions, frame rate, pixel format and audio in FFmpeg.</li>
+<li>Apply edits in small stages: trims, color, titles, fades and audio.</li>
+<li>When xfade negotiation is unstable, use per-clip fades and concat instead.</li>
+<li>Export a web-friendly H.264 MP4; inspect it with FFprobe and run a full decode.</li>
+<li>Extract and inspect representative frames; record size, duration, dimensions, frame rate and SHA-256.</li>
+<li>Upload the verified file to the existing Cloudinary Free account and verify its public HTTPS URL and metadata.</li>
+<li>Embed it with responsive HTML5 video controls, then test playback, keyboard access and mobile behavior.</li>
+</ol>
+<div class="green-alert"><strong>Cost and publication boundary:</strong> the Cloudinary account was on its Free plan at 1.6 of 25 credits (6.4%) before this upload. No paid service was activated. These uploaded assets are public; private, rights-held or unapproved material must never enter this pipeline. The second website remains untouched until owner review.</div>
+<p><a class="text-link" href="https://www.dropbox.com/scl/fi/djw2657j9ax17a6j1z6jk/10-Video-Production-Arm-2026-12-20.paper?rlkey=15e32vy6k6qklzgpfucz9wens&amp;dl=0">Read the complete production log in the Omega Pouch →</a></p>
 </section>
 
 <div class="green-end">
