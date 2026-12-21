@@ -210,6 +210,19 @@
       "status": "Verified · public publisher identity, founding history, and publishing scope supported; legal entity and ownership not asserted",
       "title": "Fantagraphics",
       "editorialWebIds": [
+        "ewn_cb20261221000009",
+        "ewn_cb20261221000010"
+      ]
+    },
+    {
+      "entryType": "Creative Work",
+      "id": "con_cb20261221000010",
+      "title": "The World Is An After-Image",
+      "publicRoute": "/nodes/the-world-is-an-after-image.html",
+      "publicSummary": "A 128-page hardcover graphic novel by Bhanu Pratap, published by Fantagraphics. Publisher-listed on sale January 26, 2027; linked to the Fantagraphics publisher node.",
+      "status": "Published · publisher metadata verified · scheduled release January 26, 2027",
+      "editorialWebIds": [
+        "ewn_cb20261221000010",
         "ewn_cb20261221000009"
       ]
     }
