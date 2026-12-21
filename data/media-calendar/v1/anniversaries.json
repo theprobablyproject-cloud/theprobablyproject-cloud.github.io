@@ -643,6 +643,88 @@
           "url": "https://family.20thcenturystudios.com.au/movies/the-simpsons-movie"
         }
       ]
+    },
+    {
+      "id": "2017-breath-of-the-wild-us-switch-wiiu-release",
+      "workId": "the-legend-of-zelda-breath-of-the-wild-2017",
+      "title": "The Legend of Zelda: Breath of the Wild — U.S. release",
+      "medium": "Video Games",
+      "subtype": "Nintendo Switch and Wii U game release",
+      "originalReleaseDate": "2017-03-03",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "Nintendo Switch and Wii U",
+      "publisher": "Nintendo",
+      "summary": "Nintendo's official U.S. store and launch-day announcement confirm the March 3, 2017 release. The same date applied to both Switch and Wii U; this record does not imply the game's earliest worldwide release.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Nintendo — official U.S. product release date",
+          "url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/"
+        },
+        {
+          "label": "Nintendo — launch-day availability announcement, March 3, 2017",
+          "url": "https://my.nintendo.com/news/020a2aadd6ba2568"
+        }
+      ]
+    },
+    {
+      "id": "2017-horizon-zero-dawn-us-ps4-release",
+      "workId": "horizon-zero-dawn-2017",
+      "title": "Horizon Zero Dawn — U.S. PS4 release",
+      "medium": "Video Games",
+      "subtype": "PlayStation 4 game release",
+      "originalReleaseDate": "2017-02-28",
+      "dateType": "game_release",
+      "territory": "US",
+      "platform": "PlayStation 4",
+      "publisher": "Sony Interactive Entertainment",
+      "summary": "Sony's investor materials explicitly label February 28, 2017 as the U.S. release date. This is a U.S. territory milestone, not a claim about all regional launch dates.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Sony Group — official U.S. release date in supplemental information",
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/22q2_supplement.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-spider-man-3-multi-region-theatrical-release",
+      "workId": "spider-man-3-2007",
+      "title": "Spider-Man 3 — multi-region theatrical launch",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2007-05-04",
+      "dateType": "wide_theatrical",
+      "territory": "MULTI_REGION",
+      "publisher": "Columbia Pictures",
+      "summary": "Sony Pictures' May 7, 2007 release describes the film's record-setting worldwide debut over the preceding weekend and states that audiences worldwide were seeing the film on May 4. This entry records the multi-region launch date, not a universal same-day claim for every territory.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Sony Pictures Entertainment — May 7, 2007 official release describing the May 4 global launch",
+          "url": "https://www.sony.com/en/SonyInfo/IR/news/qfhh7c00000ci452-att/Spider-man3_Makes_Motion_Picture_History.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2007-pirates-at-worlds-end-disney-release",
+      "workId": "pirates-of-the-caribbean-at-worlds-end-2007",
+      "title": "Pirates of the Caribbean: At World's End",
+      "medium": "Movies",
+      "subtype": "Feature film theatrical release",
+      "originalReleaseDate": "2007-05-25",
+      "dateType": "wide_theatrical",
+      "territory": "UNKNOWN",
+      "publisher": "Walt Disney Pictures",
+      "summary": "Disney's official film page lists May 25, 2007 as the release date. The page does not specify territory, so the catalog does not infer one.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Disney Movies — official film page and release date",
+          "url": "https://movies.disney.com/pirates-of-the-caribbean-at-worlds-end"
+        }
+      ]
     }
   ]
 }
