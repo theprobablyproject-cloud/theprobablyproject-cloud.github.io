@@ -2070,6 +2070,88 @@
         "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-16",
         "https://www.comics.org/character/6178/"
       ]
+    },
+    {
+      "id": "ewn_20261215a17e0001",
+      "name": "Arnold Schwarzenegger",
+      "nodeType": "Person",
+      "primaryDomain": "Film / Television",
+      "canonicalUrl": "https://www.schwarzenegger.com/bio/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Austrian-born actor, former competitive bodybuilder, producer and public servant. Official film sources identify him as narrator and producer of Wonders of the Sea 3D (2017).",
+      "descriptionSourceUrls": [
+        "https://www.schwarzenegger.com/bio/",
+        "https://governors.library.ca.gov/governor/arnold-schwarzenegger/",
+        "https://www.nga.org/governor/arnold-schwarzenegger/",
+        "https://www.nps.gov/people/schwarzenegger.htm",
+        "https://mrolympia.com/node/105",
+        "https://www.oceanfutures.org/news/press-releases/arnold-schwarzenegger-teams-up-with-jean-michel-cousteau",
+        "https://www.wondersofthesea3d.com/",
+        "https://sansebastianfestival.com/2017/sections_and_films/official_selection/7/655566/in",
+        "https://cineuropa.org/en/film/330519/"
+      ],
+      "relatedNodeIds": [
+        "ewn_adeb6490072d2d37",
+        "ewn_20261215c0a57e01"
+      ]
+    },
+    {
+      "id": "ewn_20261215c0a57e01",
+      "name": "Cousteau Family",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Film / Television",
+      "canonicalUrl": "https://www.oceanfutures.org/about/cousteau-family",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "A scoped family collective for the Cousteau ocean-exploration lineage. The Wonders of the Sea 3D record focuses on Jean-Michel Cousteau and his children Céline and Fabien, whom official film materials identify as voyage participants.",
+      "descriptionSourceUrls": [
+        "https://www.oceanfutures.org/about/cousteau-family",
+        "https://www.oceanfutures.org/about/jean-michel-cousteau",
+        "https://www.oceanfutures.org/about/cousteau-family/celine-cousteau",
+        "https://www.oceanfutures.org/about/cousteau-family/fabien-cousteau",
+        "https://fabiencousteau.com/biography/",
+        "https://www.oceanfutures.org/exploration/films/wonders-of-the-sea-3d",
+        "https://www.oceanfutures.org/news/press-releases/arnold-schwarzenegger-teams-up-with-jean-michel-cousteau",
+        "https://www.wondersofthesea3d.com/"
+      ],
+      "relatedNodeIds": [
+        "ewn_adeb6490072d2d37",
+        "ewn_20261215a17e0001"
+      ]
+    },
+    {
+      "id": "ewn_20261215a1b00e01",
+      "name": "Rhinestone Monster",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Music",
+      "canonicalUrl": "https://stephenglickman.lnk.to/rhinestonemonster",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-15",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "description": "A seven-track album by Stephen Kramer Glickman, released December 4, 2026. Spotify and Amazon Music display the same track order and featured billing.",
+      "descriptionSourceUrls": [
+        "https://stephenglickman.lnk.to/rhinestonemonster",
+        "https://open.spotify.com/embed/album/0Bxs7pWQZhImhXxcNRiLZV",
+        "https://music.amazon.com/albums/B0HM53RV51",
+        "https://starrymag.com/stephen-kramer-glickman-rhinestone-monster/",
+        "https://www.kaltblut-magazine.com/in-conversation-with-stephen-kramer-glickman-the-unexpected-journey-behind-rhinestone-monster/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261213000003"
+      ]
     }
   ]
 }
