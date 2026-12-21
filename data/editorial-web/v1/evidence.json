@@ -1464,6 +1464,20 @@
       "confidence": "High",
       "lastChecked": "2026-12-20",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261220000015",
+      "title": "Matías Bergara — Zorro Annual #1 interior-art credit",
+      "sourceType": "Official Distributor Catalog Listing",
+      "authorOrganization": "Penguin Random House Comics Retail; Zorro Productions",
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=73238818454500111",
+        "https://www.zorro.com/alien-books-nycc-2026-ashcan-also-spotlights-new-zorro-stories-and-tarzan-and-the-minotaur-exclusive-at-idw-booth-4451/"
+      ],
+      "evidenceLevel": "Primary / Official",
+      "confidence": "High",
+      "lastChecked": "2026-12-20",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
