@@ -2046,6 +2046,48 @@
       "confidence": "High",
       "lastChecked": "2026-12-21",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000013",
+      "title": "DC — Batman official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official Batman profile describes the Batcave beneath Wayne Manor as Batman's headquarters and operational base; supports Bruce Wayne / Batman → Based in → Batcave.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000014",
+      "title": "DC — Exploring Gotham City",
+      "sourceType": "Official Publisher Editorial / Location Guide",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Supports Wayne Manor being outside Gotham City proper in Bristol Township and distinguishes the principal Batcave beneath Wayne Manor from separate satellite Batcaves in Gotham, including documented examples in the East End and the Narrows.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000015",
+      "title": "DC — Eight Gifts that Detective Comics Has Given to Batman",
+      "sourceType": "Official Publisher Historical Retrospective",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2019/03/28/eight-gifts-that-detective-comics-has-given-to-batman"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's retrospective identifies Detective Comics #83 as the issue that established the Batcave as Batman's headquarters.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
