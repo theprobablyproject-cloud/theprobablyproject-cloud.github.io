@@ -2271,6 +2271,25 @@
       "sourceUrls": [
         "https://muckrack.com/joe-deckelmeier"
       ]
+    },
+    {
+      "id": "ewc_cb20261222000009",
+      "from": "ewn_e1a476479757bea6",
+      "to": "ewn_cb20261222000002",
+      "label": "Bruce Wayne / Batman — Based in — Batcave",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000013"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
