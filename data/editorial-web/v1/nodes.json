@@ -2323,6 +2323,39 @@
       "relatedNodeIds": [
         "ewn_cb20261221000021"
       ]
+    },
+    {
+      "id": "ewn_cb20261222000001",
+      "name": "Gotham City",
+      "nodeType": "Place",
+      "primaryDomain": "Comics / DC",
+      "canonicalUrl": "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Gotham City is a fictional city and principal setting in DC Comics' Batman mythos. DC identifies the city in its history of Batman and notes that its exact real-world placement is often obscured or continuity-dependent; many sources place it in New Jersey, but this is not universal. This node covers Gotham City as a comics-focused fictional place, not every adaptation or the real-world place named Gotham.",
+      "descriptionSourceUrls": [
+        "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city",
+        "https://www.dc.com/blog/2024-05-08/where-are-dc-s-cities-located",
+        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city"
+      ],
+      "relatedNodeIds": [
+        "ewn_e1a476479757bea6",
+        "ewn_4f8736568d60475a",
+        "ewn_5c4b2a91d7e6038f",
+        "ewn_2e6f4a8c1d9b7305",
+        "ewn_9b3e7a61c4d820f5",
+        "ewn_cb20261221000016",
+        "ewn_8f8cf4f282f96c9e",
+        "ewn_1860fe21b6eb8e55",
+        "ewn_27f755790aeec292",
+        "ewn_1e0737c825a1dddd",
+        "ewn_62ab7872426bd35e",
+        "ewn_cb20261221000018"
+      ]
     }
   ]
 }
