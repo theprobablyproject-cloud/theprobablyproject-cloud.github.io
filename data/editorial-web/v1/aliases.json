@@ -135,6 +135,54 @@
       "aliasKind": "Civilian Identity",
       "verificationStatus": "Verified",
       "scope": "Civilian identity associated with the DC Comics character Harley Quinn; does not merge separate adaptations or continuities."
+    },
+    {
+      "id": "ewa_cb20261222000003",
+      "alias": "Templars",
+      "canonicalNodeId": "ewn_cb20261222000003",
+      "aliasKind": "Common Name",
+      "verificationStatus": "Verified",
+      "scope": "Common short form for the medieval Knights Templar; not a synonym for all Crusaders or for modern groups using Templar names."
+    },
+    {
+      "id": "ewa_cb20261222000004",
+      "alias": "Order of the Temple",
+      "canonicalNodeId": "ewn_cb20261222000003",
+      "aliasKind": "Common Name",
+      "verificationStatus": "Verified",
+      "scope": "Historical common name for the medieval Knights Templar; distinguish from modern organizations using the same name."
+    },
+    {
+      "id": "ewa_cb20261222000005",
+      "alias": "Poor Fellow-Soldiers of Christ and of the Temple of Solomon",
+      "canonicalNodeId": "ewn_cb20261222000003",
+      "aliasKind": "Common Name",
+      "verificationStatus": "Verified",
+      "scope": "Traditional English rendering of the order’s formal name; not a separate organization."
+    },
+    {
+      "id": "ewa_cb20261222000006",
+      "alias": "Siege of Jerusalem (1099)",
+      "canonicalNodeId": "ewn_cb20261222000004",
+      "aliasKind": "Alternate Title",
+      "verificationStatus": "Verified",
+      "scope": "The First Crusade siege and capture of Jerusalem in 1099; distinct from Saladin’s 1187 recapture."
+    },
+    {
+      "id": "ewa_cb20261222000007",
+      "alias": "First Crusade capture of Jerusalem",
+      "canonicalNodeId": "ewn_cb20261222000004",
+      "aliasKind": "Common Name",
+      "verificationStatus": "Verified",
+      "scope": "Descriptive variant for the capture of Jerusalem on 15 July 1099."
+    },
+    {
+      "id": "ewa_cb20261222000008",
+      "alias": "Fall of Jerusalem to the First Crusade",
+      "canonicalNodeId": "ewn_cb20261222000004",
+      "aliasKind": "Common Name",
+      "verificationStatus": "Verified",
+      "scope": "Descriptive variant for the 15 July 1099 capture; not the separate 1187 event."
     }
   ],
   "schemaVersion": "1.0.0"

@@ -2290,6 +2290,26 @@
       "sourceUrls": [
         "https://www.dc.com/characters/batman"
       ]
+    },
+    {
+      "id": "ewc_cb20261222000001",
+      "label": "The French Baron — campaign reference → Knights Templar",
+      "from": "ewn_9c1c4a734802433a",
+      "to": "ewn_cb20261222000003",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-11-29",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_adc74aca472a2306",
+        "ewe_d94802a89eb795b2"
+      ],
+      "sourceUrls": [
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
