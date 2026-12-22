@@ -2271,6 +2271,158 @@
       "sourceUrls": [
         "https://muckrack.com/joe-deckelmeier"
       ]
+    },
+    {
+      "id": "ewc_cb20261222000001",
+      "from": "ewn_e1a476479757bea6",
+      "to": "ewn_cb20261222000001",
+      "label": "Bruce Wayne / Batman — Based in — Gotham City",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000004"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000002",
+      "from": "ewn_4f8736568d60475a",
+      "to": "ewn_cb20261222000001",
+      "label": "Jason Todd / Red Hood — Based in — Gotham City",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000005"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000003",
+      "from": "ewn_5c4b2a91d7e6038f",
+      "to": "ewn_cb20261222000001",
+      "label": "Cassandra Cain — Based in — Gotham City",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000006"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/cassandra-cain"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000004",
+      "from": "ewn_2e6f4a8c1d9b7305",
+      "to": "ewn_cb20261222000001",
+      "label": "Damian Wayne — Based in — Gotham City",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000007"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/damian-wayne"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000005",
+      "from": "ewn_9b3e7a61c4d820f5",
+      "to": "ewn_cb20261222000001",
+      "label": "Tim Drake — Based in — Gotham City",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000008"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/tim-drake"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000006",
+      "from": "ewn_cb20261221000016",
+      "to": "ewn_cb20261222000001",
+      "label": "Harley Quinn — Based in — Gotham City",
+      "relationshipType": "Based in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000009"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/characters/harley-quinn"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000007",
+      "from": "ewn_1e0737c825a1dddd",
+      "to": "ewn_cb20261222000001",
+      "label": "Robin War — Set in — Gotham City",
+      "relationshipType": "Set in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000010"
+      ],
+      "sourceUrls": [
+        "https://www.dc.com/comics/robin-war-2015/robin-war-1"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000008",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_cb20261222000001",
+      "label": "Moving Beyond the Bat — References — Gotham City",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000011"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
