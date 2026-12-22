@@ -2088,7 +2088,25 @@
       "confidence": "High",
       "lastChecked": "2026-12-22",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000016",
+      "title": "Stanford Encyclopedia of Philosophy — Aristotle’s Ethics (Richard Kraut)",
+      "sourceType": "Scholarly Encyclopedia Article",
+      "authorOrganization": "Richard Kraut / Stanford Encyclopedia of Philosophy",
+      "sourceUrls": [
+        "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
+        "https://philpapers.org/rec/KRAAEI-2",
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "evidenceLevel": "Specialist academic reference / secondary scholarship",
+      "claimScope": "Confirms the article’s author, title, venue, first-publication date (1 May 2001), substantive revision (11 August 2026), and its account of ethical virtue, habituation/upbringing, practical wisdom and judgment in particular circumstances. The manuscript’s Batman/Robin mentorship analysis is an interpretive application by the manuscript author, not a claim made by Kraut.",
+      "confidence": "High",
+      "publicationDate": "2001-05-01",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
     }
-  ],
+],
   "schemaVersion": "1.0.0"
 }
