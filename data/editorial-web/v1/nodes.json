@@ -2390,6 +2390,28 @@
         "https://www.metmuseum.org/de/toah/ht/07/wae",
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/aristotles-ethics.html",
+      "id": "ewn_cb20261222000005",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_6b9256bba4f61c78"
+      ],
+      "name": "Aristotle’s Ethics",
+      "nodeType": "Source / Publication",
+      "primaryDomain": "Philosophy / Ethics / Academic Reference",
+      "verificationStatus": "Verified",
+      "description": "Richard Kraut’s scholarly Stanford Encyclopedia of Philosophy article on Aristotle’s ethical thought, first published in 2001 and substantively revised on 11 August 2026. It discusses virtue, habituation, practical wisdom and context-sensitive ethical judgment; it is a secondary reference, not an ancient treatise by Aristotle.",
+      "descriptionSourceUrls": [
+        "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
+        "https://philpapers.org/rec/KRAAEI-2"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261221000018"
+      ]
     }
-  ]
+]
 }
