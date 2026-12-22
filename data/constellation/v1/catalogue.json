@@ -2941,6 +2941,104 @@
           "ewn_cb20261221000021"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261222000003",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000003"
+      },
+      "recordType": "Node",
+      "title": "Knights Templar",
+      "summary": "Historical Catholic religious-military order that emerged in Jerusalem around 1119–1120. Its chronology excludes participation as an order in the First Crusade’s 1099 capture of Jerusalem.",
+      "canonicalRoute": "/nodes/knights-templar.html",
+      "subjectIds": [
+        "ewn_cb20261222000003"
+      ],
+      "aliases": [
+        "Templars",
+        "Order of the Temple",
+        "Poor Fellow-Soldiers of Christ and of the Temple of Solomon"
+      ],
+      "medium": [
+        "History",
+        "Medieval History",
+        "Crusades",
+        "Religious Orders"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Collective / Group",
+        "Historical Organization",
+        "Medieval History"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000003",
+        "canonicalUrl": "https://www.britannica.com/topic/Knights-Templars",
+        "sourceUrls": [
+          "https://www.britannica.com/topic/Knights-Templars",
+          "https://www.cambridge.org/core/journals/urban-history/article/knights-templar-in-english-towns/1EB941BD556C016793A6B83499ABC110",
+          "https://www.history.com/templars-crusader-origins",
+          "https://www.ebsco.com/research-starters/history/order-knights-templar/",
+          "https://academic.oup.com/book/55960/chapter-abstract/439441520",
+          "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000003",
+          "ewn_9c1c4a734802433a",
+          "ewn_3da15e1a76d103e5"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261222000004",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000004"
+      },
+      "recordType": "Node",
+      "title": "Capture of Jerusalem by the First Crusade — 1099",
+      "summary": "The First Crusade captured Jerusalem on 15 July 1099 after a siege that began in June. This is distinct from the 1187 recapture and predates the Knights Templar.",
+      "canonicalRoute": "/nodes/capture-of-jerusalem-1099.html",
+      "subjectIds": [
+        "ewn_cb20261222000004"
+      ],
+      "aliases": [
+        "Siege of Jerusalem (1099)",
+        "First Crusade capture of Jerusalem",
+        "Fall of Jerusalem to the First Crusade"
+      ],
+      "medium": [
+        "History",
+        "Medieval History",
+        "Crusades",
+        "Jerusalem"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Event",
+        "Historical Event",
+        "First Crusade"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000004",
+        "canonicalUrl": "https://www.metmuseum.org/de/toah/ht/07/wae",
+        "sourceUrls": [
+          "https://academic.oup.com/book/55960/chapter-abstract/439441520",
+          "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
+          "https://doi.org/10.1080/03044181.2015.1084353",
+          "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/papacy-and-the-establishment-of-the-kingdoms-of-jerusalem-sicily-and-portugal-twelfthcentury-papal-political-thought-on-incipient-kingship/C1C5F8F8DF68F33F0DF642133085379F",
+          "https://www.metmuseum.org/de/toah/ht/07/wae",
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ]
+      }
     }
   ]
 }

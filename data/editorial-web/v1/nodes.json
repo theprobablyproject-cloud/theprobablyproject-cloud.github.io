@@ -2345,6 +2345,51 @@
       "relatedNodeIds": [
         "ewn_e1a476479757bea6"
       ]
+    },
+    {
+      "id": "ewn_cb20261222000003",
+      "name": "Knights Templar",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Cross-Domain",
+      "canonicalUrl": "https://www.britannica.com/topic/Knights-Templars",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "The Knights Templar were a medieval Catholic religious-military order that emerged in Jerusalem around 1119–1120, after the First Crusade. The order is distinct from the broader category of Crusaders and did not exist at the 1099 capture of Jerusalem.",
+      "descriptionSourceUrls": [
+        "https://www.britannica.com/topic/Knights-Templars",
+        "https://www.cambridge.org/core/journals/urban-history/article/knights-templar-in-english-towns/1EB941BD556C016793A6B83499ABC110",
+        "https://www.history.com/templars-crusader-origins",
+        "https://www.ebsco.com/research-starters/history/order-knights-templar/",
+        "https://academic.oup.com/book/55960/chapter-abstract/439441520",
+        "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
+    },
+    {
+      "id": "ewn_cb20261222000004",
+      "name": "Capture of Jerusalem by the First Crusade — 1099",
+      "nodeType": "Event",
+      "primaryDomain": "Cross-Domain",
+      "canonicalUrl": "https://www.metmuseum.org/de/toah/ht/07/wae",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_516da39bbe858f4d"
+      ],
+      "description": "The First Crusade captured Jerusalem on 15 July 1099 after a siege that began in June. The event established Crusader rule in the city and is distinct from Saladin’s 1187 recapture; the Knights Templar formed roughly two decades later.",
+      "descriptionSourceUrls": [
+        "https://academic.oup.com/book/55960/chapter-abstract/439441520",
+        "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
+        "https://doi.org/10.1080/03044181.2015.1084353",
+        "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/papacy-and-the-establishment-of-the-kingdoms-of-jerusalem-sicily-and-portugal-twelfthcentury-papal-political-thought-on-incipient-kingship/C1C5F8F8DF68F33F0DF642133085379F",
+        "https://www.metmuseum.org/de/toah/ht/07/wae",
+        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+      ]
     }
   ]
 }
