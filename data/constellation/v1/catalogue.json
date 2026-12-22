@@ -3039,6 +3039,52 @@
           "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261222000005",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000005"
+      },
+      "recordType": "Node",
+      "title": "Aristotle’s Ethics",
+      "summary": "Richard Kraut’s Stanford Encyclopedia of Philosophy entry on Aristotle’s ethical thought, first published in 2001 and substantively revised on 11 August 2026. Covers virtue, habituation, practical wisdom and context-sensitive judgment; cited in Moving Beyond the Bat.",
+      "canonicalRoute": "/nodes/aristotles-ethics.html",
+      "subjectIds": [
+        "ewn_cb20261222000005",
+        "ewn_cb20261221000018"
+      ],
+      "aliases": [],
+      "medium": [
+        "Philosophy",
+        "Ethics",
+        "Ancient Greek Philosophy",
+        "Academic Reference"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Source / Publication",
+        "Academic Reference",
+        "Philosophy",
+        "Ethics"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000005",
+        "canonicalUrl": "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "sourceUrls": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/",
+          "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
+          "https://philpapers.org/rec/KRAAEI-2",
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000005",
+          "ewn_cb20261221000018"
+        ]
+      }
     }
-  ]
+]
 }

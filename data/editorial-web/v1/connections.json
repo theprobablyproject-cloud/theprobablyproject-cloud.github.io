@@ -2310,7 +2310,27 @@
       "sourceUrls": [
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
       ]
+    },
+    {
+      "id": "ewc_cb20261222000010",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_cb20261222000005",
+      "label": "Moving Beyond the Bat — References — Aristotle’s Ethics",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000016"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+        "https://plato.stanford.edu/entries/aristotle-ethics/"
+      ]
     }
-  ],
+],
   "schemaVersion": "1.0.0"
 }
