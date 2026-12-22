@@ -2323,6 +2323,28 @@
       "relatedNodeIds": [
         "ewn_cb20261221000021"
       ]
+    },
+    {
+      "id": "ewn_cb20261222000002",
+      "name": "Batcave",
+      "nodeType": "Place",
+      "primaryDomain": "Comics / DC",
+      "canonicalUrl": "https://www.dc.com/characters/batman",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "The Batcave is Batman's principal subterranean headquarters beneath Wayne Manor in the DC Comics Batman mythos. DC also documents separate satellite Batcaves within Gotham City. This node distinguishes the principal cave from those auxiliary installations and does not assign real-world coordinates or merge adaptations and alternate continuities.",
+      "descriptionSourceUrls": [
+        "https://www.dc.com/characters/batman",
+        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city",
+        "https://www.dc.com/blog/2019/03/28/eight-gifts-that-detective-comics-has-given-to-batman"
+      ],
+      "relatedNodeIds": [
+        "ewn_e1a476479757bea6"
+      ]
     }
   ]
 }
