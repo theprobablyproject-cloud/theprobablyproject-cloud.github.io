@@ -135,6 +135,14 @@
       "aliasKind": "Civilian Identity",
       "verificationStatus": "Verified",
       "scope": "Civilian identity associated with the DC Comics character Harley Quinn; does not merge separate adaptations or continuities."
+    },
+    {
+      "id": "ewa_cb20261222000001",
+      "alias": "Gotham",
+      "canonicalNodeId": "ewn_cb20261222000001",
+      "aliasKind": "Common Short Name",
+      "verificationStatus": "Verified",
+      "scope": "Common short name for Gotham City in DC Comics' Batman mythos; not a separate city, continuity or Editorial Web node."
     }
   ],
   "schemaVersion": "1.0.0"
