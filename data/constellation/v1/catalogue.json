@@ -3085,6 +3085,55 @@
           "ewn_cb20261221000018"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261222000006",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000006"
+      },
+      "recordType": "Node",
+      "title": "Children, Paternalism and Respect",
+      "summary": "Dave Archard’s peer-reviewed 2025 article on children’s expressed views, respect and the limits of paternalism. It argues that children’s views deserve moral weight even when they are not decisive; cited in Moving Beyond the Bat.",
+      "canonicalRoute": "/nodes/children-paternalism-and-respect.html",
+      "subjectIds": [
+        "ewn_cb20261222000006",
+        "ewn_cb20261221000018"
+      ],
+      "aliases": [],
+      "medium": [
+        "Philosophy",
+        "Ethics",
+        "Children's Rights",
+        "Paternalism",
+        "Academic Journal"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Source / Publication",
+        "Peer-reviewed Article",
+        "Philosophy",
+        "Children's Rights",
+        "Paternalism"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000006",
+        "canonicalUrl": "https://doi.org/10.1007/s42048-025-00227-3",
+        "sourceUrls": [
+          "https://link.springer.com/article/10.1007/s42048-025-00227-3",
+          "https://doi.org/10.1007/s42048-025-00227-3",
+          "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
+          "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000006",
+          "ewn_cb20261221000018"
+        ]
+      }
     }
-]
+  ]
 }

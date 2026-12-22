@@ -2412,6 +2412,26 @@
       "relatedNodeIds": [
         "ewn_cb20261221000018"
       ]
+    },
+    {
+      "id": "ewn_cb20261222000006",
+      "name": "Children, Paternalism and Respect",
+      "nodeType": "Source / Publication",
+      "primaryDomain": "Philosophy / Ethics / Children's Rights",
+      "canonicalUrl": "https://doi.org/10.1007/s42048-025-00227-3",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_6b9256bba4f61c78"
+      ],
+      "description": "Dave Archard’s peer-reviewed 2025 journal article examines the moral tension between paternalism toward children and respect for their expressed views. It argues that children capable of forming views are owed content-independent respect and that their views must carry moral weight, even when they do not have full decisional authority. The article is a philosophical analysis, not a legal ruling about guardianship or fictional characters.",
+      "descriptionSourceUrls": [
+        "https://link.springer.com/article/10.1007/s42048-025-00227-3",
+        "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
+        "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ]
     }
-]
+  ]
 }

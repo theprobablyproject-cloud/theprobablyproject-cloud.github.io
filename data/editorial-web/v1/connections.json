@@ -2330,7 +2330,27 @@
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
         "https://plato.stanford.edu/entries/aristotle-ethics/"
       ]
+    },
+    {
+      "id": "ewc_cb20261222000011",
+      "from": "ewn_cb20261221000018",
+      "to": "ewn_cb20261222000006",
+      "label": "Moving Beyond the Bat — References — Children, Paternalism and Respect",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000017"
+      ],
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+        "https://doi.org/10.1007/s42048-025-00227-3"
+      ]
     }
-],
+  ],
   "schemaVersion": "1.0.0"
 }

@@ -2106,7 +2106,26 @@
       "publicationDate": "2001-05-01",
       "lastChecked": "2026-12-22",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000017",
+      "title": "Dave Archard — “Children, paternalism and respect” (2025)",
+      "sourceType": "Peer-reviewed Journal Article",
+      "authorOrganization": "Dave Archard / Zeitschrift für Ethik und Moralphilosophie",
+      "publicationDate": "2025-10-01",
+      "sourceUrls": [
+        "https://link.springer.com/article/10.1007/s42048-025-00227-3",
+        "https://doi.org/10.1007/s42048-025-00227-3",
+        "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
+        "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "evidenceLevel": "Peer-reviewed scholarship / publisher and institutional repository",
+      "claimScope": "Confirms Dave Archard’s authorship, exact article title, peer-reviewed journal venue, volume 8 issue 2 (2025), pages 507–521, online publication 15 July 2025, DOI 10.1007/s42048-025-00227-3, open-access CC BY license, and the article’s argument that children capable of forming views are owed content-independent respect; their expressed views carry moral weight without necessarily determining the final decision. The Moving Beyond the Bat manuscript cites the article at pages 507–521; the Batman/Robin application is the manuscript author’s interpretive use, not Archard’s subject.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
     }
-],
+  ],
   "schemaVersion": "1.0.0"
 }
