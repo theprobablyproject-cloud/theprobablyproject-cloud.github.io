@@ -2462,6 +2462,20 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000906",
+      "title": "Sony Music — MAN WITH A MISSION official band profile",
+      "sourceType": "Official Record Label Artist Profile",
+      "authorOrganization": "Sony Music Labels Inc.",
+      "sourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000003575.000013546.html"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Sony Music's published band profile identifies MAN WITH A MISSION as a five-member rock band, names Tokyo Tanaka, Jean-Ken Johnny, Kamikaze Boy, DJ Santa Monica and Spear Rib, and lists their performance roles.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
