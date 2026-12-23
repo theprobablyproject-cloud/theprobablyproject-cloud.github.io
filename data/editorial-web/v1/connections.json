@@ -2499,6 +2499,216 @@
       "sourceUrls": [
         "https://sanda.red/"
       ]
+    },
+    {
+      "id": "ewc_cb20261223000001",
+      "from": "ewn_20261223000001",
+      "to": "ewn_20261223000002",
+      "label": "X-O Manowar — features → Aric of Dacia / X-O Manowar",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000001",
+        "ewe_cb20261223000002"
+      ],
+      "sourceUrls": [
+        "https://valiantentertainment.com/about-us/history/",
+        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000002",
+      "from": "ewn_20261223000001",
+      "to": "ewn_20261223000003",
+      "label": "X-O Manowar — features → Shanhara",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000002",
+        "ewe_cb20261223000003"
+      ],
+      "sourceUrls": [
+        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000003",
+      "from": "ewn_20261223000002",
+      "to": "ewn_20261223000003",
+      "label": "Aric of Dacia — bonded with / associated with → Shanhara",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000002",
+        "ewe_cb20261223000003"
+      ],
+      "sourceUrls": [
+        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000004",
+      "from": "ewn_20261223000004",
+      "to": "ewn_20261223000002",
+      "label": "Valiant Beyond: The X-O Manowar — features → Aric of Dacia / X-O Manowar",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000003",
+        "ewe_cb20261223000007"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000005",
+      "from": "ewn_20261223000004",
+      "to": "ewn_20261223000001",
+      "label": "Valiant Beyond: The X-O Manowar — part of → X-O Manowar",
+      "relationshipType": "Part of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000003",
+        "ewe_cb20261223000007"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000006",
+      "from": "ewn_20261223000004",
+      "to": "ewn_cb20261221000008",
+      "label": "Valiant Beyond: The X-O Manowar — published by → Alien Books",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000003",
+        "ewe_cb20261223000007"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000007",
+      "from": "ewn_20261223000003",
+      "to": "ewn_20261223000004",
+      "label": "Shanhara — appears in → Valiant Beyond: The X-O Manowar",
+      "relationshipType": "Appears in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000003"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000008",
+      "from": "ewn_20261223000005",
+      "to": "ewn_20261223000002",
+      "label": "X-O Manowar: Black, White & Gold — features → Aric of Dacia / X-O Manowar",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000004",
+        "ewe_cb20261223000005"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
+        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000009",
+      "from": "ewn_20261223000005",
+      "to": "ewn_20261223000001",
+      "label": "X-O Manowar: Black, White & Gold — part of → X-O Manowar",
+      "relationshipType": "Part of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000004",
+        "ewe_cb20261223000005",
+        "ewe_cb20261223000006"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
+        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/",
+        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000010",
+      "from": "ewn_20261223000005",
+      "to": "ewn_cb20261221000008",
+      "label": "X-O Manowar: Black, White & Gold — published by → Alien Books",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000004",
+        "ewe_cb20261223000005"
+      ],
+      "sourceUrls": [
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
+        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
