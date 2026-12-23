@@ -2479,6 +2479,20 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000907",
+      "title": "MAN WITH A MISSION — Break and Cross the Walls II official album listing",
+      "sourceType": "Official Artist Discography",
+      "authorOrganization": "MAN WITH A MISSION",
+      "sourceUrls": [
+        "https://www.mwamjapan.info/musics/11876"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Official discography identifies Break and Cross the Walls II as an album released May 25, 2022; supports the chronology used to contextualize THE CIRCUS as the first original full-length in approximately four and a half years.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
