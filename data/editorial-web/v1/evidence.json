@@ -2493,6 +2493,21 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000908",
+      "title": "Century Media Records — THE CIRCUS release attribution",
+      "sourceType": "Official Record Label News Page",
+      "authorOrganization": "Century Media Records / Sony Music Entertainment Germany GmbH",
+      "sourceUrls": [
+        "https://www.centurymedia.com/news",
+        "https://www.youtube.com/watch?v=EVc-Epq2OsM"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Century Media's official news page describes MAN WITH A MISSION's THE CIRCUS as a new album out December 23, 2026 via Sony Music/Century Media; the official label channel also published a release-day out-now announcement.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
