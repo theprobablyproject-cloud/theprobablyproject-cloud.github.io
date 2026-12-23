@@ -183,6 +183,14 @@
       "aliasKind": "Common Name",
       "verificationStatus": "Verified",
       "scope": "Descriptive variant for the 15 July 1099 capture; not the separate 1187 event."
+    },
+    {
+      "id": "ewa_cb20261222000001",
+      "alias": "AKITA PUBLISHING CO., LTD.",
+      "canonicalNodeId": "ewn_cb20261222000010",
+      "aliasKind": "Official English Corporate Name",
+      "verificationStatus": "Verified",
+      "scope": "Official English company name shown in Akita Shoten’s corporate website footer; canonical public name remains Akita Shoten."
     }
   ],
   "schemaVersion": "1.0.0"

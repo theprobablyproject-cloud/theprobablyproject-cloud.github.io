@@ -2350,6 +2350,155 @@
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
         "https://doi.org/10.1007/s42048-025-00227-3"
       ]
+    },
+    {
+      "id": "ewc_cb20261222000012",
+      "from": "ewn_cb20261222000007",
+      "to": "ewn_cb20261222000010",
+      "label": "SANDA — originally published by — Akita Shoten",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000018",
+        "ewe_cb20261222000019"
+      ],
+      "sourceUrls": [
+        "https://www.akitashoten.co.jp/series/11345",
+        "https://www.akitashoten.co.jp/comics/4253281044"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000013",
+      "from": "ewn_cb20261222000009",
+      "to": "ewn_cb20261222000007",
+      "label": "Paru Itagaki — creator of → SANDA",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000018",
+        "ewe_cb20261222000024",
+        "ewe_cb20261222000025"
+      ],
+      "sourceUrls": [
+        "https://www.akitashoten.co.jp/series/11345",
+        "https://www.anime-expo.org/talent/paru-itagaki/",
+        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000014",
+      "from": "ewn_cb20261222000008",
+      "to": "ewn_cb20261222000007",
+      "label": "SANDA Volume 4 — part of → SANDA",
+      "relationshipType": "Part of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000019",
+        "ewe_cb20261222000020"
+      ],
+      "sourceUrls": [
+        "https://www.akitashoten.co.jp/comics/4253281044",
+        "https://titan-comics.com/manga/2499-sanda/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000015",
+      "from": "ewn_cb20261222000008",
+      "to": "ewn_cb20261220000007",
+      "label": "SANDA Volume 4 — English-language edition published by → Titan Manga",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000020",
+        "ewe_cb20261222000021",
+        "ewe_cb20261222000022"
+      ],
+      "sourceUrls": [
+        "https://titan-comics.com/manga/2499-sanda/",
+        "https://prhcomics.com/book/?isbn=9781787747272",
+        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000016",
+      "from": "ewn_cb20261222000009",
+      "to": "ewn_cb20261222000008",
+      "label": "Paru Itagaki — writer of → SANDA Volume 4",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000020",
+        "ewe_cb20261222000021",
+        "ewe_cb20261222000022"
+      ],
+      "sourceUrls": [
+        "https://titan-comics.com/manga/2499-sanda/",
+        "https://prhcomics.com/book/?isbn=9781787747272",
+        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000017",
+      "from": "ewn_cb20261222000011",
+      "to": "ewn_cb20261222000007",
+      "label": "Kazushige Sanda — protagonist of → SANDA",
+      "relationshipType": "Protagonist",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000023"
+      ],
+      "sourceUrls": [
+        "https://sanda.red/"
+      ]
+    },
+    {
+      "id": "ewc_cb20261222000018",
+      "from": "ewn_cb20261222000012",
+      "to": "ewn_cb20261222000007",
+      "label": "Shiori Fuyumura — appears in → SANDA",
+      "relationshipType": "Appears in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "evidenceIds": [
+        "ewe_cb20261222000023"
+      ],
+      "sourceUrls": [
+        "https://sanda.red/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"

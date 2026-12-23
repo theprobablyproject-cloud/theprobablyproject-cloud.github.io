@@ -2432,6 +2432,154 @@
         "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
       ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda.html",
+      "id": "ewn_cb20261222000007",
+      "identityNature": "Fictional / Series & Franchise",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "name": "SANDA",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics / Manga",
+      "verificationStatus": "Verified",
+      "description": "SANDA is a completed manga series by Paru Itagaki, serialized in Akita Shoten’s Weekly Shōnen Champion from 2021 to 2024 and collected in 16 Japanese volumes. Set in a near-future Japan shaped by an extreme decline in births, it follows middle-school student Kazushige Sanda and classmate Shiori Fuyumura as they confront a society that controls childhood and treats Santa Claus as a threat.",
+      "descriptionSourceUrls": [
+        "https://www.akitashoten.co.jp/series/11345",
+        "https://sanda.red/",
+        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000008",
+        "ewn_cb20261222000009",
+        "ewn_cb20261222000010",
+        "ewn_cb20261222000011",
+        "ewn_cb20261222000012"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda-volume-4.html",
+      "id": "ewn_cb20261222000008",
+      "identityNature": "Published Creative Work",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "name": "SANDA — Volume 4",
+      "nodeType": "Creative Work / Manga Volume",
+      "primaryDomain": "Comics / Manga",
+      "verificationStatus": "Partially Verified",
+      "description": "The fourth English-language paperback volume of Paru Itagaki’s SANDA, published by Titan Manga. The 208-page edition carries ISBN 9781787747272. Titan lists a U.S. price of $12.99 and 22 December 2026; PRH Comics Retail lists $13.99 for 22 December, while PRH’s consumer listing shows $13.99 and 15 December. These catalogue differences are preserved as source-specific listings.",
+      "descriptionSourceUrls": [
+        "https://titan-comics.com/manga/2499-sanda/",
+        "https://prhcomics.com/book/?isbn=9781787747272",
+        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/",
+        "https://www.akitashoten.co.jp/comics/4253281044"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000009",
+        "ewn_cb20261220000007"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/paru-itagaki.html",
+      "id": "ewn_cb20261222000009",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_d129abe328e59dd4"
+      ],
+      "name": "Paru Itagaki",
+      "nodeType": "Person",
+      "primaryDomain": "Comics / Manga",
+      "verificationStatus": "Verified",
+      "description": "Paru Itagaki is a Japanese manga artist and creator whose works include BEASTARS, BEAST COMPLEX and SANDA. Her manga career began in Weekly Shōnen Champion in 2016; SANDA followed in 2021. This profile focuses on source-supported creator credits and publishing context.",
+      "descriptionSourceUrls": [
+        "https://www.anime-expo.org/talent/paru-itagaki/",
+        "https://www.akitashoten.co.jp/series/11345",
+        "https://sanda.red/",
+        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000008",
+        "ewn_cb20261222000010"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/akita-shoten.html",
+      "id": "ewn_cb20261222000010",
+      "identityNature": "Real-world Publishing Organization",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "name": "Akita Shoten",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics / Manga Publishing",
+      "verificationStatus": "Verified",
+      "description": "Akita Shoten is a Japanese publishing company founded in 1948 and known for manga and magazines. It publishes SANDA in Weekly Shōnen Champion and issued the original Japanese collected volumes. Akita Shoten is the original Japanese publisher; Titan Manga is the separate English-language publisher. Its official website footer uses the English corporate name AKITA PUBLISHING CO., LTD.",
+      "descriptionSourceUrls": [
+        "https://www.akitashoten.co.jp/",
+        "https://www.akitashoten.co.jp/series/11345",
+        "https://www.akitashoten.co.jp/comics/4253281044",
+        "https://www.jbpa.or.jp/en/members/index.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000009"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/kazushige-sanda.html",
+      "id": "ewn_cb20261222000011",
+      "identityNature": "Fictional",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "name": "Kazushige Sanda",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Fictional Character",
+      "verificationStatus": "Verified",
+      "description": "Kazushige Sanda is the middle-school protagonist of Paru Itagaki’s SANDA. He is descended from Santa Claus, a fact that draws him into conflict with a society that regards Santa as dangerous. His classmate Shiori Fuyumura seeks his help in finding her missing friend. Santa Claus is a distinct transformation/identity association, not an alternate name for this character node.",
+      "descriptionSourceUrls": [
+        "https://sanda.red/",
+        "https://www.penguinrandomhouse.com/series/47J/sanda/",
+        "https://titan-comics.com/manga/2499-sanda/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000012"
+      ]
+    },
+    {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/shiori-fuyumura.html",
+      "id": "ewn_cb20261222000012",
+      "identityNature": "Fictional",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "name": "Shiori Fuyumura",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Fictional Character",
+      "verificationStatus": "Verified",
+      "description": "Shiori Fuyumura is a central character in Paru Itagaki’s SANDA and a classmate of Kazushige Sanda. Her search for her missing best friend, Ichie Ono, is the immediate catalyst for the story: she believes Sanda’s connection to Santa Claus may help her find Ichie. This record does not create a separate Editorial Web node for Ichie Ono.",
+      "descriptionSourceUrls": [
+        "https://sanda.red/",
+        "https://www.penguinrandomhouse.com/series/47J/sanda/",
+        "https://titan-comics.com/manga/2499-sanda/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000011"
+      ]
     }
   ]
 }
