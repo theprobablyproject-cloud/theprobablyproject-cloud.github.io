@@ -2709,6 +2709,67 @@
         "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
         "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
       ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-23",
+      "from": "ewn_20261223000012",
+      "id": "ewc_cb20261223000011",
+      "label": "THE CIRCUS → MAN WITH A MISSION (performed by)",
+      "lastVerified": "2026-12-23",
+      "relationshipType": "Performed by",
+      "status": "Active",
+      "to": "ewn_20261223000011",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_cb20261223000013"
+      ],
+      "sourceUrls": [
+        "https://www.mwamjapan.info/musics/21760"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-23",
+      "from": "ewn_20261223000012",
+      "id": "ewc_cb20261223000012",
+      "label": "THE CIRCUS → Sony Music Labels Inc. (released by)",
+      "lastVerified": "2026-12-23",
+      "relationshipType": "Released by",
+      "status": "Active",
+      "to": "ewn_20261223000013",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_cb20261223000014",
+        "ewe_cb20261223000015"
+      ],
+      "sourceUrls": [
+        "https://www.sonymusic.co.jp/artist/manwithamission/discography/SRCL-13968",
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-23",
+      "from": "ewn_20261223000012",
+      "id": "ewc_cb20261223000013",
+      "label": "THE CIRCUS → Century Media Records (released by / international partner)",
+      "lastVerified": "2026-12-23",
+      "relationshipType": "Released by",
+      "status": "Active",
+      "to": "ewn_20261223000014",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_cb20261223000015",
+        "ewe_cb20261223000016"
+      ],
+      "sourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
+        "https://www.centurymedia.com/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
