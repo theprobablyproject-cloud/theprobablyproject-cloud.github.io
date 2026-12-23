@@ -2711,6 +2711,75 @@
         "ewn_20261223000002",
         "ewn_cb20261221000008"
       ]
+    },
+    {
+      "id": "ewn_cb20261223000901",
+      "name": "MAN WITH A MISSION",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Music",
+      "canonicalUrl": "https://www.mwamjapan.info/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "description": "MAN WITH A MISSION is a Japanese five-member rock band that emerged on the Japanese music scene in 2010. The group performs under wolf-headed stage personas; its official profile identifies Tokyo Tanaka, Jean-Ken Johnny, Kamikaze Boy, DJ Santa Monica and Spear Rib. The band's 2026 catalogue includes the 13-track studio album THE CIRCUS.",
+      "descriptionSourceUrls": [
+        "https://www.mwamjapan.info/profiles",
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
+        "https://www.kingstar-music.com/portfolio-items/manwithamission/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261223000902"
+      ]
+    },
+    {
+      "id": "ewn_cb20261223000902",
+      "name": "THE CIRCUS",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Music",
+      "canonicalUrl": "https://www.mwamjapan.info/contents/1122608",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "description": "A 13-track studio album by Japanese rock band MAN WITH A MISSION, released December 23, 2026. Sony Music's official release materials describe it as the band's first original full-length album in approximately four and a half years. Sony Music Labels Inc. is identified in the Japanese release materials; Century Media Records separately announced the worldwide release.",
+      "descriptionSourceUrls": [
+        "https://www.mwamjapan.info/contents/1122608",
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
+        "https://e.usen.com/news/news-release/man-with-a-missionthe-circuscd.html",
+        "https://www.youtube.com/watch?v=EVc-Epq2OsM"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261223000901",
+        "ewn_cb20261223000903"
+      ]
+    },
+    {
+      "id": "ewn_cb20261223000903",
+      "name": "Sony Music Labels Inc.",
+      "nodeType": "Organization",
+      "primaryDomain": "Music / Record Labels",
+      "canonicalUrl": "https://www.sonymusic.co.jp/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab"
+      ],
+      "description": "Sony Music Labels Inc. is the Japanese record company identified in the official domestic release materials for MAN WITH A MISSION's 2026 album THE CIRCUS. This record documents that release-specific label attribution, not the full corporate history or structure of Sony Group.",
+      "descriptionSourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
+        "https://www.mwamjapan.info/contents/1122608"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261223000902"
+      ]
     }
   ]
 }
