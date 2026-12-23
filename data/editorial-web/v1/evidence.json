@@ -2125,6 +2125,133 @@
       "confidence": "High",
       "lastChecked": "2026-12-22",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000018",
+      "title": "Akita Shoten — SANDA official series catalogue",
+      "sourceType": "Official Publisher Series Catalogue",
+      "authorOrganization": "Akita Shoten",
+      "sourceUrls": [
+        "https://www.akitashoten.co.jp/series/11345"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Supports SANDA’s identity, creator credit, synopsis, Akita Shoten / Weekly Shōnen Champion publishing context and 16 collected Japanese volumes.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000019",
+      "title": "Akita Shoten — SANDA Volume 4 Japanese edition listing",
+      "sourceType": "Official Publisher Volume Catalogue",
+      "authorOrganization": "Akita Shoten",
+      "sourceUrls": [
+        "https://www.akitashoten.co.jp/comics/4253281044"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Identifies the Japanese Volume 4 edition, Paru Itagaki as author, ISBN 978-4-253-28104-1, imprint and 7 July 2022 release date.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000020",
+      "title": "Titan Comics — SANDA Vol.4 English edition listing",
+      "sourceType": "Official Publisher Product Listing",
+      "authorOrganization": "Titan Comics / Titan Manga",
+      "sourceUrls": [
+        "https://titan-comics.com/manga/2499-sanda/"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Confirms English SANDA Vol.4, writer credit, 22 December 2026 date, U.S. listed price $12.99, paperback format, 208 pages, ISBN 9781787747272 and synopsis.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000021",
+      "title": "Penguin Random House Comics Retail — SANDA Vol.4",
+      "sourceType": "Distributor / Retail Catalogue",
+      "authorOrganization": "Penguin Random House Comics Retail",
+      "sourceUrls": [
+        "https://prhcomics.com/book/?isbn=9781787747272"
+      ],
+      "evidenceLevel": "Distributor / Retail Catalogue",
+      "claimScope": "Lists the Titan Manga paperback by Paru Itagaki, ISBN 9781787747272, 208 pages, $13.99 US and 22 December 2026 on-sale date.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000022",
+      "title": "Penguin Random House consumer catalogue — SANDA Vol.4",
+      "sourceType": "Publisher / Consumer Catalogue",
+      "authorOrganization": "Penguin Random House",
+      "sourceUrls": [
+        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
+      ],
+      "evidenceLevel": "Publisher / Consumer Catalogue",
+      "claimScope": "Lists SANDA Vol.4 at $13.99 and 208 pages, with availability date 15 December 2026; preserved separately from the 22 December listings.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000023",
+      "title": "SANDA official anime website — story and character profiles",
+      "sourceType": "Official Anime Website",
+      "authorOrganization": "SANDA Production Committee",
+      "sourceUrls": [
+        "https://sanda.red/"
+      ],
+      "evidenceLevel": "Official Production / Primary",
+      "claimScope": "Supports the series premise, Sanda–Fuyumura–Ono story relationship, Kazushige Sanda’s Santa lineage and official character names.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000024",
+      "title": "Anime Expo — Paru Itagaki creator profile",
+      "sourceType": "Official Convention Creator Profile",
+      "authorOrganization": "Anime Expo",
+      "sourceUrls": [
+        "https://www.anime-expo.org/talent/paru-itagaki/"
+      ],
+      "evidenceLevel": "Official Event Profile",
+      "claimScope": "Identifies Paru Itagaki as manga artist and notes her Weekly Shōnen Champion career and SANDA beginning in 2021.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000025",
+      "title": "Crunchyroll News — SANDA serialization announcement",
+      "sourceType": "Trade / Industry News",
+      "authorOrganization": "Crunchyroll News",
+      "sourceUrls": [
+        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+      ],
+      "evidenceLevel": "Independent Industry Reporting",
+      "claimScope": "Reports that SANDA began serialization in Weekly Shōnen Champion on 21 July 2021.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000026",
+      "title": "Akita Shoten — corporate website and official English company name",
+      "sourceType": "Official Corporate Website",
+      "authorOrganization": "Akita Shoten",
+      "sourceUrls": [
+        "https://www.akitashoten.co.jp/",
+        "https://www.jbpa.or.jp/en/members/index.html"
+      ],
+      "evidenceLevel": "Official Corporate / Industry Directory",
+      "claimScope": "Akita Shoten’s official site uses AKITA SHOTEN since 1948 and its footer gives AKITA PUBLISHING CO., LTD.; the Japan Book Publishers Association directory lists Akita Publishing Co., Ltd.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
