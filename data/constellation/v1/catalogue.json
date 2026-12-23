@@ -3134,6 +3134,282 @@
           "ewn_cb20261221000018"
         ]
       }
+    },
+    {
+      "id": "constellation:con_cb20261222000007",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000007"
+      },
+      "recordType": "Node",
+      "title": "SANDA",
+      "summary": "Completed 16-volume manga by Paru Itagaki, serialized in Weekly Shōnen Champion from 2021 to 2024.",
+      "canonicalRoute": "/nodes/sanda.html",
+      "subjectIds": [
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000008",
+        "ewn_cb20261222000009",
+        "ewn_cb20261222000010",
+        "ewn_cb20261222000011",
+        "ewn_cb20261222000012"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga",
+        "Comics",
+        "Series / Franchise"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Series / Franchise",
+        "Manga",
+        "Paru Itagaki"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000007",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda.html",
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://sanda.red/",
+          "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000008",
+          "ewn_cb20261222000009",
+          "ewn_cb20261222000010",
+          "ewn_cb20261222000011",
+          "ewn_cb20261222000012"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261222000008",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000008"
+      },
+      "recordType": "Publication",
+      "title": "SANDA — Volume 4",
+      "summary": "English-language Titan Manga paperback, 208 pages, ISBN 9781787747272. Titan and PRH Retail list 22 December 2026; PRH consumer listing shows 15 December. Prices also differ.",
+      "canonicalRoute": "/nodes/sanda-volume-4.html",
+      "subjectIds": [
+        "ewn_cb20261222000008",
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000009",
+        "ewn_cb20261220000007"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga",
+        "Paperback",
+        "English Edition"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Publication",
+        "Manga Volume",
+        "Titan Manga"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000008",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda-volume-4.html",
+        "sourceUrls": [
+          "https://titan-comics.com/manga/2499-sanda/",
+          "https://prhcomics.com/book/?isbn=9781787747272",
+          "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/",
+          "https://www.akitashoten.co.jp/comics/4253281044"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000008",
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000009",
+          "ewn_cb20261220000007"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261222000009",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000009"
+      },
+      "recordType": "Creator",
+      "title": "Paru Itagaki",
+      "summary": "Japanese manga artist and creator of BEASTARS, BEAST COMPLEX and SANDA.",
+      "canonicalRoute": "/nodes/paru-itagaki.html",
+      "subjectIds": [
+        "ewn_cb20261222000009",
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000008"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga",
+        "Creator profile"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Creator",
+        "Manga Artist",
+        "Writer"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000009",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/paru-itagaki.html",
+        "sourceUrls": [
+          "https://www.anime-expo.org/talent/paru-itagaki/",
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://sanda.red/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000009",
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000008"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261222000010",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000010"
+      },
+      "recordType": "Organization",
+      "title": "Akita Shoten",
+      "summary": "Japanese manga and magazine publisher, founded in 1948 and original Japanese publisher of SANDA.",
+      "canonicalRoute": "/nodes/akita-shoten.html",
+      "subjectIds": [
+        "ewn_cb20261222000010",
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000009"
+      ],
+      "aliases": [
+        "AKITA PUBLISHING CO., LTD."
+      ],
+      "medium": [
+        "Manga Publishing",
+        "Japan",
+        "Publisher"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Organization",
+        "Publisher",
+        "Manga"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000010",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/akita-shoten.html",
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/",
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://www.akitashoten.co.jp/comics/4253281044",
+          "https://www.jbpa.or.jp/en/members/index.html"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000010",
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000009"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261222000011",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000011"
+      },
+      "recordType": "Character",
+      "title": "Kazushige Sanda",
+      "summary": "The middle-school protagonist of SANDA, descended from Santa Claus.",
+      "canonicalRoute": "/nodes/kazushige-sanda.html",
+      "subjectIds": [
+        "ewn_cb20261222000011",
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000012"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga",
+        "Fictional Character"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Character",
+        "Protagonist",
+        "Manga"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000011",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/kazushige-sanda.html",
+        "sourceUrls": [
+          "https://sanda.red/",
+          "https://www.penguinrandomhouse.com/series/47J/sanda/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000011",
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000012"
+        ]
+      }
+    },
+    {
+      "id": "constellation:con_cb20261222000012",
+      "source": {
+        "system": "Constellation Registry v1.0",
+        "id": "con_cb20261222000012"
+      },
+      "recordType": "Character",
+      "title": "Shiori Fuyumura",
+      "summary": "A central SANDA character whose search for missing friend Ichie Ono sets the story in motion.",
+      "canonicalRoute": "/nodes/shiori-fuyumura.html",
+      "subjectIds": [
+        "ewn_cb20261222000012",
+        "ewn_cb20261222000007",
+        "ewn_cb20261222000011"
+      ],
+      "aliases": [],
+      "medium": [
+        "Manga",
+        "Fictional Character"
+      ],
+      "date": "2026-12-22",
+      "dateType": "last-verified",
+      "tags": [
+        "Character",
+        "Manga"
+      ],
+      "publicationStatus": "Published Editorial Web node",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_cb20261222000012",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/shiori-fuyumura.html",
+        "sourceUrls": [
+          "https://sanda.red/",
+          "https://www.penguinrandomhouse.com/series/47J/sanda/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_cb20261222000012",
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000011"
+        ]
+      }
     }
   ]
 }
