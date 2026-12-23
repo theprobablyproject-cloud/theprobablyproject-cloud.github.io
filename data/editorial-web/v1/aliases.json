@@ -191,6 +191,14 @@
       "aliasKind": "Official English Corporate Name",
       "verificationStatus": "Verified",
       "scope": "Official English company name shown in Akita Shoten’s corporate website footer; canonical public name remains Akita Shoten."
+    },
+    {
+      "id": "ewa_cb20261223000901",
+      "alias": "MWAM",
+      "canonicalNodeId": "ewn_cb20261223000901",
+      "aliasKind": "Common Short Form",
+      "verificationStatus": "Verified",
+      "scope": "Common short form for the Japanese rock band MAN WITH A MISSION; not a separate act."
     }
   ],
   "schemaVersion": "1.0.0"

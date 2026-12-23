@@ -2709,6 +2709,69 @@
         "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
         "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
       ]
+    },
+    {
+      "id": "ewc_cb20261223000901",
+      "from": "ewn_cb20261223000902",
+      "to": "ewn_cb20261223000901",
+      "label": "THE CIRCUS — performed by — MAN WITH A MISSION",
+      "relationshipType": "Performed by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000901",
+        "ewe_cb20261223000902",
+        "ewe_cb20261223000903"
+      ],
+      "sourceUrls": [
+        "https://www.mwamjapan.info/profiles",
+        "https://www.mwamjapan.info/musics/21760",
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000902",
+      "from": "ewn_cb20261223000902",
+      "to": "ewn_cb20261223000903",
+      "label": "THE CIRCUS — released in Japan by — Sony Music Labels Inc.",
+      "relationshipType": "Released by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000903"
+      ],
+      "sourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
+        "https://www.mwamjapan.info/musics/21760"
+      ]
+    },
+    {
+      "id": "ewc_cb20261223000903",
+      "from": "ewn_cb20261223000902",
+      "to": "ewn_cb20261223000904",
+      "label": "THE CIRCUS — released via — Century Media Records",
+      "relationshipType": "Released via",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000908"
+      ],
+      "sourceUrls": [
+        "https://www.centurymedia.com/news",
+        "https://www.youtube.com/watch?v=EVc-Epq2OsM"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
