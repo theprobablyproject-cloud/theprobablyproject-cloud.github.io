@@ -2392,6 +2392,76 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000901",
+      "title": "MAN WITH A MISSION — official band profile and member roles",
+      "sourceType": "Official Artist Profile",
+      "authorOrganization": "MAN WITH A MISSION",
+      "sourceUrls": [
+        "https://www.mwamjapan.info/profiles"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Official profile identifies the band, its five named members and their listed roles; supports the band's official biography and 2010 emergence context.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000902",
+      "title": "MAN WITH A MISSION — official THE CIRCUS release page",
+      "sourceType": "Official Artist Release Page",
+      "authorOrganization": "MAN WITH A MISSION",
+      "sourceUrls": [
+        "https://www.mwamjapan.info/contents/1122608"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Official album release page supports the album identity and release-specific details published by the band.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000903",
+      "title": "Sony Music Labels — THE CIRCUS official release announcement",
+      "sourceType": "Official Record Label Announcement",
+      "authorOrganization": "Sony Music Labels Inc.",
+      "sourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Supports the December 23, 2026 release, 13-track album listing, Japanese physical editions, catalogue numbers and the stated interval since the previous original full-length album.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000904",
+      "title": "Century Media Records — MAN WITH A MISSION | THE CIRCUS | OUT NOW",
+      "sourceType": "Official Label Video Announcement",
+      "authorOrganization": "Century Media Records",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=EVc-Epq2OsM"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Century Media Records' verified YouTube channel announced THE CIRCUS as out now on December 23, 2026 and described the full album as available worldwide.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000905",
+      "title": "Kingstar — MAN WITH A MISSION artist and public press-kit page",
+      "sourceType": "Official Publicity / Artist Page",
+      "authorOrganization": "Kingstar GmbH",
+      "sourceUrls": [
+        "https://www.kingstar-music.com/portfolio-items/manwithamission/"
+      ],
+      "evidenceLevel": "Official / Primary",
+      "claimScope": "Kingstar's artist-specific page provides band press information and a direct DOWNLOAD PRESS KIT link. The page labels the named contact as booking contact and does not itself state image licensing, credit wording or permitted channel scope.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
