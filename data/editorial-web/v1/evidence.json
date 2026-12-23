@@ -2392,6 +2392,132 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000011",
+      "title": "MAN WITH A MISSION — official band website",
+      "sourceType": "Official Artist Website",
+      "authorOrganization": "MAN WITH A MISSION",
+      "sourceUrls": [
+        "https://www.mwamjapan.info/"
+      ],
+      "evidenceLevel": "Primary Official Source",
+      "claimScope": "Supports the band's official identity and official web presence; does not independently establish individual member roles.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000012",
+      "title": "Eplus — MAN WITH A MISSION member profile",
+      "sourceType": "Artist Profile / Ticketing Platform",
+      "authorOrganization": "Eplus",
+      "sourceUrls": [
+        "https://eplus.jp/sf/live/whatsmwam"
+      ],
+      "evidenceLevel": "Secondary Profile with Band Biography",
+      "claimScope": "Supports the five-member lineup and listed member roles; explicitly frames the band's origin story as fictional mythology.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000013",
+      "title": "MAN WITH A MISSION — THE CIRCUS official album page",
+      "sourceType": "Official Artist Release Page",
+      "authorOrganization": "MAN WITH A MISSION",
+      "sourceUrls": [
+        "https://www.mwamjapan.info/musics/21760"
+      ],
+      "evidenceLevel": "Primary Official Source",
+      "claimScope": "Supports album identity, 23 December 2026 release date, 13-track listing, two CD editions, seven previously announced tracks plus six new tracks, and first original full-length in approximately four and a half years.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000014",
+      "title": "Sony Music — THE CIRCUS standard edition product listing",
+      "sourceType": "Official Label Product Listing",
+      "authorOrganization": "Sony Music Labels Inc.",
+      "sourceUrls": [
+        "https://www.sonymusic.co.jp/artist/manwithamission/discography/SRCL-13968"
+      ],
+      "evidenceLevel": "Primary Official Source",
+      "claimScope": "Supports the standard CD edition and catalog number SRCL-13968.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000015",
+      "title": "Sony Music Labels — MAN WITH A MISSION THE CIRCUS release announcement",
+      "sourceType": "Official Press Release",
+      "authorOrganization": "Sony Music Labels Inc.",
+      "sourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
+      ],
+      "evidenceLevel": "Primary Press Release",
+      "claimScope": "Supports the release date, Sony Music Labels' Japanese release-side role, Century Media's international partner role, and the 2027 47-prefecture tour opening at Zepp Haneda on 20 January 2027.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000016",
+      "title": "Century Media Records — official label website",
+      "sourceType": "Official Label Website",
+      "authorOrganization": "Century Media Records",
+      "sourceUrls": [
+        "https://www.centurymedia.com/"
+      ],
+      "evidenceLevel": "Primary Official Source",
+      "claimScope": "Supports Century Media's separate label identity and heavy-music catalog; not used to establish a precise founding year.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000017",
+      "title": "Sony Music Labels — corporate profile",
+      "sourceType": "Official Corporate Profile",
+      "authorOrganization": "Sony Music Entertainment (Japan) Inc.",
+      "sourceUrls": [
+        "https://www.sme.co.jp/en/company/groupcompanies/sml/"
+      ],
+      "evidenceLevel": "Primary Corporate Source",
+      "claimScope": "Supports Sony Music Labels Inc.'s business identity and the April 2014 name change from Sony Music Records Inc.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000018",
+      "title": "Sony Music Entertainment — Century Group acquisition announcement",
+      "sourceType": "Official Corporate Announcement",
+      "authorOrganization": "Sony Music Entertainment",
+      "sourceUrls": [
+        "https://www.sonymusic.com/category/sonymusic-labels/page/6/"
+      ],
+      "evidenceLevel": "Primary Corporate Source",
+      "claimScope": "Supports Sony Music's 2015 acquisition of the Century Group of labels and Century Media's distinct label identity; not used to settle the 1988/1989 founding-year discrepancy.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261223000019",
+      "title": "Sony Music Labels — MAN WITH A MISSION 47-prefecture tour announcement",
+      "sourceType": "Official Press Release",
+      "authorOrganization": "Sony Music Labels Inc.",
+      "sourceUrls": [
+        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
+      ],
+      "evidenceLevel": "Primary Press Release",
+      "claimScope": "Supports the planned 2027 nationwide 47-prefecture tour and its opening date at Zepp Haneda on 20 January 2027.",
+      "confidence": "High",
+      "lastChecked": "2026-12-23",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
