@@ -2711,6 +2711,66 @@
         "ewn_20261223000002",
         "ewn_cb20261221000008"
       ]
+    },
+    {
+      "canonicalUrl": "https://www.mwamjapan.info/",
+      "id": "ewn_20261223000011",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_5e8711009e352663",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "name": "MAN WITH A MISSION",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Music",
+      "verificationStatus": "Verified"
+    },
+    {
+      "canonicalUrl": "https://www.mwamjapan.info/musics/21760",
+      "id": "ewn_20261223000012",
+      "identityNature": "Published Creative Work",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_5e8711009e352663",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "name": "THE CIRCUS",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Music",
+      "verificationStatus": "Verified"
+    },
+    {
+      "canonicalUrl": "https://www.sme.co.jp/en/company/groupcompanies/sml/",
+      "id": "ewn_20261223000013",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_5e8711009e352663",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "name": "Sony Music Labels Inc.",
+      "nodeType": "Organization",
+      "primaryDomain": "Music",
+      "verificationStatus": "Verified"
+    },
+    {
+      "canonicalUrl": "https://www.centurymedia.com/",
+      "id": "ewn_20261223000014",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_389e4271169533ab",
+        "ewl_5e8711009e352663",
+        "ewl_ea3b7a8eeb9c371b"
+      ],
+      "name": "Century Media Records",
+      "nodeType": "Organization",
+      "primaryDomain": "Music",
+      "verificationStatus": "Verified"
     }
   ]
 }
