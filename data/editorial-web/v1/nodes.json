@@ -2580,6 +2580,137 @@
         "ewn_cb20261222000007",
         "ewn_cb20261222000011"
       ]
+    },
+    {
+      "id": "ewn_20261223000001",
+      "name": "X-O Manowar",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics / Valiant",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/x-o-manowar.html",
+      "identityNature": "Fictional / Series & Franchise",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "X-O Manowar is a Valiant comic-book franchise centered on Aric of Dacia, a Visigoth warrior who bonds with the Shanhara armor after alien abduction. The character debuted in 1992. Valiant identifies the 2012 X-O Manowar #1 as a major relaunch point for the modern Valiant Universe; a new ongoing series began in 2017 under writer Matt Kindt and a rotating artist team. Alien Books' 2025 Valiant Beyond line introduced another iteration, followed by the five-issue Black, White & Gold anthology.",
+      "descriptionSourceUrls": [
+        "https://valiantentertainment.com/about-us/history/",
+        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
+        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/",
+        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261223000002",
+        "ewn_20261223000003",
+        "ewn_20261223000004",
+        "ewn_20261223000005",
+        "ewn_cb20261221000008"
+      ]
+    },
+    {
+      "id": "ewn_20261223000002",
+      "name": "Aric of Dacia / X-O Manowar",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Fictional Character",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/aric-of-dacia-x-o-manowar.html",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Aric of Dacia is a Visigoth warrior who becomes X-O Manowar after alien abduction and bonding with the Shanhara armor. Valiant's 2017 announcement describes his origin in conflict with the Roman Empire, enslavement by aliens, escape through bonding with the armor and return to Earth in the modern era. Later series reposition him, including the 2017 Matt Kindt run and Alien Books' post-apocalyptic Valiant Beyond setting, the Red Steppe.",
+      "descriptionSourceUrls": [
+        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
+        "https://valiantentertainment.com/about-us/history/",
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
+        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261223000001",
+        "ewn_20261223000003",
+        "ewn_20261223000004",
+        "ewn_20261223000005"
+      ]
+    },
+    {
+      "id": "ewn_20261223000003",
+      "name": "Shanhara",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Fictional Entity",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/shanhara.html",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Shanhara is the powerful armor associated with X-O Manowar. Alien Books' current Valiant Beyond series material describes an ethereal being residing within Aric's stellar armor and, in a later issue synopsis, calls Shanhara a cosmic being inside the armor. This record preserves that publisher-attributed description rather than asserting a complete origin, species or metaphysical taxonomy.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261223000001",
+        "ewn_20261223000002",
+        "ewn_20261223000004"
+      ]
+    },
+    {
+      "id": "ewn_20261223000004",
+      "name": "Valiant Beyond: The X-O Manowar",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics / Valiant",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/valiant-beyond-the-x-o-manowar.html",
+      "identityNature": "Real-world / Historical — comic-book series",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "Alien Books' Valiant Beyond iteration introduces Aric into a post-apocalyptic Earth called the Red Steppe, where mutated dangers and the Earthborn threaten communities such as the PunX at the Dive. The publisher positions the line as a jumping-on point. Steve Orlando writes the series; Guillermo Fajardo provides art; Lautaro Ftuli provides colors on the listed issues.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
+        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/",
+        "https://prhcomics.com/wp-content/uploads/2025/07/idw_lug25-1.pdf",
+        "https://www.alienbooks.com/news-or-nycc-exclusive-foil-cover-of-the-x-o-manowar-1"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261223000001",
+        "ewn_20261223000002",
+        "ewn_20261223000003",
+        "ewn_cb20261221000008"
+      ]
+    },
+    {
+      "id": "ewn_20261223000005",
+      "name": "X-O Manowar: Black, White & Gold",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics / Valiant",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/x-o-manowar-black-white-and-gold.html",
+      "identityNature": "Real-world / Historical — anthology comic series",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-23",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "X-O Manowar: Black, White & Gold is a five-issue anthology series built around new stories featuring Aric of Dacia / X-O Manowar across different eras of Valiant history. Alien Books describes the visual treatment as black, white and gold and presents a mix of established and emerging comics creators. The final creator/story credit matrix must be reconciled against the published issues before detailed creator-by-creator claims are made.",
+      "descriptionSourceUrls": [
+        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
+        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/",
+        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold",
+        "https://www.kickstarter.com/projects/alienbooks/black-white-and-gold-an-x-o-manowar-hardcover-anthology"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261223000001",
+        "ewn_20261223000002",
+        "ewn_cb20261221000008"
+      ]
     }
   ]
 }
