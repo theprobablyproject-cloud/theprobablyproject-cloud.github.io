@@ -2752,6 +2752,26 @@
         "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
         "https://www.mwamjapan.info/musics/21760"
       ]
+    },
+    {
+      "id": "ewc_cb20261223000903",
+      "from": "ewn_cb20261223000902",
+      "to": "ewn_cb20261223000904",
+      "label": "THE CIRCUS — released via — Century Media Records",
+      "relationshipType": "Released via",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-23",
+      "lastVerified": "2026-12-23",
+      "evidenceIds": [
+        "ewe_cb20261223000908"
+      ],
+      "sourceUrls": [
+        "https://www.centurymedia.com/news",
+        "https://www.youtube.com/watch?v=EVc-Epq2OsM"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
