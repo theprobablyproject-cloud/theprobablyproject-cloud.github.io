@@ -1816,6 +1816,360 @@
           "url": "https://time.com/archive/6730137/mario-plays-hard-to-get/"
         }
       ]
+    },
+    {
+      "id": "2017-dark-days-the-forge-1-us-comic-on-sale",
+      "workId": "dark-days-the-forge-2017",
+      "title": "Dark Days: The Forge #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-06-14",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "James Tynion IV; Scott Snyder",
+      "summary": "First of the two Dark Days prelude specials leading into Dark Nights: Metal. Its U.S. on-sale date is distinct from the second prelude and the main event-series debut.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/dark-nights-metal-2017/dark-days-the-forge-1"
+        },
+        {
+          "label": "DC Comics — contemporaneous Dark Days announcement",
+          "url": "https://www.dc.com/blog/2017/03/20/dark-days-ahead-for-the-dc-universe"
+        }
+      ]
+    },
+    {
+      "id": "2017-dark-days-the-casting-1-us-comic-on-sale",
+      "workId": "dark-days-the-casting-2017",
+      "title": "Dark Days: The Casting #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-07-12",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Scott Snyder; James Tynion IV",
+      "summary": "Second Dark Days prelude special. Recorded separately from The Forge and from the main Dark Nights: Metal #1 event-series debut.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/dark-nights-metal-2017/dark-days-the-casting-1"
+        },
+        {
+          "label": "DC Comics — contemporaneous Dark Days announcement",
+          "url": "https://www.dc.com/blog/2017/03/20/dark-days-ahead-for-the-dc-universe"
+        }
+      ]
+    },
+    {
+      "id": "2017-dark-nights-metal-1-us-comic-on-sale",
+      "workId": "dark-nights-metal-2017",
+      "title": "Dark Nights: Metal #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-08-16",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Scott Snyder; Greg Capullo",
+      "summary": "Debut of the main six-issue Dark Nights: Metal event series, following the two separately dated Dark Days prelude specials.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/dark-nights-metal-2017/dark-nights-metal-1"
+        }
+      ]
+    },
+    {
+      "id": "2017-doomsday-clock-1-us-comic-on-sale",
+      "workId": "doomsday-clock-2017",
+      "title": "Doomsday Clock #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-11-22",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "DC Comics",
+      "creator": "Geoff Johns; Gary Frank",
+      "summary": "Debut of the Doomsday Clock maxiseries. DC reported more than 1,000 midnight fan celebrations across the U.S. and U.K. and ordered a second printing in response to demand.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "DC Comics — issue details and U.S. on-sale date",
+          "url": "https://www.dc.com/comics/doomsday-clock-2017/doomsday-clock-1"
+        },
+        {
+          "label": "DC Comics — release-day fan celebrations and second printing",
+          "url": "https://www.dc.com/blog/2017/11/22/over-1-000-midnight-fan-celebrations-across-north-america-and-the-u-k-usher-in-a-new-era-of-comics-with-doomsday-clock"
+        }
+      ]
+    },
+    {
+      "id": "2017-american-teen-us-album-release",
+      "workId": "american-teen-2017",
+      "title": "American Teen",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-03-03",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Khalid",
+      "summary": "Khalid's 2017 studio album; date recorded from the Apple Music U.S. storefront, not as a claim about earliest global availability.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/american-teen/1200868601"
+        }
+      ]
+    },
+    {
+      "id": "2017-damn-us-album-release",
+      "workId": "damn-2017",
+      "title": "DAMN.",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-04-14",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Kendrick Lamar",
+      "summary": "Kendrick Lamar's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/damn/1440881047"
+        }
+      ]
+    },
+    {
+      "id": "2017-after-laughter-us-album-release",
+      "workId": "after-laughter-2017",
+      "title": "After Laughter",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-05-12",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Paramore",
+      "summary": "Paramore's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/after-laughter/1227049864"
+        }
+      ]
+    },
+    {
+      "id": "2017-melodrama-us-album-release",
+      "workId": "melodrama-2017",
+      "title": "Melodrama",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-06-16",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Lorde",
+      "summary": "Lorde's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/melodrama/1428764777"
+        }
+      ]
+    },
+    {
+      "id": "2017-444-us-album-release",
+      "workId": "444-jay-z-2017",
+      "title": "4:44",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-06-30",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "JAY-Z",
+      "summary": "JAY-Z's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/4-44/6783468015"
+        }
+      ]
+    },
+    {
+      "id": "2017-divide-us-album-release",
+      "workId": "divide-ed-sheeran-2017",
+      "title": "÷",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-03-03",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Ed Sheeran",
+      "summary": "Ed Sheeran's 2017 studio album, commonly titled Divide; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/1193700601"
+        }
+      ]
+    },
+    {
+      "id": "2017-pure-comedy-us-album-release",
+      "workId": "pure-comedy-2017",
+      "title": "Pure Comedy",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-04-07",
+      "dateType": "album_release",
+      "territory": "US",
+      "publisher": "Sub Pop Records",
+      "creator": "Father John Misty",
+      "summary": "Father John Misty's 2017 studio album. Apple Music supplies the U.S. storefront date, and Sub Pop's label announcement independently states the album would hit stores worldwide on April 7.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/pure-comedy/1193788689"
+        },
+        {
+          "label": "Sub Pop — official album announcement",
+          "url": "https://www.subpop.com/news/2017/01/page/2"
+        }
+      ]
+    },
+    {
+      "id": "2017-ctrl-us-album-release",
+      "workId": "ctrl-sza-2017",
+      "title": "Ctrl",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-06-09",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "SZA",
+      "summary": "SZA's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/ctrl/1239976329"
+        }
+      ]
+    },
+    {
+      "id": "2017-flower-boy-us-album-release",
+      "workId": "flower-boy-2017",
+      "title": "Flower Boy",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-07-21",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Tyler, The Creator",
+      "summary": "Tyler, The Creator's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/flower-boy/1254572564"
+        }
+      ]
+    },
+    {
+      "id": "2017-american-dream-us-album-release",
+      "workId": "american-dream-lcd-soundsystem-2017",
+      "title": "american dream",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-09-01",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "LCD Soundsystem",
+      "summary": "LCD Soundsystem's 2017 studio album; date recorded from the Apple Music U.S. storefront edition.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/american-dream/1258822744"
+        }
+      ]
+    },
+    {
+      "id": "2017-reputation-us-album-release",
+      "workId": "reputation-taylor-swift-2017",
+      "title": "reputation",
+      "medium": "Music",
+      "subtype": "Studio album",
+      "originalReleaseDate": "2017-11-10",
+      "dateType": "album_release",
+      "territory": "US",
+      "creator": "Taylor Swift",
+      "summary": "Taylor Swift's 2017 studio album; date recorded from the Apple Music U.S. storefront.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Apple Music U.S. — album listing and release date",
+          "url": "https://music.apple.com/us/album/reputation/1440933849"
+        }
+      ]
+    },
+    {
+      "id": "2017-marvel-legacy-1-us-comic-on-sale",
+      "workId": "marvel-legacy-2017",
+      "title": "Marvel Legacy (2017) #1",
+      "medium": "Comics",
+      "subtype": "One-shot / publishing-line relaunch",
+      "originalReleaseDate": "2017-09-27",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "Marvel Comics",
+      "creator": "Jason Aaron; Esad Ribić",
+      "summary": "Oversized Marvel Universe one-shot marking the Marvel Legacy publishing-line relaunch. This is distinct from the unrelated 2006–2007 Marvel Legacy series.",
+      "verificationStatus": "confirmed",
+      "sources": [
+        {
+          "label": "Marvel Entertainment — official teaser with in-stores date",
+          "url": "https://www.youtube.com/watch?v=fc8vnjYGuAk"
+        }
+      ]
+    },
+    {
+      "id": "2017-phoenix-resurrection-1-us-comic-on-sale",
+      "workId": "phoenix-resurrection-2017",
+      "title": "Phoenix Resurrection: The Return of Jean Grey #1",
+      "medium": "Comics",
+      "subtype": "Single issue",
+      "originalReleaseDate": "2017-12-27",
+      "dateType": "comic_on_sale",
+      "territory": "US",
+      "publisher": "Marvel Comics",
+      "creator": "Matthew Rosenberg; Leinil Francis Yu",
+      "summary": "U.S. on-sale date recorded as December 27, 2017 from secondary release records. Preserve the separate 2018 series/cover-month classification; do not flatten the two date types into one.",
+      "verificationStatus": "corroborated",
+      "sources": [
+        {
+          "label": "Grand Comics Database — issue record and U.S. on-sale date",
+          "url": "https://www.comics.org/issue/1771536/"
+        },
+        {
+          "label": "Ace Comics — December 27, 2017 new-release list",
+          "url": "https://acecomics.co.uk/new-releases-27-12-17/"
+        },
+        {
+          "label": "Grand Comics Database — series timeline and cover-month context",
+          "url": "https://www.comics.org/series/119593/details/timeline/"
+        }
+      ]
     }
   ]
 }
