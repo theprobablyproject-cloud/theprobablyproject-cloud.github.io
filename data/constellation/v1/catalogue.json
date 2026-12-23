@@ -3419,7 +3419,7 @@
       },
       "recordType": "Node",
       "title": "MAN WITH A MISSION",
-      "summary": "MAN WITH A MISSION is a Japanese five-member rock band that emerged on the Japanese music scene in 2010. The group performs under wolf-headed stage personas; its official profile identifies Tokyo Tanaka, Jean-Ken Johnny, Kamikaze Boy, DJ Santa Monica and Spear Rib. The band's 2026 catalogue includes the 13-track studio album THE CIRCUS.",
+      "summary": "MAN WITH A MISSION is a Japanese five-member rock band that emerged on the Japanese music scene in 2010. The band's official profile names Tokyo Tanaka, Jean-Ken Johnny, Kamikaze Boy, DJ Santa Monica and Spear Rib; Sony Music's published profile lists their performance roles. The group performs under wolf-headed stage personas. Its 2026 catalogue includes the 13-track studio album THE CIRCUS.",
       "canonicalRoute": "/editorial-web.html#node-ewn_cb20261223000901",
       "subjectIds": [
         "ewn_cb20261223000901"
@@ -3439,8 +3439,9 @@
         "canonicalUrl": "https://www.mwamjapan.info/profiles",
         "sourceUrls": [
           "https://www.mwamjapan.info/profiles",
-          "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
-          "https://www.kingstar-music.com/portfolio-items/manwithamission/"
+          "https://prtimes.jp/main/html/rd/p/000003575.000013546.html",
+          "https://www.kingstar-music.com/portfolio-items/manwithamission/",
+          "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
         ]
       }
     },
