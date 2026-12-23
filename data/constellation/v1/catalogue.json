@@ -3527,7 +3527,8 @@
       "subjectIds": [
         "ewn_cb20261223000901",
         "ewn_cb20261223000902",
-        "ewn_cb20261223000903"
+        "ewn_cb20261223000903",
+        "ewn_cb20261223000904"
       ],
       "aliases": [],
       "medium": [
@@ -3549,6 +3550,40 @@
           "https://www.mwamjapan.info/musics/21760",
           "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
           "https://e.usen.com/news/news-release/man-with-a-missionthe-circuscd.html",
+          "https://www.youtube.com/watch?v=EVc-Epq2OsM",
+          "https://www.centurymedia.com/news"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_cb20261223000904",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_cb20261223000904"
+      },
+      "recordType": "Node",
+      "title": "Century Media Records",
+      "summary": "Century Media Records is named alongside Sony Music in the official release attribution for MAN WITH A MISSION's 2026 album THE CIRCUS, described by Century Media as released via Sony Music/Century Media. This node records the release-specific label relationship, not the label's full corporate history or contractual distribution structure.",
+      "canonicalRoute": "/editorial-web.html#node-ewn_cb20261223000904",
+      "subjectIds": [
+        "ewn_cb20261223000904"
+      ],
+      "aliases": [],
+      "medium": [
+        "Music"
+      ],
+      "date": "2026-12-23",
+      "dateType": "last-verified",
+      "tags": [
+        "Organization",
+        "Record Label"
+      ],
+      "publicationStatus": "Public Editorial Web record",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "canonicalUrl": "https://www.centurymedia.com/news",
+        "sourceUrls": [
+          "https://www.centurymedia.com/news",
           "https://www.youtube.com/watch?v=EVc-Epq2OsM"
         ]
       }
