@@ -2773,7 +2773,7 @@
       "verificationStatus": "Verified"
     },
     {
-      "id": "ewn_20261224000001",
+      "id": "ewn_6f75000000000001",
       "name": "BEUH LEE’S Anime Comics",
       "nodeType": "Organization",
       "primaryDomain": "Comics / Independent Publishing",
@@ -2787,16 +2787,10 @@
       "description": "BEUH LEE’S Anime Comics describes itself as an independent comic publisher created by Hubert Bradley. Its official press page presents original characters in anime-inspired action, science-fiction and fantasy stories and states that every published Issue #1 is free to read online. This record preserves the publisher’s self-description; it does not infer a separate legal entity or corporate structure.",
       "descriptionSourceUrls": [
         "https://beuhleesanimecomics.com/press"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261224000002",
-        "ewn_20261224000003",
-        "ewn_20261224000004",
-        "ewn_20261224000005"
       ]
     },
     {
-      "id": "ewn_20261224000002",
+      "id": "ewn_6f75000000000002",
       "name": "Hubert Bradley",
       "nodeType": "Person",
       "primaryDomain": "Comics",
@@ -2810,16 +2804,10 @@
       "description": "Hubert Bradley is identified by BEUH LEE’S Anime Comics as the publisher’s creator and writer. The official press-page biography says his original characters connect comic storytelling, character art and streetwear. This profile is deliberately limited to the publisher-supplied biography and credits.",
       "descriptionSourceUrls": [
         "https://beuhleesanimecomics.com/press"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261224000001",
-        "ewn_20261224000003",
-        "ewn_20261224000004",
-        "ewn_20261224000005"
       ]
     },
     {
-      "id": "ewn_20261224000003",
+      "id": "ewn_6f75000000000003",
       "name": "CROWN-7 #1: Born to Be Great",
       "nodeType": "Creative Work",
       "primaryDomain": "Comics",
@@ -2833,14 +2821,10 @@
       "descriptionSourceUrls": [
         "https://beuhleesanimecomics.com/press",
         "https://beuhleesanimecomics.com/comic/crown-7"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261224000001",
-        "ewn_20261224000002"
       ]
     },
     {
-      "id": "ewn_20261224000004",
+      "id": "ewn_6f75000000000004",
       "name": "OBSIDIAN GAVEL #1: Four Seconds",
       "nodeType": "Creative Work",
       "primaryDomain": "Comics",
@@ -2854,14 +2838,10 @@
       "descriptionSourceUrls": [
         "https://beuhleesanimecomics.com/press",
         "https://beuhleesanimecomics.com/comic/obsidian-gavel"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261224000001",
-        "ewn_20261224000002"
       ]
     },
     {
-      "id": "ewn_20261224000005",
+      "id": "ewn_6f75000000000005",
       "name": "ONYX VANGUARD #1: First Strike",
       "nodeType": "Creative Work",
       "primaryDomain": "Comics",
@@ -2875,10 +2855,6 @@
       "descriptionSourceUrls": [
         "https://beuhleesanimecomics.com/press",
         "https://beuhleesanimecomics.com/comic/onyx-vanguard"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261224000001",
-        "ewn_20261224000002"
       ]
     }
   ]
