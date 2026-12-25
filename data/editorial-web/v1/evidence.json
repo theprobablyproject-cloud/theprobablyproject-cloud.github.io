@@ -2518,6 +2518,65 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261224000001",
+      "title": "BEUH LEE’S Anime Comics — Publisher Identity, Creator Biography and Editorial Asset Permission",
+      "sourceType": "Official Publisher Press Page",
+      "authorOrganization": "BEUH LEE’S Anime Comics",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "evidenceLevel": "Primary Publisher Source",
+      "claimScope": "Supports the publisher’s self-description as an independent, Black-owned comic publisher created by Hubert Bradley; the supplied creator biography and writer credit; the three featured first-issue listings; and permission to use the linked creator portrait, publisher logo and cover assets for editorial coverage with the stated credit and integrity restrictions. Does not authorize merchandise, resale, AI training, altered artwork, or other character art and uses.",
+      "confidence": "High",
+      "lastChecked": "2026-12-24",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261224000002",
+      "title": "CROWN-7 #1 — Official Issue Page",
+      "sourceType": "Official Publisher Issue Page",
+      "authorOrganization": "BEUH LEE’S Anime Comics",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/crown-7",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "evidenceLevel": "Primary Publisher Source",
+      "claimScope": "Supports the official title and subtitle, publisher-supplied synopsis, Hubert Bradley writer credit, and the statement that Issue #1 is free to read online without an account.",
+      "confidence": "High",
+      "lastChecked": "2026-12-24",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261224000003",
+      "title": "OBSIDIAN GAVEL #1 — Official Issue Page",
+      "sourceType": "Official Publisher Issue Page",
+      "authorOrganization": "BEUH LEE’S Anime Comics",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/obsidian-gavel",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "evidenceLevel": "Primary Publisher Source",
+      "claimScope": "Supports the official title and subtitle, publisher-supplied synopsis, Hubert Bradley writer credit, and the statement that Issue #1 is free to read online without an account.",
+      "confidence": "High",
+      "lastChecked": "2026-12-24",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261224000004",
+      "title": "ONYX VANGUARD #1 — Official Issue Page",
+      "sourceType": "Official Publisher Issue Page",
+      "authorOrganization": "BEUH LEE’S Anime Comics",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/onyx-vanguard",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "evidenceLevel": "Primary Publisher Source",
+      "claimScope": "Supports the official title and subtitle, publisher-supplied synopsis, the new-art edition description of the original ten-page origin story, and the statement that Issue #1 is free to read online. Writer credit is sourced to the official press page.",
+      "confidence": "High",
+      "lastChecked": "2026-12-24",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"
