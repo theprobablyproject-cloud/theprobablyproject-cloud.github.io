@@ -2771,6 +2771,91 @@
       "nodeType": "Organization",
       "primaryDomain": "Music",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewn_6f75000000000001",
+      "name": "BEUH LEE’S Anime Comics",
+      "nodeType": "Organization",
+      "primaryDomain": "Comics / Independent Publishing",
+      "canonicalUrl": "https://beuhleesanimecomics.com/press",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-24",
+      "layerIds": [
+        "ewl_6751b8809253b84b"
+      ],
+      "description": "BEUH LEE’S Anime Comics describes itself as an independent comic publisher created by Hubert Bradley. Its official press page presents original characters in anime-inspired action, science-fiction and fantasy stories and states that every published Issue #1 is free to read online. This record preserves the publisher’s self-description; it does not infer a separate legal entity or corporate structure.",
+      "descriptionSourceUrls": [
+        "https://beuhleesanimecomics.com/press"
+      ]
+    },
+    {
+      "id": "ewn_6f75000000000002",
+      "name": "Hubert Bradley",
+      "nodeType": "Person",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://beuhleesanimecomics.com/press",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-24",
+      "layerIds": [
+        "ewl_d129abe328e59dd4"
+      ],
+      "description": "Hubert Bradley is identified by BEUH LEE’S Anime Comics as the publisher’s creator and writer. The official press-page biography says his original characters connect comic storytelling, character art and streetwear. This profile is deliberately limited to the publisher-supplied biography and credits.",
+      "descriptionSourceUrls": [
+        "https://beuhleesanimecomics.com/press"
+      ]
+    },
+    {
+      "id": "ewn_6f75000000000003",
+      "name": "CROWN-7 #1: Born to Be Great",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://beuhleesanimecomics.com/comic/crown-7",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-24",
+      "layerIds": [
+        "ewl_4846d0f99c766015"
+      ],
+      "description": "Publisher-supplied synopsis: Before the mask, Zion Jefferson was a young man trying to make his mother proud. A devastating accident leaves him with unstable kinetic powers, her final promise and a box of unanswered questions. His search for the truth begins with a choice: follow a clue, or save the people in front of him. The publisher credits Hubert Bradley as writer and identifies Issue #1 as free to read online. This record describes publisher materials; it is not an independent review or a claim of firsthand reading.",
+      "descriptionSourceUrls": [
+        "https://beuhleesanimecomics.com/press",
+        "https://beuhleesanimecomics.com/comic/crown-7"
+      ]
+    },
+    {
+      "id": "ewn_6f75000000000004",
+      "name": "OBSIDIAN GAVEL #1: Four Seconds",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://beuhleesanimecomics.com/comic/obsidian-gavel",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-24",
+      "layerIds": [
+        "ewl_4846d0f99c766015"
+      ],
+      "description": "Publisher-supplied synopsis: Before the powers, Zaire Kente Galloway was a retired military leader called back for one final mission. An unidentified explosion destroys his battalion. Recovered by air troopers, the sole survivor flatlines—and returns four seconds later, changed forever. The publisher credits Hubert Bradley as writer and identifies Issue #1 as free to read online. This record describes publisher materials; it is not an independent review or a claim of firsthand reading.",
+      "descriptionSourceUrls": [
+        "https://beuhleesanimecomics.com/press",
+        "https://beuhleesanimecomics.com/comic/obsidian-gavel"
+      ]
+    },
+    {
+      "id": "ewn_6f75000000000005",
+      "name": "ONYX VANGUARD #1: First Strike",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://beuhleesanimecomics.com/comic/onyx-vanguard",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-24",
+      "layerIds": [
+        "ewl_4846d0f99c766015"
+      ],
+      "description": "Publisher-supplied synopsis: Before the armor, Zora Dambe-Vey trained with discipline and control. When a raid traps the foundry staff, she accepts a dangerous bond with the unstable Onyx system. The publisher describes this edition as a new-art version of the character’s original ten-page origin story and identifies Issue #1 as free to read online. This record describes publisher materials; it is not an independent review or a claim of firsthand reading.",
+      "descriptionSourceUrls": [
+        "https://beuhleesanimecomics.com/press",
+        "https://beuhleesanimecomics.com/comic/onyx-vanguard"
+      ]
     }
   ]
 }

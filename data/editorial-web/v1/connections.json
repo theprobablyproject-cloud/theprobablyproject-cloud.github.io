@@ -1660,7 +1660,8 @@
       "sourceUrls": [
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
-      ]
+      ],
+      "evidenceIds": []
     },
     {
       "id": "ewc_omega20261221000002",
@@ -1677,7 +1678,8 @@
       "sourceUrls": [
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
-      ]
+      ],
+      "evidenceIds": []
     },
     {
       "id": "ewc_omega20261221000003",
@@ -1694,7 +1696,8 @@
       "sourceUrls": [
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
-      ]
+      ],
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261215000003",
@@ -1711,7 +1714,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261215000005",
@@ -1728,7 +1732,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261215000005",
@@ -1745,7 +1750,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261215000006",
@@ -1762,7 +1768,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_20261220000004",
@@ -1779,7 +1786,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_20261220000005",
@@ -1796,7 +1804,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_20261220000005",
@@ -1813,7 +1822,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_20261220000006",
@@ -1830,7 +1840,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_20261220000006",
@@ -1847,7 +1858,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_20261220000006",
@@ -1864,7 +1876,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1881,7 +1894,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1898,7 +1912,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1915,7 +1930,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1932,7 +1948,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1949,7 +1966,8 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210016",
@@ -1965,7 +1983,8 @@
       "lastVerified": "2026-12-21",
       "sourceUrls": [
         "https://rippaverse.com/creator/carrow-brown/"
-      ]
+      ],
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210020",
@@ -1982,7 +2001,8 @@
         "https://globalcomix.com/c/onyx-rayne"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210021",
@@ -1999,7 +2019,8 @@
         "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210022",
@@ -2016,7 +2037,8 @@
         "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210023",
@@ -2033,7 +2055,8 @@
         "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210024",
@@ -2050,7 +2073,8 @@
         "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210025",
@@ -2067,7 +2091,8 @@
         "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-one"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210026",
@@ -2084,7 +2109,8 @@
         "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210027",
@@ -2101,7 +2127,8 @@
         "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210028",
@@ -2118,7 +2145,8 @@
         "https://www.007.com/film/on-her-majestys-secret-service/"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210029",
@@ -2134,7 +2162,8 @@
         "https://www.dc.com/characters/mister-miracle"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210030",
@@ -2150,7 +2179,8 @@
         "https://www.dc.com/talent/joe-quesada"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210031",
@@ -2166,7 +2196,8 @@
         "https://www.dc.com/talent/joe-quesada"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210032",
@@ -2182,7 +2213,8 @@
         "https://www.dc.com/blog/2016/04/18/the-dctv-secrets-of-gotham-ep-2-18-pinewood"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_repair202612210033",
@@ -2198,7 +2230,8 @@
         "https://www.dc.com/blog/2025/06/12/warner-bros-animation-and-dc-studios-announce-series-greenlight-for-mister-miracle"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_cb20261221000001",
@@ -2214,7 +2247,8 @@
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_cb20261221000002",
@@ -2230,7 +2264,8 @@
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": []
     },
     {
       "id": "ewc_cb20261221000003",
@@ -2769,6 +2804,145 @@
       "sourceUrls": [
         "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
         "https://www.centurymedia.com/"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000001",
+      "from": "ewn_6f75000000000001",
+      "to": "ewn_6f75000000000002",
+      "label": "BEUH LEE’S Anime Comics — created by — Hubert Bradley",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000001"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000002",
+      "from": "ewn_6f75000000000003",
+      "to": "ewn_6f75000000000001",
+      "label": "CROWN-7 #1 → BEUH LEE’S Anime Comics (published by)",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/crown-7",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000002"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000003",
+      "from": "ewn_6f75000000000004",
+      "to": "ewn_6f75000000000001",
+      "label": "OBSIDIAN GAVEL #1 → BEUH LEE’S Anime Comics (published by)",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/obsidian-gavel",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000003"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000004",
+      "from": "ewn_6f75000000000005",
+      "to": "ewn_6f75000000000001",
+      "label": "ONYX VANGUARD #1 → BEUH LEE’S Anime Comics (published by)",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/onyx-vanguard",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000004"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000005",
+      "from": "ewn_6f75000000000003",
+      "to": "ewn_6f75000000000002",
+      "label": "CROWN-7 #1 → Hubert Bradley (written by)",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/crown-7",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000002"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000006",
+      "from": "ewn_6f75000000000004",
+      "to": "ewn_6f75000000000002",
+      "label": "OBSIDIAN GAVEL #1 → Hubert Bradley (written by)",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/obsidian-gavel",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000003"
+      ]
+    },
+    {
+      "id": "ewc_6f75000000000007",
+      "from": "ewn_6f75000000000005",
+      "to": "ewn_6f75000000000002",
+      "label": "ONYX VANGUARD #1 → Hubert Bradley (written by)",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/onyx-vanguard",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_6f75000000000004"
       ]
     }
   ],
