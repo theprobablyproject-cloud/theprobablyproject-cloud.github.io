@@ -2770,6 +2770,145 @@
         "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
         "https://www.centurymedia.com/"
       ]
+    },
+    {
+      "id": "ewc_20261224000001",
+      "from": "ewn_20261224000001",
+      "to": "ewn_20261224000002",
+      "label": "BEUH LEE’S Anime Comics — created by — Hubert Bradley",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000001"
+      ]
+    },
+    {
+      "id": "ewc_20261224000002",
+      "from": "ewn_20261224000003",
+      "to": "ewn_20261224000001",
+      "label": "CROWN-7 #1 → BEUH LEE’S Anime Comics (published by)",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/crown-7",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000002"
+      ]
+    },
+    {
+      "id": "ewc_20261224000003",
+      "from": "ewn_20261224000004",
+      "to": "ewn_20261224000001",
+      "label": "OBSIDIAN GAVEL #1 → BEUH LEE’S Anime Comics (published by)",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/obsidian-gavel",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000003"
+      ]
+    },
+    {
+      "id": "ewc_20261224000004",
+      "from": "ewn_20261224000005",
+      "to": "ewn_20261224000001",
+      "label": "ONYX VANGUARD #1 → BEUH LEE’S Anime Comics (published by)",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/onyx-vanguard",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000004"
+      ]
+    },
+    {
+      "id": "ewc_20261224000005",
+      "from": "ewn_20261224000003",
+      "to": "ewn_20261224000002",
+      "label": "CROWN-7 #1 → Hubert Bradley (written by)",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/crown-7",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000002"
+      ]
+    },
+    {
+      "id": "ewc_20261224000006",
+      "from": "ewn_20261224000004",
+      "to": "ewn_20261224000002",
+      "label": "OBSIDIAN GAVEL #1 → Hubert Bradley (written by)",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/obsidian-gavel",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000003"
+      ]
+    },
+    {
+      "id": "ewc_20261224000007",
+      "from": "ewn_20261224000005",
+      "to": "ewn_20261224000002",
+      "label": "ONYX VANGUARD #1 → Hubert Bradley (written by)",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "sourceUrls": [
+        "https://beuhleesanimecomics.com/comic/onyx-vanguard",
+        "https://beuhleesanimecomics.com/press"
+      ],
+      "firstObserved": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidenceIds": [
+        "ewe_20261224000004"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
