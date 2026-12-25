@@ -191,6 +191,14 @@
       "aliasKind": "Official English Corporate Name",
       "verificationStatus": "Verified",
       "scope": "Official English company name shown in Akita Shoten’s corporate website footer; canonical public name remains Akita Shoten."
+    },
+    {
+      "id": "ewa_20261224000001",
+      "alias": "BEUH LEE’S ANIME COMICS™",
+      "canonicalNodeId": "ewn_20261224000001",
+      "aliasKind": "Official Styling",
+      "verificationStatus": "Verified",
+      "scope": "Uppercase trademarked styling used in the publisher’s official press-page masthead; not a separate publisher identity."
     }
   ],
   "schemaVersion": "1.0.0"
