@@ -150,7 +150,10 @@
       "verificationStatus": "Partially Verified",
       "recordState": "SUPERSEDED_CANDIDATE",
       "supersededBy": "ewn_cb20261215000006",
-      "supersededOn": "2026-12-15"
+      "supersededOn": "2026-12-15",
+      "relatedNodeIds": [
+        "ewn_cb20261215000006"
+      ]
     },
     {
       "id": "ewn_1e0737c825a1dddd",
