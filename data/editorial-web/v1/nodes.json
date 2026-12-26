@@ -2852,9 +2852,9 @@
       "relatedNodeIds": [
         "ewn_20261226000004"
       ],
-      "recordState": "DRAFT",
-      "publicationStatus": "Draft — held for owner release checkpoint",
-      "publicEligibility": "excluded-draft"
+      "recordState": "PUBLISHED",
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible"
     },
     {
       "id": "ewn_20261226000004",
@@ -2873,9 +2873,9 @@
       "relatedNodeIds": [
         "ewn_20261226000003"
       ],
-      "recordState": "DRAFT",
-      "publicationStatus": "Draft — held for owner release checkpoint",
-      "publicEligibility": "excluded-draft"
+      "recordState": "PUBLISHED",
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible"
     }
   ]
 }
