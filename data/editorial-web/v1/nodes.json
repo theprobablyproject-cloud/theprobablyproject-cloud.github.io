@@ -2925,6 +2925,37 @@
         "https://www.oricon-group.com/news/9482/",
         "https://www.nikkansports.com/entertainment/news/202605070001356.html"
       ]
+    },
+    {
+      "canonicalUrl": "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+      "id": "ewn_20261226000007",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-26",
+      "name": "Bound By Fate: Cursed Soulmates",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Video Games / Visual Novels / Horror Romance",
+      "verificationStatus": "Verified",
+      "description": "A free horror-romance visual novel by VeryFatCat and Friends. The complete base game became available on Itch on December 26, 2026, ahead of the Steam listing’s planned December 28 release. The game features two potential romantic interests, partial voice acting and multiple endings.",
+      "descriptionSourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog/999176/bound-by-fate-reindexed-for-now-and-completely-free",
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://bigmamafatcat.itch.io/",
+      "id": "ewn_20261226000008",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-26",
+      "name": "VeryFatCat and Friends",
+      "nodeType": "Organization / Game Development Team",
+      "primaryDomain": "Independent Game Development",
+      "verificationStatus": "Verified",
+      "description": "VeryFatCat and Friends is the developer identity behind the free horror-romance visual novel Bound By Fate: Cursed Soulmates. The team publishes its game and development updates through its official Itch.io page; the name is treated as a developer-team identity, not a verified legal entity.",
+      "descriptionSourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog/999176/bound-by-fate-reindexed-for-now-and-completely-free"
+      ]
     }
   ]
 }
