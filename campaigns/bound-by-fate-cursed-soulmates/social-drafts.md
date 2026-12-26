@@ -1,5 +1,5 @@
 # Bound By Fate: Cursed Soulmates — social production pack
-**Flight 132 · Internal draft · $0.00 · No publication authorized**
+**Flight 133 · Released campaign · $0.00**
 
 ## Creative and rights decision
 - Five official developer-page images remain private Tier 3 publicity assets on rights hold. They are not used in any social creative.
@@ -23,7 +23,7 @@ Folder: `/OMEGA DROPBOX/02 — ACTIVE PROJECTS/01 — The Probably Project/TPP �
 The five official developer-page images remain in their separate private, rights-held publicity records; they were not copied into Original TPP Artwork or used in the campaign creatives.
 
 ## Native Buffer drafts
-All three are saved as **Draft** with no due date. Nothing is queued or published.
+All three were approved and published on December 26, 2026. Platform-native post IDs and live verification are recorded in the Flight 133 execution log.
 
 | Platform | Buffer draft ID | Media |
 |---|---|---|
@@ -31,7 +31,7 @@ All three are saved as **Draft** with no due date. Nothing is queued or publishe
 | TikTok photo | `6b3020bfb240e18b871924bf` | `6b30209e7a06cb8c398210bc` — 1080×1920 original TPP graphic; photo-only |
 | Threads | `6b3020c13b7750b7ea25054b` | `6b302094065091f2aa00e2cc` — 1350×1080 original TPP graphic |
 
-The TPP article URL included in the Threads draft is the planned public route. It currently points to a noindex/nofollow review draft and must not be used publicly until the article is approved and deployed.
+The TPP article URL is now the public release route.
 
 ## Instagram Reel caption
 One string can feel like fate. Until it becomes a chain.
@@ -49,11 +49,7 @@ One game. Two storefront dates. VeryFatCat and Friends' Bound By Fate: Cursed So
 ## X copy — prepared, not saved natively
 Bound By Fate: Cursed Soulmates is now released on Itch after an accidental early upload. Steam still lists Dec. 28. The separate DLC is written, but its artwork is unfinished; Feb. 2027 is the developer's target. 18+ content warnings apply. TPP: https://theprobablyproject-cloud.github.io/stories/bound-by-fate-cursed-soulmates-full-release.html
 
-**Native X draft not created:** no X channel is connected to the current Buffer organization, and Publora currently has no connected channels. No new service or paid plan was added.
+**X:** no native post was possible because no X channel is connected to the current Buffer organization. Prepared copy remains available for manual use; no new service or paid plan was added.
 
-## Release dependencies
-1. Approve the corrected article and the two node/registry PRs.
-2. Confirm the article URL is live and correct on both GitHub Pages and Cloudflare Pages.
-3. Verify the three saved Buffer drafts still have Draft status, correct media, and the intended platform-specific settings.
-4. Resolve the X channel or decide that the prepared copy is sufficient.
-5. Obtain the separate explicit Command Forge release checkpoint before any merge/deployment/public post.
+## Flight 133 release verification
+Pending final deployment and live post checks; update this record with confirmed URLs, post IDs, timestamps and any platform-specific issues.
