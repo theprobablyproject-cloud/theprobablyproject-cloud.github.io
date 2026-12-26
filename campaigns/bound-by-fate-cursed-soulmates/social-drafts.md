@@ -59,3 +59,35 @@ Bound By Fate: Cursed Soulmates is now released on Itch after an accidental earl
 - Instagram Reel, TikTok photo and Threads posts remain Buffer Draft; no social post has been published. Buffer reported a credits balance of 0, so publishing was not attempted to preserve the $0.00 ceiling.
 - X has no connected channel; prepared copy remains available for manual use.
 - Do not mark the campaign fully released until both websites are independently verified live and the three connected social posts are verified published.
+
+
+## Flight 136 — exact production and social verification (2026-12-26)
+
+### GitHub Pages production
+- GitHub Pages build-and-deployment run `52004556888` completed with conclusion `success` for the latest status-record commit `75f1d98d66ea4a78d28cdfd487e72161dd9aff81`. The immediately preceding content-release build `52004155883` also completed successfully for `facc568b2706fb679ef2aa4d40453d3c926034dd`.
+- Release article source is present on `main`: `stories/bound-by-fate-cursed-soulmates-full-release.html`; SHA `30a9b8dc2e1b252aecd0069f346646104b66f2f4`; robots metadata is `index,follow`.
+- Game node source is present on `main`: `nodes/bound-by-fate-cursed-soulmates.html`; stable Editorial Web ID `ewn_20261226000003`; body publication state `published`, verification status `Verified`, robots metadata `index,follow`.
+- Developer organization node source is present on `main`: `nodes/veryfatcat-and-friends.html`; stable Editorial Web ID `ewn_20261226000004`; body publication state `published`, verification status `Verified`, robots metadata `index,follow`.
+- Registry `data/editorial-web/v1/nodes.json` confirms both records as `PUBLISHED`, `Published`, and `eligible`; their relationship IDs cross-reference one another.
+- Reader-facing GitHub Pages URLs were attempted individually for the article and both nodes. The available web verification client returned “not accessible via this tool” for all three. Therefore the GitHub Pages build is confirmed successful, but end-user HTTP rendering/status is **not independently verified**.
+
+### Cloudflare Pages production
+- Cloudflare API reports latest production deployment `59adc236-d9f4-4c20-bc2f-86705df86731` (short ID `59adc236`), deployment stage `deploy: success`, created `2026-12-26T19:23:48Z`.
+- That deployment references old commit `355ddfc781ed2bce4b86337b57e9c90ed57c02cb` (“Merge Flight 125 — official post-reveal Werwulf image set”), not the Bound By Fate release commit. Current production deployment URL reported by Cloudflare: `https://59adc236.theprobablyproject.pages.dev`.
+- Cloudflare Pages project remains configured for ad-hoc Direct Upload. No newer production deployment exists in the latest deployments response. Bound By Fate article and nodes are therefore **not verified present on the Cloudflare production mirror**.
+
+### Buffer connected-channel and post verification
+- Buffer organization queried: `My organization` (`6b16d37731f5277c37eccbf6`). The three connected channels are Instagram `theprobablyproject` (connected), TikTok `theprobablyproject` (connected), and Threads `theprobablyproject` (connected). No X channel is connected.
+- Buffer post inventory for December 26 contains **six Bound By Fate campaign posts**, two per connected channel. All six are status `draft`; every post has `dueAt: null` and `sentAt: null`. No Bound By Fate campaign post is verified published.
+  - Instagram: Reel `6b3020ceeecc05c0d3a7c9bf` — draft; second Instagram draft `6b3021cc08ffecf39e9de915` — draft.
+  - TikTok: photo post `6b3020bfb240e18b871924bf` — draft; second TikTok draft `6b3021ce3b7750b7ea254c3b` — draft.
+  - Threads: graphic post `6b3020c13b7750b7ea25054b` — draft; second Threads draft `6b301e882b0a8710746ae58c` — draft.
+- All six posts have an attached asset (the older Threads post has two). Buffer's account response reported `credits.balance: 0`. No publish action was attempted; no credits, paid service, or auto-reload were used.
+- X copy remains prepared in this campaign record, but X publication is unavailable because no X channel is connected.
+
+### Flight 136 conclusion
+- GitHub Pages: **build verified successful; live page rendering not independently verified**.
+- Cloudflare Pages: **production deployment verified stale; Bound By Fate not verified mirrored**.
+- Editorial Web source and registry: **both nodes verified present, published, eligible, and cross-linked on main**.
+- Social: **six drafts verified; zero published** across the three connected channels.
+- No claims of full public release or cross-platform publication are authorized by these results. Preserve the $0.00 ceiling.
