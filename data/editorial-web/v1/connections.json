@@ -2852,6 +2852,27 @@
         "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
         "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
       ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-26",
+      "from": "ewn_20261226000001",
+      "id": "ewc_20261226000001",
+      "label": "The Butcher of Nazareth — written by → David Scott Hay",
+      "lastVerified": "2026-12-26",
+      "relationshipType": "Written by",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_20261226000001",
+        "ewe_20261226000002",
+        "ewe_20261226000003"
+      ],
+      "sourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
