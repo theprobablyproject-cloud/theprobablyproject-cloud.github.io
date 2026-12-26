@@ -2746,6 +2746,46 @@
       "lastChecked": "2026-12-26",
       "publicationDate": "2026-05-07",
       "evidenceLevel": "Independent Journalism"
+    },
+    {
+      "id": "ewe_20261226000012",
+      "title": "Bound By Fate: Cursed Soulmates — official Itch.io game page",
+      "sourceType": "Official Developer Page",
+      "authorOrganization": "VeryFatCat and Friends",
+      "sourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000013",
+      "title": "Bound By Fate reindexed and complete base-game release update",
+      "sourceType": "Official Developer Devlog",
+      "authorOrganization": "VeryFatCat and Friends",
+      "sourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog/999176/bound-by-fate-reindexed-for-now-and-completely-free"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-12-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000014",
+      "title": "Bound By Fate: Cursed Soulmates — official Steam listing and planned release date",
+      "sourceType": "Official Store Listing",
+      "authorOrganization": "VeryFatCat and Friends",
+      "sourceUrls": [
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official / Institutional"
     }
   ],
   "schemaVersion": "1.0.0"
