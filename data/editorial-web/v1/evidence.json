@@ -2596,6 +2596,59 @@
       "confidence": "High",
       "evidenceLevel": "Official / Primary",
       "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_20261226000001",
+      "title": "Bound By Fate: Cursed Soulmates — official Itch full-release page, credits and content warnings",
+      "sourceType": "Official Release Page",
+      "authorOrganization": "VeryFatCat and Friends",
+      "sourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_20261226000002",
+      "title": "Bound By Fate: Cursed Soulmates — developer release-day comment on omitted CGs and future DLC",
+      "sourceType": "Developer Statement / Release-Day Comment",
+      "authorOrganization": "VeryFatCat and Friends (bigmamafatcat)",
+      "sourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / First-person",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_20261226000003",
+      "title": "Bound By Fate: Cursed Soulmates — Steam planned release listing",
+      "sourceType": "Official Store Listing",
+      "authorOrganization": "Steam / VeryFatCat and Friends",
+      "sourceUrls": [
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_20261226000004",
+      "title": "Bound By Fate: Cursed Soulmates — IGDB press-kit directory lead (package not independently verified)",
+      "sourceType": "Platform Metadata / Press-Kit Directory Lead",
+      "authorOrganization": "IGDB",
+      "sourceUrls": [
+        "https://www.igdb.com/games/bound-by-fate-cursed-soulmates",
+        "https://www.igdb.com/games/bound-by-fate-cursed-soulmates/presskit"
+      ],
+      "verificationStatus": "Partially Verified",
+      "confidence": "Medium",
+      "evidenceLevel": "Platform / Secondary",
+      "lastChecked": "2026-12-26"
     }
   ],
   "schemaVersion": "1.0.0"
