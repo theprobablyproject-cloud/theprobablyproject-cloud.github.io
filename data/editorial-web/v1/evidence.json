@@ -2596,6 +2596,61 @@
       "confidence": "High",
       "evidenceLevel": "Official / Primary",
       "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_20261226000001",
+      "title": "Simon & Schuster / Saga Press — The Butcher of Nazareth trade-paperback edition",
+      "sourceType": "Official Publisher Page",
+      "authorOrganization": "Simon & Schuster / Saga Press",
+      "sourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000002",
+      "title": "Whisk(e)y Tit — The Butcher of Nazareth original edition and publication date",
+      "sourceType": "Official Publisher Page",
+      "authorOrganization": "Whisk(e)y Tit / Headless",
+      "sourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-02-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000003",
+      "title": "David Scott Hay interview — The Butcher of Nazareth and radical empathy",
+      "sourceType": "Interview / Feature",
+      "authorOrganization": "Good Faith Media",
+      "sourceUrls": [
+        "https://goodfaithmedia.org/the-butcher-of-nazareth-and-the-embrace-of-radical-empathy/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-12-21",
+      "evidenceLevel": "Independent Journalism"
+    },
+    {
+      "id": "ewe_20261226000004",
+      "title": "Review — The Gospel According to Horror: The Butcher of Nazareth",
+      "sourceType": "Independent Review",
+      "authorOrganization": "Third Coast Review",
+      "sourceUrls": [
+        "https://thirdcoastreview.com/lit/2026/02/13/review-the-butcher-of-nazareth-david-scott-hay"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-02-13",
+      "evidenceLevel": "Independent Journalism"
     }
   ],
   "schemaVersion": "1.0.0"
