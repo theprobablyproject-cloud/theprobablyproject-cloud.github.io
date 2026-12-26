@@ -9,6 +9,19 @@
 - Threads: separate release-date comparison graphic (1350×1080) attached directly to the post.
 - No creative reuses the same lead image across platforms.
 
+## Dropbox source of record
+All three original TPP creatives are archived in the existing **03 - Original TPP Artwork** folder. These are original TPP campaign graphics, not official game publicity art.
+
+Folder: `/OMEGA DROPBOX/02 — ACTIVE PROJECTS/01 — The Probably Project/TPP — Core Workspace/Project Omega/OMEGA IMAGE VAULT — Historical Register & Provenance Records/03 - Original TPP Artwork`
+
+| File | Dropbox status | Dimensions / duration |
+|---|---|---|
+| Bound By Fate - Instagram Reel - 2026-12-26.mp4 | Saved and verified | 1080×1920 · 12 seconds |
+| Bound By Fate - TikTok Photo - 2026-12-26.jpg | Saved and verified | 1080×1920 |
+| Bound By Fate - Threads Release Comparison - 2026-12-26.jpg | Saved and verified | 1350×1080 |
+
+The five official developer-page images remain in their separate private, rights-held publicity records; they were not copied into Original TPP Artwork or used in the campaign creatives.
+
 ## Native Buffer drafts
 All three are saved as **Draft** with no due date. Nothing is queued or published.
 
