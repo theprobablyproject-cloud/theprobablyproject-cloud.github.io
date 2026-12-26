@@ -2804,6 +2804,176 @@
       "confidence": "Moderate",
       "lastChecked": "2026-12-25",
       "evidenceLevel": "Specialist secondary annotations"
+    },
+    {
+      "id": "ewe_cb20261222000001",
+      "title": "DC — A Brief History of Gotham City",
+      "sourceType": "Official Publisher Editorial / City History",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Supports Gotham City's fictional identity in Batman's story world and DC's account of the city's naming history. First-appearance dating is not used as a node-defining claim.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000002",
+      "title": "DC — Where Are DC's Cities Located?",
+      "sourceType": "Official Publisher Editorial / Fictional Geography",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2024-05-08/where-are-dc-s-cities-located"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Supports the qualification that Gotham's exact location is often obscured and that many sources place it in New Jersey. It does not establish one universal real-world coordinate or placement across all continuities.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000003",
+      "title": "DC — Exploring Gotham City",
+      "sourceType": "Official Publisher Editorial / Location Guide",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Supports Wayne Manor being outside Gotham City proper in Bristol Township and distinguishes the principal Batcave beneath Wayne Manor from smaller satellite Batcaves located within Gotham.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000004",
+      "title": "DC — Batman official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/batman"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official character facts list Gotham City as Batman's base of operations; supports Bruce Wayne / Batman → Based in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000005",
+      "title": "DC — Red Hood official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/red-hood"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official character facts list Gotham City as Jason Todd / Red Hood's base of operations; supports Jason Todd / Red Hood → Based in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000006",
+      "title": "DC — Cassandra Cain official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/cassandra-cain"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official character facts list Gotham City as Cassandra Cain's base of operations; supports Cassandra Cain → Based in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000007",
+      "title": "DC — Damian Wayne official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/damian-wayne"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official character facts list Gotham City as Damian Wayne's base of operations; supports Damian Wayne → Based in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000008",
+      "title": "DC — Tim Drake official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/tim-drake"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official character facts list Gotham City as Tim Drake's base of operations; supports Tim Drake → Based in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000009",
+      "title": "DC — Harley Quinn official character profile",
+      "sourceType": "Official Publisher Character Profile",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/harley-quinn"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "DC's official character facts list Gotham City as Harley Quinn's base of operations; supports Harley Quinn → Based in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000010",
+      "title": "DC — Robin War #1 official issue page",
+      "sourceType": "Official Publisher Comic Issue Page",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/comics/robin-war-2015/robin-war-1"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "The official issue synopsis explicitly says Damian Wayne returns to Gotham and Red Hood, Red Robin and Grayson come back to Gotham; supports Robin War → Set in → Gotham City.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000011",
+      "title": "The Probably Project — Moving Beyond the Bat",
+      "sourceType": "Original TPP Research Work",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "evidenceLevel": "Original TPP primary artifact",
+      "claimScope": "Supports Moving Beyond the Bat → References → Gotham City. This is an analytical reference to Gotham as a fictional setting, not a narrative-setting claim or independent evidence for DC canon.",
+      "confidence": "High",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_cb20261222000012",
+      "title": "DC — Nightwing profile and Blüdhaven base-of-operations context",
+      "sourceType": "Official Publisher Profile / Publishing Catalogue",
+      "authorOrganization": "DC",
+      "sourceUrls": [
+        "https://www.dc.com/characters/nightwing",
+        "https://static.dc.com/sites/default/files/imce/2022/11-NOV/DC_Connect_31.pdf#page=10",
+        "https://static.dc.com/2024-01/DC-Connect_45.pdf?plid=675#page=41"
+      ],
+      "evidenceLevel": "Publisher / Primary",
+      "claimScope": "Records the qualification behind a deliberate exclusion: DC's character profile and later DC publishing material give different or time-dependent base-of-operations context for Dick Grayson / Nightwing. No timeless Gotham base edge is created from this conflict.",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-22",
+      "verificationStatus": "Verified"
     }
   ],
   "schemaVersion": "1.0.0"

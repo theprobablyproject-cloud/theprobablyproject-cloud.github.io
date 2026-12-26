@@ -167,6 +167,9 @@
       "descriptionSourceUrls": [
         "https://www.dc.com/graphic-novels/robin-war-2015/robin-war",
         "https://www.dc.com/comics/robin-war-2015/robin-war-1"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -223,7 +226,10 @@
           "https://www.dc.com/characters/damian-wayne",
           "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories"
         ]
-      }
+      },
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
+      ]
     },
     {
       "id": "ewn_2eb47126637d1f53",
@@ -430,6 +436,9 @@
         "https://www.dc.com/blog/2019/04/02/batman-a-history-of-heroics-1980s-1990s",
         "https://www.comics.org/issue/37185/",
         "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -493,6 +502,9 @@
       "descriptionSourceUrls": [
         "https://www.dc.com/characters/cassandra-cain",
         "https://www.dc.com/blog/2018/05/29/relationship-roundup-stephanie-brown-and-cassandra-cain"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -798,7 +810,10 @@
           "https://www.dc.com/comics/young-justice-2019/young-justice-3",
           "https://www.dc.com/comics/teen-titans-2011/teen-titans-0"
         ]
-      }
+      },
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
+      ]
     },
     {
       "id": "ewn_9c1c4a734802433a",
@@ -1213,6 +1228,9 @@
       "descriptionSourceUrls": [
         "https://www.dc.com/characters/batman",
         "https://www.dc.com/characters/damian-wayne"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -2069,6 +2087,9 @@
         "https://www.dc.com/blog/2022/09/29/lady-of-lunacy-twelve-moments-that-defined-harley-quinn",
         "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-16",
         "https://www.comics.org/character/6178/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -2218,6 +2239,9 @@
       "description": "A book-length critical study by Corbin Shanklin examining paternal responsibility, duty of care, agency, mentorship, power asymmetry, succession and the Robin identity through Batman-related comics and screen continuities. Jason Todd is the central test case, with other Robins and adaptations providing distinct comparisons. The reader-facing website edition is developmental; primary-source research remains ongoing. This node verifies the work's identity and stated scope, not every underlying continuity or scholarly claim.",
       "descriptionSourceUrls": [
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -2999,6 +3023,35 @@
         "ewn_20261225000005",
         "ewn_20261225000006",
         "ewn_20261225000007"
+      ]
+    },
+    {
+      "id": "ewn_cb20261222000001",
+      "name": "Gotham City",
+      "nodeType": "Place",
+      "primaryDomain": "Comics / DC",
+      "canonicalUrl": "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Gotham City is a fictional city and principal setting in DC Comics' Batman mythos. DC identifies the city in its history of Batman and notes that its exact real-world placement is often obscured or continuity-dependent; many sources place it in New Jersey, but this is not universal. This node covers Gotham City as a comics-focused fictional place, not every adaptation or the real-world place named Gotham.",
+      "descriptionSourceUrls": [
+        "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city",
+        "https://www.dc.com/blog/2024-05-08/where-are-dc-s-cities-located",
+        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city"
+      ],
+      "relatedNodeIds": [
+        "ewn_e1a476479757bea6",
+        "ewn_4f8736568d60475a",
+        "ewn_5c4b2a91d7e6038f",
+        "ewn_2e6f4a8c1d9b7305",
+        "ewn_9b3e7a61c4d820f5",
+        "ewn_cb20261221000016",
+        "ewn_1e0737c825a1dddd",
+        "ewn_cb20261221000018"
       ]
     }
   ]
