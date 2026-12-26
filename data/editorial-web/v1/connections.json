@@ -2937,6 +2937,28 @@
         "https://www.oricon-group.com/news/9482/",
         "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/sato-tatsuo/index.html"
       ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-26",
+      "from": "ewn_20261226000007",
+      "id": "ewc_20261226000005",
+      "label": "Bound By Fate: Cursed Soulmates — developed by → VeryFatCat and Friends",
+      "lastVerified": "2026-12-26",
+      "relationshipType": "Developed by",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_20261226000012",
+        "ewe_20261226000013",
+        "ewe_20261226000014"
+      ],
+      "sourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog/999176/bound-by-fate-reindexed-for-now-and-completely-free",
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
