@@ -167,6 +167,9 @@
       "descriptionSourceUrls": [
         "https://www.dc.com/graphic-novels/robin-war-2015/robin-war",
         "https://www.dc.com/comics/robin-war-2015/robin-war-1"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -223,7 +226,10 @@
           "https://www.dc.com/characters/damian-wayne",
           "https://www.dc.com/blog/2023/05/11/recommended-robin-six-essential-damian-wayne-stories"
         ]
-      }
+      },
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
+      ]
     },
     {
       "id": "ewn_2eb47126637d1f53",
@@ -430,6 +436,9 @@
         "https://www.dc.com/blog/2019/04/02/batman-a-history-of-heroics-1980s-1990s",
         "https://www.comics.org/issue/37185/",
         "https://www.dc.com/blog/2021/11/17/robin-revealed-fun-facts-about-the-boy-and-girl-wonder"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -493,6 +502,9 @@
       "descriptionSourceUrls": [
         "https://www.dc.com/characters/cassandra-cain",
         "https://www.dc.com/blog/2018/05/29/relationship-roundup-stephanie-brown-and-cassandra-cain"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -798,7 +810,10 @@
           "https://www.dc.com/comics/young-justice-2019/young-justice-3",
           "https://www.dc.com/comics/teen-titans-2011/teen-titans-0"
         ]
-      }
+      },
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
+      ]
     },
     {
       "id": "ewn_9c1c4a734802433a",
@@ -1213,6 +1228,9 @@
       "descriptionSourceUrls": [
         "https://www.dc.com/characters/batman",
         "https://www.dc.com/characters/damian-wayne"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -2069,6 +2087,9 @@
         "https://www.dc.com/blog/2022/09/29/lady-of-lunacy-twelve-moments-that-defined-harley-quinn",
         "https://www.dc.com/comics/red-hood-and-the-outlaws-2016/red-hood-and-the-outlaws-16",
         "https://www.comics.org/character/6178/"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -2218,6 +2239,9 @@
       "description": "A book-length critical study by Corbin Shanklin examining paternal responsibility, duty of care, agency, mentorship, power asymmetry, succession and the Robin identity through Batman-related comics and screen continuities. Jason Todd is the central test case, with other Robins and adaptations providing distinct comparisons. The reader-facing website edition is developmental; primary-source research remains ongoing. This node verifies the work's identity and stated scope, not every underlying continuity or scholarly claim.",
       "descriptionSourceUrls": [
         "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_cb20261222000001"
       ]
     },
     {
@@ -2771,6 +2795,264 @@
       "nodeType": "Organization",
       "primaryDomain": "Music",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewn_20261225000001",
+      "name": "Moon Girl — Lunella Lafayette",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Marvel",
+      "canonicalUrl": "https://share.marvel.com/comics/discover/781/natacha-bustos-out-of-this-world-picks",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Moon Girl is Lunella Lafayette, a young genius and superhero introduced in Marvel's Moon Girl and Devil Dinosaur comics. She becomes Devil Dinosaur's modern-day partner while remaining distinct from his original companion, Moon-Boy.",
+      "descriptionSourceUrls": [
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://share.marvel.com/comics/discover/781/natacha-bustos-out-of-this-world-picks",
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29",
+        "https://www.disneyplus.com/browse/entity-ca11edde-47ff-4740-898e-f3913afb88db?distributionPartner=google"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000002",
+        "ewn_20261225000004"
+      ]
+    },
+    {
+      "id": "ewn_20261225000002",
+      "name": "Devil Dinosaur",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Marvel",
+      "canonicalUrl": "https://share.marvel.com/comics/discover/616/prelude-to-monsters-unleashed",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Devil Dinosaur is Jack Kirby's red dinosaur character from Marvel's 1978 series. His original stories pair him with Moon-Boy in Dinosaur World; later comics introduce Lunella Lafayette / Moon Girl as his modern-day partner.",
+      "descriptionSourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://share.marvel.com/comics/discover/616/prelude-to-monsters-unleashed",
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29",
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29",
+        "https://www.comics.org/issue/2830559/",
+        "https://comicsxf.com/2026/04/29/outliers-encounter-cretaceous-craziness-in-uncanny-x-men-27/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000001",
+        "ewn_20261225000003",
+        "ewn_20261225000004",
+        "ewn_20261225000005",
+        "ewn_20261225000006",
+        "ewn_20261225000008"
+      ]
+    },
+    {
+      "id": "ewn_20261225000003",
+      "name": "Moon-Boy",
+      "nodeType": "Character",
+      "primaryDomain": "Comics / Marvel",
+      "canonicalUrl": "https://www.comics.org/issue/32141/",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Moon-Boy is a humanoid member of the Small-Folk in Jack Kirby's Devil Dinosaur stories and Devil's original companion. He is distinct from Lunella Lafayette / Moon Girl, whose later partnership with Devil does not make her a version of Moon-Boy.",
+      "descriptionSourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://www.comics.org/issue/1503750/",
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/",
+        "https://marvelreading.com/index.php/listing/moon-girl-and-devil-dinosaur-2016-23",
+        "https://www.comics.org/issue/817318/",
+        "https://www.comics.org/issue/860783/",
+        "https://www.comics.org/series/57121/",
+        "https://www.spidermancrawlspace.com/2021/09/snapshot-symbiote-spider-man-crossroads-3/",
+        "https://marvelreading.com/index.php/listing/symbiote-spider-man-crossroads-2021-3",
+        "https://www.comics.org/issue/2830559/",
+        "https://comicsxf.com/2026/04/29/outliers-encounter-cretaceous-craziness-in-uncanny-x-men-27/",
+        "https://www.housetoastonish.com/?p=11972"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000002",
+        "ewn_20261225000004",
+        "ewn_20261225000005",
+        "ewn_20261225000006",
+        "ewn_20261225000007",
+        "ewn_20261225000008"
+      ]
+    },
+    {
+      "id": "ewn_20261225000004",
+      "name": "Moon Girl and Devil Dinosaur (2015–2019 comic series)",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "Marvel's Moon Girl and Devil Dinosaur (2015–2019) comic series was created by Brandon Montclare, Amy Reeder and Natacha Bustos. Its debut issue was released in 2016; the original run comprises 47 issues and introduces Lunella Lafayette as Devil Dinosaur's modern-day partner.",
+      "descriptionSourceUrls": [
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29",
+        "https://www.comics.org/series/94494/overview/",
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://share.marvel.com/comics/discover/781/natacha-bustos-out-of-this-world-picks",
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/",
+        "https://www.comics.org/issue/1503750/",
+        "https://marvelreading.com/index.php/listing/moon-girl-and-devil-dinosaur-2016-23",
+        "https://comicpreviews.com/series/moon-girl-and-devil-dinosaur"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000001",
+        "ewn_20261225000002",
+        "ewn_20261225000003",
+        "ewn_20261225000005",
+        "ewn_20261225000006"
+      ]
+    },
+    {
+      "id": "ewn_20261225000005",
+      "name": "Valley of Flame",
+      "nodeType": "Place",
+      "primaryDomain": "Comics / Marvel",
+      "canonicalUrl": "https://share.marvel.com/comics/discover/616/prelude-to-monsters-unleashed",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "The Valley of Flame is a fictional volcanic region in the Dinosaur World stories associated with Marvel's original Devil Dinosaur comics. It is the home setting of Moon-Boy, Devil Dinosaur and the tribes featured in the early stories.",
+      "descriptionSourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://share.marvel.com/comics/discover/616/prelude-to-monsters-unleashed",
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/",
+        "https://marvelreading.com/index.php/listing/moon-girl-and-devil-dinosaur-2016-23",
+        "https://comicpreviews.com/series/moon-girl-and-devil-dinosaur"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000002",
+        "ewn_20261225000003",
+        "ewn_20261225000004",
+        "ewn_20261225000006",
+        "ewn_20261225000007",
+        "ewn_20261225000008"
+      ]
+    },
+    {
+      "id": "ewn_20261225000006",
+      "name": "Killer-Folk",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Comics / Marvel",
+      "canonicalUrl": "https://www.comics.org/issue/32141/",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "The Killer-Folk are a fictional tribe introduced in Jack Kirby's Devil Dinosaur stories. They are antagonists of Moon-Boy and Devil Dinosaur in the Valley of Flame and are involved in the origin that leaves Devil's family dead and Devil badly burned.",
+      "descriptionSourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://www.comics.org/issue/32267/",
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://www.comics.org/issue/1573422/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000002",
+        "ewn_20261225000003",
+        "ewn_20261225000004",
+        "ewn_20261225000005",
+        "ewn_20261225000008"
+      ]
+    },
+    {
+      "id": "ewn_20261225000007",
+      "name": "Small-Folk",
+      "nodeType": "Collective / Group",
+      "primaryDomain": "Comics / Marvel",
+      "canonicalUrl": "https://www.comics.org/issue/32141/",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "The Small-Folk are a fictional humanoid tribe in Jack Kirby's Devil Dinosaur stories. Moon-Boy is identified as a member of the group, which belongs to the original Valley of Flame / Dinosaur World setting.",
+      "descriptionSourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000003",
+        "ewn_20261225000005",
+        "ewn_20261225000008"
+      ]
+    },
+    {
+      "id": "ewn_20261225000008",
+      "name": "Devil Dinosaur (1978 comic series)",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Comics",
+      "canonicalUrl": "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-25",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "Marvel's nine-issue Devil Dinosaur comic series was created by Jack Kirby and began in 1978. Its original Dinosaur World stories establish Devil Dinosaur, Moon-Boy, the Small-Folk, the Killer-Folk and the Valley of Flame.",
+      "descriptionSourceUrls": [
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29",
+        "https://www.comics.org/issue/32141/",
+        "https://www.comics.org/issue/32267/",
+        "https://kirbymuseum.org/blogs/kirby/archives/180"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261225000002",
+        "ewn_20261225000003",
+        "ewn_20261225000005",
+        "ewn_20261225000006",
+        "ewn_20261225000007"
+      ]
+    },
+    {
+      "id": "ewn_cb20261222000001",
+      "name": "Gotham City",
+      "nodeType": "Place",
+      "primaryDomain": "Comics / DC",
+      "canonicalUrl": "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city",
+      "identityNature": "Fictional",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-22",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Gotham City is a fictional city and principal setting in DC Comics' Batman mythos. DC identifies the city in its history of Batman and notes that its exact real-world placement is often obscured or continuity-dependent; many sources place it in New Jersey, but this is not universal. This node covers Gotham City as a comics-focused fictional place, not every adaptation or the real-world place named Gotham.",
+      "descriptionSourceUrls": [
+        "https://www.dc.com/blog/2022/10/10/a-brief-history-of-gotham-city",
+        "https://www.dc.com/blog/2024-05-08/where-are-dc-s-cities-located",
+        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city"
+      ],
+      "relatedNodeIds": [
+        "ewn_e1a476479757bea6",
+        "ewn_4f8736568d60475a",
+        "ewn_5c4b2a91d7e6038f",
+        "ewn_2e6f4a8c1d9b7305",
+        "ewn_9b3e7a61c4d820f5",
+        "ewn_cb20261221000016",
+        "ewn_1e0737c825a1dddd",
+        "ewn_cb20261221000018"
+      ]
     }
   ]
 }
