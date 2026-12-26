@@ -2651,6 +2651,101 @@
       "lastChecked": "2026-12-26",
       "publicationDate": "2026-02-13",
       "evidenceLevel": "Independent Journalism"
+    },
+    {
+      "id": "ewe_20261226000005",
+      "title": "Twin Engine — Spirit Circle main visual, second PV, cast and premiere schedule",
+      "sourceType": "Official Press Release",
+      "authorOrganization": "Twin Engine",
+      "sourceUrls": [
+        "https://twinengine.jp/news/21576"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-12-08",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000006",
+      "title": "Spirit Circle — official anime website, schedule and staff/cast",
+      "sourceType": "Official Series Website",
+      "authorOrganization": "Twin Engine",
+      "sourceUrls": [
+        "https://www.spiritcircle.jp/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000007",
+      "title": "Spirit Circle — six-volume English manga series",
+      "sourceType": "Official Publisher Page",
+      "authorOrganization": "Seven Seas Entertainment",
+      "sourceUrls": [
+        "https://sevenseasentertainment.com/series/spirit-circle/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_20261226000008",
+      "title": "Spirit Circle anime premiere and worldwide streaming announcement",
+      "sourceType": "News / Distribution Announcement",
+      "authorOrganization": "Crunchyroll News",
+      "sourceUrls": [
+        "https://www.crunchyroll.com/news/latest/2026/12/8/spirit-circle-anime-december-27-premiere-trailer-visual-stream-crunchyroll"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-12-08",
+      "evidenceLevel": "Independent Journalism"
+    },
+    {
+      "id": "ewe_20261226000009",
+      "title": "Spirit Circle anime reported as Tatsuo Sato’s final directorial work",
+      "sourceType": "News Report",
+      "authorOrganization": "ORICON News",
+      "sourceUrls": [
+        "https://www.oricon-group.com/news/9482/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-11-05",
+      "evidenceLevel": "Independent Journalism"
+    },
+    {
+      "id": "ewe_20261226000010",
+      "title": "Tatsuo Sato — Japan Media Arts Festival profile",
+      "sourceType": "Institutional Profile",
+      "authorOrganization": "Japan Media Arts Festival / Agency for Cultural Affairs",
+      "sourceUrls": [
+        "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/sato-tatsuo/index.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Institutional"
+    },
+    {
+      "id": "ewe_20261226000011",
+      "title": "Tatsuo Sato death announcement and biographical details",
+      "sourceType": "Obituary / News Report",
+      "authorOrganization": "Nikkan Sports",
+      "sourceUrls": [
+        "https://www.nikkansports.com/entertainment/news/202605070001356.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "publicationDate": "2026-05-07",
+      "evidenceLevel": "Independent Journalism"
     }
   ],
   "schemaVersion": "1.0.0"
