@@ -2852,6 +2852,25 @@
         "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
         "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
       ]
+    },
+    {
+      "id": "ewc_20261226000005",
+      "label": "Bound By Fate: Cursed Soulmates — developed and published by → VeryFatCat and Friends",
+      "from": "ewn_20261226000003",
+      "to": "ewn_20261226000004",
+      "relationshipType": "Developed by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-26",
+      "lastVerified": "2026-12-26",
+      "evidenceIds": [
+        "ewe_20261226000012"
+      ],
+      "sourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"

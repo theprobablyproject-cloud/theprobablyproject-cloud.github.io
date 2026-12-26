@@ -2833,6 +2833,49 @@
         "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
         "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
       ]
+    },
+    {
+      "id": "ewn_20261226000003",
+      "name": "Bound By Fate: Cursed Soulmates",
+      "nodeType": "Creative Work / Video Game",
+      "primaryDomain": "Games / Visual Novels / Horror Romance",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/bound-by-fate-cursed-soulmates.html",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "Bound By Fate: Cursed Soulmates is a free horror-romance visual novel developed and published by VeryFatCat and Friends. Its full Itch release appeared on December 26, 2026, ahead of the December 28 date still listed on Steam. The developer describes a roughly 15,000-word game with two potential romantic interests, 12 endings and partial voice acting; the Itch page lists 20 CGs. In the December 26 release-day announcement, the creator says two CGs are not yet in the gallery and that a final quality pass covering expressions, music changes and typos remains. The short DLC is written but its artwork is unfinished, with February 2027 Yandere Jam as the target.",
+      "descriptionSourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog",
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000004"
+      ],
+      "recordState": "PUBLISHED",
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible"
+    },
+    {
+      "id": "ewn_20261226000004",
+      "name": "VeryFatCat and Friends",
+      "nodeType": "Organization",
+      "primaryDomain": "Games / Independent Game Development",
+      "canonicalUrl": "https://bigmamafatcat.itch.io/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "VeryFatCat and Friends is credited as the developer and publisher of the free visual novel Bound By Fate: Cursed Soulmates. The official game page identifies the creator account as bigmamafatcat. Its credits list Nickds for background art, causticFish for UI art, DemonStray for music, VeryFatCat for sprites, writing and programming, Luke Avon as Yasha's voice performer, and Jason Hall as Sage's voice performer, alongside additional background and sound contributors. This record treats the name as the credited development/publishing entity and does not infer a registered legal company or identify the pseudonymous creator beyond the public handle.",
+      "descriptionSourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000003"
+      ],
+      "recordState": "PUBLISHED",
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible"
     }
   ]
 }
