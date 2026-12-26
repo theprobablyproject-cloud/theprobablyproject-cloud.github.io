@@ -191,6 +191,46 @@
       "aliasKind": "Official English Corporate Name",
       "verificationStatus": "Verified",
       "scope": "Official English company name shown in Akita Shoten’s corporate website footer; canonical public name remains Akita Shoten."
+    },
+    {
+      "id": "ewa_20261225000001",
+      "alias": "Lunella Lafayette",
+      "canonicalNodeId": "ewn_20261225000001",
+      "aliasKind": "Civilian Identity",
+      "verificationStatus": "Verified",
+      "scope": "Civilian identity of Moon Girl in Marvel comics; not a separate character node."
+    },
+    {
+      "id": "ewa_20261225000002",
+      "alias": "Moon Boy",
+      "canonicalNodeId": "ewn_20261225000003",
+      "aliasKind": "Spelling Variant",
+      "verificationStatus": "Verified",
+      "scope": "Spacing variant of the canonical hyphenated name Moon-Boy."
+    },
+    {
+      "id": "ewa_20261225000003",
+      "alias": "Valley of the Flame",
+      "canonicalNodeId": "ewn_20261225000005",
+      "aliasKind": "Name Variant",
+      "verificationStatus": "Verified",
+      "scope": "Variant styling; canonical name follows Valley of Flame."
+    },
+    {
+      "id": "ewa_20261225000004",
+      "alias": "Killer Folk",
+      "canonicalNodeId": "ewn_20261225000006",
+      "aliasKind": "Spelling Variant",
+      "verificationStatus": "Verified",
+      "scope": "Unhyphenated variant of Killer-Folk."
+    },
+    {
+      "id": "ewa_20261225000005",
+      "alias": "Small Folk",
+      "canonicalNodeId": "ewn_20261225000007",
+      "aliasKind": "Spelling Variant",
+      "verificationStatus": "Verified",
+      "scope": "Unhyphenated variant of Small-Folk."
     }
   ],
   "schemaVersion": "1.0.0"

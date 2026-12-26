@@ -2518,6 +2518,292 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_20261225000001",
+      "title": "Devil Dinosaur #1 (1978) — origin, Moon-Boy, tribes and Valley of Flame",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000002",
+      "title": "Creators explain Moon Girl and Devil Dinosaur and their relationship to Moon-Boy",
+      "sourceType": "Creator Interview",
+      "authorOrganization": "Gizmodo",
+      "sourceUrls": [
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Direct creator interview"
+    },
+    {
+      "id": "ewe_20261225000003",
+      "title": "Moon Girl and Devil Dinosaur collecting guide and selected Moon-Boy appearances",
+      "sourceType": "Specialist Reading Guide",
+      "authorOrganization": "Crushing Krisis",
+      "sourceUrls": [
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist secondary reference"
+    },
+    {
+      "id": "ewe_20261225000004",
+      "title": "Devil Dinosaur #2 (1978) — Killer-Folk story context",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/32267/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000005",
+      "title": "Natacha Bustos' Out-of-this-World Picks",
+      "sourceType": "Publisher Creator Spotlight",
+      "authorOrganization": "Marvel Comics",
+      "sourceUrls": [
+        "https://share.marvel.com/comics/discover/781/natacha-bustos-out-of-this-world-picks"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Official publisher source"
+    },
+    {
+      "id": "ewe_20261225000006",
+      "title": "Moon Girl and Devil Dinosaur #23 — appearance and story chronology",
+      "sourceType": "Specialist Reading-Order Index",
+      "authorOrganization": "Complete Marvel Reading Order",
+      "sourceUrls": [
+        "https://marvelreading.com/index.php/listing/moon-girl-and-devil-dinosaur-2016-23"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist secondary reference"
+    },
+    {
+      "id": "ewe_20261225000007",
+      "title": "Moon Girl and Devil Dinosaur #5 — Killer-Folk in the modern series",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/1573422/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000008",
+      "title": "Moon Girl and Devil Dinosaur — official animated-series listing",
+      "sourceType": "Official Streaming Catalog",
+      "authorOrganization": "Disney+",
+      "sourceUrls": [
+        "https://www.disneyplus.com/browse/entity-ca11edde-47ff-4740-898e-f3913afb88db?distributionPartner=google"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Official distributor source"
+    },
+    {
+      "id": "ewe_20261225000009",
+      "title": "Devil Dinosaur #1 — Jack Kirby Museum historical overview",
+      "sourceType": "Creator-Heritage Reference",
+      "authorOrganization": "Jack Kirby Museum",
+      "sourceUrls": [
+        "https://kirbymuseum.org/blogs/kirby/archives/180"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist historical reference"
+    },
+    {
+      "id": "ewe_20261225000010",
+      "title": "Moon Girl and Devil Dinosaur #1 — opening issue and Moon-Boy appearance",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/1503750/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000011",
+      "title": "Moon Girl and Devil Dinosaur (2015–2019) — 47-issue series record",
+      "sourceType": "Specialist Series Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/series/94494/overview/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000012",
+      "title": "Moon Girl and Devil Dinosaur #19–24 — publisher solicitations",
+      "sourceType": "Publisher Solicitation Index",
+      "authorOrganization": "Marvel Comics / Comic Previews",
+      "sourceUrls": [
+        "https://comicpreviews.com/series/moon-girl-and-devil-dinosaur"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Publisher solicitation reproduction"
+    },
+    {
+      "id": "ewe_20261225000013",
+      "title": "Moon Girl and Devil Dinosaur (2015–2019) — official Marvel series page",
+      "sourceType": "Publisher Series Listing",
+      "authorOrganization": "Marvel Comics",
+      "sourceUrls": [
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Official publisher source"
+    },
+    {
+      "id": "ewe_20261225000014",
+      "title": "Devil Dinosaur (1978) — official Marvel series page",
+      "sourceType": "Publisher Series Listing",
+      "authorOrganization": "Marvel Comics",
+      "sourceUrls": [
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Official publisher source"
+    },
+    {
+      "id": "ewe_20261225000015",
+      "title": "Skaar: King of the Savage Land #1 — Moon-Boy and Devil Dinosaur",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/817318/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000016",
+      "title": "Skaar: King of the Savage Land #5 — Moon-Boy and Devil Dinosaur",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/860783/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000017",
+      "title": "Skaar: King of the Savage Land — five-issue series record",
+      "sourceType": "Specialist Series Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/series/57121/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000018",
+      "title": "Symbiote Spider-Man: Crossroads #3 — Moon-Boy and Devil Dinosaur review",
+      "sourceType": "Comic Issue Review",
+      "authorOrganization": "Spider-Man Crawlspace",
+      "sourceUrls": [
+        "https://www.spidermancrawlspace.com/2021/09/snapshot-symbiote-spider-man-crossroads-3/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist secondary review"
+    },
+    {
+      "id": "ewe_20261225000019",
+      "title": "Symbiote Spider-Man: Crossroads (2021) #3 — appearance index",
+      "sourceType": "Specialist Reading-Order Index",
+      "authorOrganization": "Complete Marvel Reading Order",
+      "sourceUrls": [
+        "https://marvelreading.com/index.php/listing/symbiote-spider-man-crossroads-2021-3"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist secondary reference"
+    },
+    {
+      "id": "ewe_20261225000020",
+      "title": "Uncanny X-Men #27 (2026) — Danger Room depiction",
+      "sourceType": "Specialist Issue Catalog",
+      "authorOrganization": "Grand Comics Database",
+      "sourceUrls": [
+        "https://www.comics.org/issue/2830559/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist bibliographic catalog"
+    },
+    {
+      "id": "ewe_20261225000021",
+      "title": "Uncanny X-Men #27 — review of the Danger Room / dinosaur sequence",
+      "sourceType": "Comic Issue Review",
+      "authorOrganization": "ComicsXF",
+      "sourceUrls": [
+        "https://comicsxf.com/2026/04/29/outliers-encounter-cretaceous-craziness-in-uncanny-x-men-27/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist secondary review"
+    },
+    {
+      "id": "ewe_20261225000022",
+      "title": "Uncanny X-Men #27 — issue annotations",
+      "sourceType": "Comic Issue Annotations",
+      "authorOrganization": "House to Astonish",
+      "sourceUrls": [
+        "https://www.housetoastonish.com/?p=11972"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-25",
+      "evidenceLevel": "Specialist secondary annotations"
     }
   ],
   "schemaVersion": "1.0.0"

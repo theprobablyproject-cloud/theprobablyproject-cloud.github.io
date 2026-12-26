@@ -2770,6 +2770,411 @@
         "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
         "https://www.centurymedia.com/"
       ]
+    },
+    {
+      "id": "ewc_20261225000001",
+      "from": "ewn_20261225000001",
+      "to": "ewn_20261225000004",
+      "relationshipType": "Appears in",
+      "label": "Moon Girl — appears in — Moon Girl and Devil Dinosaur (2015–2019 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000005",
+        "ewe_20261225000013"
+      ],
+      "sourceUrls": [
+        "https://share.marvel.com/comics/discover/781/natacha-bustos-out-of-this-world-picks",
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000002",
+      "from": "ewn_20261225000002",
+      "to": "ewn_20261225000004",
+      "relationshipType": "Appears in",
+      "label": "Devil Dinosaur — appears in — Moon Girl and Devil Dinosaur (2015–2019 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000002",
+        "ewe_20261225000013"
+      ],
+      "sourceUrls": [
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000003",
+      "from": "ewn_20261225000003",
+      "to": "ewn_20261225000004",
+      "relationshipType": "Appears in",
+      "label": "Moon-Boy — appears in selected issues of — Moon Girl and Devil Dinosaur (2015–2019 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000003",
+        "ewe_20261225000006",
+        "ewe_20261225000010",
+        "ewe_20261225000012"
+      ],
+      "sourceUrls": [
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/",
+        "https://marvelreading.com/index.php/listing/moon-girl-and-devil-dinosaur-2016-23",
+        "https://www.comics.org/issue/1503750/",
+        "https://comicpreviews.com/series/moon-girl-and-devil-dinosaur"
+      ]
+    },
+    {
+      "id": "ewc_20261225000004",
+      "from": "ewn_20261225000001",
+      "to": "ewn_20261225000002",
+      "relationshipType": "Associated with",
+      "label": "Moon Girl — modern comics partner of — Devil Dinosaur",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000002",
+        "ewe_20261225000005",
+        "ewe_20261225000013"
+      ],
+      "sourceUrls": [
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://share.marvel.com/comics/discover/781/natacha-bustos-out-of-this-world-picks",
+        "https://share.marvel.com/comics/series/20839/moon_girl_and_devil_dinosaur_%282015_-_2019%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000005",
+      "from": "ewn_20261225000002",
+      "to": "ewn_20261225000003",
+      "relationshipType": "Associated with",
+      "label": "Devil Dinosaur — original companion / partner of — Moon-Boy",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000003"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000006",
+      "from": "ewn_20261225000003",
+      "to": "ewn_20261225000007",
+      "relationshipType": "Member of",
+      "label": "Moon-Boy — member of — Small-Folk",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000007",
+      "from": "ewn_20261225000006",
+      "to": "ewn_20261225000002",
+      "relationshipType": "Antagonist",
+      "label": "Killer-Folk — antagonists of — Devil Dinosaur",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000004"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://www.comics.org/issue/32267/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000008",
+      "from": "ewn_20261225000006",
+      "to": "ewn_20261225000003",
+      "relationshipType": "Antagonist",
+      "label": "Killer-Folk — antagonists of — Moon-Boy",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000004"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://www.comics.org/issue/32267/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000009",
+      "from": "ewn_20261225000002",
+      "to": "ewn_20261225000005",
+      "relationshipType": "Associated with",
+      "label": "Devil Dinosaur — associated with — Valley of Flame (original home setting)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000009"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://kirbymuseum.org/blogs/kirby/archives/180"
+      ]
+    },
+    {
+      "id": "ewc_20261225000010",
+      "from": "ewn_20261225000003",
+      "to": "ewn_20261225000005",
+      "relationshipType": "Associated with",
+      "label": "Moon-Boy — associated with — Valley of Flame (original home setting)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000009"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://kirbymuseum.org/blogs/kirby/archives/180"
+      ]
+    },
+    {
+      "id": "ewc_20261225000011",
+      "from": "ewn_20261225000007",
+      "to": "ewn_20261225000005",
+      "relationshipType": "Associated with",
+      "label": "Small-Folk — associated with — Valley of Flame",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000012",
+      "from": "ewn_20261225000006",
+      "to": "ewn_20261225000005",
+      "relationshipType": "Associated with",
+      "label": "Killer-Folk — associated with — Valley of Flame",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000004"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://www.comics.org/issue/32267/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000013",
+      "from": "ewn_20261225000002",
+      "to": "ewn_20261225000008",
+      "relationshipType": "Appears in",
+      "label": "Devil Dinosaur — appears in — Devil Dinosaur (1978 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000014"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000014",
+      "from": "ewn_20261225000003",
+      "to": "ewn_20261225000008",
+      "relationshipType": "Appears in",
+      "label": "Moon-Boy — appears in — Devil Dinosaur (1978 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000014"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000015",
+      "from": "ewn_20261225000006",
+      "to": "ewn_20261225000008",
+      "relationshipType": "Appears in",
+      "label": "Killer-Folk — appears in — Devil Dinosaur (1978 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000014"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000016",
+      "from": "ewn_20261225000007",
+      "to": "ewn_20261225000008",
+      "relationshipType": "Appears in",
+      "label": "Small-Folk — appears in — Devil Dinosaur (1978 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000014"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000017",
+      "from": "ewn_20261225000008",
+      "to": "ewn_20261225000005",
+      "relationshipType": "Associated with",
+      "label": "Devil Dinosaur (1978 series) — associated with — Valley of Flame (original story setting)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000001",
+        "ewe_20261225000009",
+        "ewe_20261225000014"
+      ],
+      "sourceUrls": [
+        "https://www.comics.org/issue/32141/",
+        "https://kirbymuseum.org/blogs/kirby/archives/180",
+        "https://share.marvel.com/comics/series/2006/devil_dinosaur_%281978%29"
+      ]
+    },
+    {
+      "id": "ewc_20261225000018",
+      "from": "ewn_20261225000006",
+      "to": "ewn_20261225000004",
+      "relationshipType": "Appears in",
+      "label": "Killer-Folk — appears in selected stories of — Moon Girl and Devil Dinosaur (2015–2019 series)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000002",
+        "ewe_20261225000007"
+      ],
+      "sourceUrls": [
+        "https://gizmodo.com/how-moon-girl-and-devil-dinosaur-became-one-of-marvels-1739466468",
+        "https://www.comics.org/issue/1573422/"
+      ]
+    },
+    {
+      "id": "ewc_20261225000019",
+      "from": "ewn_20261225000004",
+      "to": "ewn_20261225000005",
+      "relationshipType": "Associated with",
+      "label": "Moon Girl and Devil Dinosaur (2015–2019 series) — associated with — Valley of Flame (selected Girl-Moon arc, not whole-series setting)",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "evidenceIds": [
+        "ewe_20261225000003",
+        "ewe_20261225000006",
+        "ewe_20261225000012"
+      ],
+      "sourceUrls": [
+        "https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/moon-girl-and-devil-dinosaur-collecting-guide-and-reading-order/",
+        "https://marvelreading.com/index.php/listing/moon-girl-and-devil-dinosaur-2016-23",
+        "https://comicpreviews.com/series/moon-girl-and-devil-dinosaur"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
