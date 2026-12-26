@@ -1,5 +1,5 @@
 # Bound By Fate: Cursed Soulmates — social production pack
-**Flight 133 · Released campaign · $0.00**
+**Flight 133 · Owner-approved release · $0.00**
 
 ## Creative and rights decision
 - Five official developer-page images remain private Tier 3 publicity assets on rights hold. They are not used in any social creative.
@@ -23,7 +23,7 @@ Folder: `/OMEGA DROPBOX/02 — ACTIVE PROJECTS/01 — The Probably Project/TPP �
 The five official developer-page images remain in their separate private, rights-held publicity records; they were not copied into Original TPP Artwork or used in the campaign creatives.
 
 ## Native Buffer drafts
-All three native posts were owner-approved but remain Buffer drafts. Publication is held until both production websites are verified live with the article URL.
+All three native posts were owner-approved but remain Buffer drafts. Publication remains held until both production websites are verified live with the article URL. The connected Buffer account returned a credits balance of 0; no paid credits were purchased or used, and no auto-reload was initiated.
 
 | Platform | Buffer draft ID | Media |
 |---|---|---|
@@ -53,8 +53,9 @@ Bound By Fate: Cursed Soulmates is now released on Itch after an accidental earl
 
 ## Flight 133 release verification
 - GitHub PRs #154 and #156 merged to main.
-- Cloudflare Pages production deployment still points to pre-release commit `355ddfc781ed2bce4b86337b57e9c90ed57c02cb`; mirror deployment is outstanding.
-- GitHub Pages and Cloudflare live article URLs have not yet been independently verified.
-- Instagram Reel, TikTok photo and Threads posts remain Buffer Draft; no social post has been published.
-- X has no connected channel.
-- Do not mark campaign released until both websites and every connected social post are verified.
+- GitHub Pages build-and-deployment workflow completed successfully for release commit `facc568b2706fb679ef2aa4d40453d3c926034dd` (run `52004155883`). The article and both Editorial Web nodes are present on `main` with published metadata.
+- Reader-facing GitHub Pages URLs could not be independently fetched by the available verification clients; successful build status is confirmed, but HTTP/browser verification remains open.
+- Cloudflare Pages production still points to pre-release commit `355ddfc781ed2bce4b86337b57e9c90ed57c02cb` from December 26 at 19:23 UTC. The Pages project is configured for ad-hoc Direct Upload, and the current release payload is not staged in an available deployment artifact; mirror deployment remains outstanding.
+- Instagram Reel, TikTok photo and Threads posts remain Buffer Draft; no social post has been published. Buffer reported a credits balance of 0, so publishing was not attempted to preserve the $0.00 ceiling.
+- X has no connected channel; prepared copy remains available for manual use.
+- Do not mark the campaign fully released until both websites are independently verified live and the three connected social posts are verified published.
