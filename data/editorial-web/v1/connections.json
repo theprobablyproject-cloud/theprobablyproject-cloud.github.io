@@ -2873,6 +2873,70 @@
         "https://whiskeytit.com/product/the-butcher-of-nazareth/",
         "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309"
       ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-26",
+      "from": "ewn_20261226000003",
+      "id": "ewc_20261226000002",
+      "label": "Spirit Circle (TV anime) — adapted from → Spirit Circle (manga)",
+      "lastVerified": "2026-12-26",
+      "relationshipType": "Adapted from",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_20261226000005",
+        "ewe_20261226000006",
+        "ewe_20261226000007"
+      ],
+      "sourceUrls": [
+        "https://twinengine.jp/news/21576",
+        "https://www.spiritcircle.jp/",
+        "https://sevenseasentertainment.com/series/spirit-circle/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-26",
+      "from": "ewn_20261226000004",
+      "id": "ewc_20261226000003",
+      "label": "Spirit Circle (manga) — created by → Satoshi Mizukami",
+      "lastVerified": "2026-12-26",
+      "relationshipType": "Created by",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_20261226000006",
+        "ewe_20261226000007"
+      ],
+      "sourceUrls": [
+        "https://www.spiritcircle.jp/",
+        "https://sevenseasentertainment.com/series/spirit-circle/"
+      ]
+    },
+    {
+      "confidence": "High",
+      "direction": "from_to",
+      "firstObserved": "2026-12-26",
+      "from": "ewn_20261226000003",
+      "id": "ewc_20261226000004",
+      "label": "Spirit Circle (TV anime) — directed by → Tatsuo Sato",
+      "lastVerified": "2026-12-26",
+      "relationshipType": "Directed by",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "evidenceIds": [
+        "ewe_20261226000005",
+        "ewe_20261226000009",
+        "ewe_20261226000010"
+      ],
+      "sourceUrls": [
+        "https://twinengine.jp/news/21576",
+        "https://www.oricon-group.com/news/9482/",
+        "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/sato-tatsuo/index.html"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
