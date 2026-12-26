@@ -2518,6 +2518,84 @@
       "confidence": "High",
       "lastChecked": "2026-12-23",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewe_6d2f7b11a202612a",
+      "title": "Focus Features official Werwulf film page — credits and release dates",
+      "sourceType": "Official Film Page",
+      "authorOrganization": "Focus Features",
+      "sourceUrls": [
+        "https://www.focusfeatures.com/werwulf"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_6d2f7b11a202612b",
+      "title": "The Blackened Teeth official Werwulf Wall Sculpture product page",
+      "sourceType": "Official Product Listing",
+      "authorOrganization": "The Blackened Teeth",
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_6d2f7b11a202612c",
+      "title": "The Blackened Teeth × Focus Features — Welsh artisans chosen for Werwulf",
+      "sourceType": "Official Press Release",
+      "authorOrganization": "ResponseSource / The Blackened Teeth and Focus Features",
+      "sourceUrls": [
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_6d2f7b11a202612d",
+      "title": "The Blackened Teeth and Werwulf sculpture interview",
+      "sourceType": "Creator / Studio Interview",
+      "authorOrganization": "Dread Central",
+      "sourceUrls": [
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Industry / First-person",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_6d2f7b11a202612e",
+      "title": "NBCUniversal official Focus Features brand profile",
+      "sourceType": "Official Corporate Profile",
+      "authorOrganization": "NBCUniversal",
+      "sourceUrls": [
+        "https://www.nbcuniversal.com/brands/focus-features"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_6d2f7b11a202612f",
+      "title": "The Blackened Teeth official studio website",
+      "sourceType": "Official Organization Website",
+      "authorOrganization": "The Blackened Teeth",
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Primary",
+      "lastChecked": "2026-12-26"
     }
   ],
   "schemaVersion": "1.0.0"

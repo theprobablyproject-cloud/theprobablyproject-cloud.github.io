@@ -2771,6 +2771,68 @@
       "nodeType": "Organization",
       "primaryDomain": "Music",
       "verificationStatus": "Verified"
+    },
+    {
+      "id": "ewn_6d2f7b11a2026126",
+      "name": "Werwulf (2026)",
+      "nodeType": "Film",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.focusfeatures.com/werwulf",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Werwulf is a 2026 horror feature written and directed by Robert Eggers with Sjón. Focus Features’ official page lists its U.S. release on December 25, 2026 and U.K. release on January 1, 2027.",
+      "descriptionSourceUrls": [
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewn_6d2f7b11a2026127",
+      "name": "The Blackened Teeth",
+      "nodeType": "Organization",
+      "primaryDomain": "Art & Design / Gothic Décor / Collectibles",
+      "canonicalUrl": "https://www.theblackenedteeth.com/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "The Blackened Teeth is a Welsh artisan studio focused on gothic home décor, lighting and wall art. Its official site describes a South Wales workshop making work by hand since 2018. Rebecca Arnett is identified as co-founder and creative director in the Werwulf project press release. The studio created the official Werwulf wall sculpture in collaboration with Focus Features.",
+      "descriptionSourceUrls": [
+        "https://www.theblackenedteeth.com/",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+      ]
+    },
+    {
+      "id": "ewn_6d2f7b11a2026128",
+      "name": "Focus Features",
+      "nodeType": "Organization",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.nbcuniversal.com/brands/focus-features",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "Focus Features is an NBCUniversal film label whose stated remit includes producing, acquiring and releasing movies. Its official Werwulf page presents the film and publishes its principal credits and release information.",
+      "descriptionSourceUrls": [
+        "https://www.nbcuniversal.com/brands/focus-features",
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewn_6d2f7b11a2026129",
+      "name": "Werwulf Wall Sculpture (2026)",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Art & Design / Sculpture / Film Collectibles",
+      "canonicalUrl": "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "The Werwulf Wall Sculpture is a limited-edition resin wall sculpture created by The Blackened Teeth in collaboration with Focus Features, with direct creative guidance from Robert Eggers. The official product page describes a wolf’s head mounted on a shield bearing the Werwulf logo. Listed specifications include 29.5 × 20 × 22.5 cm and 3.6 kg; the product listing gives December 29, 2026 as the shipping start. Its colour field was still marked “to be revealed” at the December 26 research check.",
+      "descriptionSourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+      ]
     }
   ]
 }

@@ -2770,6 +2770,88 @@
         "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
         "https://www.centurymedia.com/"
       ]
+    },
+    {
+      "id": "ewc_6d2f7b11a2026130",
+      "label": "Werwulf (2026) — released by — Focus Features",
+      "from": "ewn_6d2f7b11a2026126",
+      "to": "ewn_6d2f7b11a2026128",
+      "relationshipType": "Released by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-26",
+      "lastVerified": "2026-12-26",
+      "evidenceIds": [
+        "ewe_6d2f7b11a202612a"
+      ],
+      "sourceUrls": [
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewc_6d2f7b11a2026131",
+      "label": "Werwulf Wall Sculpture — created by — The Blackened Teeth",
+      "from": "ewn_6d2f7b11a2026129",
+      "to": "ewn_6d2f7b11a2026127",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-26",
+      "lastVerified": "2026-12-26",
+      "evidenceIds": [
+        "ewe_6d2f7b11a202612b",
+        "ewe_6d2f7b11a202612c"
+      ],
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+      ]
+    },
+    {
+      "id": "ewc_6d2f7b11a2026132",
+      "label": "Werwulf Wall Sculpture — associated with — Werwulf (2026)",
+      "from": "ewn_6d2f7b11a2026129",
+      "to": "ewn_6d2f7b11a2026126",
+      "relationshipType": "Associated with",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-26",
+      "lastVerified": "2026-12-26",
+      "evidenceIds": [
+        "ewe_6d2f7b11a202612b",
+        "ewe_6d2f7b11a202612c"
+      ],
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+      ]
+    },
+    {
+      "id": "ewc_6d2f7b11a2026133",
+      "label": "The Blackened Teeth — collaborated with — Focus Features (Werwulf sculpture project)",
+      "from": "ewn_6d2f7b11a2026127",
+      "to": "ewn_6d2f7b11a2026128",
+      "relationshipType": "Collaborated with",
+      "direction": "mutual",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-26",
+      "lastVerified": "2026-12-26",
+      "evidenceIds": [
+        "ewe_6d2f7b11a202612c",
+        "ewe_6d2f7b11a202612d"
+      ],
+      "sourceUrls": [
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
