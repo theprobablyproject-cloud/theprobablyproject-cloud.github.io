@@ -2833,6 +2833,49 @@
         "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
         "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
       ]
+    },
+    {
+      "id": "ewn_20261226000003",
+      "name": "Bound By Fate: Cursed Soulmates",
+      "nodeType": "Creative Work / Video Game",
+      "primaryDomain": "Games / Visual Novels / Horror Romance",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/bound-by-fate-cursed-soulmates.html",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "Bound By Fate: Cursed Soulmates is a free horror-romance visual novel developed and published by VeryFatCat and Friends. Its full Itch release appeared on December 26, 2026, ahead of the December 28 date still listed on Steam. The developer describes a roughly 15,000-word game with two potential romantic interests, 12 endings and partial voice acting; the release page lists 20 CGs, while the creator notes two CGs were accidentally omitted from the uploaded build. The short DLC is not included and is aimed at February 2027.",
+      "descriptionSourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog",
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000004"
+      ],
+      "recordState": "DRAFT",
+      "publicationStatus": "Draft — held for owner release checkpoint",
+      "publicEligibility": "excluded-draft"
+    },
+    {
+      "id": "ewn_20261226000004",
+      "name": "VeryFatCat and Friends",
+      "nodeType": "Organization",
+      "primaryDomain": "Games / Independent Game Development",
+      "canonicalUrl": "https://bigmamafatcat.itch.io/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-26",
+      "description": "VeryFatCat and Friends is credited as the developer and publisher of the free visual novel Bound By Fate: Cursed Soulmates. The official game page identifies the creator account as bigmamafatcat and lists additional contributors across UI art, music, sprites, writing, programming, voice acting, backgrounds and sound. This record treats the name as the credited development/publishing entity and does not infer a registered legal company or identify the pseudonymous creator beyond the public handle.",
+      "descriptionSourceUrls": [
+        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
+        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000003"
+      ],
+      "recordState": "DRAFT",
+      "publicationStatus": "Draft — held for owner release checkpoint",
+      "publicEligibility": "excluded-draft"
     }
   ]
 }
