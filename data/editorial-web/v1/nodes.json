@@ -2863,6 +2863,68 @@
         "https://www.simonandschuster.com/authors/David-Scott-Hay/275768654",
         "https://goodfaithmedia.org/the-butcher-of-nazareth-and-the-embrace-of-radical-empathy/"
       ]
+    },
+    {
+      "canonicalUrl": "https://www.spiritcircle.jp/",
+      "id": "ewn_20261226000003",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-26",
+      "name": "Spirit Circle (TV anime, 2026)",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Anime & Animation / Television",
+      "verificationStatus": "Verified",
+      "description": "The 18-episode television adaptation of Satoshi Mizukami’s manga, produced by Twin Engine with animation by NAGOMI and EOTA. Episodes 1–7 premiere together on December 27, 2026, with episode 8 onward beginning January 8, 2027.",
+      "descriptionSourceUrls": [
+        "https://www.spiritcircle.jp/",
+        "https://twinengine.jp/news/21576",
+        "https://www.crunchyroll.com/news/latest/2026/12/8/spirit-circle-anime-december-27-premiere-trailer-visual-stream-crunchyroll"
+      ]
+    },
+    {
+      "canonicalUrl": "https://sevenseasentertainment.com/series/spirit-circle/",
+      "id": "ewn_20261226000004",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-26",
+      "name": "Spirit Circle (manga)",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Manga / Comics",
+      "verificationStatus": "Verified",
+      "description": "A six-volume manga written and illustrated by Satoshi Mizukami, originally published by Shonen Gahosha and released in English by Seven Seas Entertainment between 2017 and 2019.",
+      "descriptionSourceUrls": [
+        "https://sevenseasentertainment.com/series/spirit-circle/",
+        "https://www.spiritcircle.jp/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://sevenseasentertainment.com/creator/satoshi-mizukami/",
+      "id": "ewn_20261226000005",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-26",
+      "name": "Satoshi Mizukami",
+      "nodeType": "Person",
+      "primaryDomain": "Manga Creators / Writers",
+      "verificationStatus": "Verified",
+      "description": "Satoshi Mizukami is a manga writer and artist whose works include Spirit Circle, Lucifer and the Biscuit Hammer, and Planet With.",
+      "descriptionSourceUrls": [
+        "https://sevenseasentertainment.com/creator/satoshi-mizukami/",
+        "https://sevenseasentertainment.com/series/spirit-circle/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/sato-tatsuo/index.html",
+      "id": "ewn_20261226000006",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-26",
+      "name": "Tatsuo Sato",
+      "nodeType": "Person",
+      "primaryDomain": "Anime Directors / Screenwriters",
+      "verificationStatus": "Verified",
+      "description": "Tatsuo Sato was a Japanese animation director, episode director and screenwriter. His selected directing works include Martian Successor Nadesico, Stellvia and Bodacious Space Pirates; Spirit Circle was reported as his final directorial work.",
+      "descriptionSourceUrls": [
+        "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/sato-tatsuo/index.html",
+        "https://www.oricon-group.com/news/9482/",
+        "https://www.nikkansports.com/entertainment/news/202605070001356.html"
+      ]
     }
   ]
 }
