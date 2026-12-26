@@ -191,6 +191,22 @@
       "aliasKind": "Official English Corporate Name",
       "verificationStatus": "Verified",
       "scope": "Official English company name shown in Akita Shoten’s corporate website footer; canonical public name remains Akita Shoten."
+    },
+    {
+      "id": "ewa_6d2f7b11a2026134",
+      "alias": "Werwulf",
+      "canonicalNodeId": "ewn_6d2f7b11a2026126",
+      "aliasKind": "Official Title",
+      "verificationStatus": "Verified",
+      "scope": "Official title of the 2026 horror feature; the canonical node adds the year solely for disambiguation."
+    },
+    {
+      "id": "ewa_6d2f7b11a2026135",
+      "alias": "Werwulf Wall Sculpture",
+      "canonicalNodeId": "ewn_6d2f7b11a2026129",
+      "aliasKind": "Official Product Name",
+      "verificationStatus": "Verified",
+      "scope": "Official product name as displayed on The Blackened Teeth product page; the canonical node adds the year solely for disambiguation."
     }
   ],
   "schemaVersion": "1.0.0"
