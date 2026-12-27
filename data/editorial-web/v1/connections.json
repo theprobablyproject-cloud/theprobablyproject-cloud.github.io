@@ -124,7 +124,8 @@
       "confidence": "High",
       "evidenceIds": [
         "ewe_52fdbdad33b7480b",
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.frenchbaron.com/",
@@ -417,7 +418,8 @@
       "lastVerified": "2026-12-07",
       "evidenceIds": [
         "ewe_52fdbdad33b7480b",
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.frenchbaron.com/",
@@ -880,7 +882,8 @@
       "firstObserved": "2026-11-28",
       "lastVerified": "2026-12-07",
       "evidenceIds": [
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
@@ -937,7 +940,8 @@
       "firstObserved": "2026-11-28",
       "lastVerified": "2026-12-07",
       "evidenceIds": [
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
@@ -956,7 +960,8 @@
       "firstObserved": "2026-11-28",
       "lastVerified": "2026-12-07",
       "evidenceIds": [
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
@@ -975,7 +980,8 @@
       "firstObserved": "2026-11-28",
       "lastVerified": "2026-12-07",
       "evidenceIds": [
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
@@ -994,7 +1000,8 @@
       "firstObserved": "2026-11-28",
       "lastVerified": "2026-12-07",
       "evidenceIds": [
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
@@ -1230,7 +1237,8 @@
       "lastVerified": "2026-12-10",
       "evidenceIds": [
         "ewe_9b6d2f4a1c8e7305",
-        "ewe_9b6d2f4a1c8e7306"
+        "ewe_9b6d2f4a1c8e7306",
+        "ewe_74fa3e76a1217c22"
       ],
       "sourceUrls": [
         "https://www.dc.com/characters/robin",
@@ -1375,7 +1383,8 @@
       "to": "ewn_6f4b2d91a8c7e305",
       "evidenceIds": [
         "ewe_9b6d2f4a1c8e7305",
-        "ewe_20261211d01a0002"
+        "ewe_20261211d01a0002",
+        "ewe_74fa3e76a1217c22"
       ],
       "sourceUrls": [
         "https://www.dc.com/characters/nightwing",
@@ -1397,7 +1406,8 @@
       "to": "ewn_3da15e1a76d103e5",
       "evidenceIds": [
         "ewe_52fdbdad33b7480b",
-        "ewe_adc74aca472a2306"
+        "ewe_adc74aca472a2306",
+        "ewe_9a501222e4f4188f"
       ],
       "sourceUrls": [
         "https://www.frenchbaron.com/",
@@ -1477,7 +1487,8 @@
       "lastVerified": "2026-12-20",
       "evidenceIds": [
         "ewe_20261220000010",
-        "ewe_20261220000011"
+        "ewe_20261220000011",
+        "ewe_f110000000000002"
       ],
       "sourceUrls": [
         "https://prhcomics.com/book/?isbn=9781787749382",
@@ -1555,7 +1566,9 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "evidenceIds": [
-        "ewe_20261220000013"
+        "ewe_20261220000013",
+        "ewe_20261220000003",
+        "ewe_20261220000004"
       ],
       "sourceUrls": [
         "https://prhcomics.com/book/?isbn=73238818454500111",
@@ -1575,7 +1588,9 @@
       "firstObserved": "2026-12-20",
       "lastVerified": "2026-12-20",
       "evidenceIds": [
-        "ewe_20261220000015"
+        "ewe_20261220000015",
+        "ewe_20261220000003",
+        "ewe_20261220000004"
       ],
       "sourceUrls": [
         "https://prhcomics.com/book/?isbn=73238818454500111",
@@ -1660,6 +1675,10 @@
       "sourceUrls": [
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
+      ],
+      "evidenceIds": [
+        "ewe_f11000000000000f",
+        "ewe_f11000000000000e"
       ]
     },
     {
@@ -1677,6 +1696,10 @@
       "sourceUrls": [
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
+      ],
+      "evidenceIds": [
+        "ewe_f11000000000000f",
+        "ewe_f11000000000000e"
       ]
     },
     {
@@ -1694,6 +1717,10 @@
       "sourceUrls": [
         "https://titanbooks.com/help/page/about-us/",
         "https://titan-comics.com/about/"
+      ],
+      "evidenceIds": [
+        "ewe_f11000000000000f",
+        "ewe_f11000000000000e"
       ]
     },
     {
@@ -1711,7 +1738,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000009",
+        "ewe_f11000000000000a"
+      ]
     },
     {
       "from": "ewn_cb20261215000005",
@@ -1728,7 +1759,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000008",
+        "ewe_3205da79221fd3ea"
+      ]
     },
     {
       "from": "ewn_cb20261215000005",
@@ -1745,7 +1780,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000008",
+        "ewe_f11000000000000b"
+      ]
     },
     {
       "from": "ewn_cb20261215000006",
@@ -1762,7 +1801,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f11000000000000b",
+        "ewe_3205da79221fd3ea"
+      ]
     },
     {
       "from": "ewn_20261220000004",
@@ -1779,7 +1822,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000006",
+        "ewe_f11000000000000d"
+      ]
     },
     {
       "from": "ewn_20261220000005",
@@ -1796,7 +1843,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000004",
+        "ewe_f110000000000006"
+      ]
     },
     {
       "from": "ewn_20261220000005",
@@ -1813,7 +1864,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000004",
+        "ewe_f11000000000000d"
+      ]
     },
     {
       "from": "ewn_20261220000006",
@@ -1830,7 +1885,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000005",
+        "ewe_f110000000000006"
+      ]
     },
     {
       "from": "ewn_20261220000006",
@@ -1847,7 +1906,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000005",
+        "ewe_f110000000000004"
+      ]
     },
     {
       "from": "ewn_20261220000006",
@@ -1864,7 +1927,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000005",
+        "ewe_f11000000000000d"
+      ]
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1881,7 +1948,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000003",
+        "ewe_f110000000000006"
+      ]
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1898,7 +1969,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000003",
+        "ewe_f110000000000004"
+      ]
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1915,7 +1990,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000003",
+        "ewe_f110000000000005"
+      ]
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1932,7 +2011,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000003",
+        "ewe_20261220000003"
+      ]
     },
     {
       "from": "ewn_cb20261221000008",
@@ -1949,7 +2032,11 @@
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000003",
+        "ewe_f11000000000000c"
+      ]
     },
     {
       "id": "ewc_repair202612210016",
@@ -1965,6 +2052,9 @@
       "lastVerified": "2026-12-21",
       "sourceUrls": [
         "https://rippaverse.com/creator/carrow-brown/"
+      ],
+      "evidenceIds": [
+        "ewe_cb20261212000001"
       ]
     },
     {
@@ -1982,7 +2072,11 @@
         "https://globalcomix.com/c/onyx-rayne"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000007",
+        "ewe_f110000000000001"
+      ]
     },
     {
       "id": "ewc_repair202612210021",
@@ -1999,7 +2093,11 @@
         "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_74fa3e76a1217c22",
+        "ewe_f110000000000016"
+      ]
     },
     {
       "id": "ewc_repair202612210022",
@@ -2016,7 +2114,11 @@
         "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_74fa3e76a1217c22",
+        "ewe_67aaef98932f6e76"
+      ]
     },
     {
       "id": "ewc_repair202612210023",
@@ -2033,7 +2135,11 @@
         "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_74fa3e76a1217c22",
+        "ewe_f110000000000017"
+      ]
     },
     {
       "id": "ewc_repair202612210024",
@@ -2050,7 +2156,11 @@
         "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000012",
+        "ewe_f110000000000017"
+      ]
     },
     {
       "id": "ewc_repair202612210025",
@@ -2067,7 +2177,11 @@
         "https://www.dc.com/graphic-novels/batman-war-games-2005/batman-war-games-book-one"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000012",
+        "ewe_1bba9fa7332aa5db"
+      ]
     },
     {
       "id": "ewc_repair202612210026",
@@ -2084,7 +2198,11 @@
         "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000012",
+        "ewe_f110000000000016"
+      ]
     },
     {
       "id": "ewc_repair202612210027",
@@ -2101,7 +2219,11 @@
         "https://www.dc.com/comics/batman-and-robin-2009/batman-and-robin-4"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000012",
+        "ewe_67aaef98932f6e76"
+      ]
     },
     {
       "id": "ewc_repair202612210028",
@@ -2118,7 +2240,11 @@
         "https://www.007.com/film/on-her-majestys-secret-service/"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000010",
+        "ewe_f110000000000011"
+      ]
     },
     {
       "id": "ewc_repair202612210029",
@@ -2134,7 +2260,10 @@
         "https://www.dc.com/characters/mister-miracle"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000015"
+      ]
     },
     {
       "id": "ewc_repair202612210030",
@@ -2150,7 +2279,10 @@
         "https://www.dc.com/talent/joe-quesada"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000018"
+      ]
     },
     {
       "id": "ewc_repair202612210031",
@@ -2166,7 +2298,10 @@
         "https://www.dc.com/talent/joe-quesada"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000018"
+      ]
     },
     {
       "id": "ewc_repair202612210032",
@@ -2182,7 +2317,10 @@
         "https://www.dc.com/blog/2016/04/18/the-dctv-secrets-of-gotham-ep-2-18-pinewood"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-21",
+      "evidenceIds": [
+        "ewe_f110000000000013"
+      ]
     },
     {
       "id": "ewc_repair202612210033",
@@ -2198,678 +2336,51 @@
         "https://www.dc.com/blog/2025/06/12/warner-bros-animation-and-dc-studios-announce-series-greenlight-for-mister-miracle"
       ],
       "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "ewc_cb20261221000001",
-      "from": "ewn_cb20261221000018",
-      "to": "ewn_e1a476479757bea6",
-      "label": "Moving Beyond the Bat — References — Bruce Wayne / Batman",
-      "relationshipType": "References",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "sourceUrls": [
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
-      ],
-      "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "ewc_cb20261221000002",
-      "from": "ewn_cb20261221000018",
-      "to": "ewn_4f8736568d60475a",
-      "label": "Moving Beyond the Bat — References — Jason Todd",
-      "relationshipType": "References",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "sourceUrls": [
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
-      ],
-      "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "ewc_cb20261221000003",
-      "label": "T.C. Christensen — cinematography by → Forever Strong (2008)",
-      "relationshipType": "Cinematography by",
-      "direction": "from_to",
-      "from": "ewn_cb20261221000020",
-      "to": "ewn_cb20261221000019",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-21",
       "lastVerified": "2026-12-21",
       "evidenceIds": [
-        "ewe_cb20261221000028",
-        "ewe_cb20261221000032"
-      ],
-      "sourceUrls": [
-        "https://catalog.afi.com/Film/65572-FOREVER-STRONG",
-        "https://www.rottentomatoes.com/m/10010155-forever_strong/cast-and-crew"
+        "ewe_f110000000000014"
       ]
     },
     {
-      "id": "ewc_cb20261221000004",
-      "label": "The Illuminerdi — profile-listed founder — Joe Deckelmeier",
-      "relationshipType": "Founded by",
-      "direction": "from_to",
-      "from": "ewn_cb20261221000021",
-      "to": "ewn_cb20261221000022",
-      "status": "Active",
-      "verificationStatus": "Partially Verified",
-      "confidence": "Moderate",
-      "firstObserved": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "evidenceIds": [
-        "ewe_cb20261221000045"
-      ],
-      "sourceUrls": [
-        "https://muckrack.com/joe-deckelmeier"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000009",
-      "from": "ewn_e1a476479757bea6",
-      "to": "ewn_cb20261222000002",
-      "label": "Bruce Wayne / Batman — Based in — Batcave",
-      "relationshipType": "Based in",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000013"
-      ],
-      "sourceUrls": [
-        "https://www.dc.com/characters/batman"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000001",
-      "label": "The French Baron — campaign reference → Knights Templar",
-      "from": "ewn_9c1c4a734802433a",
-      "to": "ewn_cb20261222000003",
-      "relationshipType": "References",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-11-29",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_adc74aca472a2306",
-        "ewe_d94802a89eb795b2"
-      ],
-      "sourceUrls": [
-        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000010",
-      "from": "ewn_cb20261221000018",
-      "to": "ewn_cb20261222000005",
-      "label": "Moving Beyond the Bat — References — Aristotle’s Ethics",
-      "relationshipType": "References",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000016"
-      ],
-      "sourceUrls": [
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
-        "https://plato.stanford.edu/entries/aristotle-ethics/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000011",
-      "from": "ewn_cb20261221000018",
-      "to": "ewn_cb20261222000006",
-      "label": "Moving Beyond the Bat — References — Children, Paternalism and Respect",
-      "relationshipType": "References",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000017"
-      ],
-      "sourceUrls": [
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
-        "https://doi.org/10.1007/s42048-025-00227-3"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000012",
-      "from": "ewn_cb20261222000007",
-      "to": "ewn_cb20261222000010",
-      "label": "SANDA — originally published by — Akita Shoten",
-      "relationshipType": "Published by",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000018",
-        "ewe_cb20261222000019"
-      ],
-      "sourceUrls": [
-        "https://www.akitashoten.co.jp/series/11345",
-        "https://www.akitashoten.co.jp/comics/4253281044"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000013",
-      "from": "ewn_cb20261222000009",
-      "to": "ewn_cb20261222000007",
-      "label": "Paru Itagaki — creator of → SANDA",
+      "id": "ewc_7c4dcbae071b476e",
+      "label": "Crystal Surge — created by → Orangemo",
       "relationshipType": "Created by",
       "direction": "from_to",
+      "from": "ewn_d356d49bcf05dc71",
+      "to": "ewn_c28a603b2f4516f6",
       "status": "Active",
       "verificationStatus": "Verified",
       "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
+      "firstObserved": "2026-12-26",
+      "lastVerified": "2026-12-26",
       "evidenceIds": [
-        "ewe_cb20261222000018",
-        "ewe_cb20261222000024",
-        "ewe_cb20261222000025"
+        "ewe_1f7019a0bca093c4",
+        "ewe_fd34fac09c0fd461"
       ],
       "sourceUrls": [
-        "https://www.akitashoten.co.jp/series/11345",
-        "https://www.anime-expo.org/talent/paru-itagaki/",
-        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+        "https://store.steampowered.com/app/5490510/Crystal_Surge/",
+        "https://www.igdb.com/games/crystal-surge/presskit"
       ]
     },
     {
-      "id": "ewc_cb20261222000014",
-      "from": "ewn_cb20261222000008",
-      "to": "ewn_cb20261222000007",
-      "label": "SANDA Volume 4 — part of → SANDA",
-      "relationshipType": "Part of",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000019",
-        "ewe_cb20261222000020"
-      ],
-      "sourceUrls": [
-        "https://www.akitashoten.co.jp/comics/4253281044",
-        "https://titan-comics.com/manga/2499-sanda/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000015",
-      "from": "ewn_cb20261222000008",
-      "to": "ewn_cb20261220000007",
-      "label": "SANDA Volume 4 — English-language edition published by → Titan Manga",
+      "id": "ewc_0a8c77b68e0c1184",
+      "label": "Crystal Surge — published by → Orangemo",
       "relationshipType": "Published by",
       "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000020",
-        "ewe_cb20261222000021",
-        "ewe_cb20261222000022"
-      ],
-      "sourceUrls": [
-        "https://titan-comics.com/manga/2499-sanda/",
-        "https://prhcomics.com/book/?isbn=9781787747272",
-        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000016",
-      "from": "ewn_cb20261222000009",
-      "to": "ewn_cb20261222000008",
-      "label": "Paru Itagaki — writer of → SANDA Volume 4",
-      "relationshipType": "Written by",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000020",
-        "ewe_cb20261222000021",
-        "ewe_cb20261222000022"
-      ],
-      "sourceUrls": [
-        "https://titan-comics.com/manga/2499-sanda/",
-        "https://prhcomics.com/book/?isbn=9781787747272",
-        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000017",
-      "from": "ewn_cb20261222000011",
-      "to": "ewn_cb20261222000007",
-      "label": "Kazushige Sanda — protagonist of → SANDA",
-      "relationshipType": "Protagonist",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000023"
-      ],
-      "sourceUrls": [
-        "https://sanda.red/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261222000018",
-      "from": "ewn_cb20261222000012",
-      "to": "ewn_cb20261222000007",
-      "label": "Shiori Fuyumura — appears in → SANDA",
-      "relationshipType": "Appears in",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "evidenceIds": [
-        "ewe_cb20261222000023"
-      ],
-      "sourceUrls": [
-        "https://sanda.red/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000001",
-      "from": "ewn_20261223000001",
-      "to": "ewn_20261223000002",
-      "label": "X-O Manowar — features → Aric of Dacia / X-O Manowar",
-      "relationshipType": "Features",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000001",
-        "ewe_cb20261223000002"
-      ],
-      "sourceUrls": [
-        "https://valiantentertainment.com/about-us/history/",
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000002",
-      "from": "ewn_20261223000001",
-      "to": "ewn_20261223000003",
-      "label": "X-O Manowar — features → Shanhara",
-      "relationshipType": "Features",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000002",
-        "ewe_cb20261223000003"
-      ],
-      "sourceUrls": [
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000003",
-      "from": "ewn_20261223000002",
-      "to": "ewn_20261223000003",
-      "label": "Aric of Dacia — bonded with / associated with → Shanhara",
-      "relationshipType": "Associated with",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000002",
-        "ewe_cb20261223000003"
-      ],
-      "sourceUrls": [
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000004",
-      "from": "ewn_20261223000004",
-      "to": "ewn_20261223000002",
-      "label": "Valiant Beyond: The X-O Manowar — features → Aric of Dacia / X-O Manowar",
-      "relationshipType": "Features",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000003",
-        "ewe_cb20261223000007"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000005",
-      "from": "ewn_20261223000004",
-      "to": "ewn_20261223000001",
-      "label": "Valiant Beyond: The X-O Manowar — part of → X-O Manowar",
-      "relationshipType": "Part of",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000003",
-        "ewe_cb20261223000007"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000006",
-      "from": "ewn_20261223000004",
-      "to": "ewn_cb20261221000008",
-      "label": "Valiant Beyond: The X-O Manowar — published by → Alien Books",
-      "relationshipType": "Published by",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000003",
-        "ewe_cb20261223000007"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000007",
-      "from": "ewn_20261223000003",
-      "to": "ewn_20261223000004",
-      "label": "Shanhara — appears in → Valiant Beyond: The X-O Manowar",
-      "relationshipType": "Appears in",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000003"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000008",
-      "from": "ewn_20261223000005",
-      "to": "ewn_20261223000002",
-      "label": "X-O Manowar: Black, White & Gold — features → Aric of Dacia / X-O Manowar",
-      "relationshipType": "Features",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000004",
-        "ewe_cb20261223000005"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
-        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000009",
-      "from": "ewn_20261223000005",
-      "to": "ewn_20261223000001",
-      "label": "X-O Manowar: Black, White & Gold — part of → X-O Manowar",
-      "relationshipType": "Part of",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000004",
-        "ewe_cb20261223000005",
-        "ewe_cb20261223000006"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
-        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/",
-        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold"
-      ]
-    },
-    {
-      "id": "ewc_cb20261223000010",
-      "from": "ewn_20261223000005",
-      "to": "ewn_cb20261221000008",
-      "label": "X-O Manowar: Black, White & Gold — published by → Alien Books",
-      "relationshipType": "Published by",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-23",
-      "lastVerified": "2026-12-23",
-      "evidenceIds": [
-        "ewe_cb20261223000004",
-        "ewe_cb20261223000005"
-      ],
-      "sourceUrls": [
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
-        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
-      ]
-    },
-    {
-      "confidence": "High",
-      "direction": "from_to",
-      "firstObserved": "2026-12-23",
-      "from": "ewn_20261223000012",
-      "id": "ewc_cb20261223000011",
-      "label": "THE CIRCUS → MAN WITH A MISSION (performed by)",
-      "lastVerified": "2026-12-23",
-      "relationshipType": "Performed by",
-      "status": "Active",
-      "to": "ewn_20261223000011",
-      "verificationStatus": "Verified",
-      "evidenceIds": [
-        "ewe_cb20261223000013"
-      ],
-      "sourceUrls": [
-        "https://www.mwamjapan.info/musics/21760"
-      ]
-    },
-    {
-      "confidence": "High",
-      "direction": "from_to",
-      "firstObserved": "2026-12-23",
-      "from": "ewn_20261223000012",
-      "id": "ewc_cb20261223000012",
-      "label": "THE CIRCUS → Sony Music Labels Inc. (released by)",
-      "lastVerified": "2026-12-23",
-      "relationshipType": "Released by",
-      "status": "Active",
-      "to": "ewn_20261223000013",
-      "verificationStatus": "Verified",
-      "evidenceIds": [
-        "ewe_cb20261223000014",
-        "ewe_cb20261223000015"
-      ],
-      "sourceUrls": [
-        "https://www.sonymusic.co.jp/artist/manwithamission/discography/SRCL-13968",
-        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
-      ]
-    },
-    {
-      "confidence": "High",
-      "direction": "from_to",
-      "firstObserved": "2026-12-23",
-      "from": "ewn_20261223000012",
-      "id": "ewc_cb20261223000013",
-      "label": "THE CIRCUS → Century Media Records (released by / international partner)",
-      "lastVerified": "2026-12-23",
-      "relationshipType": "Released by",
-      "status": "Active",
-      "to": "ewn_20261223000014",
-      "verificationStatus": "Verified",
-      "evidenceIds": [
-        "ewe_cb20261223000015",
-        "ewe_cb20261223000016"
-      ],
-      "sourceUrls": [
-        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html",
-        "https://www.centurymedia.com/"
-      ]
-    },
-    {
-      "id": "ewc_6d2f7b11a2026130",
-      "label": "Werwulf (2026) — released by — Focus Features",
-      "from": "ewn_6d2f7b11a2026126",
-      "to": "ewn_6d2f7b11a2026128",
-      "relationshipType": "Released by",
-      "direction": "from_to",
+      "from": "ewn_d356d49bcf05dc71",
+      "to": "ewn_c28a603b2f4516f6",
       "status": "Active",
       "verificationStatus": "Verified",
       "confidence": "High",
       "firstObserved": "2026-12-26",
       "lastVerified": "2026-12-26",
       "evidenceIds": [
-        "ewe_6d2f7b11a202612a"
+        "ewe_1f7019a0bca093c4",
+        "ewe_fd34fac09c0fd461"
       ],
       "sourceUrls": [
-        "https://www.focusfeatures.com/werwulf"
-      ]
-    },
-    {
-      "id": "ewc_6d2f7b11a2026131",
-      "label": "Werwulf Wall Sculpture — created by — The Blackened Teeth",
-      "from": "ewn_6d2f7b11a2026129",
-      "to": "ewn_6d2f7b11a2026127",
-      "relationshipType": "Created by",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-26",
-      "lastVerified": "2026-12-26",
-      "evidenceIds": [
-        "ewe_6d2f7b11a202612b",
-        "ewe_6d2f7b11a202612c"
-      ],
-      "sourceUrls": [
-        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
-        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
-      ]
-    },
-    {
-      "id": "ewc_6d2f7b11a2026132",
-      "label": "Werwulf Wall Sculpture — associated with — Werwulf (2026)",
-      "from": "ewn_6d2f7b11a2026129",
-      "to": "ewn_6d2f7b11a2026126",
-      "relationshipType": "Associated with",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-26",
-      "lastVerified": "2026-12-26",
-      "evidenceIds": [
-        "ewe_6d2f7b11a202612b",
-        "ewe_6d2f7b11a202612c"
-      ],
-      "sourceUrls": [
-        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
-        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
-      ]
-    },
-    {
-      "id": "ewc_6d2f7b11a2026133",
-      "label": "The Blackened Teeth — collaborated with — Focus Features (Werwulf sculpture project)",
-      "from": "ewn_6d2f7b11a2026127",
-      "to": "ewn_6d2f7b11a2026128",
-      "relationshipType": "Collaborated with",
-      "direction": "mutual",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-26",
-      "lastVerified": "2026-12-26",
-      "evidenceIds": [
-        "ewe_6d2f7b11a202612c",
-        "ewe_6d2f7b11a202612d"
-      ],
-      "sourceUrls": [
-        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
-        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
-      ]
-    },
-    {
-      "id": "ewc_20261226000005",
-      "label": "Bound By Fate: Cursed Soulmates — developed and published by → VeryFatCat and Friends",
-      "from": "ewn_20261226000003",
-      "to": "ewn_20261226000004",
-      "relationshipType": "Developed by",
-      "direction": "from_to",
-      "status": "Active",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "firstObserved": "2026-12-26",
-      "lastVerified": "2026-12-26",
-      "evidenceIds": [
-        "ewe_20261226000012"
-      ],
-      "sourceUrls": [
-        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates"
+        "https://store.steampowered.com/app/5490510/Crystal_Surge/",
+        "https://www.igdb.com/games/crystal-surge/presskit"
       ]
     }
   ],
