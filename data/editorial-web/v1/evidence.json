@@ -2538,6 +2538,188 @@
       "confidence": "High",
       "evidenceLevel": "Mixed / Direct and Reported",
       "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000014",
+      "title": "Focus Features — Werwulf official film page",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "Focus Features",
+      "sourceUrls": [
+        "https://www.focusfeatures.com/werwulf"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000015",
+      "title": "BBFC — Werwulf classification and content advice",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "British Board of Film Classification",
+      "sourceUrls": [
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Official / Institutional",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000016",
+      "title": "TIME — Robert Eggers interview about Werwulf",
+      "sourceType": "Creator / Editor Interview or AMA",
+      "authorOrganization": "TIME / Robert Eggers",
+      "sourceUrls": [
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000017",
+      "title": "Dread Central — Brad Miska’s response to Eggers",
+      "sourceType": "Commentary / Opinion",
+      "authorOrganization": "Brad Miska / Dread Central",
+      "sourceUrls": [
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Firsthand",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000018",
+      "title": "LADbible — reporting on David Howard Thornton’s response",
+      "sourceType": "Secondary Reporting",
+      "authorOrganization": "Michael Slavin / LADbible",
+      "sourceUrls": [
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227"
+      ],
+      "verificationStatus": "Partially Verified",
+      "confidence": "Moderate",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000019",
+      "title": "Fuzz on the Lens — Terrifier production page",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Fuzz on the Lens Productions",
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000020",
+      "title": "Rue Morgue — Damien Leone and Catherine Corcoran on Dawn’s murder",
+      "sourceType": "Creator / Editor Interview or AMA",
+      "authorOrganization": "Michael Gingold / Rue Morgue",
+      "sourceUrls": [
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000021",
+      "title": "Slashfilm — Damien Leone on Terrifier 2’s bedroom kill",
+      "sourceType": "Secondary Reporting",
+      "authorOrganization": "Joe Roberts / Slashfilm",
+      "sourceUrls": [
+        "https://www.slashfilm.com/1433842/terrifier-2-director-damien-leones-favorite-kill-in-the-franchise-so-far-exclusive/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000022",
+      "title": "ComicBook.com — Terrifier 3 kill breakdown",
+      "sourceType": "Secondary Reporting",
+      "authorOrganization": "Evan Valentine / ComicBook.com",
+      "sourceUrls": [
+        "https://comicbook.com/horror/news/terrifier-3-art-the-clown-kills/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000023",
+      "title": "Vulture — Terrifier kills ranking",
+      "sourceType": "Secondary Reporting",
+      "authorOrganization": "Vulture",
+      "sourceUrls": [
+        "https://www.vulture.com/article/terrifier-kills-death-scenes-ranked.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000024",
+      "title": "Vanity Fair — Robert Eggers on Werwulf",
+      "sourceType": "Creator / Editor Interview or AMA",
+      "authorOrganization": "Jordan Hoffman / Vanity Fair",
+      "sourceUrls": [
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000025",
+      "title": "The Blackened Teeth — official Werwulf sculpture product page",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "The Blackened Teeth",
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000026",
+      "title": "ResponseSource — The Blackened Teeth and Focus Features collaboration",
+      "sourceType": "Official Statement / Announcement",
+      "authorOrganization": "ResponseSource / The Blackened Teeth / Focus Features",
+      "sourceUrls": [
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000027",
+      "title": "Dread Central — The Blackened Teeth and Werwulf sculpture interview",
+      "sourceType": "Creator / Editor Interview or AMA",
+      "authorOrganization": "Dread Central",
+      "sourceUrls": [
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Reputable Journalism",
+      "lastChecked": "2026-12-27"
     }
   ],
   "schemaVersion": "1.0.0"
