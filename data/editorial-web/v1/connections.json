@@ -2422,46 +2422,6 @@
         "https://store.steampowered.com/app/3333850/Arkheron/",
         "https://arkheron.com/en_US/community-media-kit/"
       ]
-    },
-    {
-      "id": "ewc_9c4f3d8ade60be07",
-      "label": "Arkheron — created by → Bonfire Studios",
-      "relationshipType": "Created by",
-      "direction": "from_to",
-      "from": "ewn_b3c4642a0b07cfd9",
-      "to": "ewn_818c546091c69799",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "status": "Active",
-      "firstObserved": "2026-12-27",
-      "lastVerified": "2026-12-27",
-      "evidenceIds": [
-        "ewe_cbd987d1dfb30fb0"
-      ],
-      "sourceUrls": [
-        "https://store.steampowered.com/app/3333850/Arkheron/",
-        "https://arkheron.com/en_US/community-media-kit/"
-      ]
-    },
-    {
-      "id": "ewc_925b545efac57a0b",
-      "label": "Arkheron — published by → Bonfire Studios",
-      "relationshipType": "Published by",
-      "direction": "from_to",
-      "from": "ewn_b3c4642a0b07cfd9",
-      "to": "ewn_818c546091c69799",
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "status": "Active",
-      "firstObserved": "2026-12-27",
-      "lastVerified": "2026-12-27",
-      "evidenceIds": [
-        "ewe_cbd987d1dfb30fb0"
-      ],
-      "sourceUrls": [
-        "https://store.steampowered.com/app/3333850/Arkheron/",
-        "https://arkheron.com/en_US/community-media-kit/"
-      ]
     }
   ],
   "schemaVersion": "1.0.0"
