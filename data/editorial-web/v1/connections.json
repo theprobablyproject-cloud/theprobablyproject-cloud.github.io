@@ -2545,8 +2545,8 @@
     },
     {
       "id": "ewc_2026122700000009",
-      "label": "The Gore-Off — examines → Terrifier",
-      "relationshipType": "Examines",
+      "label": "The Gore-Off — references → Terrifier",
+      "relationshipType": "References",
       "direction": "from_to",
       "from": "ewn_2026122700000009",
       "to": "ewn_2026122700000003",
@@ -2556,15 +2556,20 @@
       "firstObserved": "2026-12-27",
       "lastVerified": "2026-12-27",
       "evidenceIds": [
-        "ewe_2026122700000013"
+        "ewe_2026122700000017",
+        "ewe_2026122700000019",
+        "ewe_2026122700000020",
+        "ewe_2026122700000021",
+        "ewe_2026122700000022",
+        "ewe_2026122700000023"
       ],
       "sourceUrls": [
-        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
         "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
-        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
-        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
-        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
-        "https://www.focusfeatures.com/werwulf"
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/",
+        "https://www.slashfilm.com/1433842/terrifier-2-director-damien-leones-favorite-kill-in-the-franchise-so-far-exclusive/",
+        "https://comicbook.com/horror/news/terrifier-3-art-the-clown-kills/",
+        "https://www.vulture.com/article/terrifier-kills-death-scenes-ranked.html"
       ]
     },
     {
@@ -2613,6 +2618,285 @@
         "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
         "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
         "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000012",
+      "label": "The Gore-Off — references → Robert Eggers",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000010",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000014",
+        "ewe_2026122700000016",
+        "ewe_2026122700000024"
+      ],
+      "sourceUrls": [
+        "https://www.focusfeatures.com/werwulf",
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000013",
+      "label": "The Gore-Off — references → David Howard Thornton",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000011",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000018",
+        "ewe_2026122700000019"
+      ],
+      "sourceUrls": [
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://fuzzonthelens.com/projects/terrifier/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000014",
+      "label": "The Gore-Off — references → Brad Miska",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000012",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000017",
+        "ewe_2026122700000018"
+      ],
+      "sourceUrls": [
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000015",
+      "label": "The Gore-Off — references → Damien Leone",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000013",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000019",
+        "ewe_2026122700000020",
+        "ewe_2026122700000021"
+      ],
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/",
+        "https://www.slashfilm.com/1433842/terrifier-2-director-damien-leones-favorite-kill-in-the-franchise-so-far-exclusive/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000016",
+      "label": "The Gore-Off — references → Werwulf Wall Sculpture",
+      "relationshipType": "References",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_6d2f7b11a2026129",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000025",
+        "ewe_2026122700000026",
+        "ewe_2026122700000027"
+      ],
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000017",
+      "label": "Werwulf — directed by Robert Eggers",
+      "relationshipType": "Other",
+      "direction": "from_to",
+      "from": "ewn_6d2f7b11a2026126",
+      "to": "ewn_2026122700000010",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000014",
+        "ewe_2026122700000015",
+        "ewe_2026122700000024"
+      ],
+      "sourceUrls": [
+        "https://www.focusfeatures.com/werwulf",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000018",
+      "label": "Terrifier — created by Damien Leone",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000003",
+      "to": "ewn_2026122700000013",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000019"
+      ],
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000019",
+      "label": "Art the Clown — created by Damien Leone",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000002",
+      "to": "ewn_2026122700000013",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000019",
+        "ewe_2026122700000020"
+      ],
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000020",
+      "label": "Terrifier — features David Howard Thornton",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "from": "ewn_2026122700000003",
+      "to": "ewn_2026122700000011",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000019",
+        "ewe_2026122700000020"
+      ],
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000021",
+      "label": "Werwulf — released by Focus Features",
+      "relationshipType": "Released by",
+      "direction": "from_to",
+      "from": "ewn_6d2f7b11a2026126",
+      "to": "ewn_6d2f7b11a2026128",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000014"
+      ],
+      "sourceUrls": [
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000022",
+      "label": "Werwulf Wall Sculpture — created by The Blackened Teeth",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "from": "ewn_6d2f7b11a2026129",
+      "to": "ewn_6d2f7b11a2026127",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000025",
+        "ewe_2026122700000026",
+        "ewe_2026122700000027"
+      ],
+      "sourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000023",
+      "label": "Werwulf Wall Sculpture — collaboration with Focus Features",
+      "relationshipType": "Collaborated with",
+      "direction": "from_to",
+      "from": "ewn_6d2f7b11a2026129",
+      "to": "ewn_6d2f7b11a2026128",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000026",
+        "ewe_2026122700000025"
+      ],
+      "sourceUrls": [
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000024",
+      "label": "Werwulf Wall Sculpture — creative guidance by Robert Eggers",
+      "relationshipType": "Other",
+      "direction": "from_to",
+      "from": "ewn_6d2f7b11a2026129",
+      "to": "ewn_2026122700000010",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000026",
+        "ewe_2026122700000027"
+      ],
+      "sourceUrls": [
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
       ]
     }
   ],
