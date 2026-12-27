@@ -368,19 +368,6 @@
       ]
     },
     {
-      "entryType": "Person",
-      "id": "con_cb20261221000014",
-      "title": "Bhanu Pratap",
-      "publicRoute": "/nodes/bhanu-pratap.html",
-      "publicSummary": "Indian cartoonist and comic artist, also identified as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
-      "status": "Verified · public creator identity and selected publication history supported",
-      "editorialWebIds": [
-        "ewn_cb20261221000014",
-        "ewn_cb20261221000010",
-        "ewn_cb20261221000009"
-      ]
-    },
-    {
       "id": "con_omega20261221000001",
       "entryType": "Organization",
       "title": "Titan Comics",
@@ -412,6 +399,41 @@
       "editorialWebIds": [
         "ewn_omega20261221000003"
       ]
+    },
+    {
+      "entryType": "Person",
+      "id": "con_cb20261221000014",
+      "title": "Bhanu Pratap",
+      "publicRoute": "/nodes/bhanu-pratap.html",
+      "publicSummary": "Indian cartoonist and comic artist, also identified as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
+      "status": "Verified · public creator identity and selected publication history supported",
+      "editorialWebIds": [
+        "ewn_cb20261221000014",
+        "ewn_cb20261221000010",
+        "ewn_cb20261221000009"
+      ]
+    },
+    {
+      "id": "con_b3c4642a0b07cfd9",
+      "title": "Arkheron",
+      "entryType": "Creative Work",
+      "status": "Published · Verified",
+      "publicSummary": "Team-based competitive video game developed and published by Bonfire Studios. Entered Early Access November 27, 2026; the studio announced closure December 7 and listed December 31 as the scheduled server shutdown date.",
+      "editorialWebIds": [
+        "ewn_b3c4642a0b07cfd9"
+      ],
+      "publicRoute": "/nodes/arkheron.html"
+    },
+    {
+      "id": "con_818c546091c69799",
+      "title": "Bonfire Studios",
+      "entryType": "Organization",
+      "status": "Published · Verified",
+      "publicSummary": "Independent video-game developer co-founded by Rob Pardo in 2016; developer and publisher of Arkheron, its first released title.",
+      "editorialWebIds": [
+        "ewn_818c546091c69799"
+      ],
+      "publicRoute": "/nodes/bonfire-studios.html"
     }
   ],
   "schemaVersion": "1.0.0",
