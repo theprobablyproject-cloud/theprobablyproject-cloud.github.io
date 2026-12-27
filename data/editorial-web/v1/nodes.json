@@ -2396,6 +2396,44 @@
         "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
         "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
       ]
+    },
+    {
+      "id": "ewn_b3c4642a0b07cfd9",
+      "name": "Arkheron",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Video Games",
+      "canonicalUrl": "https://store.steampowered.com/app/3333850/Arkheron/",
+      "identityNature": "Published Creative Work",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_af9734a9eff68375"
+      ],
+      "description": "Arkheron is a team-based competitive player-versus-player video game developed and published by Bonfire Studios. It entered Early Access on November 27, 2026; Bonfire announced its closure on December 7 and listed December 31, 2026 as the scheduled server shutdown date.",
+      "descriptionSourceUrls": [
+        "https://store.steampowered.com/app/3333850/Arkheron/",
+        "https://arkheron.com/en_US/",
+        "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+      ]
+    },
+    {
+      "id": "ewn_818c546091c69799",
+      "name": "Bonfire Studios",
+      "nodeType": "Organization",
+      "primaryDomain": "Games & Interactive Media",
+      "canonicalUrl": "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Bonfire Studios was an independent video-game developer co-founded by Rob Pardo in 2016. Arkheron was its first released title; the studio announced its closure on December 7, 2026 after the game's Early Access launch fell short of the player population and revenue needed to sustain it.",
+      "descriptionSourceUrls": [
+        "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+        "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+        "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+      ]
     }
   ]
 }
