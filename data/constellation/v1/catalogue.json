@@ -3583,6 +3583,58 @@
           "ewn_2026122700000007"
         ]
       }
+    },
+    {
+      "id": "node:ewn_2026122700000009",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_2026122700000009"
+      },
+      "recordType": "Creative Work",
+      "title": "The Gore-Off: Terrifier, Werwulf, and the Very Serious Question of Who Gets to Be Disgusting",
+      "summary": "A TPP horror-culture feature examining the public exchange around Robert Eggers, Terrifier and Werwulf, including the distinctions between personal remarks, franchise positions and verified on-screen content.",
+      "canonicalRoute": "/stories/the-gore-off-terrifier-werwulf.html",
+      "subjectIds": [
+        "ewn_2026122700000009",
+        "ewn_2026122700000003",
+        "ewn_2026122700000010",
+        "ewn_2026122700000002"
+      ],
+      "aliases": [],
+      "medium": [
+        "Film",
+        "Horror",
+        "Editorial Feature"
+      ],
+      "date": "2026-12-27",
+      "dateType": "publication-date",
+      "tags": [
+        "Film",
+        "Horror",
+        "Terrifier",
+        "Werwulf",
+        "Robert Eggers"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible",
+      "provenance": {
+        "sourceRecordId": "ewn_2026122700000009",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/stories/the-gore-off-terrifier-werwulf.html",
+        "sourceUrls": [
+          "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+          "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+          "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+          "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+          "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
+          "https://www.focusfeatures.com/werwulf"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_2026122700000009",
+          "ewn_2026122700000003",
+          "ewn_2026122700000010",
+          "ewn_2026122700000002"
+        ]
+      }
     }
   ]
 }

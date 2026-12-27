@@ -2542,6 +2542,78 @@
       "sourceUrls": [
         "https://store.steampowered.com/app/3333850/Arkheron/"
       ]
+    },
+    {
+      "id": "ewc_2026122700000009",
+      "label": "The Gore-Off — examines → Terrifier",
+      "relationshipType": "Examines",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000003",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000013"
+      ],
+      "sourceUrls": [
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000010",
+      "label": "The Gore-Off — examines → Werwulf (2026 film)",
+      "relationshipType": "Examines",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000010",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000013"
+      ],
+      "sourceUrls": [
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000011",
+      "label": "The Gore-Off — discusses → Art the Clown",
+      "relationshipType": "Discusses",
+      "direction": "from_to",
+      "from": "ewn_2026122700000009",
+      "to": "ewn_2026122700000002",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000013"
+      ],
+      "sourceUrls": [
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
+        "https://www.focusfeatures.com/werwulf"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
