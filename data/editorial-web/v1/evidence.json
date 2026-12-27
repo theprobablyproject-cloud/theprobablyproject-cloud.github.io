@@ -1828,826 +1828,540 @@
     },
     {
       "id": "ewe_cb20261221000034",
-      "title": "The Illuminerdi — LinkedIn company profile",
-      "sourceType": "Company Profile",
+      "title": "The Illuminerdi — LinkedIn company profile and self-description",
+      "sourceType": "First-party company profile",
       "authorOrganization": "The Illuminerdi",
       "sourceUrls": [
         "https://www.linkedin.com/company/theilluminerdi"
       ],
-      "evidenceLevel": "First-party / self-described organization profile",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Primary / First-party"
     },
     {
       "id": "ewe_cb20261221000035",
-      "title": "Apple Podcasts — The Illuminerdi official podcast",
-      "sourceType": "Podcast Directory / Official Show Listing",
+      "title": "The Illuminerdi — official podcast listing and episode archive",
+      "sourceType": "Podcast platform listing",
       "authorOrganization": "Apple Podcasts",
       "sourceUrls": [
         "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270"
       ],
-      "evidenceLevel": "Platform listing / first-party show identity",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Platform / Official show listing",
+      "publicationDate": "2019-05-29"
     },
     {
       "id": "ewe_cb20261221000036",
-      "title": "The Illuminerdi — The Ranger Wrap Up: POWER RANGERS Live Stage Show Revealed!",
-      "sourceType": "Official Video / Channel",
+      "title": "The Ranger Wrap Up — official Illuminerdi video featuring hosts Joe and Corey",
+      "sourceType": "Official channel video",
       "authorOrganization": "The Illuminerdi",
       "sourceUrls": [
         "https://www.youtube.com/watch?v=acKJM0qrrJQ"
       ],
-      "evidenceLevel": "Official channel / primary artifact",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Primary / First-party video",
+      "publicationDate": "2020-03-14"
     },
     {
       "id": "ewe_cb20261221000037",
-      "title": "Muck Rack — Joe Deckelmeier",
-      "sourceType": "Journalist Profile / Professional Directory",
+      "title": "Joe Deckelmeier — professional profile identifying The Illuminerdi founder and host role",
+      "sourceType": "Professional profile",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/joe-deckelmeier/articles"
       ],
-      "evidenceLevel": "Professional profile / secondary",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000038",
-      "title": "Muck Rack — Braxter Timberlake",
-      "sourceType": "Journalist Profile / Professional Directory",
+      "title": "Braxter Timberlake — professional profile identifying The Illuminerdi owner role and bylines",
+      "sourceType": "Professional profile",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/braxter-timberlake/articles"
       ],
-      "evidenceLevel": "Professional profile / secondary",
-      "confidence": "Moderate",
+      "verificationStatus": "Verified",
+      "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000039",
-      "title": "Muck Rack — Kevin Fenix",
-      "sourceType": "Journalist Profile / Professional Directory",
+      "title": "Kevin Fenix — professional biography identifying The Illuminerdi managing-editor role",
+      "sourceType": "Professional biography",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/kevin-fenix/bio"
       ],
-      "evidenceLevel": "Professional profile / secondary",
+      "verificationStatus": "Verified",
       "confidence": "Moderate",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000040",
-      "title": "Prowly — The Illuminerdi outlet profile",
-      "sourceType": "Media Outlet Directory",
+      "title": "The Illuminerdi — media outlet profile and listed journalists",
+      "sourceType": "Media outlet directory profile",
       "authorOrganization": "Prowly",
       "sourceUrls": [
         "https://prowly.com/profiles/outlets/the-illuminerdi"
       ],
-      "evidenceLevel": "Specialist directory / discovery and corroboration",
+      "verificationStatus": "Verified",
       "confidence": "Moderate",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Media directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000041",
-      "title": "Muck Rack — Bryn Darby bylines",
-      "sourceType": "Journalist Profile / Byline Archive",
+      "title": "Bryn Darby — professional profile and The Illuminerdi byline archive",
+      "sourceType": "Professional profile and byline index",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/bryn-darby/articles"
       ],
-      "evidenceLevel": "Professional byline archive / secondary",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000042",
-      "title": "Muck Rack — Corbin Shanklin bylines",
-      "sourceType": "Journalist Profile / Byline Archive",
+      "title": "Corbin Shanklin — The Illuminerdi byline archive",
+      "sourceType": "Journalist byline index",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/corbin-shanklin/articles"
       ],
-      "evidenceLevel": "Professional byline archive / secondary",
+      "verificationStatus": "Verified",
       "confidence": "High",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000043",
-      "title": "Prowly — Bryce West journalist profile",
-      "sourceType": "Journalist Directory",
+      "title": "Bryce West — The Illuminerdi journalist listing",
+      "sourceType": "Journalist directory profile",
       "authorOrganization": "Prowly",
       "sourceUrls": [
         "https://prowly.com/profiles/journalists/bryce-west"
       ],
-      "evidenceLevel": "Specialist directory / discovery and corroboration",
+      "verificationStatus": "Verified",
       "confidence": "Moderate",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Media directory / Secondary"
     },
     {
       "id": "ewe_cb20261221000044",
-      "title": "Muck Rack — Brandon WM bylines",
-      "sourceType": "Journalist Profile / Byline Archive",
+      "title": "The Illuminerdi multi-author bylines — Krishna Manoj, Caitlin Tyrrell and Ryan Bueta",
+      "sourceType": "Byline index",
       "authorOrganization": "Muck Rack",
       "sourceUrls": [
         "https://muckrack.com/brandon-wm/articles"
       ],
-      "evidenceLevel": "Professional byline archive / secondary",
+      "verificationStatus": "Verified",
       "confidence": "Moderate",
       "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "evidenceLevel": "Professional directory / Secondary"
     },
     {
-      "id": "ewe_cb20261221000045",
-      "title": "Muck Rack — Joe Deckelmeier professional profile",
-      "sourceType": "Journalist Profile / Professional Directory",
-      "authorOrganization": "Muck Rack",
+      "id": "ewe_cb20261226000001",
+      "title": "Seven Deadly Sinners — official product, campaign, shipping and catalogue records",
+      "sourceType": "Publisher product/campaign/shipping pages and catalogue listings",
+      "authorOrganization": "RippaSend, Rippaverse, Google Books and Hennessey + Ingalls",
       "sourceUrls": [
-        "https://muckrack.com/joe-deckelmeier"
+        "https://rippasend.com/product/seven-deadly-sinners/",
+        "https://rippasend.com/campaign/seven-deadly-sinners/",
+        "https://rippaverse.com/rippaverse-updates-2026-release-schedule/",
+        "https://books.google.com/books/about/Seven_Deadly_Sinners.html?hl=en&id=POYR0gEACAAJ&output=html_text",
+        "https://hennesseyingalls.com/book/9781971084404"
       ],
-      "evidenceLevel": "Specialist media directory / profile",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Primary publisher records and catalogue listings",
+      "claimScope": "Supports the work's publication identity, 116-page physical format, listed creator and cover-art credits, cover variants, and the separate source-reported campaign, shipping and catalogue dates. It does not resolve the final printed indicia or select a definitive publication date."
+    },
+    {
+      "id": "ewe_f110000000000001",
+      "title": "GlobalComix — c — onyx-rayne",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "GlobalComix",
+      "sourceUrls": [
+        "https://globalcomix.com/c/onyx-rayne"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000002",
+      "title": "J-Novel Club — series — the-legendary-witch-is-reborn-as-an-oppressed-princess",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "J-Novel Club",
+      "sourceUrls": [
+        "https://j-novel.club/series/the-legendary-witch-is-reborn-as-an-oppressed-princess"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000003",
+      "title": "The Probably Project — nodes — alien-books.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/alien-books.html"
+      ],
+      "verificationStatus": "Verified",
       "confidence": "Moderate",
-      "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_cb20261221000046",
-      "title": "Muck Rack — Joe Deckelmeier byline index",
-      "sourceType": "Journalist Byline Index",
-      "authorOrganization": "Muck Rack",
+      "id": "ewe_f110000000000004",
+      "title": "The Probably Project — nodes — badducks-volume-1.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
       "sourceUrls": [
-        "https://muckrack.com/joe-deckelmeier/articles"
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-1.html"
       ],
-      "evidenceLevel": "Specialist byline archive / secondary",
-      "confidence": "High",
-      "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261221000047",
-      "title": "Apple Podcasts — The Illuminerdi official podcast archive",
-      "sourceType": "Official Podcast Listing",
-      "authorOrganization": "Apple Podcasts",
-      "sourceUrls": [
-        "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270"
-      ],
-      "evidenceLevel": "Platform-hosted original programme listing",
-      "confidence": "High",
-      "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261221000048",
-      "title": "The Illuminerdi — POWER RANGERS Live Stage Show Revealed!",
-      "sourceType": "Official Video / Channel",
-      "authorOrganization": "The Illuminerdi",
-      "sourceUrls": [
-        "https://www.youtube.com/watch?v=acKJM0qrrJQ"
-      ],
-      "evidenceLevel": "Official outlet video / primary artifact",
-      "confidence": "High",
-      "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261221000049",
-      "title": "WonderCon 2026 — Breaking into Entertainment Media and Content Creation",
-      "sourceType": "Event Programme",
-      "authorOrganization": "WonderCon 2026",
-      "sourceUrls": [
-        "https://wondercon2026.sched.com/event/2IztG"
-      ],
-      "evidenceLevel": "Event programme / secondary",
+      "verificationStatus": "Verified",
       "confidence": "Moderate",
-      "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_cb20261221000050",
-      "title": "Muck Rack — Profile Criteria",
-      "sourceType": "Platform Verification Criteria",
-      "authorOrganization": "Muck Rack",
+      "id": "ewe_f110000000000005",
+      "title": "The Probably Project — nodes — badducks-volume-2.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
       "sourceUrls": [
-        "https://muckrack.com/criteria"
+        "https://theprobablyproject-cloud.github.io/nodes/badducks-volume-2.html"
       ],
-      "evidenceLevel": "First-party methodology statement",
-      "confidence": "High",
-      "lastChecked": "2026-12-21",
-      "verificationStatus": "Verified"
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_cb20261222000013",
-      "title": "DC — Batman official character profile",
-      "sourceType": "Official Publisher Character Profile",
+      "id": "ewe_f110000000000006",
+      "title": "The Probably Project — nodes — badducks.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/badducks.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000007",
+      "title": "The Probably Project — nodes — danielle-fuller.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/danielle-fuller.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000008",
+      "title": "The Probably Project — nodes — for-canon-sake.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/for-canon-sake.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000009",
+      "title": "The Probably Project — nodes — infinite-horizons-arcade.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/infinite-horizons-arcade.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f11000000000000a",
+      "title": "The Probably Project — nodes — infinite-realities-comics.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/infinite-realities-comics.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f11000000000000b",
+      "title": "The Probably Project — nodes — rippaverse.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/rippaverse.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f11000000000000c",
+      "title": "The Probably Project — nodes — titan-manga.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/titan-manga.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f11000000000000d",
+      "title": "The Probably Project — nodes — toryumon-takeda.html",
+      "sourceType": "Published Editorial Web node page",
+      "authorOrganization": "The Probably Project",
+      "sourceUrls": [
+        "https://theprobablyproject-cloud.github.io/nodes/toryumon-takeda.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Published Editorial Web record / Secondary",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f11000000000000e",
+      "title": "Titan Comics — about",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "Titan Comics",
+      "sourceUrls": [
+        "https://titan-comics.com/about/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f11000000000000f",
+      "title": "Titan Books — page — about-us",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "Titan Books",
+      "sourceUrls": [
+        "https://titanbooks.com/help/page/about-us/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000010",
+      "title": "007 / Eon — official site",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "007 / Eon",
+      "sourceUrls": [
+        "https://www.007.com/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000011",
+      "title": "007 / Eon — film — on-her-majestys-secret-service",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "007 / Eon",
+      "sourceUrls": [
+        "https://www.007.com/film/on-her-majestys-secret-service/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
+    },
+    {
+      "id": "ewe_f110000000000012",
+      "title": "DC — official site",
+      "sourceType": "Official publisher or organization source page",
       "authorOrganization": "DC",
       "sourceUrls": [
-        "https://www.dc.com/characters/batman"
+        "https://www.dc.com/"
       ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "DC's official Batman profile describes the Batcave beneath Wayne Manor as Batman's headquarters and operational base; supports Bruce Wayne / Batman → Based in → Batcave.",
+      "verificationStatus": "Verified",
       "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_cb20261222000014",
-      "title": "DC — Exploring Gotham City",
-      "sourceType": "Official Publisher Editorial / Location Guide",
+      "id": "ewe_f110000000000013",
+      "title": "DC — 18 — the-dctv-secrets-of-gotham-ep-2-18-pinewood",
+      "sourceType": "Official publisher or organization source page",
       "authorOrganization": "DC",
       "sourceUrls": [
-        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city"
+        "https://www.dc.com/blog/2016/04/18/the-dctv-secrets-of-gotham-ep-2-18-pinewood"
       ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports Wayne Manor being outside Gotham City proper in Bristol Township and distinguishes the principal Batcave beneath Wayne Manor from separate satellite Batcaves in Gotham, including documented examples in the East End and the Narrows.",
+      "verificationStatus": "Verified",
       "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_cb20261222000015",
-      "title": "DC — Eight Gifts that Detective Comics Has Given to Batman",
-      "sourceType": "Official Publisher Historical Retrospective",
+      "id": "ewe_f110000000000014",
+      "title": "DC — 12 — warner-bros-animation-and-dc-studios-announce-series-greenlight-for-mister-miracle",
+      "sourceType": "Official publisher or organization source page",
       "authorOrganization": "DC",
       "sourceUrls": [
-        "https://www.dc.com/blog/2019/03/28/eight-gifts-that-detective-comics-has-given-to-batman"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "DC's retrospective identifies Detective Comics #83 as the issue that established the Batcave as Batman's headquarters.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000016",
-      "title": "Stanford Encyclopedia of Philosophy — Aristotle’s Ethics (Richard Kraut)",
-      "sourceType": "Scholarly Encyclopedia Article",
-      "authorOrganization": "Richard Kraut / Stanford Encyclopedia of Philosophy",
-      "sourceUrls": [
-        "https://plato.stanford.edu/entries/aristotle-ethics/",
-        "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
-        "https://philpapers.org/rec/KRAAEI-2",
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
-      ],
-      "evidenceLevel": "Specialist academic reference / secondary scholarship",
-      "claimScope": "Confirms the article’s author, title, venue, first-publication date (1 May 2001), substantive revision (11 August 2026), and its account of ethical virtue, habituation/upbringing, practical wisdom and judgment in particular circumstances. The manuscript’s Batman/Robin mentorship analysis is an interpretive application by the manuscript author, not a claim made by Kraut.",
-      "confidence": "High",
-      "publicationDate": "2001-05-01",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000017",
-      "title": "Dave Archard — “Children, paternalism and respect” (2025)",
-      "sourceType": "Peer-reviewed Journal Article",
-      "authorOrganization": "Dave Archard / Zeitschrift für Ethik und Moralphilosophie",
-      "publicationDate": "2025-10-01",
-      "sourceUrls": [
-        "https://link.springer.com/article/10.1007/s42048-025-00227-3",
-        "https://doi.org/10.1007/s42048-025-00227-3",
-        "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
-        "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
-      ],
-      "evidenceLevel": "Peer-reviewed scholarship / publisher and institutional repository",
-      "claimScope": "Confirms Dave Archard’s authorship, exact article title, peer-reviewed journal venue, volume 8 issue 2 (2025), pages 507–521, online publication 15 July 2025, DOI 10.1007/s42048-025-00227-3, open-access CC BY license, and the article’s argument that children capable of forming views are owed content-independent respect; their expressed views carry moral weight without necessarily determining the final decision. The Moving Beyond the Bat manuscript cites the article at pages 507–521; the Batman/Robin application is the manuscript author’s interpretive use, not Archard’s subject.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000018",
-      "title": "Akita Shoten — SANDA official series catalogue",
-      "sourceType": "Official Publisher Series Catalogue",
-      "authorOrganization": "Akita Shoten",
-      "sourceUrls": [
-        "https://www.akitashoten.co.jp/series/11345"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports SANDA’s identity, creator credit, synopsis, Akita Shoten / Weekly Shōnen Champion publishing context and 16 collected Japanese volumes.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000019",
-      "title": "Akita Shoten — SANDA Volume 4 Japanese edition listing",
-      "sourceType": "Official Publisher Volume Catalogue",
-      "authorOrganization": "Akita Shoten",
-      "sourceUrls": [
-        "https://www.akitashoten.co.jp/comics/4253281044"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Identifies the Japanese Volume 4 edition, Paru Itagaki as author, ISBN 978-4-253-28104-1, imprint and 7 July 2022 release date.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000020",
-      "title": "Titan Comics — SANDA Vol.4 English edition listing",
-      "sourceType": "Official Publisher Product Listing",
-      "authorOrganization": "Titan Comics / Titan Manga",
-      "sourceUrls": [
-        "https://titan-comics.com/manga/2499-sanda/"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Confirms English SANDA Vol.4, writer credit, 22 December 2026 date, U.S. listed price $12.99, paperback format, 208 pages, ISBN 9781787747272 and synopsis.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000021",
-      "title": "Penguin Random House Comics Retail — SANDA Vol.4",
-      "sourceType": "Distributor / Retail Catalogue",
-      "authorOrganization": "Penguin Random House Comics Retail",
-      "sourceUrls": [
-        "https://prhcomics.com/book/?isbn=9781787747272"
-      ],
-      "evidenceLevel": "Distributor / Retail Catalogue",
-      "claimScope": "Lists the Titan Manga paperback by Paru Itagaki, ISBN 9781787747272, 208 pages, $13.99 US and 22 December 2026 on-sale date.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000022",
-      "title": "Penguin Random House consumer catalogue — SANDA Vol.4",
-      "sourceType": "Publisher / Consumer Catalogue",
-      "authorOrganization": "Penguin Random House",
-      "sourceUrls": [
-        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
-      ],
-      "evidenceLevel": "Publisher / Consumer Catalogue",
-      "claimScope": "Lists SANDA Vol.4 at $13.99 and 208 pages, with availability date 15 December 2026; preserved separately from the 22 December listings.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000023",
-      "title": "SANDA official anime website — story and character profiles",
-      "sourceType": "Official Anime Website",
-      "authorOrganization": "SANDA Production Committee",
-      "sourceUrls": [
-        "https://sanda.red/"
-      ],
-      "evidenceLevel": "Official Production / Primary",
-      "claimScope": "Supports the series premise, Sanda–Fuyumura–Ono story relationship, Kazushige Sanda’s Santa lineage and official character names.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000024",
-      "title": "Anime Expo — Paru Itagaki creator profile",
-      "sourceType": "Official Convention Creator Profile",
-      "authorOrganization": "Anime Expo",
-      "sourceUrls": [
-        "https://www.anime-expo.org/talent/paru-itagaki/"
-      ],
-      "evidenceLevel": "Official Event Profile",
-      "claimScope": "Identifies Paru Itagaki as manga artist and notes her Weekly Shōnen Champion career and SANDA beginning in 2021.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000025",
-      "title": "Crunchyroll News — SANDA serialization announcement",
-      "sourceType": "Trade / Industry News",
-      "authorOrganization": "Crunchyroll News",
-      "sourceUrls": [
-        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
-      ],
-      "evidenceLevel": "Independent Industry Reporting",
-      "claimScope": "Reports that SANDA began serialization in Weekly Shōnen Champion on 21 July 2021.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261222000026",
-      "title": "Akita Shoten — corporate website and official English company name",
-      "sourceType": "Official Corporate Website",
-      "authorOrganization": "Akita Shoten",
-      "sourceUrls": [
-        "https://www.akitashoten.co.jp/",
-        "https://www.jbpa.or.jp/en/members/index.html"
-      ],
-      "evidenceLevel": "Official Corporate / Industry Directory",
-      "claimScope": "Akita Shoten’s official site uses AKITA SHOTEN since 1948 and its footer gives AKITA PUBLISHING CO., LTD.; the Japan Book Publishers Association directory lists Akita Publishing Co., Ltd.",
-      "confidence": "High",
-      "lastChecked": "2026-12-22",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000001",
-      "title": "Valiant Entertainment — official history and X-O Manowar relaunch context",
-      "sourceType": "Official Publisher History",
-      "authorOrganization": "Valiant Entertainment",
-      "sourceUrls": [
-        "https://valiantentertainment.com/about-us/history/"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports X-O Manowar's place among Valiant's foundational characters and the significance of the 2012 X-O Manowar #1 relaunch. Does not independently establish exact issue-level first appearance.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000002",
-      "title": "Valiant Entertainment — 2017 X-O Manowar series announcement",
-      "sourceType": "Official Statement / Announcement",
-      "authorOrganization": "Valiant Entertainment",
-      "sourceUrls": [
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports the 1992 debut year, Aric's origin and Shanhara bond, the 2017 Matt Kindt series, rotating artist plan and Soldier / General / Emperor / Visigoth story phases.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000003",
-      "title": "Alien Books — Valiant Beyond: The X-O Manowar official series page",
-      "sourceType": "Official Publisher Series Page",
-      "authorOrganization": "Alien Books",
-      "sourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports the 2025 Valiant Beyond series identity, Red Steppe setting, issue-level credits and listings, Aric's role, Shanhara's publisher-described nature and Alien Books publisher attribution.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000004",
-      "title": "Alien Books — X-O Manowar: Black, White & Gold anthology announcement",
-      "sourceType": "Official Statement / Announcement",
-      "authorOrganization": "Alien Books",
-      "sourceUrls": [
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports the anthology's cross-era concept, black/white/gold visual treatment, Aric-centered premise and launch-time creator roster. The announcement is not treated as the final exhaustive issue-credit matrix.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000005",
-      "title": "Penguin Random House — X-O Manowar: Black, White & Gold hardcover listing",
-      "sourceType": "Distributor / Retail Catalogue",
-      "authorOrganization": "Penguin Random House",
-      "sourceUrls": [
-        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/"
-      ],
-      "evidenceLevel": "Distributor / Retail Catalogue",
-      "claimScope": "Supports the listed 112-page hardcover, ISBN 9781962201759, April 6 2027 listing and collection of issues #1–5.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000006",
-      "title": "PRH Comics — X-O Manowar: Black, White & Gold series catalogue",
-      "sourceType": "Distributor / Retail Catalogue",
-      "authorOrganization": "Penguin Random House Comics Retail",
-      "sourceUrls": [
-        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold"
-      ],
-      "evidenceLevel": "Distributor / Retail Catalogue",
-      "claimScope": "Supports the five-issue series sequence and catalog dates for issues #3, #4 and #5. Individual issue creator credits remain subject to issue-specific reconciliation.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000007",
-      "title": "Penguin Random House — Valiant Beyond: The X-O Manowar: The Wasteland Wars listing",
-      "sourceType": "Distributor / Retail Catalogue",
-      "authorOrganization": "Penguin Random House",
-      "sourceUrls": [
-        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
-      ],
-      "evidenceLevel": "Distributor / Retail Catalogue",
-      "claimScope": "Supports the collected edition listing, Steve Orlando and Guillermo Fajardo credits, 256-page format, June 8 2027 listing and publisher/catalog attribution.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000008",
-      "title": "IDW / PRH — July 2025 X-O Manowar solicitation catalogue",
-      "sourceType": "Distributor Solicitation Catalogue",
-      "authorOrganization": "IDW Publishing / Penguin Random House",
-      "sourceUrls": [
-        "https://prhcomics.com/wp-content/uploads/2025/07/idw_lug25-1.pdf"
-      ],
-      "evidenceLevel": "Distributor / Retail Catalogue",
-      "claimScope": "Corroborates solicitation/catalog metadata for the Valiant Beyond series launch; does not by itself establish a general corporate ownership relationship.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000009",
-      "title": "Alien Books — NYCC exclusive THE X-O MANOWAR #1 announcement",
-      "sourceType": "Official Publisher Announcement",
-      "authorOrganization": "Alien Books",
-      "sourceUrls": [
-        "https://www.alienbooks.com/news-or-nycc-exclusive-foil-cover-of-the-x-o-manowar-1"
-      ],
-      "evidenceLevel": "Publisher / Primary",
-      "claimScope": "Supports the 2025 debut context and creative-team identification for Valiant Beyond: The X-O Manowar.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000010",
-      "title": "Alien Books — Black, White & Gold Kickstarter campaign record",
-      "sourceType": "Crowdfunding Campaign Record",
-      "authorOrganization": "Alien Books",
-      "sourceUrls": [
-        "https://www.kickstarter.com/projects/alienbooks/black-white-and-gold-an-x-o-manowar-hardcover-anthology"
-      ],
-      "evidenceLevel": "Primary Campaign Record",
-      "claimScope": "Supports the 2025 campaign history and the displayed 426 backers / $29,383 pledged against a $6,000 goal; not used as a proxy for later retail sales.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000011",
-      "title": "MAN WITH A MISSION — official band website",
-      "sourceType": "Official Artist Website",
-      "authorOrganization": "MAN WITH A MISSION",
-      "sourceUrls": [
-        "https://www.mwamjapan.info/"
-      ],
-      "evidenceLevel": "Primary Official Source",
-      "claimScope": "Supports the band's official identity and official web presence; does not independently establish individual member roles.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000012",
-      "title": "Eplus — MAN WITH A MISSION member profile",
-      "sourceType": "Artist Profile / Ticketing Platform",
-      "authorOrganization": "Eplus",
-      "sourceUrls": [
-        "https://eplus.jp/sf/live/whatsmwam"
-      ],
-      "evidenceLevel": "Secondary Profile with Band Biography",
-      "claimScope": "Supports the five-member lineup and listed member roles; explicitly frames the band's origin story as fictional mythology.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000013",
-      "title": "MAN WITH A MISSION — THE CIRCUS official album page",
-      "sourceType": "Official Artist Release Page",
-      "authorOrganization": "MAN WITH A MISSION",
-      "sourceUrls": [
-        "https://www.mwamjapan.info/musics/21760"
-      ],
-      "evidenceLevel": "Primary Official Source",
-      "claimScope": "Supports album identity, 23 December 2026 release date, 13-track listing, two CD editions, seven previously announced tracks plus six new tracks, and first original full-length in approximately four and a half years.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000014",
-      "title": "Sony Music — THE CIRCUS standard edition product listing",
-      "sourceType": "Official Label Product Listing",
-      "authorOrganization": "Sony Music Labels Inc.",
-      "sourceUrls": [
-        "https://www.sonymusic.co.jp/artist/manwithamission/discography/SRCL-13968"
-      ],
-      "evidenceLevel": "Primary Official Source",
-      "claimScope": "Supports the standard CD edition and catalog number SRCL-13968.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000015",
-      "title": "Sony Music Labels — MAN WITH A MISSION THE CIRCUS release announcement",
-      "sourceType": "Official Press Release",
-      "authorOrganization": "Sony Music Labels Inc.",
-      "sourceUrls": [
-        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
-      ],
-      "evidenceLevel": "Primary Press Release",
-      "claimScope": "Supports the release date, Sony Music Labels' Japanese release-side role, Century Media's international partner role, and the 2027 47-prefecture tour opening at Zepp Haneda on 20 January 2027.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000016",
-      "title": "Century Media Records — official label website",
-      "sourceType": "Official Label Website",
-      "authorOrganization": "Century Media Records",
-      "sourceUrls": [
-        "https://www.centurymedia.com/"
-      ],
-      "evidenceLevel": "Primary Official Source",
-      "claimScope": "Supports Century Media's separate label identity and heavy-music catalog; not used to establish a precise founding year.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000017",
-      "title": "Sony Music Labels — corporate profile",
-      "sourceType": "Official Corporate Profile",
-      "authorOrganization": "Sony Music Entertainment (Japan) Inc.",
-      "sourceUrls": [
-        "https://www.sme.co.jp/en/company/groupcompanies/sml/"
-      ],
-      "evidenceLevel": "Primary Corporate Source",
-      "claimScope": "Supports Sony Music Labels Inc.'s business identity and the April 2014 name change from Sony Music Records Inc.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000018",
-      "title": "Sony Music Entertainment — Century Group acquisition announcement",
-      "sourceType": "Official Corporate Announcement",
-      "authorOrganization": "Sony Music Entertainment",
-      "sourceUrls": [
-        "https://www.sonymusic.com/category/sonymusic-labels/page/6/"
-      ],
-      "evidenceLevel": "Primary Corporate Source",
-      "claimScope": "Supports Sony Music's 2015 acquisition of the Century Group of labels and Century Media's distinct label identity; not used to settle the 1988/1989 founding-year discrepancy.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_cb20261223000019",
-      "title": "Sony Music Labels — MAN WITH A MISSION 47-prefecture tour announcement",
-      "sourceType": "Official Press Release",
-      "authorOrganization": "Sony Music Labels Inc.",
-      "sourceUrls": [
-        "https://prtimes.jp/main/html/rd/p/000005076.000013546.html"
-      ],
-      "evidenceLevel": "Primary Press Release",
-      "claimScope": "Supports the planned 2027 nationwide 47-prefecture tour and its opening date at Zepp Haneda on 20 January 2027.",
-      "confidence": "High",
-      "lastChecked": "2026-12-23",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewe_6d2f7b11a202612a",
-      "title": "Focus Features official Werwulf film page — credits and release dates",
-      "sourceType": "Official Film Page",
-      "authorOrganization": "Focus Features",
-      "sourceUrls": [
-        "https://www.focusfeatures.com/werwulf"
+        "https://www.dc.com/blog/2025/06/12/warner-bros-animation-and-dc-studios-announce-series-greenlight-for-mister-miracle"
       ],
       "verificationStatus": "Verified",
       "confidence": "High",
-      "evidenceLevel": "Official / Primary",
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_6d2f7b11a202612b",
-      "title": "The Blackened Teeth official Werwulf Wall Sculpture product page",
-      "sourceType": "Official Product Listing",
-      "authorOrganization": "The Blackened Teeth",
+      "id": "ewe_f110000000000015",
+      "title": "DC — characters — mister-miracle",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "DC",
       "sourceUrls": [
-        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture"
+        "https://www.dc.com/characters/mister-miracle"
       ],
       "verificationStatus": "Verified",
       "confidence": "High",
-      "evidenceLevel": "Official / Primary",
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_6d2f7b11a202612c",
-      "title": "The Blackened Teeth × Focus Features — Welsh artisans chosen for Werwulf",
-      "sourceType": "Official Press Release",
-      "authorOrganization": "ResponseSource / The Blackened Teeth and Focus Features",
+      "id": "ewe_f110000000000016",
+      "title": "DC — graphic-novels — batman-a-death-in-the-family-new-edition",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "DC",
       "sourceUrls": [
-        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
+        "https://www.dc.com/graphic-novels/batman-a-death-in-the-family-new-edition"
       ],
       "verificationStatus": "Verified",
       "confidence": "High",
-      "evidenceLevel": "Official / Primary",
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_6d2f7b11a202612d",
-      "title": "The Blackened Teeth and Werwulf sculpture interview",
-      "sourceType": "Creator / Studio Interview",
-      "authorOrganization": "Dread Central",
+      "id": "ewe_f110000000000017",
+      "title": "DC — robin-war-2015 — robin-war",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "DC",
       "sourceUrls": [
-        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+        "https://www.dc.com/graphic-novels/robin-war-2015/robin-war"
       ],
       "verificationStatus": "Verified",
       "confidence": "High",
-      "evidenceLevel": "Industry / First-person",
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_6d2f7b11a202612e",
-      "title": "NBCUniversal official Focus Features brand profile",
-      "sourceType": "Official Corporate Profile",
-      "authorOrganization": "NBCUniversal",
+      "id": "ewe_f110000000000018",
+      "title": "DC — talent — joe-quesada",
+      "sourceType": "Official publisher or organization source page",
+      "authorOrganization": "DC",
       "sourceUrls": [
-        "https://www.nbcuniversal.com/brands/focus-features"
+        "https://www.dc.com/talent/joe-quesada"
       ],
       "verificationStatus": "Verified",
       "confidence": "High",
-      "evidenceLevel": "Official / Primary",
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-26",
+      "evidenceLevel": "Official primary source",
+      "claimScope": "Source page explicitly cited by an existing verified Editorial Web connection. Supports only the specific relationship and endpoints recorded on the linked connection; it does not imply a broader affiliation."
     },
     {
-      "id": "ewe_6d2f7b11a202612f",
-      "title": "The Blackened Teeth official studio website",
-      "sourceType": "Official Organization Website",
-      "authorOrganization": "The Blackened Teeth",
+      "id": "ewe_1f7019a0bca093c4",
+      "title": "Steam store page — Crystal Surge",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Valve / Steam; product listing credits Orangemo",
       "sourceUrls": [
-        "https://www.theblackenedteeth.com/"
+        "https://store.steampowered.com/app/5490510/Crystal_Surge/"
       ],
       "verificationStatus": "Verified",
       "confidence": "High",
-      "evidenceLevel": "Official / Primary",
+      "evidenceLevel": "Primary / Direct",
       "lastChecked": "2026-12-26"
     },
     {
-      "id": "ewe_20261226000012",
-      "title": "Bound By Fate: Cursed Soulmates — official Itch full-release page, credits and content warnings",
-      "sourceType": "Official Release Page",
-      "authorOrganization": "VeryFatCat and Friends",
-      "sourceUrls": [
-        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates"
-      ],
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "evidenceLevel": "Official / Primary",
-      "lastChecked": "2026-12-26"
-    },
-    {
-      "id": "ewe_20261226000013",
-      "title": "Bound By Fate: Cursed Soulmates — developer release-day announcement on accidental early release, remaining polish and future DLC",
-      "sourceType": "Developer Statement / Release-Day Comment",
-      "authorOrganization": "VeryFatCat and Friends (bigmamafatcat)",
-      "sourceUrls": [
-        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog/1914381/oops-bound-by-fate-is-now-fully-released-merry-christmas-haha-i-totally-meant-to-do-that"
-      ],
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "evidenceLevel": "Official / First-person",
-      "lastChecked": "2026-12-26"
-    },
-    {
-      "id": "ewe_20261226000014",
-      "title": "Bound By Fate: Cursed Soulmates — Steam planned release listing",
-      "sourceType": "Official Store Listing",
-      "authorOrganization": "Steam / VeryFatCat and Friends",
-      "sourceUrls": [
-        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
-      ],
-      "verificationStatus": "Verified",
-      "confidence": "High",
-      "evidenceLevel": "Official / Primary",
-      "lastChecked": "2026-12-26"
-    },
-    {
-      "id": "ewe_20261226000015",
-      "title": "Bound By Fate: Cursed Soulmates — IGDB press-kit directory lead (package not independently verified)",
-      "sourceType": "Platform Metadata / Press-Kit Directory Lead",
+      "id": "ewe_fd34fac09c0fd461",
+      "title": "IGDB press kit — Crystal Surge factsheet",
+      "sourceType": "Specialist Reference",
       "authorOrganization": "IGDB",
       "sourceUrls": [
-        "https://www.igdb.com/games/bound-by-fate-cursed-soulmates",
-        "https://www.igdb.com/games/bound-by-fate-cursed-soulmates/presskit"
+        "https://www.igdb.com/games/crystal-surge/presskit"
       ],
-      "verificationStatus": "Partially Verified",
-      "confidence": "Medium",
-      "evidenceLevel": "Platform / Secondary",
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "evidenceLevel": "Specialist Reference",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_18eef1df53dc9968",
+      "title": "Orangemo official website — Crystal Surge galleries",
+      "sourceType": "Primary Artifact",
+      "authorOrganization": "Orangemo",
+      "sourceUrls": [
+        "https://orangemo.top/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
       "lastChecked": "2026-12-26"
     }
   ],
