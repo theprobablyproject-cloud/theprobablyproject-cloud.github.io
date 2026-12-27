@@ -2431,6 +2431,74 @@
       "confidence": "High",
       "lastChecked": "2026-12-27",
       "evidenceLevel": "Official / Institutional"
+    },
+    {
+      "id": "ewe_cbd987d1dfb30fb0",
+      "title": "Arkheron — official Steam store page",
+      "sourceType": "Official store page",
+      "authorOrganization": "Valve / Bonfire Studios",
+      "sourceUrls": [
+        "https://store.steampowered.com/app/3333850/Arkheron/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-27",
+      "evidenceLevel": "Official / Primary Source"
+    },
+    {
+      "id": "ewe_96448f251072c63b",
+      "title": "A Farewell to the Arkheron Community",
+      "sourceType": "Official studio statement",
+      "authorOrganization": "Bonfire Studios",
+      "publicationDate": "2026-12-07",
+      "sourceUrls": [
+        "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-27",
+      "evidenceLevel": "Official / Primary Source"
+    },
+    {
+      "id": "ewe_b4e131b888a4bc92",
+      "title": "Arkheron developers' last-ditch rescue effort",
+      "sourceType": "News reporting",
+      "authorOrganization": "PC Gamer",
+      "publicationDate": "2026-12-10",
+      "sourceUrls": [
+        "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-27",
+      "evidenceLevel": "Secondary Reporting / Attributed Statement"
+    },
+    {
+      "id": "ewe_42aa40bfc6fae4cc",
+      "title": "Arkheron developer Bonfire Studios is shutting down",
+      "sourceType": "News reporting",
+      "authorOrganization": "GamesBeat",
+      "publicationDate": "2026-12-07",
+      "sourceUrls": [
+        "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "Moderate",
+      "lastChecked": "2026-12-27",
+      "evidenceLevel": "Secondary Reporting"
+    },
+    {
+      "id": "ewe_478e9ffa85d8d8f8",
+      "title": "Rob Pardo — GDC Festival of Gaming speaker profile",
+      "sourceType": "Official event speaker profile",
+      "authorOrganization": "GDC Festival of Gaming",
+      "sourceUrls": [
+        "https://schedule.gdconf.com/speaker/pardo-rob/27871"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-27",
+      "evidenceLevel": "Official / Institutional"
     }
   ],
   "schemaVersion": "1.0.0"
