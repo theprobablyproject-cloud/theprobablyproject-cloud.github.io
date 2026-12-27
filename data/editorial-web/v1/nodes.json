@@ -2270,18 +2270,20 @@
       ]
     },
     {
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-illuminerdi.html",
       "id": "ewn_cb20261221000021",
+      "identityNature": "Real-world media organization / publication brand",
+      "lastVerified": "2026-12-21",
+      "layerIds": [
+        "ewl_4dcfc7357e7eddfc",
+        "ewl_5e8711009e352663",
+        "ewl_6b9256bba4f61c78"
+      ],
       "name": "The Illuminerdi",
       "nodeType": "Organization",
       "primaryDomain": "Entertainment / Media & Journalism",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-illuminerdi.html",
-      "identityNature": "Real-world media organization / publication brand",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-21",
-      "layerIds": [
-        "ewl_5e8711009e352663"
-      ],
-      "description": "The Illuminerdi is an entertainment-news and pop-culture media outlet whose public work appeared through its website, podcast, and video/social channels. Its own company profile describes its focus as geek/pop-culture entertainment coverage spanning television, movies, video games, and related subjects. Third-party media directories and published bylines document coverage and contributors across film, television, streaming, comics, anime, gaming, toys, collectibles, tabletop games, wrestling, conventions, interviews, and tokusatsu/Power Rangers. The available sources establish historical editorial activity and public brand identity, but do not establish the current operating status, exact legal entity, ownership structure, or complete staff roster.",
+      "verificationStatus": "Verified",
+      "description": "The Illuminerdi is a digital entertainment-news outlet covering geek and pop culture, including television, movies, video games and related fandom subjects. Its historical public record includes website articles, a podcast and video programming; its legal identity and current operating status remain unverified.",
       "descriptionSourceUrls": [
         "https://www.linkedin.com/company/theilluminerdi",
         "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
@@ -2294,588 +2296,68 @@
         "https://muckrack.com/corbin-shanklin/articles",
         "https://prowly.com/profiles/journalists/bryce-west",
         "https://muckrack.com/brandon-wm/articles"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261221000022"
       ]
     },
     {
-      "id": "ewn_cb20261221000022",
-      "name": "Joe Deckelmeier",
-      "nodeType": "Person",
-      "primaryDomain": "Entertainment / Media & Journalism",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/joe-deckelmeier.html",
-      "identityNature": "Real-world / Historical",
+      "id": "ewn_cb20261222000013",
+      "name": "Seven Deadly Sinners (2026 Graphic Novel)",
+      "nodeType": "Creative Work / Graphic Novel",
+      "primaryDomain": "Comics / Graphic Novels",
+      "canonicalUrl": "https://rippasend.com/product/seven-deadly-sinners/",
+      "identityNature": "Published Creative Work",
       "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-26",
+      "layerIds": [
+        "ewl_0605abc7d9dffae8"
+      ],
+      "description": "Seven Deadly Sinners is a 116-page 2026 graphic novel listed by RippaSend, with Chuck Dixon credited as writer and Bob C. Hardin credited for interior and cover art. Rippaverse's campaign and shipping update, Google Books, and Hennessey + Ingalls list differing publication dates; this record keeps those dates source-specific and does not treat any one as definitive. The node is limited to the published graphic novel and public edition and credit information.",
+      "descriptionSourceUrls": [
+        "https://rippasend.com/product/seven-deadly-sinners/",
+        "https://rippasend.com/campaign/seven-deadly-sinners/",
+        "https://rippaverse.com/rippaverse-updates-2026-release-schedule/",
+        "https://books.google.com/books/about/Seven_Deadly_Sinners.html?hl=en&id=POYR0gEACAAJ&output=html_text",
+        "https://hennesseyingalls.com/book/9781971084404"
+      ],
+      "relatedNodeIds": [
+        "ewn_cef09c724f9843a6"
+      ]
+    },
+    {
+      "id": "ewn_d356d49bcf05dc71",
+      "name": "Crystal Surge",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Video Games",
+      "canonicalUrl": "https://store.steampowered.com/app/5490510/Crystal_Surge/",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_af9734a9eff68375"
+      ],
+      "description": "Crystal Surge is a single-player top-down extraction shooter with roguelite elements, developed and published by Orangemo. Its published description centers on scavenging alien-invaded ruins, combining gear and random blessings, deploying defenses, and choosing when to extract.",
+      "descriptionSourceUrls": [
+        "https://store.steampowered.com/app/5490510/Crystal_Surge/",
+        "https://orangemo.top/",
+        "https://www.igdb.com/games/crystal-surge/presskit"
+      ]
+    },
+    {
+      "id": "ewn_c28a603b2f4516f6",
+      "name": "Orangemo",
+      "nodeType": "Organization",
+      "primaryDomain": "Games & Interactive Media",
+      "canonicalUrl": "https://orangemo.top/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
       "layerIds": [
         "ewl_5e8711009e352663"
       ],
-      "description": "Joe Deckelmeier is an entertainment journalist and interview host whose public professional profile and byline record connect him with The Illuminerdi, MovieWeb and Screen Rant. Muck Rack lists him as a journalist, host and producer at Screen Rant; a host at MovieWeb; and Founder & Host of The Illuminerdi. Its profile biography also describes him as a founder of That Hashtag Show. These are attributed profile claims, not an independently audited employment or ownership history. Recent MovieWeb bylines are indexed through 19 December 2026; exact role dates, contract terms and legal ownership are not established.",
+      "description": "Orangemo is a game developer and publisher credited on the Steam listing for Crystal Surge. Its official website hosts developer information and gameplay galleries for the game; this record does not assert a broader studio history or legal-entity profile.",
       "descriptionSourceUrls": [
-        "https://muckrack.com/joe-deckelmeier",
-        "https://muckrack.com/joe-deckelmeier/articles",
-        "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
-        "https://www.youtube.com/watch?v=acKJM0qrrJQ",
-        "https://wondercon2026.sched.com/event/2IztG",
-        "https://muckrack.com/criteria"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261221000021"
+        "https://store.steampowered.com/app/5490510/Crystal_Surge/",
+        "https://orangemo.top/",
+        "https://www.igdb.com/games/crystal-surge/presskit"
       ]
-    },
-    {
-      "id": "ewn_cb20261222000002",
-      "name": "Batcave",
-      "nodeType": "Place",
-      "primaryDomain": "Comics / DC",
-      "canonicalUrl": "https://www.dc.com/characters/batman",
-      "identityNature": "Fictional",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_fa2b9010fa491d6a"
-      ],
-      "description": "The Batcave is Batman's principal subterranean headquarters beneath Wayne Manor in the DC Comics Batman mythos. DC also documents separate satellite Batcaves within Gotham City. This node distinguishes the principal cave from those auxiliary installations and does not assign real-world coordinates or merge adaptations and alternate continuities.",
-      "descriptionSourceUrls": [
-        "https://www.dc.com/characters/batman",
-        "https://www.dc.com/blog/2021/03/29/take-a-tour-of-batmans-hometown-with-exploring-gotham-city",
-        "https://www.dc.com/blog/2019/03/28/eight-gifts-that-detective-comics-has-given-to-batman"
-      ],
-      "relatedNodeIds": [
-        "ewn_e1a476479757bea6"
-      ]
-    },
-    {
-      "id": "ewn_cb20261222000003",
-      "name": "Knights Templar",
-      "nodeType": "Collective / Group",
-      "primaryDomain": "Cross-Domain",
-      "canonicalUrl": "https://www.britannica.com/topic/Knights-Templars",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_5e8711009e352663"
-      ],
-      "description": "The Knights Templar were a medieval Catholic religious-military order that emerged in Jerusalem around 1119–1120, after the First Crusade. The order is distinct from the broader category of Crusaders and did not exist at the 1099 capture of Jerusalem.",
-      "descriptionSourceUrls": [
-        "https://www.britannica.com/topic/Knights-Templars",
-        "https://www.cambridge.org/core/journals/urban-history/article/knights-templar-in-english-towns/1EB941BD556C016793A6B83499ABC110",
-        "https://www.history.com/templars-crusader-origins",
-        "https://www.ebsco.com/research-starters/history/order-knights-templar/",
-        "https://academic.oup.com/book/55960/chapter-abstract/439441520",
-        "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
-        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
-      ]
-    },
-    {
-      "id": "ewn_cb20261222000004",
-      "name": "Capture of Jerusalem by the First Crusade — 1099",
-      "nodeType": "Event",
-      "primaryDomain": "Cross-Domain",
-      "canonicalUrl": "https://www.metmuseum.org/de/toah/ht/07/wae",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_516da39bbe858f4d"
-      ],
-      "description": "The First Crusade captured Jerusalem on 15 July 1099 after a siege that began in June. The event established Crusader rule in the city and is distinct from Saladin’s 1187 recapture; the Knights Templar formed roughly two decades later.",
-      "descriptionSourceUrls": [
-        "https://academic.oup.com/book/55960/chapter-abstract/439441520",
-        "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
-        "https://doi.org/10.1080/03044181.2015.1084353",
-        "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/papacy-and-the-establishment-of-the-kingdoms-of-jerusalem-sicily-and-portugal-twelfthcentury-papal-political-thought-on-incipient-kingship/C1C5F8F8DF68F33F0DF642133085379F",
-        "https://www.metmuseum.org/de/toah/ht/07/wae",
-        "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/aristotles-ethics.html",
-      "id": "ewn_cb20261222000005",
-      "identityNature": "Real-world / Historical",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_6b9256bba4f61c78"
-      ],
-      "name": "Aristotle’s Ethics",
-      "nodeType": "Source / Publication",
-      "primaryDomain": "Philosophy / Ethics / Academic Reference",
-      "verificationStatus": "Verified",
-      "description": "Richard Kraut’s scholarly Stanford Encyclopedia of Philosophy article on Aristotle’s ethical thought, first published in 2001 and substantively revised on 11 August 2026. It discusses virtue, habituation, practical wisdom and context-sensitive ethical judgment; it is a secondary reference, not an ancient treatise by Aristotle.",
-      "descriptionSourceUrls": [
-        "https://plato.stanford.edu/entries/aristotle-ethics/",
-        "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
-        "https://philpapers.org/rec/KRAAEI-2"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261221000018"
-      ]
-    },
-    {
-      "id": "ewn_cb20261222000006",
-      "name": "Children, Paternalism and Respect",
-      "nodeType": "Source / Publication",
-      "primaryDomain": "Philosophy / Ethics / Children's Rights",
-      "canonicalUrl": "https://doi.org/10.1007/s42048-025-00227-3",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_6b9256bba4f61c78"
-      ],
-      "description": "Dave Archard’s peer-reviewed 2025 journal article examines the moral tension between paternalism toward children and respect for their expressed views. It argues that children capable of forming views are owed content-independent respect and that their views must carry moral weight, even when they do not have full decisional authority. The article is a philosophical analysis, not a legal ruling about guardianship or fictional characters.",
-      "descriptionSourceUrls": [
-        "https://link.springer.com/article/10.1007/s42048-025-00227-3",
-        "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
-        "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
-        "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda.html",
-      "id": "ewn_cb20261222000007",
-      "identityNature": "Fictional / Series & Franchise",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_0605abc7d9dffae8"
-      ],
-      "name": "SANDA",
-      "nodeType": "Series / Franchise",
-      "primaryDomain": "Comics / Manga",
-      "verificationStatus": "Verified",
-      "description": "SANDA is a completed manga series by Paru Itagaki, serialized in Akita Shoten’s Weekly Shōnen Champion from 2021 to 2024 and collected in 16 Japanese volumes. Set in a near-future Japan shaped by an extreme decline in births, it follows middle-school student Kazushige Sanda and classmate Shiori Fuyumura as they confront a society that controls childhood and treats Santa Claus as a threat.",
-      "descriptionSourceUrls": [
-        "https://www.akitashoten.co.jp/series/11345",
-        "https://sanda.red/",
-        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261222000008",
-        "ewn_cb20261222000009",
-        "ewn_cb20261222000010",
-        "ewn_cb20261222000011",
-        "ewn_cb20261222000012"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda-volume-4.html",
-      "id": "ewn_cb20261222000008",
-      "identityNature": "Published Creative Work",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_0605abc7d9dffae8"
-      ],
-      "name": "SANDA — Volume 4",
-      "nodeType": "Creative Work / Manga Volume",
-      "primaryDomain": "Comics / Manga",
-      "verificationStatus": "Partially Verified",
-      "description": "The fourth English-language paperback volume of Paru Itagaki’s SANDA, published by Titan Manga. The 208-page edition carries ISBN 9781787747272. Titan lists a U.S. price of $12.99 and 22 December 2026; PRH Comics Retail lists $13.99 for 22 December, while PRH’s consumer listing shows $13.99 and 15 December. These catalogue differences are preserved as source-specific listings.",
-      "descriptionSourceUrls": [
-        "https://titan-comics.com/manga/2499-sanda/",
-        "https://prhcomics.com/book/?isbn=9781787747272",
-        "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/",
-        "https://www.akitashoten.co.jp/comics/4253281044"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261222000007",
-        "ewn_cb20261222000009",
-        "ewn_cb20261220000007"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/paru-itagaki.html",
-      "id": "ewn_cb20261222000009",
-      "identityNature": "Real-world / Historical",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_5e8711009e352663",
-        "ewl_d129abe328e59dd4"
-      ],
-      "name": "Paru Itagaki",
-      "nodeType": "Person",
-      "primaryDomain": "Comics / Manga",
-      "verificationStatus": "Verified",
-      "description": "Paru Itagaki is a Japanese manga artist and creator whose works include BEASTARS, BEAST COMPLEX and SANDA. Her manga career began in Weekly Shōnen Champion in 2016; SANDA followed in 2021. This profile focuses on source-supported creator credits and publishing context.",
-      "descriptionSourceUrls": [
-        "https://www.anime-expo.org/talent/paru-itagaki/",
-        "https://www.akitashoten.co.jp/series/11345",
-        "https://sanda.red/",
-        "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261222000007",
-        "ewn_cb20261222000008",
-        "ewn_cb20261222000010"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/akita-shoten.html",
-      "id": "ewn_cb20261222000010",
-      "identityNature": "Real-world Publishing Organization",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_5e8711009e352663",
-        "ewl_6751b8809253b84b"
-      ],
-      "name": "Akita Shoten",
-      "nodeType": "Organization",
-      "primaryDomain": "Comics / Manga Publishing",
-      "verificationStatus": "Verified",
-      "description": "Akita Shoten is a Japanese publishing company founded in 1948 and known for manga and magazines. It publishes SANDA in Weekly Shōnen Champion and issued the original Japanese collected volumes. Akita Shoten is the original Japanese publisher; Titan Manga is the separate English-language publisher. Its official website footer uses the English corporate name AKITA PUBLISHING CO., LTD.",
-      "descriptionSourceUrls": [
-        "https://www.akitashoten.co.jp/",
-        "https://www.akitashoten.co.jp/series/11345",
-        "https://www.akitashoten.co.jp/comics/4253281044",
-        "https://www.jbpa.or.jp/en/members/index.html"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261222000007",
-        "ewn_cb20261222000009"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/kazushige-sanda.html",
-      "id": "ewn_cb20261222000011",
-      "identityNature": "Fictional",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_fa2b9010fa491d6a"
-      ],
-      "name": "Kazushige Sanda",
-      "nodeType": "Character",
-      "primaryDomain": "Comics / Fictional Character",
-      "verificationStatus": "Verified",
-      "description": "Kazushige Sanda is the middle-school protagonist of Paru Itagaki’s SANDA. He is descended from Santa Claus, a fact that draws him into conflict with a society that regards Santa as dangerous. His classmate Shiori Fuyumura seeks his help in finding her missing friend. Santa Claus is a distinct transformation/identity association, not an alternate name for this character node.",
-      "descriptionSourceUrls": [
-        "https://sanda.red/",
-        "https://www.penguinrandomhouse.com/series/47J/sanda/",
-        "https://titan-comics.com/manga/2499-sanda/"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261222000007",
-        "ewn_cb20261222000012"
-      ]
-    },
-    {
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/shiori-fuyumura.html",
-      "id": "ewn_cb20261222000012",
-      "identityNature": "Fictional",
-      "lastVerified": "2026-12-22",
-      "layerIds": [
-        "ewl_fa2b9010fa491d6a"
-      ],
-      "name": "Shiori Fuyumura",
-      "nodeType": "Character",
-      "primaryDomain": "Comics / Fictional Character",
-      "verificationStatus": "Verified",
-      "description": "Shiori Fuyumura is a central character in Paru Itagaki’s SANDA and a classmate of Kazushige Sanda. Her search for her missing best friend, Ichie Ono, is the immediate catalyst for the story: she believes Sanda’s connection to Santa Claus may help her find Ichie. This record does not create a separate Editorial Web node for Ichie Ono.",
-      "descriptionSourceUrls": [
-        "https://sanda.red/",
-        "https://www.penguinrandomhouse.com/series/47J/sanda/",
-        "https://titan-comics.com/manga/2499-sanda/"
-      ],
-      "relatedNodeIds": [
-        "ewn_cb20261222000007",
-        "ewn_cb20261222000011"
-      ]
-    },
-    {
-      "id": "ewn_20261223000001",
-      "name": "X-O Manowar",
-      "nodeType": "Series / Franchise",
-      "primaryDomain": "Comics / Valiant",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/x-o-manowar.html",
-      "identityNature": "Fictional / Series & Franchise",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_0605abc7d9dffae8"
-      ],
-      "description": "X-O Manowar is a Valiant comic-book franchise centered on Aric of Dacia, a Visigoth warrior who bonds with the Shanhara armor after alien abduction. The character debuted in 1992. Valiant identifies the 2012 X-O Manowar #1 as a major relaunch point for the modern Valiant Universe; a new ongoing series began in 2017 under writer Matt Kindt and a rotating artist team. Alien Books' 2025 Valiant Beyond line introduced another iteration, followed by the five-issue Black, White & Gold anthology.",
-      "descriptionSourceUrls": [
-        "https://valiantentertainment.com/about-us/history/",
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
-        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/",
-        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261223000002",
-        "ewn_20261223000003",
-        "ewn_20261223000004",
-        "ewn_20261223000005",
-        "ewn_cb20261221000008"
-      ]
-    },
-    {
-      "id": "ewn_20261223000002",
-      "name": "Aric of Dacia / X-O Manowar",
-      "nodeType": "Character",
-      "primaryDomain": "Comics / Fictional Character",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/aric-of-dacia-x-o-manowar.html",
-      "identityNature": "Fictional",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_fa2b9010fa491d6a"
-      ],
-      "description": "Aric of Dacia is a Visigoth warrior who becomes X-O Manowar after alien abduction and bonding with the Shanhara armor. Valiant's 2017 announcement describes his origin in conflict with the Roman Empire, enslavement by aliens, escape through bonding with the armor and return to Earth in the modern era. Later series reposition him, including the 2017 Matt Kindt run and Alien Books' post-apocalyptic Valiant Beyond setting, the Red Steppe.",
-      "descriptionSourceUrls": [
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
-        "https://valiantentertainment.com/about-us/history/",
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
-        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261223000001",
-        "ewn_20261223000003",
-        "ewn_20261223000004",
-        "ewn_20261223000005"
-      ]
-    },
-    {
-      "id": "ewn_20261223000003",
-      "name": "Shanhara",
-      "nodeType": "Character",
-      "primaryDomain": "Comics / Fictional Entity",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/shanhara.html",
-      "identityNature": "Fictional",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_fa2b9010fa491d6a"
-      ],
-      "description": "Shanhara is the powerful armor associated with X-O Manowar. Alien Books' current Valiant Beyond series material describes an ethereal being residing within Aric's stellar armor and, in a later issue synopsis, calls Shanhara a cosmic being inside the armor. This record preserves that publisher-attributed description rather than asserting a complete origin, species or metaphysical taxonomy.",
-      "descriptionSourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://valiantentertainment.com/2016/12/05/valiant-unleashes-the-powerhouse-debut-of-2017-with-x-o-manowar-1-an-epic-new-ongoing-series-coming-in-march/",
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261223000001",
-        "ewn_20261223000002",
-        "ewn_20261223000004"
-      ]
-    },
-    {
-      "id": "ewn_20261223000004",
-      "name": "Valiant Beyond: The X-O Manowar",
-      "nodeType": "Series / Franchise",
-      "primaryDomain": "Comics / Valiant",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/valiant-beyond-the-x-o-manowar.html",
-      "identityNature": "Real-world / Historical — comic-book series",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_0605abc7d9dffae8"
-      ],
-      "description": "Alien Books' Valiant Beyond iteration introduces Aric into a post-apocalyptic Earth called the Red Steppe, where mutated dangers and the Earthborn threaten communities such as the PunX at the Dive. The publisher positions the line as a jumping-on point. Steve Orlando writes the series; Guillermo Fajardo provides art; Lautaro Ftuli provides colors on the listed issues.",
-      "descriptionSourceUrls": [
-        "https://www.alienbooks.com/valiant-beyond-the-xo-manowar",
-        "https://www.penguinrandomhouse.com/books/827973/valiant-beyond-the-x-o-manowar-the-wasteland-wars-by-steve-orlando/",
-        "https://prhcomics.com/wp-content/uploads/2025/07/idw_lug25-1.pdf",
-        "https://www.alienbooks.com/news-or-nycc-exclusive-foil-cover-of-the-x-o-manowar-1"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261223000001",
-        "ewn_20261223000002",
-        "ewn_20261223000003",
-        "ewn_cb20261221000008"
-      ]
-    },
-    {
-      "id": "ewn_20261223000005",
-      "name": "X-O Manowar: Black, White & Gold",
-      "nodeType": "Series / Franchise",
-      "primaryDomain": "Comics / Valiant",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/x-o-manowar-black-white-and-gold.html",
-      "identityNature": "Real-world / Historical — anthology comic series",
-      "verificationStatus": "Partially Verified",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_0605abc7d9dffae8"
-      ],
-      "description": "X-O Manowar: Black, White & Gold is a five-issue anthology series built around new stories featuring Aric of Dacia / X-O Manowar across different eras of Valiant history. Alien Books describes the visual treatment as black, white and gold and presents a mix of established and emerging comics creators. The final creator/story credit matrix must be reconciled against the published issues before detailed creator-by-creator claims are made.",
-      "descriptionSourceUrls": [
-        "https://www.alienbooks.com/news-or-x-o-manowar-shines-in-an-all-new-anthology-hardcover",
-        "https://www.penguinrandomhouse.com/books/838416/x-o-manowar-black-white-and-gold-by-marc-guggenheim/9781962201759/",
-        "https://prhcomics.com/series-landing-page/?seriesCode=XOM&seriesName=X-O+Manowar%3A+Black%2C+White+%26+Gold",
-        "https://www.kickstarter.com/projects/alienbooks/black-white-and-gold-an-x-o-manowar-hardcover-anthology"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261223000001",
-        "ewn_20261223000002",
-        "ewn_cb20261221000008"
-      ]
-    },
-    {
-      "canonicalUrl": "https://www.mwamjapan.info/",
-      "id": "ewn_20261223000011",
-      "identityNature": "Real-world / Historical",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_389e4271169533ab",
-        "ewl_5e8711009e352663",
-        "ewl_ea3b7a8eeb9c371b"
-      ],
-      "name": "MAN WITH A MISSION",
-      "nodeType": "Collective / Group",
-      "primaryDomain": "Music",
-      "verificationStatus": "Verified"
-    },
-    {
-      "canonicalUrl": "https://www.mwamjapan.info/musics/21760",
-      "id": "ewn_20261223000012",
-      "identityNature": "Published Creative Work",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_389e4271169533ab",
-        "ewl_5e8711009e352663",
-        "ewl_ea3b7a8eeb9c371b"
-      ],
-      "name": "THE CIRCUS",
-      "nodeType": "Creative Work",
-      "primaryDomain": "Music",
-      "verificationStatus": "Verified"
-    },
-    {
-      "canonicalUrl": "https://www.sme.co.jp/en/company/groupcompanies/sml/",
-      "id": "ewn_20261223000013",
-      "identityNature": "Real-world / Historical",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_389e4271169533ab",
-        "ewl_5e8711009e352663",
-        "ewl_ea3b7a8eeb9c371b"
-      ],
-      "name": "Sony Music Labels Inc.",
-      "nodeType": "Organization",
-      "primaryDomain": "Music",
-      "verificationStatus": "Verified"
-    },
-    {
-      "canonicalUrl": "https://www.centurymedia.com/",
-      "id": "ewn_20261223000014",
-      "identityNature": "Real-world / Historical",
-      "lastVerified": "2026-12-23",
-      "layerIds": [
-        "ewl_389e4271169533ab",
-        "ewl_5e8711009e352663",
-        "ewl_ea3b7a8eeb9c371b"
-      ],
-      "name": "Century Media Records",
-      "nodeType": "Organization",
-      "primaryDomain": "Music",
-      "verificationStatus": "Verified"
-    },
-    {
-      "id": "ewn_6d2f7b11a2026126",
-      "name": "Werwulf (2026)",
-      "nodeType": "Film",
-      "primaryDomain": "Film & Television",
-      "canonicalUrl": "https://www.focusfeatures.com/werwulf",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-26",
-      "layerIds": [
-        "ewl_e071d7b8ab26f729"
-      ],
-      "description": "Werwulf is a 2026 horror feature written and directed by Robert Eggers with Sjón. Focus Features’ official page lists its U.S. release on December 25, 2026 and U.K. release on January 1, 2027.",
-      "descriptionSourceUrls": [
-        "https://www.focusfeatures.com/werwulf"
-      ]
-    },
-    {
-      "id": "ewn_6d2f7b11a2026127",
-      "name": "The Blackened Teeth",
-      "nodeType": "Organization",
-      "primaryDomain": "Art & Design / Gothic Décor / Collectibles",
-      "canonicalUrl": "https://www.theblackenedteeth.com/",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-26",
-      "description": "The Blackened Teeth is a Welsh artisan studio focused on gothic home décor, lighting and wall art. Its official site describes a South Wales workshop making work by hand since 2018. Rebecca Arnett is identified as co-founder and creative director in the Werwulf project press release. The studio created the official Werwulf wall sculpture in collaboration with Focus Features.",
-      "descriptionSourceUrls": [
-        "https://www.theblackenedteeth.com/",
-        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
-      ]
-    },
-    {
-      "id": "ewn_6d2f7b11a2026128",
-      "name": "Focus Features",
-      "nodeType": "Organization",
-      "primaryDomain": "Film & Television",
-      "canonicalUrl": "https://www.nbcuniversal.com/brands/focus-features",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-26",
-      "description": "Focus Features is an NBCUniversal film label whose stated remit includes producing, acquiring and releasing movies. Its official Werwulf page presents the film and publishes its principal credits and release information.",
-      "descriptionSourceUrls": [
-        "https://www.nbcuniversal.com/brands/focus-features",
-        "https://www.focusfeatures.com/werwulf"
-      ]
-    },
-    {
-      "id": "ewn_6d2f7b11a2026129",
-      "name": "Werwulf Wall Sculpture (2026)",
-      "nodeType": "Creative Work",
-      "primaryDomain": "Art & Design / Sculpture / Film Collectibles",
-      "canonicalUrl": "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-26",
-      "description": "The Werwulf Wall Sculpture is a limited-edition resin wall sculpture created by The Blackened Teeth in collaboration with Focus Features, with direct creative guidance from Robert Eggers. The official product page describes a wolf’s head mounted on a shield bearing the Werwulf logo. Listed specifications include 29.5 × 20 × 22.5 cm and 3.6 kg; the product listing gives December 29, 2026 as the shipping start. Its colour field was still marked “to be revealed” at the December 26 research check.",
-      "descriptionSourceUrls": [
-        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
-        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/"
-      ]
-    },
-    {
-      "id": "ewn_20261226000003",
-      "name": "Bound By Fate: Cursed Soulmates",
-      "nodeType": "Creative Work / Video Game",
-      "primaryDomain": "Games / Visual Novels / Horror Romance",
-      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/bound-by-fate-cursed-soulmates.html",
-      "identityNature": "Published Creative Work",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-26",
-      "description": "Bound By Fate: Cursed Soulmates is a free horror-romance visual novel developed and published by VeryFatCat and Friends. The developer reported early Itch availability on December 26, 2026, while the current Itch and Steam storefronts continue to display December 28 as the final-release date. The developer describes a roughly 15,000-word game with two potential romantic interests, 12 endings and partial voice acting; the Itch page lists 20 CGs. In the December 26 release-day announcement, the creator says two CGs are not yet in the gallery and that a final quality pass covering expressions, music changes and typos remains. The short DLC is written but its artwork is unfinished, with February 2027 Yandere Jam as the target.",
-      "descriptionSourceUrls": [
-        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
-        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates/devlog",
-        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261226000004"
-      ],
-      "recordState": "PUBLISHED",
-      "publicationStatus": "Published",
-      "publicEligibility": "eligible"
-    },
-    {
-      "id": "ewn_20261226000004",
-      "name": "VeryFatCat and Friends",
-      "nodeType": "Organization",
-      "primaryDomain": "Games / Independent Game Development",
-      "canonicalUrl": "https://bigmamafatcat.itch.io/",
-      "identityNature": "Real-world / Historical",
-      "verificationStatus": "Verified",
-      "lastVerified": "2026-12-26",
-      "description": "VeryFatCat and Friends is credited as the developer and publisher of the free visual novel Bound By Fate: Cursed Soulmates. The official game page identifies the creator account as bigmamafatcat. Its credits list Nickds for background art, causticFish for UI art, DemonStray for music, VeryFatCat for sprites, writing and programming, Luke Avon as Yasha's voice performer, and Jason Hall as Sage's voice performer, alongside additional background and sound contributors. This record treats the name as the credited development/publishing entity and does not infer a registered legal company or identify the pseudonymous creator beyond the public handle.",
-      "descriptionSourceUrls": [
-        "https://bigmamafatcat.itch.io/bound-by-fate-cursed-soulmates",
-        "https://store.steampowered.com/app/4374750/Bound_By_Fate_Cursed_Soulmates/"
-      ],
-      "relatedNodeIds": [
-        "ewn_20261226000003"
-      ],
-      "recordState": "PUBLISHED",
-      "publicationStatus": "Published",
-      "publicEligibility": "eligible"
     }
   ]
 }
