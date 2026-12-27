@@ -3497,6 +3497,92 @@
           "ewn_20261226000003"
         ]
       }
+    },
+    {
+      "id": "node:ewn_b3c4642a0b07cfd9",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_b3c4642a0b07cfd9"
+      },
+      "recordType": "Creative Work",
+      "title": "Arkheron",
+      "summary": "Team-based competitive PvP video game developed and published by Bonfire Studios. Entered Early Access on November 27, 2026; the studio announced closure on December 7 and listed December 31 as the scheduled server shutdown date.",
+      "canonicalRoute": "/nodes/arkheron.html",
+      "subjectIds": [
+        "ewn_b3c4642a0b07cfd9",
+        "ewn_818c546091c69799"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Game",
+        "Competitive PvP",
+        "Early Access"
+      ],
+      "date": "2026-12-27",
+      "dateType": "last-verified",
+      "tags": [
+        "Video Game",
+        "Creative Work",
+        "Competitive Multiplayer"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible",
+      "provenance": {
+        "sourceRecordId": "con_20261227000001",
+        "canonicalUrl": "https://store.steampowered.com/app/3333850/Arkheron/",
+        "sourceUrls": [
+          "https://store.steampowered.com/app/3333850/Arkheron/",
+          "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_b3c4642a0b07cfd9",
+          "ewn_818c546091c69799"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_818c546091c69799",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_818c546091c69799"
+      },
+      "recordType": "Organization",
+      "title": "Bonfire Studios",
+      "summary": "Independent video-game developer co-founded by Rob Pardo in 2016. Arkheron was its first released title; the studio announced closure on December 7, 2026.",
+      "canonicalRoute": "/nodes/bonfire-studios.html",
+      "subjectIds": [
+        "ewn_818c546091c69799",
+        "ewn_b3c4642a0b07cfd9"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Games",
+        "Game Development",
+        "Studio"
+      ],
+      "date": "2026-12-27",
+      "dateType": "last-verified",
+      "tags": [
+        "Organization",
+        "Game Developer",
+        "Video Games"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible",
+      "provenance": {
+        "sourceRecordId": "con_20261227000002",
+        "canonicalUrl": "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+        "sourceUrls": [
+          "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+          "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_818c546091c69799",
+          "ewn_b3c4642a0b07cfd9"
+        ]
+      }
     }
   ]
 }
