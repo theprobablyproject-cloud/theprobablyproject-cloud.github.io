@@ -2841,7 +2841,7 @@
       },
       "recordType": "Organization",
       "title": "The Illuminerdi",
-      "summary": "An entertainment-news and pop-culture media outlet with documented website, podcast, and video-channel activity. Its public profile describes coverage spanning television, movies, video games, and related fandom subjects.",
+      "summary": "The Illuminerdi is a digital entertainment-news outlet covering geek and pop culture, including television, movies, video games and related fandom subjects. Its historical public record includes website articles, podcasting and video programming; legal identity and current operating status remain unverified.",
       "canonicalRoute": "/nodes/the-illuminerdi.html",
       "subjectIds": [
         "ewn_cb20261221000021"
@@ -2851,10 +2851,13 @@
         "TheIlluminerdi"
       ],
       "medium": [
-        "Entertainment Journalism",
+        "Entertainment News",
         "Film & Television",
         "Comics",
         "Video Games",
+        "Anime",
+        "Fandom Culture",
+        "Entertainment Journalism",
         "Pop Culture",
         "Podcast",
         "Digital Media"
@@ -2862,15 +2865,16 @@
       "date": null,
       "dateType": "",
       "tags": [
+        "Entertainment Media",
+        "Digital Publication",
+        "Entertainment News",
+        "Pop Culture",
         "Organization",
         "Media & Journalism",
-        "Entertainment News",
-        "Digital Publication",
-        "Pop Culture",
         "Podcast",
         "Video"
       ],
-      "publicationStatus": "Published Editorial Web node",
+      "publicationStatus": "Published Editorial Web node · identity verified; broader research partially verified",
       "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_cb20261221000021",
@@ -3495,6 +3499,137 @@
         "relatedEditorialNodes": [
           "ewn_20261226000004",
           "ewn_20261226000003"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_b3c4642a0b07cfd9",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_b3c4642a0b07cfd9"
+      },
+      "recordType": "Creative Work",
+      "title": "Arkheron",
+      "summary": "Team-based competitive PvP video game developed and published by Bonfire Studios. Entered Early Access on November 27, 2026; the studio announced closure on December 7 and listed December 31 as the scheduled server shutdown date.",
+      "canonicalRoute": "/nodes/arkheron.html",
+      "subjectIds": [
+        "ewn_b3c4642a0b07cfd9"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Game",
+        "Competitive PvP",
+        "Early Access"
+      ],
+      "date": "2026-12-27",
+      "dateType": "last-verified",
+      "tags": [
+        "Video Game",
+        "Creative Work",
+        "Competitive Multiplayer"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_20261227000001",
+        "canonicalUrl": "https://store.steampowered.com/app/3333850/Arkheron/",
+        "sourceUrls": [
+          "https://store.steampowered.com/app/3333850/Arkheron/",
+          "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_b3c4642a0b07cfd9",
+          "ewn_818c546091c69799"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_818c546091c69799",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_818c546091c69799"
+      },
+      "recordType": "Organization",
+      "title": "Bonfire Studios",
+      "summary": "Independent video-game developer co-founded by Rob Pardo in 2016. Arkheron was its first released title; the studio announced closure on December 7, 2026.",
+      "canonicalRoute": "/nodes/bonfire-studios.html",
+      "subjectIds": [
+        "ewn_818c546091c69799"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Games",
+        "Game Development",
+        "Studio"
+      ],
+      "date": "2026-12-27",
+      "dateType": "last-verified",
+      "tags": [
+        "Organization",
+        "Game Developer",
+        "Video Games"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "con_20261227000002",
+        "canonicalUrl": "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+        "sourceUrls": [
+          "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+          "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_818c546091c69799",
+          "ewn_b3c4642a0b07cfd9"
+        ]
+      }
+    },
+    {
+      "id": "story:arkheron-bonfire-studios-shutdown",
+      "source": {
+        "system": "Editorial Features",
+        "id": "story:arkheron-bonfire-studios-shutdown"
+      },
+      "recordType": "Article",
+      "title": "How to Fail at Making a Video Game 101: Bonfire Studios' Arkheron Bet Goes Up in Smoke",
+      "summary": "A source-backed reconstruction of Arkheron's Early Access launch, Bonfire Studios' closure announcement, the reported last-ditch rescue effort, and the still-scheduled server shutdown.",
+      "canonicalRoute": "/stories/arkheron-bonfire-studios-shutdown.html",
+      "subjectIds": [
+        "ewn_b3c4642a0b07cfd9",
+        "ewn_818c546091c69799"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Games",
+        "Game Industry",
+        "Editorial Journalism"
+      ],
+      "date": "2026-12-27",
+      "dateType": "publication-date",
+      "tags": [
+        "Editorial Feature",
+        "Video Games",
+        "Game Industry",
+        "Arkheron",
+        "Bonfire Studios"
+      ],
+      "publicationStatus": "Published Editorial Feature",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "story:arkheron-bonfire-studios-shutdown",
+        "canonicalUrl": "https://theprobablyproject.pages.dev/stories/arkheron-bonfire-studios-shutdown.html",
+        "sourceUrls": [
+          "https://store.steampowered.com/app/3333850/Arkheron/",
+          "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+          "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/",
+          "https://schedule.gdconf.com/speaker/pardo-rob/27871"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_b3c4642a0b07cfd9",
+          "ewn_818c546091c69799"
         ]
       }
     }
