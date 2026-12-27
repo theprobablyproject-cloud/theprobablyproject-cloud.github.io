@@ -2501,6 +2501,46 @@
         "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
         "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
       ]
+    },
+    {
+      "id": "ewn_2026122700000009",
+      "name": "The Gore-Off: Terrifier, Werwulf, and the Very Serious Question of Who Gets to Be Disgusting",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/stories/the-gore-off-terrifier-werwulf.html",
+      "identityNature": "Editorial publication",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "The Probably Project feature examining Robert Eggers’ comments about Terrifier, responses from Brad Miska and David Howard Thornton, and the contrasting approaches to disturbing material in Terrifier and Werwulf. The article distinguishes verified facts from reported personal comments and explicitly avoids asserting unconfirmed character ages.",
+      "descriptionSourceUrls": [
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000010",
+      "name": "Werwulf (2026 film)",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.focusfeatures.com/werwulf",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Feature film directed by Robert Eggers. The official Focus Features page identifies the film; the TPP feature discusses the public exchange surrounding its violent subject matter without presenting itself as a film review.",
+      "descriptionSourceUrls": [
+        "https://www.focusfeatures.com/werwulf",
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5"
+      ]
     }
   ]
 }
