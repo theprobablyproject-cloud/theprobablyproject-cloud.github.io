@@ -8,6 +8,46 @@
 <title>The Throne Room — The Probably Project</title>
 <link rel="stylesheet" href="/assets/omega-noir.css">
 <script type="module" src="/assets/omega-noir.js"></script>
+<style>
+
+:root{--atlas-muted:#cbbba3}
+.atlas-hero{padding-bottom:2.25rem}
+.atlas-kicker{font:.68rem var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--archive-tan)}
+.atlas-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+.atlas-tag{border:1px solid var(--archive-tan);border-radius:999px;padding:.32rem .7rem;color:var(--atlas-muted);font:.68rem var(--mono);letter-spacing:.04em}
+.atlas-intro{max-width:78ch}
+.atlas-note{padding:1rem 1.15rem;border-left:3px solid var(--archive-tan);background:rgba(255,255,255,.045);color:var(--atlas-muted);margin:1.2rem 0}
+.atlas-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(250px,.8fr);gap:1.2rem;align-items:start}
+.atlas-panel{border:1px solid var(--archive-tan);padding:1.2rem;background:rgba(255,255,255,.025);min-width:0}
+.atlas-panel h2,.atlas-card h3{font-family:var(--serif);font-weight:600}
+.atlas-panel h2{font-size:1.45rem;margin:.1rem 0 .8rem}
+.atlas-panel p:last-child{margin-bottom:0}
+.atlas-facts{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
+.atlas-fact{padding:.8rem;border:1px solid rgba(190,177,146,.45);background:rgba(255,255,255,.025)}
+.atlas-fact small{display:block;color:var(--archive-tan);font:.62rem var(--mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.3rem}
+.atlas-fact strong{font-size:.9rem;font-weight:600}
+.atlas-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+.atlas-card{border:1px solid var(--archive-tan);padding:1.05rem;background:rgba(255,255,255,.025);min-width:0}
+.atlas-card .card-code{font:.63rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--archive-tan)}
+.atlas-card h3{font-size:1.25rem;line-height:1.15;margin:.55rem 0}
+.atlas-card p{font-size:.9rem}
+.atlas-card p:last-child{margin-bottom:0}
+.atlas-list{padding-left:1.15rem}
+.atlas-list li{margin:.4rem 0}
+.atlas-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.atlas-source{padding:.8rem;border-top:1px solid var(--archive-tan);min-width:0}
+.atlas-source strong{display:block;margin-bottom:.2rem}
+.atlas-source a{overflow-wrap:anywhere}
+.atlas-small{font-size:.82rem;color:var(--atlas-muted)}
+.atlas-table-wrap{overflow-x:auto}
+.atlas-table{width:100%;border-collapse:collapse;font-size:.84rem}
+.atlas-table th,.atlas-table td{padding:.65rem .7rem;border-bottom:1px solid rgba(190,177,146,.42);text-align:left;vertical-align:top}
+.atlas-table th{font:.64rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--archive-tan)}
+.atlas-status{display:inline-block;border:1px solid var(--archive-tan);padding:.25rem .55rem;font:.63rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--archive-tan)}
+@media(max-width:760px){.atlas-layout{grid-template-columns:1fr}.atlas-grid,.atlas-sources{grid-template-columns:1fr}.atlas-facts{grid-template-columns:1fr 1fr}}
+@media(max-width:390px){.atlas-facts{grid-template-columns:1fr}}
+
+</style>
 </head>
 <body data-page="research">
 <a class="skip-link" href="#main-content">Skip to main content</a>
