@@ -3597,8 +3597,13 @@
       "subjectIds": [
         "ewn_2026122700000009",
         "ewn_2026122700000003",
+        "ewn_2026122700000002",
+        "ewn_6d2f7b11a2026126",
+        "ewn_6d2f7b11a2026129",
         "ewn_2026122700000010",
-        "ewn_2026122700000002"
+        "ewn_2026122700000011",
+        "ewn_2026122700000012",
+        "ewn_2026122700000013"
       ],
       "aliases": [],
       "medium": [
@@ -3616,7 +3621,7 @@
         "Robert Eggers"
       ],
       "publicationStatus": "Published",
-      "publicEligibility": "eligible",
+      "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "ewn_2026122700000009",
         "canonicalUrl": "https://theprobablyproject-cloud.github.io/stories/the-gore-off-terrifier-werwulf.html",
@@ -3631,8 +3636,108 @@
         "relatedEditorialNodes": [
           "ewn_2026122700000009",
           "ewn_2026122700000003",
+          "ewn_2026122700000002",
+          "ewn_6d2f7b11a2026126",
+          "ewn_6d2f7b11a2026129",
           "ewn_2026122700000010",
-          "ewn_2026122700000002"
+          "ewn_2026122700000011",
+          "ewn_2026122700000012",
+          "ewn_2026122700000013"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_6d2f7b11a2026126",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_6d2f7b11a2026126"
+      },
+      "recordType": "Creative Work",
+      "title": "Werwulf (2026)",
+      "summary": "A horror feature written and directed by Robert Eggers with Sjón. Focus Features lists the U.S. release on December 25, 2026; the BBFC lists the U.K. release on January 1, 2027.",
+      "canonicalRoute": "/nodes/werwulf-2026.html",
+      "subjectIds": [
+        "ewn_6d2f7b11a2026126",
+        "ewn_6d2f7b11a2026128",
+        "ewn_2026122700000010"
+      ],
+      "aliases": [],
+      "medium": [
+        "Film",
+        "Horror",
+        "Feature Film"
+      ],
+      "date": "2026-12-25",
+      "dateType": "U.S. release date",
+      "tags": [
+        "Film",
+        "Horror",
+        "Werwulf",
+        "Robert Eggers",
+        "Focus Features"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "ewn_6d2f7b11a2026126",
+        "canonicalUrl": "https://www.focusfeatures.com/werwulf",
+        "sourceUrls": [
+          "https://www.focusfeatures.com/werwulf",
+          "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_6d2f7b11a2026126",
+          "ewn_6d2f7b11a2026128",
+          "ewn_2026122700000010"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_6d2f7b11a2026129",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_6d2f7b11a2026129"
+      },
+      "recordType": "Creative Work",
+      "title": "Werwulf Wall Sculpture (2026)",
+      "summary": "A limited-edition resin wall sculpture created by The Blackened Teeth in collaboration with Focus Features, with direct creative guidance from Robert Eggers.",
+      "canonicalRoute": "/nodes/werwulf-wall-sculpture.html",
+      "subjectIds": [
+        "ewn_6d2f7b11a2026129",
+        "ewn_6d2f7b11a2026126",
+        "ewn_6d2f7b11a2026127",
+        "ewn_6d2f7b11a2026128",
+        "ewn_2026122700000010"
+      ],
+      "aliases": [],
+      "medium": [
+        "Sculpture",
+        "Collectible",
+        "Film Promotion"
+      ],
+      "tags": [
+        "Sculpture",
+        "Collectible",
+        "Werwulf",
+        "The Blackened Teeth",
+        "Focus Features"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "ewn_6d2f7b11a2026129",
+        "canonicalUrl": "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "sourceUrls": [
+          "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+          "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+          "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_6d2f7b11a2026129",
+          "ewn_6d2f7b11a2026126",
+          "ewn_6d2f7b11a2026127",
+          "ewn_6d2f7b11a2026128",
+          "ewn_2026122700000010"
         ]
       }
     }
