@@ -2520,6 +2520,24 @@
       "confidence": "High",
       "evidenceLevel": "Primary / Direct",
       "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000013",
+      "title": "The Gore-Off — source set for the TPP editorial feature",
+      "sourceType": "Primary and Secondary Sources",
+      "authorOrganization": "TIME; Dread Central; LADbible; BBFC; Vanity Fair; Focus Features",
+      "sourceUrls": [
+        "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
+        "https://www.focusfeatures.com/werwulf"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Mixed / Direct and Reported",
+      "lastChecked": "2026-12-27"
     }
   ],
   "schemaVersion": "1.0.0"
