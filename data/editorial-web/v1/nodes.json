@@ -2512,21 +2512,99 @@
       "verificationStatus": "Verified",
       "lastVerified": "2026-12-27",
       "layerIds": [
-        "ewl_5e8711009e352663"
+        "ewl_e071d7b8ab26f729"
       ],
       "description": "The Probably Project feature examining Robert Eggers’ comments about Terrifier, responses from Brad Miska and David Howard Thornton, and the contrasting approaches to disturbing material in Terrifier and Werwulf. The article distinguishes verified facts from reported personal comments and explicitly avoids asserting unconfirmed character ages.",
       "descriptionSourceUrls": [
         "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
         "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
         "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227",
+        "https://www.vulture.com/article/terrifier-kills-death-scenes-ranked.html",
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/",
+        "https://www.slashfilm.com/1433842/terrifier-2-director-damien-leones-favorite-kill-in-the-franchise-so-far-exclusive/",
+        "https://comicbook.com/horror/news/terrifier-3-art-the-clown-kills/",
         "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5",
         "https://www.vanityfair.com/story/robert-eggers-werwulf-interview"
       ]
     },
     {
-      "id": "ewn_2026122700000010",
-      "name": "Werwulf (2026 film)",
+      "id": "ewn_6d2f7b11a2026126",
+      "name": "Werwulf (2026)",
       "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.focusfeatures.com/werwulf",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Werwulf is a 2026 horror feature written and directed by Robert Eggers with Sjón. Focus Features lists the U.S. release on December 25, 2026; the BBFC lists the U.K. release on January 1, 2027.",
+      "descriptionSourceUrls": [
+        "https://www.focusfeatures.com/werwulf",
+        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5"
+      ]
+    },
+    {
+      "id": "ewn_6d2f7b11a2026127",
+      "name": "The Blackened Teeth",
+      "nodeType": "Organization",
+      "primaryDomain": "Art & Design / Gothic Décor / Collectibles",
+      "canonicalUrl": "https://www.theblackenedteeth.com/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "The Blackened Teeth is a Welsh artisan studio focused on gothic home décor, lighting and wall art. Its official site describes a South Wales workshop making work by hand since 2018.",
+      "descriptionSourceUrls": [
+        "https://www.theblackenedteeth.com/",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ]
+    },
+    {
+      "id": "ewn_6d2f7b11a2026128",
+      "name": "Focus Features",
+      "nodeType": "Organization",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.nbcuniversal.com/brands/focus-features",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Focus Features is an NBCUniversal film label whose stated remit includes producing, acquiring and releasing movies. Focus Features presents Werwulf and lists its director, writers, cast and release information.",
+      "descriptionSourceUrls": [
+        "https://www.nbcuniversal.com/brands/focus-features",
+        "https://www.focusfeatures.com/werwulf"
+      ]
+    },
+    {
+      "id": "ewn_6d2f7b11a2026129",
+      "name": "Werwulf Wall Sculpture (2026)",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Art & Design / Sculpture / Film Collectibles",
+      "canonicalUrl": "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The Werwulf Wall Sculpture is a limited-edition resin wall sculpture created by The Blackened Teeth in collaboration with Focus Features, with direct creative guidance from Robert Eggers.",
+      "descriptionSourceUrls": [
+        "https://www.theblackenedteeth.com/products/werwulf-wall-sculpture",
+        "https://pressreleases.responsesource.com/news/107723/welsh-artisans-chosen-by-hollywood-the-blackened-teeth-x-focus/",
+        "https://www.dreadcentral.com/interviews/550000/the-blackened-teeth-and-werwulf-sculpture-interview/"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000010",
+      "name": "Robert Eggers",
+      "nodeType": "Person",
       "primaryDomain": "Film & Television",
       "canonicalUrl": "https://www.focusfeatures.com/werwulf",
       "identityNature": "Real-world / Historical",
@@ -2535,11 +2613,66 @@
       "layerIds": [
         "ewl_5e8711009e352663"
       ],
-      "description": "Feature film directed by Robert Eggers. The official Focus Features page identifies the film; the TPP feature discusses the public exchange surrounding its violent subject matter without presenting itself as a film review.",
+      "description": "Filmmaker credited by Focus Features as director, writer and producer of Werwulf; co-wrote the film with Sjón.",
       "descriptionSourceUrls": [
         "https://www.focusfeatures.com/werwulf",
         "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
-        "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5"
+        "https://www.vanityfair.com/story/robert-eggers-werwulf-interview"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000011",
+      "name": "David Howard Thornton",
+      "nodeType": "Person",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://fuzzonthelens.com/projects/terrifier/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Actor known for portraying Art the Clown in the Terrifier films. LADbible reports a personal Facebook response to Robert Eggers; the report is not an official statement from the franchise.",
+      "descriptionSourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000012",
+      "name": "Brad Miska",
+      "nodeType": "Person",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Horror journalist and executive producer of Terrifier 3; published a first-person response to Robert Eggers’ comments in Dread Central and identified his own production role.",
+      "descriptionSourceUrls": [
+        "https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/",
+        "https://www.ladbible.com/entertainment/film/terrifier-robert-eggers-david-howard-thornton-970953-20261227"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000013",
+      "name": "Damien Leone",
+      "nodeType": "Person",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://fuzzonthelens.com/projects/terrifier/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Filmmaker credited with creating and directing the Terrifier franchise, centered on Art the Clown.",
+      "descriptionSourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://www.slashfilm.com/1433842/terrifier-2-director-damien-leones-favorite-kill-in-the-franchise-so-far-exclusive/",
+        "https://rue-morgue.com/exclusive-comments-nsfw-photos-filmmaker-and-actress-take-us-inside-the-most-shocking-terrifier-murder/"
       ]
     }
   ]
