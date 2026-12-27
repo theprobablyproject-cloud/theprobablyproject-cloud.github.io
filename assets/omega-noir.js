@@ -9,9 +9,7 @@ function initNavigation(){
   const destinations=[
     {key:"home",label:"Home",href:"/index.html"},
     {key:"stories",label:"Story Archive",href:"/archive.html"},
-    {key:"discover",label:"Discover",href:"/discover.html"},
-    {key:"editorial-web",label:"Editorial Web",href:"/editorial-web.html"},
-    {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
+    {key:"research",label:"Research",href:"/research.html"},
     {key:"image-vault",label:"Image Vault",href:"/image-vault.html"},
     {key:"studios",label:"TPP Studios",href:"/projects.html"},
     {key:"services",label:"Services",href:"/services.html"},
@@ -20,7 +18,7 @@ function initNavigation(){
   ];
   const footerDestinations=[
     ...destinations,
-    {key:"editorial-web",label:"Editorial Web",href:"/editorial-web.html"},
+    {key:"registry",label:"Constellation Registry",href:"/constellation.html"},
     {key:"creators",label:"Creators",href:"/creators.html"},
     {key:"portfolio",label:"Portfolio",href:"/portfolio/corbin-shanklin/"},
     {key:"contact",label:"Contact",href:"mailto:theprobablyproject@gmail.com"}
@@ -44,8 +42,12 @@ function initNavigation(){
     }));
   });
   many(".footer-note").forEach(note=>note.textContent="THE PROBABLY PROJECT · INDEPENDENT PUBLICATION");
-  // The site-wide header search was retired. Remove legacy copies from every page.
-  many(".global-search").forEach(form=>form.remove());
+  many(".global-search").forEach(form=>{
+    form.action="/constellation.html";
+    form.method="get";
+    const input=one('input[name="q"]',form);
+    if(input)input.placeholder="Search the research catalogue…";
+  });
   if(!nav||!toggle)return;
   const close=()=>{
     toggle.setAttribute("aria-expanded","false");
