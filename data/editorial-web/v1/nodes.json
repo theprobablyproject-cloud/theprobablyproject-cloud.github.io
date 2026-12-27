@@ -2463,6 +2463,44 @@
       "descriptionSourceUrls": [
         "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Terrifier-The-ARTcade-Game-2850318.html"
       ]
+    },
+    {
+      "id": "ewn_2026122700000007",
+      "name": "Arkheron",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Video Games",
+      "canonicalUrl": "https://www.arkheron.com/en_US/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Arkheron is a team-based PvP action game developed and published by Bonfire Studios. It entered Early Access on November 27, 2026. On December 7, Bonfire said the launch fell short of the player population and revenue needed to sustain the game and announced a December 31 server shutdown. The official site continued to list the shutdown as upcoming when checked on December 27. Bonfire stated it intended to provide full refunds; completion of refunds is not verified.",
+      "descriptionSourceUrls": [
+        "https://store.steampowered.com/app/3333850/Arkheron/",
+        "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+        "https://www.arkheron.com/news/index.html"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000008",
+      "name": "Bonfire Studios",
+      "nodeType": "Organization",
+      "primaryDomain": "Games & Interactive Media",
+      "canonicalUrl": "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Partially Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Bonfire Studios was an independent video-game developer co-founded by Rob Pardo in 2016, with Pardo serving as CEO. Arkheron was its first released title. On December 7, 2026, the studio announced it would close after the game's Early Access launch fell short of the player population and revenue needed to sustain the game and team. GamesBeat reported that the team had grown to as many as 100 people and that the studio had raised $80 million; those are attributed reported figures, not audited disclosures or an Arkheron development budget.",
+      "descriptionSourceUrls": [
+        "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+        "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+        "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+      ]
     }
   ]
 }

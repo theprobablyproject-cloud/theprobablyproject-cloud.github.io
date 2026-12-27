@@ -2504,6 +2504,44 @@
       "sourceUrls": [
         "https://fuzzonthelens.com/projects/terrifier/"
       ]
+    },
+    {
+      "id": "ewc_2026122700000007",
+      "label": "Arkheron — created by → Bonfire Studios",
+      "relationshipType": "Created by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000007",
+      "to": "ewn_2026122700000008",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000007"
+      ],
+      "sourceUrls": [
+        "https://store.steampowered.com/app/3333850/Arkheron/"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000008",
+      "label": "Arkheron — published by → Bonfire Studios",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000007",
+      "to": "ewn_2026122700000008",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000007"
+      ],
+      "sourceUrls": [
+        "https://store.steampowered.com/app/3333850/Arkheron/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"

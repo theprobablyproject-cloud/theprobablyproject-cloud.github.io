@@ -3497,6 +3497,92 @@
           "ewn_20261226000003"
         ]
       }
+    },
+    {
+      "id": "node:ewn_2026122700000007",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_2026122700000007"
+      },
+      "recordType": "Creative Work",
+      "title": "Arkheron",
+      "summary": "Bonfire Studios’ team-based PvP action game, released into Early Access on November 27, 2026. The studio announced a December 31 server shutdown after the launch fell short of the player population and revenue required to sustain it.",
+      "canonicalRoute": "/nodes/arkheron.html",
+      "subjectIds": [
+        "ewn_2026122700000007",
+        "ewn_2026122700000008"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Game",
+        "Team-Based PvP",
+        "Action"
+      ],
+      "date": "2026-12-27",
+      "dateType": "last-verified",
+      "tags": [
+        "Video Game",
+        "Creative Work",
+        "Team-Based PvP"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible",
+      "provenance": {
+        "sourceRecordId": "con_2026122700000007",
+        "canonicalUrl": "https://www.arkheron.com/en_US/",
+        "sourceUrls": [
+          "https://store.steampowered.com/app/3333850/Arkheron/",
+          "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://www.arkheron.com/news/index.html"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_2026122700000007",
+          "ewn_2026122700000008"
+        ]
+      }
+    },
+    {
+      "id": "node:ewn_2026122700000008",
+      "source": {
+        "system": "Editorial Web",
+        "id": "ewn_2026122700000008"
+      },
+      "recordType": "Organization",
+      "title": "Bonfire Studios",
+      "summary": "Independent video-game developer co-founded by Rob Pardo in 2016 and the developer and publisher of Arkheron, its first released title. The studio announced its closure on December 7, 2026.",
+      "canonicalRoute": "/nodes/bonfire-studios.html",
+      "subjectIds": [
+        "ewn_2026122700000008",
+        "ewn_2026122700000007"
+      ],
+      "aliases": [],
+      "medium": [
+        "Video Games",
+        "Independent Development",
+        "Publishing"
+      ],
+      "date": "2026-12-27",
+      "dateType": "last-verified",
+      "tags": [
+        "Organization",
+        "Game Developer",
+        "Independent Studio"
+      ],
+      "publicationStatus": "Published",
+      "publicEligibility": "eligible",
+      "provenance": {
+        "sourceRecordId": "con_2026122700000008",
+        "canonicalUrl": "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+        "sourceUrls": [
+          "https://schedule.gdconf.com/speaker/pardo-rob/27871",
+          "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+        ],
+        "relatedEditorialNodes": [
+          "ewn_2026122700000008",
+          "ewn_2026122700000007"
+        ]
+      }
     }
   ]
 }

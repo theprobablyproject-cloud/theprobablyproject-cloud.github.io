@@ -2442,6 +2442,84 @@
       "confidence": "High",
       "evidenceLevel": "Primary / Direct",
       "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000007",
+      "title": "Arkheron official Steam store listing",
+      "sourceType": "Official Store Listing",
+      "authorOrganization": "Bonfire Studios / Steam",
+      "sourceUrls": [
+        "https://store.steampowered.com/app/3333850/Arkheron/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000008",
+      "title": "Bonfire Studios — A Farewell to the Arkheron Community",
+      "sourceType": "Official Studio Statement",
+      "authorOrganization": "Bonfire Studios",
+      "sourceUrls": [
+        "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000009",
+      "title": "GDC Festival of Gaming — Rob Pardo speaker profile",
+      "sourceType": "Conference Speaker Profile",
+      "authorOrganization": "Game Developers Conference",
+      "sourceUrls": [
+        "https://schedule.gdconf.com/speaker/pardo-rob/27871"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000010",
+      "title": "GamesBeat — Arkheron dev Bonfire Studios is shutting down",
+      "sourceType": "Industry Reporting",
+      "authorOrganization": "GamesBeat",
+      "sourceUrls": [
+        "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Secondary / Reported",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000011",
+      "title": "PC Gamer — Arkheron player surge and last-ditch rescue effort",
+      "sourceType": "Industry Reporting",
+      "authorOrganization": "PC Gamer",
+      "sourceUrls": [
+        "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Secondary / Reported",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000012",
+      "title": "Arkheron official news page — shutdown and Friend Pass status",
+      "sourceType": "Official News Listing",
+      "authorOrganization": "Bonfire Studios",
+      "sourceUrls": [
+        "https://www.arkheron.com/news/index.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
     }
   ],
   "schemaVersion": "1.0.0"
