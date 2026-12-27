@@ -2363,6 +2363,85 @@
       "confidence": "High",
       "evidenceLevel": "Primary / Direct",
       "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ewe_2026122700000001",
+      "title": "SelectaPlay official product page — Terrifier: The ARTcade Game",
+      "sourceType": "Official Product Page",
+      "authorOrganization": "SelectaPlay",
+      "sourceUrls": [
+        "https://selecta-play.com/en/terrifier-the-artcade-game"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000002",
+      "title": "SelectaPlay launch announcement — Terrifier: The ARTcade Game available now",
+      "sourceType": "Official Press Release",
+      "authorOrganization": "SelectaPlay via Vicarious PR / Games Press",
+      "publicationDate": "2025-11-21",
+      "sourceUrls": [
+        "https://www.gamespress.com/en-US/Show-No-Mercy-as-Art-the-Clown-in-Terrifier-The-ARTcade-Game-Available"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000003",
+      "title": "Nintendo official product listing — Terrifier: The ARTcade Game",
+      "sourceType": "Official Platform Store Listing",
+      "authorOrganization": "Nintendo",
+      "sourceUrls": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Terrifier-The-ARTcade-Game-2850318.html"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000004",
+      "title": "Relevo official company website — studio profile",
+      "sourceType": "Official Company Profile",
+      "authorOrganization": "Relevo",
+      "sourceUrls": [
+        "https://www.relevovideogames.com/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000005",
+      "title": "SelectaPlay official about page — publisher identity",
+      "sourceType": "Official Company Profile",
+      "authorOrganization": "SelectaPlay / SelectaVisión",
+      "sourceUrls": [
+        "https://selecta-play.com/en/content/4-about-us"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "id": "ewe_2026122700000006",
+      "title": "Fuzz on the Lens official Terrifier project page",
+      "sourceType": "Official Production Company Page",
+      "authorOrganization": "Fuzz on the Lens Productions",
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "evidenceLevel": "Primary / Direct",
+      "lastChecked": "2026-12-27"
     }
   ],
   "schemaVersion": "1.0.0"

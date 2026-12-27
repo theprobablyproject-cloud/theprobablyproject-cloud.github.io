@@ -368,19 +368,6 @@
       ]
     },
     {
-      "entryType": "Person",
-      "id": "con_cb20261221000014",
-      "title": "Bhanu Pratap",
-      "publicRoute": "/nodes/bhanu-pratap.html",
-      "publicSummary": "Indian cartoonist and comic artist, also identified as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
-      "status": "Verified · public creator identity and selected publication history supported",
-      "editorialWebIds": [
-        "ewn_cb20261221000014",
-        "ewn_cb20261221000010",
-        "ewn_cb20261221000009"
-      ]
-    },
-    {
       "id": "con_omega20261221000001",
       "entryType": "Organization",
       "title": "Titan Comics",
@@ -411,6 +398,109 @@
       "status": "Verified · official publisher sources",
       "editorialWebIds": [
         "ewn_omega20261221000003"
+      ]
+    },
+    {
+      "entryType": "Person",
+      "id": "con_cb20261221000014",
+      "title": "Bhanu Pratap",
+      "publicRoute": "/nodes/bhanu-pratap.html",
+      "publicSummary": "Indian cartoonist and comic artist, also identified as a painter and animator. Selected works include Dear Mother & Other Stories (2021), Cutting Season (2024), and The World Is An After-Image (scheduled 2027).",
+      "status": "Verified · public creator identity and selected publication history supported",
+      "editorialWebIds": [
+        "ewn_cb20261221000014",
+        "ewn_cb20261221000010",
+        "ewn_cb20261221000009"
+      ]
+    },
+    {
+      "id": "con_2026122700000001",
+      "title": "Terrifier: The ARTcade Game",
+      "entryType": "Publication",
+      "status": "Verified · official publisher, developer and platform sources",
+      "publicSummary": "A 2025 retro-inspired 2D beat-'em-up video game based on the Terrifier horror franchise, developed by Relevo and published by SelectaPlay.",
+      "publicRoute": "/nodes/terrifier-the-artcade-game.html",
+      "editorialWebIds": [
+        "ewn_2026122700000001"
+      ]
+    },
+    {
+      "id": "con_2026122700000002",
+      "title": "Art the Clown",
+      "entryType": "Character",
+      "status": "Verified · production-company and official game sources",
+      "publicSummary": "The central horror character of the Terrifier films and principal playable character in Terrifier: The ARTcade Game.",
+      "publicRoute": "/nodes/art-the-clown.html",
+      "editorialWebIds": [
+        "ewn_2026122700000002"
+      ]
+    },
+    {
+      "id": "con_2026122700000003",
+      "title": "Terrifier",
+      "entryType": "Series / Franchise",
+      "status": "Verified · production-company and official game sources",
+      "publicSummary": "Horror film franchise created by Damien Leone and centered on Art the Clown; adapted into the licensed ARTcade Game.",
+      "publicRoute": "/nodes/terrifier-franchise.html",
+      "editorialWebIds": [
+        "ewn_2026122700000003"
+      ]
+    },
+    {
+      "id": "con_2026122700000004",
+      "title": "SelectaPlay",
+      "entryType": "Organization",
+      "status": "Verified · official publisher sources",
+      "publicSummary": "The video-game publishing label of SelectaVisión and publisher of Terrifier: The ARTcade Game.",
+      "publicRoute": "/nodes/selectaplay.html",
+      "editorialWebIds": [
+        "ewn_2026122700000004"
+      ]
+    },
+    {
+      "id": "con_2026122700000005",
+      "title": "Relevo",
+      "entryType": "Organization",
+      "status": "Verified · official developer and publisher sources",
+      "publicSummary": "Video-game development studio founded in 2009 and developer of Terrifier: The ARTcade Game.",
+      "publicRoute": "/nodes/relevo.html",
+      "editorialWebIds": [
+        "ewn_2026122700000005"
+      ]
+    },
+    {
+      "id": "con_2026122700000006",
+      "title": "The Coven Films",
+      "entryType": "Organization",
+      "status": "Verified · official platform credit for this game",
+      "publicSummary": "Credited as the licensor of Terrifier: The ARTcade Game in Nintendo's official product listing.",
+      "publicRoute": "/nodes/the-coven-films.html",
+      "editorialWebIds": [
+        "ewn_2026122700000006"
+      ]
+    },
+    {
+      "id": "image:terrifier-artcade-official-gallery",
+      "title": "Terrifier: The ARTcade Game — SelectaPlay Official Gallery",
+      "entryType": "Image Gallery",
+      "status": "Official publisher gallery · TPP editorial-use decision recorded · rights-holder permission pending",
+      "publicSummary": "Eight official SelectaPlay gallery assets catalogued in the Omega Image Vault and used as source material for TPP's game spotlight. Project-level credit is recorded; individual creator credits remain unverified.",
+      "publicRoute": "/stories/terrifier-the-artcade-game.html#image-gallery",
+      "editorialWebIds": [
+        "ewn_2026122700000001",
+        "ewn_2026122700000002",
+        "ewn_2026122700000003"
+      ]
+    },
+    {
+      "id": "con_2026122700000007",
+      "title": "Terrifier: The ARTcade Game — Art the Clown's Arcade Rampage",
+      "entryType": "Publication",
+      "status": "TPP editorial feature · 2026-12-27",
+      "publicSummary": "The Probably Project's editorial spotlight on the game's retro beat-'em-up premise, co-op features, official credits and collector's-edition presentation.",
+      "publicRoute": "/stories/terrifier-the-artcade-game.html",
+      "editorialWebIds": [
+        "ewn_2026122700000001"
       ]
     }
   ],

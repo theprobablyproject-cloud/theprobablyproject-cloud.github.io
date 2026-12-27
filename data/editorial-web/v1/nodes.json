@@ -2358,6 +2358,111 @@
         "https://orangemo.top/",
         "https://www.igdb.com/games/crystal-surge/presskit"
       ]
+    },
+    {
+      "id": "ewn_2026122700000001",
+      "name": "Terrifier: The ARTcade Game",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Games",
+      "canonicalUrl": "https://selecta-play.com/en/terrifier-the-artcade-game",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_af9734a9eff68375"
+      ],
+      "description": "Terrifier: The ARTcade Game is a 2D retro-inspired beat-'em-up based on the Terrifier horror-film franchise. Developed by Relevo and published by SelectaPlay, it released November 21, 2025 for PC, Nintendo Switch, PlayStation 5 and Xbox Series X|S.",
+      "descriptionSourceUrls": [
+        "https://selecta-play.com/en/terrifier-the-artcade-game",
+        "https://www.gamespress.com/en-US/Show-No-Mercy-as-Art-the-Clown-in-Terrifier-The-ARTcade-Game-Available"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000002",
+      "name": "Art the Clown",
+      "nodeType": "Person",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://fuzzonthelens.com/projects/terrifier/",
+      "identityNature": "Fictional",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_fa2b9010fa491d6a"
+      ],
+      "description": "Art the Clown is the central horror character of the Terrifier films, created by filmmaker Damien Leone. In Terrifier: The ARTcade Game, the publisher identifies Art as the principal playable character.",
+      "descriptionSourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://selecta-play.com/en/terrifier-the-artcade-game"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000003",
+      "name": "Terrifier",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://fuzzonthelens.com/projects/terrifier/",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Terrifier is a horror film franchise created by Damien Leone and centered on the character Art the Clown. Its licensed video-game adaptation, Terrifier: The ARTcade Game, translates the property into a retro-inspired beat-'em-up.",
+      "descriptionSourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/",
+        "https://selecta-play.com/en/terrifier-the-artcade-game"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000004",
+      "name": "SelectaPlay",
+      "nodeType": "Organization",
+      "primaryDomain": "Games",
+      "canonicalUrl": "https://selecta-play.com/en/content/4-about-us",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "SelectaPlay is the video-game publishing label of SelectaVisión. It works with studios to publish games in digital and physical formats; it published Terrifier: The ARTcade Game.",
+      "descriptionSourceUrls": [
+        "https://selecta-play.com/en/content/4-about-us",
+        "https://selecta-play.com/en/terrifier-the-artcade-game"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000005",
+      "name": "Relevo",
+      "nodeType": "Organization",
+      "primaryDomain": "Games",
+      "canonicalUrl": "https://www.relevovideogames.com/",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "Relevo is a video-game development studio whose official website says it has developed games for console, PC, mobile, arcade and vintage platforms since 2009. It developed Terrifier: The ARTcade Game.",
+      "descriptionSourceUrls": [
+        "https://www.relevovideogames.com/",
+        "https://selecta-play.com/en/terrifier-the-artcade-game"
+      ]
+    },
+    {
+      "id": "ewn_2026122700000006",
+      "name": "The Coven Films",
+      "nodeType": "Organization",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Terrifier-The-ARTcade-Game-2850318.html",
+      "identityNature": "Real-world / Historical",
+      "verificationStatus": "Verified",
+      "lastVerified": "2026-12-27",
+      "layerIds": [
+        "ewl_5e8711009e352663"
+      ],
+      "description": "The Coven Films is credited as the licensor of Terrifier: The ARTcade Game in Nintendo's official product listing. This node records that specific game-credit relationship and does not infer broader ownership or rights.",
+      "descriptionSourceUrls": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Terrifier-The-ARTcade-Game-2850318.html"
+      ]
     }
   ]
 }

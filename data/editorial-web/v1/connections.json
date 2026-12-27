@@ -2382,6 +2382,128 @@
         "https://store.steampowered.com/app/5490510/Crystal_Surge/",
         "https://www.igdb.com/games/crystal-surge/presskit"
       ]
+    },
+    {
+      "id": "ewc_2026122700000001",
+      "label": "Terrifier: The ARTcade Game — published by → SelectaPlay",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000001",
+      "to": "ewn_2026122700000004",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000001",
+        "ewe_2026122700000002"
+      ],
+      "sourceUrls": [
+        "https://selecta-play.com/en/terrifier-the-artcade-game",
+        "https://www.gamespress.com/en-US/Show-No-Mercy-as-Art-the-Clown-in-Terrifier-The-ARTcade-Game-Available"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000002",
+      "label": "Terrifier: The ARTcade Game — developed by → Relevo",
+      "relationshipType": "Developed by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000001",
+      "to": "ewn_2026122700000005",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000001",
+        "ewe_2026122700000002"
+      ],
+      "sourceUrls": [
+        "https://selecta-play.com/en/terrifier-the-artcade-game",
+        "https://www.gamespress.com/en-US/Show-No-Mercy-as-Art-the-Clown-in-Terrifier-The-ARTcade-Game-Available"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000003",
+      "label": "Terrifier: The ARTcade Game — licensed by → The Coven Films",
+      "relationshipType": "Licensed by",
+      "direction": "from_to",
+      "from": "ewn_2026122700000001",
+      "to": "ewn_2026122700000006",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000003"
+      ],
+      "sourceUrls": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Terrifier-The-ARTcade-Game-2850318.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000004",
+      "label": "Terrifier: The ARTcade Game — features → Art the Clown",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "from": "ewn_2026122700000001",
+      "to": "ewn_2026122700000002",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000001",
+        "ewe_2026122700000002"
+      ],
+      "sourceUrls": [
+        "https://selecta-play.com/en/terrifier-the-artcade-game",
+        "https://www.gamespress.com/en-US/Show-No-Mercy-as-Art-the-Clown-in-Terrifier-The-ARTcade-Game-Available"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000005",
+      "label": "Terrifier: The ARTcade Game — licensed adaptation of → Terrifier",
+      "relationshipType": "Adaptation of",
+      "direction": "from_to",
+      "from": "ewn_2026122700000001",
+      "to": "ewn_2026122700000003",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000001",
+        "ewe_2026122700000002"
+      ],
+      "sourceUrls": [
+        "https://selecta-play.com/en/terrifier-the-artcade-game",
+        "https://www.gamespress.com/en-US/Show-No-Mercy-as-Art-the-Clown-in-Terrifier-The-ARTcade-Game-Available"
+      ]
+    },
+    {
+      "id": "ewc_2026122700000006",
+      "label": "Terrifier — features → Art the Clown",
+      "relationshipType": "Features",
+      "direction": "from_to",
+      "from": "ewn_2026122700000003",
+      "to": "ewn_2026122700000002",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "evidenceIds": [
+        "ewe_2026122700000006"
+      ],
+      "sourceUrls": [
+        "https://fuzzonthelens.com/projects/terrifier/"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
