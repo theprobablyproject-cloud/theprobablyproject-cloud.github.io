@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.1.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "nodeType",
+          "primaryDomain",
+          "canonicalUrl",
+          "verificationStatus"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nodeType": {
+            "type": "string",
+            "minLength": 1
+          },
+          "primaryDomain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canonicalUrl": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "verificationStatus": {
+            "enum": [
+              "Verified",
+              "Partially Verified"
+            ]
+          },
+          "identityNature": {
+            "type": "string"
+          },
+          "lastVerified": {
+            "type": "string",
+            "format": "date"
+          },
+          "layerIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ewl_[a-f0-9]{16}$"
+            },
+            "uniqueItems": true
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          },
+          "descriptionSourceUrls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "uniqueItems": true
+          },
+          "appearance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "Documented",
+                  "Not documented",
+                  "Chronology linked"
+                ]
+              },
+              "summary": {
+                "type": "string",
+                "maxLength": 600
+              },
+              "scope": {
+                "type": "string",
+                "maxLength": 400
+              },
+              "sourceUrls": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                },
+                "uniqueItems": true
+              },
+              "readingOrderUrl": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              }
+            }
+          },
+          "relatedNodeIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+            },
+            "uniqueItems": true
+          },
+          "supersedes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+            },
+            "uniqueItems": true
+          },
+          "recordState": {
+            "const": "SUPERSEDED_CANDIDATE"
+          },
+          "supersededBy": {
+            "type": "string",
+            "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+          },
+          "supersededOn": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

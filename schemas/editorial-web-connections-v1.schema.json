@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "relationshipType",
+          "direction",
+          "from",
+          "to",
+          "verificationStatus",
+          "confidence",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ewc_(?:[a-f0-9]{16}|[0-9]{14}|omega[0-9]{14}|repair[0-9]{12})$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relationshipType": {
+            "type": "string",
+            "minLength": 1
+          },
+          "direction": {
+            "enum": [
+              "from_to",
+              "contextual_non_causal"
+            ]
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+          },
+          "verificationStatus": {
+            "const": "Verified"
+          },
+          "confidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "const": "Active"
+          },
+          "firstObserved": {
+            "type": "string",
+            "format": "date"
+          },
+          "lastVerified": {
+            "type": "string",
+            "format": "date"
+          },
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ewe_(?:[a-f0-9]{16}|[0-9]{14})$"
+            },
+            "uniqueItems": true
+          },
+          "sourceUrls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  }
+}
