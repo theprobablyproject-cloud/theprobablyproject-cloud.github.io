@@ -135,3 +135,52 @@ a:hover{color:#514078}
 .vault-artwork figcaption span:last-child{color:#D4AF37!important}
 .atlas-tools button:hover,.atlas-tools button:focus-visible{background:#34343D!important;color:#FFFFFF!important;border-color:#34343D!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Flight 7G — palette enforcement for legacy Editorial Web and Media Calendar styles. */
+:root{
+  color-scheme:light!important;
+  --omega-obsidian-charcoal:#101014!important;
+  --omega-investigator-parchment:#FFFFFF!important;
+  --omega-archive-tan:#34343D!important;
+  --omega-royal-purple:#514078!important;
+  --omega-lavender:#D4AF37!important;
+  --omega-gold:#D4AF37!important;
+  --omega-confirmation-green:#39FF88!important;
+  --obsidian:#101014!important;
+  --parchment:#FFFFFF!important;
+  --archive-tan:#34343D!important;
+  --omega-purple:#514078!important;
+  --investigation-red:#D4AF37!important;
+  --confirmation-green:#39FF88!important;
+  --muted:#34343D!important;
+  --bg:#FFFFFF!important;
+  --panel:#FFFFFF!important;
+  --ink:#101014!important;
+  --line:#34343D!important;
+  --cyan:#514078!important;
+  --gold:#D4AF37!important;
+}
+html body{background:#FFFFFF!important;color:#101014!important}
+html body a,html body .omega-nav a,html body .omega-breadcrumb a{color:#514078!important}
+html body a:hover{color:#514078!important;text-decoration-color:#D4AF37}
+html body h1,html body h2,html body h3,html body h4,html body strong{color:#101014!important}
+html body p,html body li,html body small,html body figcaption,html body .dek,html body .omega-dek,html body .omega-fact span{color:#34343D!important}
+html body .eyebrow,html body .omega-eyebrow,html body .node-eyebrow,html body .card-code,html body .content h3{color:#514078!important}
+html body .omega-brand,html body .top a,html body .top .wrap>a{color:#FFFFFF!important}
+html body .omega-brand small{color:#D4AF37!important}
+html body .omega-breadcrumb,html body .omega-fact strong,html body .fact small{color:#34343D!important}
+html body .omega-card,html body .side section,html body .node-card,html body .node-panel,html body .note,html body .omega-note{background:#FFFFFF!important;border-color:#34343D!important}
+html body .omega-card h2,html body .side h2,html body .content h2{color:#101014!important}
+html body .omega-card p,html body .omega-card li,html body .content p,html body .content li,html body .fact{color:#34343D!important}
+html body .omega-tag,html body .tag,html body .node-tag{background:rgba(81,64,120,.08)!important;border-color:rgba(81,64,120,.35)!important;color:#514078!important}
+html body .omega-note,html body .note{border-left-color:#D4AF37!important}
+html body .omega-topbar,html body .top{background:#101014!important;border-color:#34343D!important;color:#FFFFFF!important}
+html body .omega-footer,html body .footer{background:#101014!important;border-color:#34343D!important;color:#FFFFFF!important}
+html body .omega-footer p,html body .footer p,html body .omega-footer a,html body .footer a{color:#FFFFFF!important}
+html body .omega-footer a:hover,html body .footer a:hover,html body .top a:hover{color:#D4AF37!important}
+html body .release-subtype,html body .release-details p,html body .verification-status,html body .secondary-label{color:#34343D!important}
+html body .anniversary-number.secondary,html body .release-related{color:#514078!important}
+html body .calendar-tab.is-active{border-bottom-color:#514078!important;background:rgba(81,64,120,.10)!important}
+html body .calendar-controls,html body .anniversary-controls{border-color:#34343D!important;background:rgba(52,52,61,.06)!important}
+html body .release-card{border-color:#34343D!important;background:#FFFFFF!important;color:#101014!important}
