@@ -2074,7 +2074,7 @@
       },
       "recordType": "Image",
       "title": "Denys Cowan — portrait by Gage Skidmore",
-      "summary": "Portrait of comic-book artist Denys Cowan by photographer Gage Skidmore. The image is linked to The Probably Project’s Denys Cowan feature, which is scheduled for an image update. Photographer credit: Gage Skidmore.",
+      "summary": "Portrait of comic-book artist Denys Cowan by photographer Gage Skidmore. The identified photograph is included with the photographer’s affirmative permission, with credit retained. The related TPP feature is currently a text-only reconstructed edition; the image update is pending.",
       "canonicalRoute": "/image-vault.html#gage-denys-cowan",
       "subjectIds": [
         "ewn_cb20261214000007"
@@ -2091,7 +2091,7 @@
         "Publicity & Press",
         "Editorial coverage forthcoming"
       ],
-      "publicationStatus": "Public Image Vault entry — article coverage forthcoming / update pending",
+      "publicationStatus": "Public Image Vault entry — text-only feature published; image update pending",
       "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecord": "OMEGA IMAGE VAULT — CLEARED ASSETS master catalog",
@@ -2123,7 +2123,7 @@
         "Comics Creator",
         "Milestone Media"
       ],
-      "publicationStatus": "Public Editorial Web record",
+      "publicationStatus": "Public Registry record — creator detail page is published and directly accessible, with search indexing intentionally disabled",
       "publicEligibility": "approved-public-index",
       "provenance": {
         "canonicalUrl": "https://www.denyscowanart.com/about/",
