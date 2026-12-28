@@ -68,7 +68,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^constellation:con_(?:[a-f0-9]{16}|[0-9]{14}|omega[0-9]{14})$"
+            "pattern": "^(?:constellation:con_(?:[a-f0-9]{16}|[0-9]{14}|omega[0-9]{14})|node:ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})|(?:explore|story|image):[a-z0-9][a-z0-9:._-]*)$"
           },
           "source": {
             "type": "object",
