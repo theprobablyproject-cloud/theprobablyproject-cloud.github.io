@@ -49,3 +49,6 @@ main{min-height:65vh}.breadcrumbs{padding:1.1rem var(--gutter) 0;max-width:var(-
   .global-search{grid-column:1/-1;grid-row:3;width:100%}
   .global-search input{flex:1;width:auto}
 }
+
+/* Flight 001: the Home hero has one content column; avoid an empty desktop grid track. */
+body[data-page="home"] .hero{grid-template-columns:minmax(0,1fr)}
