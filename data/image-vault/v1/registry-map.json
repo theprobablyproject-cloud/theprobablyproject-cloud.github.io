@@ -4,12 +4,18 @@
   "repositoryScope": "mirror",
   "sourceOfTruth": {
     "assetPresentation": "image-vault.html",
-    "identityRightsAndProvenance": "data/constellation/v1/catalogue.json"
+    "registryIdentityAndPublicProjection": "data/constellation/v1/catalogue.json",
+    "rightsAndPermissionEvidence": [
+      "Registry provenance fields and their cited source records",
+      "Underlying rights, permission and access-control evidence remains in its existing source-of-record location; it is not copied into this mirror manifest"
+    ]
   },
   "rules": [
     "registryRecordId is an existing Constellation Registry ID; no new asset or Registry IDs are minted.",
     "assetLocator values point to existing image URLs; no binary asset is copied or modified.",
-    "Rights, permission, credit and provenance decisions remain exclusively in the referenced Registry record and existing source evidence.",
+    "This file is a navigation crosswalk only. It does not duplicate, supersede or grant rights, permission, credit, public-use status or delivery access.",
+    "Registry publicEligibility is not proof that a Cloudinary asset's delivery access is public; existing access-control restrictions remain authoritative.",
+    "Rights and permission decisions remain in the existing Registry provenance and source evidence. This crosswalk contains references only.",
     "This crosswalk includes only existing Image and Image Gallery Registry records. It does not imply that unregistered Vault cards are rights-cleared or Registry-indexed.",
     "Repository inventories are independent; no automatic synchronization is implied."
   ],
