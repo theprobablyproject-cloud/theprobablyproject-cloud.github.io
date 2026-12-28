@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "Registry-to-Image-Vault crosswalk for records already present in this repository.",
+  "repositoryScope": "mirror",
+  "sourceOfTruth": {
+    "assetPresentation": "image-vault.html",
+    "identityRightsAndProvenance": "data/constellation/v1/catalogue.json"
+  },
+  "rules": [
+    "registryRecordId is an existing Constellation Registry ID; no new asset or Registry IDs are minted.",
+    "assetLocator values point to existing image URLs; no binary asset is copied or modified.",
+    "Rights, permission, credit and provenance decisions remain exclusively in the referenced Registry record and existing source evidence.",
+    "This crosswalk includes only existing Image and Image Gallery Registry records. It does not imply that unregistered Vault cards are rights-cleared or Registry-indexed.",
+    "Repository inventories are independent; no automatic synchronization is implied."
+  ],
+  "entries": [
+    {
+      "registryRecordId": "explore:original-artwork:raven-library",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797459572/omega-noir-raven-library-01.png",
+      "vaultAnchor": "explore:original-artwork:raven-library",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:original-artwork:starforge-bridge",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797459575/omega-noir-starforge-bridge-01.png",
+      "vaultAnchor": "explore:original-artwork:starforge-bridge",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:original-artwork:moonlit-observatory",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797459596/omega-noir-moonlit-observatory-01.png",
+      "vaultAnchor": "explore:original-artwork:moonlit-observatory",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:original-artwork:hall-of-unwritten-worlds",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797460274/omega-noir/omega-noir/hall-of-unwritten-worlds.png",
+      "vaultAnchor": "explore:original-artwork:hall-of-unwritten-worlds",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:original-artwork:world-tree-nine-realms",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797460277/omega-noir/omega-noir/world-tree-nine-realms.png",
+      "vaultAnchor": "explore:original-artwork:world-tree-nine-realms",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:original-artwork:obsidian-tide-clock",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797460281/omega-noir/omega-noir/obsidian-tide-clock.png",
+      "vaultAnchor": "explore:original-artwork:obsidian-tide-clock",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:character-artwork:cassandra-cain-calligraphic-movement",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797378322/omega/editorial-web/cassandra-cain/cassandra-cain-batgirl-orphan-calligraphic-movement-2026-12-15-v02.png",
+      "vaultAnchor": "explore:character-artwork:cassandra-cain-calligraphic-movement",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:character-artwork:jason-todd-red-hood-rebuilt-from-the-ruins",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797373748/jason-todd-red-hood-rebuilt-from-the-ruins-2026-12-15-v01.png",
+      "vaultAnchor": "explore:character-artwork:jason-todd-red-hood-rebuilt-from-the-ruins",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:character-artwork:tim-drake-robin-iii-deductive-pathways",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797375044/tim-drake-robin-iii-deductive-pathways-2026-12-15-v01.png",
+      "vaultAnchor": "explore:character-artwork:tim-drake-robin-iii-deductive-pathways",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:research-artwork:constellation-registry-anglo-saxon-celestial-atlas",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/c_limit,w_1920/f_auto/q_auto/v1797460378/the-probably-project/constellation-registry/omega-noir-constellation-registry-anglo-saxon.png?v=github-pages-refresh-2",
+      "vaultAnchor": "explore:research-artwork:constellation-registry-anglo-saxon-celestial-atlas",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:character-artwork:eric-july-independent-signal",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797450584/eric-july-independent-signal-2026-12-15-v01.png",
+      "vaultAnchor": "explore:character-artwork:eric-july-independent-signal",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "explore:character-artwork:gustavo-rocque-control-room",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797450662/gustavo-rocque-control-room-2026-12-15-v01.png",
+      "vaultAnchor": "explore:character-artwork:gustavo-rocque-control-room",
+      "matchBasis": "exact-title-and-existing-image-url"
+    },
+    {
+      "registryRecordId": "image:skg-approved-replacement-portrait",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623516/probably-project/image-vault/publicity-press/skg-approved-replacement-portrait.jpg",
+      "vaultAnchor": "skg-approved-replacement-portrait",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:skg-approved-graphic-01",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623519/probably-project/image-vault/publicity-press/skg-approved-graphic-01.jpg",
+      "vaultAnchor": "skg-approved-graphic-01",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:skg-approved-graphic-02",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623523/probably-project/image-vault/publicity-press/skg-approved-graphic-02.jpg",
+      "vaultAnchor": "skg-approved-graphic-02",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:skg-approved-graphic-03",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623527/probably-project/image-vault/publicity-press/skg-approved-graphic-03.png",
+      "vaultAnchor": "skg-approved-graphic-03",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:skg-approved-graphic-04",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623530/probably-project/image-vault/publicity-press/skg-approved-graphic-04.jpg",
+      "vaultAnchor": "skg-approved-graphic-04",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:skg-approved-graphic-05",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623534/probably-project/image-vault/publicity-press/skg-approved-graphic-05.jpg",
+      "vaultAnchor": "skg-approved-graphic-05",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:gage-denys-cowan",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1796623538/probably-project/image-vault/publicity-press/gage-skidmore-denys-cowan-portrait.jpg",
+      "vaultAnchor": "gage-denys-cowan",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-cover",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808584/legendary-witch-oppressed-princess-vol-1-cover.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-cover",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-interior-01",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808596/legendary-witch-oppressed-princess-vol-1-interior-01-27-siita04-cd7082.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-interior-01",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-interior-02",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808599/legendary-witch-oppressed-princess-vol-1-interior-02-28sa-siita04-cd7082.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-interior-02",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-interior-03",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808604/legendary-witch-oppressed-princess-vol-1-interior-03-24sa-siita05-cd7082.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-interior-03",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-interior-04",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808608/legendary-witch-oppressed-princess-vol-1-interior-04-19sa-siita01-cd7148.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-interior-04",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-interior-05",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808612/legendary-witch-oppressed-princess-vol-1-interior-05-37sa-siita01-cd7148.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-interior-05",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-vol-1-interior-06",
+      "locatorType": "image-url",
+      "assetLocator": "https://res.cloudinary.com/c0ovhqie/image/upload/v1797808615/legendary-witch-oppressed-princess-vol-1-interior-06-07sa-siita05-cd7082.jpg",
+      "vaultAnchor": "legendary-witch-vol-1-interior-06",
+      "matchBasis": "existing-canonical-fragment"
+    },
+    {
+      "registryRecordId": "image:legendary-witch-volume-1-gallery",
+      "locatorType": "gallery-anchor",
+      "vaultAnchor": "legendary-witch-volume-1-gallery",
+      "matchBasis": "existing-canonical-fragment"
+    }
+  ]
+}
