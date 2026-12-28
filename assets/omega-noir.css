@@ -192,3 +192,17 @@ html body .omega-note,html body .note{border-left-color:var(--omega-gold)!import
 html body .calendar-tab.is-active{border-bottom-color:var(--omega-purple)!important;background:rgba(88,68,119,.1)!important}
 html body .calendar-controls,html body .anniversary-controls{border-color:var(--border)!important;background:rgba(23,21,29,.035)!important}
 @media(prefers-reduced-motion:reduce){html body .path-card{transition:none}html body .path-card:hover{transform:none}}
+
+
+/* Flight 7: context-aware contrast corrections; semantic status hues remain distinct. */
+html body .site-header .wordmark-sub,
+html body .page-hero .page-deck,
+html body .hero .hero-copy,
+html body .site-footer .footer-top p,
+html body .site-footer .footer-bottom,
+html body .browse-panel p{color:var(--muted-on-dark)!important}
+html body .hero .status-line,
+html body .page-hero .status-line,
+html body .browse-panel .status-line,
+html body .site-footer .status-line{color:var(--omega-confirmation-green-on-dark)!important}
+html body .hero-note .status-line{color:var(--omega-confirmation-green-on-dark)!important}
