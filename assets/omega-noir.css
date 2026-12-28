@@ -16,16 +16,16 @@ main{min-height:65vh}.breadcrumbs{padding:1.1rem var(--gutter) 0;max-width:var(-
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* Shared readability pass: warm, high-contrast editorial palette. */
-:root{--omega-obsidian-charcoal:#19161f;--omega-investigator-parchment:#FFFFFF;--omega-archive-tan:#34343D;--omega-royal-purple:#514078;--omega-lavender:#D4AF37}
+:root{--omega-obsidian-charcoal:#101014;--omega-investigator-parchment:#FFFFFF;--omega-archive-tan:#34343D;--omega-royal-purple:#514078;--omega-lavender:#D4AF37}
 .page-deck,.hero-copy,.browse-panel p,.footer-top p,.footer-bottom,.wordmark-sub{color:#d5c6ae}
 .page-hero .page-deck,.hero .hero-copy{color:#d5c6ae}
 .breadcrumbs a,.text-link,.result-kind,.record-related a{color:#514078}
 .site-header a:hover,.site-footer a:hover,.hero a:hover,.page-hero a:hover,.browse-panel a:hover{color:#D4AF37}
 .path-card,.result-card,.record-meta span,.record-section,.article-meta,.facet-list button{border-color:#93836c}
-.path-card p,.result-card p,.record-section p,.article-body p{color:#19161f}
+.path-card p,.result-card p,.record-section p,.article-body p{color:#101014}
 .button,.pathfinder-form button{background:#514078;border-color:#514078;color:#fff5e5}
 .button-secondary{background:transparent;color:#FFFFFF;border-color:#34343D}
-.button:hover,.pathfinder-form button:hover{background:#D4AF37;color:#19161f;border-color:#D4AF37}
+.button:hover,.pathfinder-form button:hover{background:#D4AF37;color:#101014;border-color:#D4AF37}
 
 
 /* Flight 001: consistent primary navigation and accessible global search. */
