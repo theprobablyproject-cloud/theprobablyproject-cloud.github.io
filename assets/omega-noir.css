@@ -52,3 +52,86 @@ main{min-height:65vh}.breadcrumbs{padding:1.1rem var(--gutter) 0;max-width:var(-
 
 /* Flight 001: the Home hero has one content column; avoid an empty desktop grid track. */
 body[data-page="home"] .hero{grid-template-columns:minmax(0,1fr)}
+
+
+/* Flight 007 — approved TPP palette: ivory, obsidian, champagne gold, charcoal, royal purple and laser green. */
+:root{
+  color-scheme:light;
+  --omega-obsidian-charcoal:#101014;
+  --omega-investigator-parchment:#FFFFFF;
+  --omega-archive-tan:#34343D;
+  --omega-royal-purple:#514078;
+  --omega-investigation-red:#D4AF37;
+  --omega-confirmation-green:#39FF88;
+  --omega-lavender:#D4AF37;
+  --obsidian:#101014;
+  --parchment:#FFFFFF;
+  --archive-tan:#34343D;
+  --omega-purple:#514078;
+  --investigation-red:#D4AF37;
+  --confirmation-green:#39FF88;
+  --omega-gold:#D4AF37;
+  --muted:#34343D;
+  --line:rgba(52,52,61,.24);
+  --line-light:rgba(255,255,255,.22);
+}
+body{background:#FFFFFF;color:#101014}
+a:hover{color:#514078}
+:focus-visible{outline:3px solid #514078;outline-offset:3px}
+.site-header,.hero,.page-hero,.site-footer{background:#101014;color:#FFFFFF}
+.site-header{border-bottom-color:rgba(255,255,255,.22)}
+.site-header .wordmark-sub{color:#FFFFFF}
+.primary-nav a,.footer-top nav a{color:#FFFFFF}
+.primary-nav a:hover,.primary-nav a[aria-current=page]{color:#D4AF37;border-color:#D4AF37}
+.site-header a:hover,.site-footer a:hover,.hero a:hover,.page-hero a:hover,.browse-panel a:hover{color:#D4AF37}
+.site-header :focus-visible,.site-footer :focus-visible,.hero :focus-visible,.page-hero :focus-visible,.browse-panel :focus-visible{outline-color:#D4AF37}
+.menu-toggle{color:#FFFFFF;border-color:#D4AF37}
+.button,.pathfinder-form button,.global-search button{background:#514078;border-color:#514078;color:#FFFFFF}
+.button:hover,.pathfinder-form button:hover,.global-search button:hover{background:#D4AF37;border-color:#D4AF37;color:#101014}
+.button-secondary{background:transparent;color:#FFFFFF;border-color:#D4AF37}
+.button-secondary:hover{background:#D4AF37;color:#101014;border-color:#D4AF37}
+.search-mark{color:#D4AF37}
+.global-search input{background:#FFFFFF;color:#101014;border-color:#34343D}
+.global-search input::placeholder,.pathfinder-form input::placeholder{color:#34343D;opacity:1}
+.breadcrumbs ol{color:#34343D}
+.breadcrumbs li+li:before{color:#34343D}
+.breadcrumbs a,.text-link,.result-kind,.record-related a{color:#514078}
+.page-hero .eyebrow,.hero .eyebrow,.browse-panel .eyebrow{color:#D4AF37}
+.page-hero .page-deck,.hero .hero-copy,.browse-panel p,.site-footer .footer-top p,.site-footer .footer-bottom{color:#FFFFFF}
+.hero h1 em{color:#D4AF37}
+.hero-note{border-color:#34343D}
+.hero-note .status-line{color:#39FF88}
+.hero-note .meta-label,.page-hero .meta-label,.browse-panel .meta-label{color:#D4AF37}
+.hero-note p{color:#FFFFFF}
+.section-heading{border-color:rgba(52,52,61,.35)}
+.section-heading p,.card-code,.meta-label{color:#34343D}
+.path-card,.result-card{background:#FFFFFF;border-color:#34343D}
+.path-card p,.result-card p,.record-section p,.article-body p,.empty-state p:not(.eyebrow){color:#101014}
+.path-card .text-link,.text-link{color:#514078}
+.empty-state{border-color:#34343D;color:#101014}
+.status-line{color:#514078}
+.status-alert{background:#34343D;color:#D4AF37}
+.browse-panel{background:#34343D;color:#FFFFFF}
+.browse-panel h2{color:#FFFFFF}
+.pathfinder-form input,.facet-list button{background:#FFFFFF;color:#101014;border-color:#34343D}
+.facet-list button[aria-pressed=true]{background:#34343D;color:#FFFFFF;border-color:#34343D}
+.source-health{border-left-color:#D4AF37;background:rgba(212,175,55,.14);color:#101014}
+.result-card h2,.record-section h2{color:#101014}
+.record-meta span,.record-section,.article-meta{border-color:#34343D}
+.article-meta{color:#34343D}
+.site-footer{color:#FFFFFF}
+.site-footer .footer-note{color:#D4AF37}
+.footer-bottom{border-top-color:rgba(255,255,255,.22)}
+.vault-announcement,.vault-card,.vault-gallery-card{background:#FFFFFF;color:#101014}
+.vault-gallery-meta,.vault-provenance,.vault-use-links{color:#34343D!important}
+.vault-lightbox-thumbnails button{border-color:#34343D!important;background:#101014!important}
+.vault-lightbox-attribution{color:#FFFFFF!important}
+.vault-gallery-open{background:#101014!important;color:#FFFFFF!important}
+.vault-lightbox{background:#101014!important;color:#FFFFFF!important}
+.vault-lightbox::backdrop{background:rgba(16,16,20,.9)}
+.vault-lightbox p{color:#FFFFFF!important}
+.vault-artwork{background:#101014!important;border-color:rgba(52,52,61,.55)!important}
+.vault-artwork figcaption{color:#FFFFFF!important}
+.vault-artwork figcaption span:last-child{color:#D4AF37!important}
+.atlas-tools button:hover,.atlas-tools button:focus-visible{background:#34343D!important;color:#FFFFFF!important;border-color:#34343D!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
