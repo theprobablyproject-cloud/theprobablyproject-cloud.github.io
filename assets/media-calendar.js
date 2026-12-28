@@ -20,7 +20,7 @@ if(q&&out){
   if(releaseLoading)return;
   releaseLoading=true;status.textContent="Loading releases for your selected view…";
   Promise.all(["01","02","03","04","05"].map(n=>fetch("/data/media-calendar/v1/releases-"+n+".json").then(r=>{if(!r.ok)throw Error("Release data unavailable");return r.json()})))
-   .then(parts=>{records=parts.flatMap(p=>p.records||[]);releaseLoaded=true;$("#release-total").textContent=records.length;renderReleases()})
+   .then(parts=>{records=parts.flatMap(p=>p.records||[]);releaseLoaded=true;$("#release-total").textContent=records.length;if(releaseRequested)renderReleases()})
    .catch(()=>{status.textContent="Release records could not be loaded.";empty.hidden=false})
    .finally(()=>{releaseLoading=false});
  };
@@ -54,7 +54,7 @@ if(q&&out){
    out.append(card);
   });
  }
- function moveRelease(n){const d=parseDate(dt.value||today);if(v.value==="day")d.setDate(d.getDate()+n);else if(v.value==="week")d.setDate(d.getDate()+7*n);else if(v.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);dt.value=localKey(d);renderReleases()}
+ function moveRelease(n){const d=parseDate(dt.value||today);if(v.value==="day")d.setDate(d.getDate()+n);else if(v.value==="week")d.setDate(d.getDate()+7*n);else if(v.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);dt.value=localKey(d)}
  $("#calendar-prev")?.addEventListener("click",()=>{moveRelease(-1);requestReleases()});
  $("#calendar-next")?.addEventListener("click",()=>{moveRelease(1);requestReleases()});
  $("#calendar-today")?.addEventListener("click",()=>{dt.value=today;requestReleases()});
@@ -75,7 +75,7 @@ if(aq&&aout&&ad){
   if(anniversaryLoading)return;
   anniversaryLoading=true;astatus.textContent="Loading milestones for your selected view…";
   fetch("/data/media-calendar/v1/anniversaries.json").then(r=>{if(!r.ok)throw Error("Anniversary data unavailable");return r.json()})
-   .then(data=>{anniversaryRecords=(data.records||[]).filter(publicEligible);anniversaryLoaded=true;renderAnniversaries()})
+   .then(data=>{anniversaryRecords=(data.records||[]).filter(publicEligible);anniversaryLoaded=true;if(anniversaryRequested)renderAnniversaries()})
    .catch(()=>{astatus.textContent="Anniversary records could not be loaded.";aempty.hidden=false})
    .finally(()=>{anniversaryLoading=false});
  };
@@ -135,7 +135,7 @@ if(aq&&aout&&ad){
   if(!list.length&&anniversaryRecords.length){aempty.querySelector("h3").textContent="No matching anniversaries";aempty.querySelector("p").textContent=av.value==="year"?"No verified milestones match this year and filter combination.":"No exact-date milestones match this date range. Year-only records appear only in the year view."}
   else if(!anniversaryRecords.length){aempty.querySelector("h3").textContent="No verified anniversary entries yet";aempty.querySelector("p").textContent="Historical entries will appear only after their original milestone date, date type, territory and supporting evidence meet the publication standard. Year-only records stay in the year view; no month or day is invented."}
  }
- function moveAnniversary(n){const d=parseDate(ad.value||"2027-01-01");if(av.value==="day")d.setDate(d.getDate()+n);else if(av.value==="week")d.setDate(d.getDate()+7*n);else if(av.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);ad.value=localKey(d);renderAnniversaries()}
+ function moveAnniversary(n){const d=parseDate(ad.value||"2027-01-01");if(av.value==="day")d.setDate(d.getDate()+n);else if(av.value==="week")d.setDate(d.getDate()+7*n);else if(av.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);ad.value=localKey(d)}
  $("#anniversary-prev")?.addEventListener("click",()=>{moveAnniversary(-1);requestAnniversaries()});
  $("#anniversary-next")?.addEventListener("click",()=>{moveAnniversary(1);requestAnniversaries()});
  $("#anniversary-today")?.addEventListener("click",()=>{ad.value=today;requestAnniversaries()});
