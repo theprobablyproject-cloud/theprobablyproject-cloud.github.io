@@ -2541,6 +2541,414 @@
         "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
         "https://www.bbfc.co.uk/release/werwulf-q29sbgvjdglvbjpwwc0xmte4mdy5"
       ]
+    },
+    {
+      "id": "ewn_2026122800000001",
+      "name": "Marvel Cinematic Universe",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "verificationStatus": "Verified",
+      "identityNature": "Shared live-action film and television continuity",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The shared live-action film and television continuity produced by Marvel Studios. Kevin Feige described the announced 2028 films as a post-Secret Wars slate that would simplify toward a singular universe. This hub links only projects whose MCU placement is supported by official announcements.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+        "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/",
+        "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000004",
+        "ewn_2026122800000007",
+        "ewn_2026122800000013",
+        "ewn_2026122800000014",
+        "ewn_2026122800000015"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000002",
+      "name": "Spider-Verse film series",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse/",
+      "verificationStatus": "Verified",
+      "identityNature": "Sony Pictures Animation Marvel-based animated feature series",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Sony Pictures Animation's animated Spider-Verse feature-film series centered on Miles Morales and alternate Spider-people. Spider-Man: Beyond the Spider-Verse is the next announced feature. This is a Sony-produced Marvel adaptation, not a Marvel Cinematic Universe film.",
+      "descriptionSourceUrls": [
+        "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse/"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000008"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000003",
+      "name": "Your Friendly Neighborhood Spider-Man",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+      "verificationStatus": "Verified",
+      "identityNature": "Marvel Animation television series",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Animation's animated series presenting a distinct interpretation of Peter Parker's early superhero career. Season 2 is scheduled to arrive on Disney+ in January 2027; no MCU crossover or shared-continuity relationship is asserted here.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000009"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000004",
+      "name": "Daredevil: Born Again",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Marvel Television live-action MCU series",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Television's live-action series centered on Daredevil, part of the Marvel Cinematic Universe. Marvel announced Season 3 as the show's final season, scheduled for Disney+ in 2027.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000001",
+        "ewn_2026122800000010"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000005",
+      "name": "X-Men '97",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+      "verificationStatus": "Verified",
+      "identityNature": "Marvel Animation legacy animated series",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Animation's continuation of the X-Men: The Animated Series legacy continuity. Seasons 3 and 4 are confirmed; Season 3 is expected in 2027, while Season 4 is in production without an announced release year. This is distinct from the upcoming live-action X-Men film.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+        "https://www.gamesradar.com/entertainment/marvel-movies/marvel-tv-head-confirms-x-men-97-season-3-is-complete-and-season-4-is-officially-in-development-with-scripts-already-underway/"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000011",
+        "ewn_2026122800000019"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000006",
+      "name": "Marvel Zombies",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Marvel Animation alternate-universe animated series and specials",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Animation's animated zombie-apocalypse branch, which returns through three announced two-part special events for Halloween 2027, 2028, and 2029. The specials are tracked as separate works and are not treated as separate seasons.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000012",
+        "ewn_2026122800000017",
+        "ewn_2026122800000018"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000007",
+      "name": "Avengers: Secret Wars",
+      "nodeType": "Film",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.marvel.com/movies/avengers-secret-wars",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced Marvel Studios theatrical feature",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Studios' Avengers feature scheduled for theatrical release in December 2027. Disney+ lists the film in the MCU's Phase Six sequence; Kevin Feige has described it as the culmination of the Multiverse Saga and the launchpad for the studio's announced 2028 post-Secret Wars slate.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231",
+        "https://www.marvel.com/movies/avengers-secret-wars"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000001",
+        "ewn_2026122800000013",
+        "ewn_2026122800000014",
+        "ewn_2026122800000015"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000008",
+      "name": "Spider-Man: Beyond the Spider-Verse",
+      "nodeType": "Film",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse/",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced Sony Pictures Animation Marvel-based theatrical feature",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The next Sony Pictures Animation Spider-Verse feature, following Miles Morales. The studio lists the theatrical release date as June 18, 2027. It is a Marvel-character adaptation produced by Sony Pictures Animation, not an MCU film.",
+      "descriptionSourceUrls": [
+        "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse/"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000002"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000009",
+      "name": "Your Friendly Neighborhood Spider-Man — Season 2",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced animated television season",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The second season of Marvel Animation's Your Friendly Neighborhood Spider-Man. Disney+ lists the season as coming January 13, 2027. The series is maintained as its own animated interpretation rather than being merged with the MCU or Sony's Spider-Verse film continuity.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000003"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000010",
+      "name": "Daredevil: Born Again — Season 3",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced live-action television season",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The third and final season of Marvel Television's Daredevil: Born Again. Disney announced the season for 2027. The series is part of the Marvel Cinematic Universe; no exact premiere date has been announced.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000004",
+        "ewn_2026122800000001"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000011",
+      "name": "X-Men '97 — Season 3",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced animated television season",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The third season of Marvel Animation's X-Men '97. Marvel Television head Brad Winderbaum said the season was complete and ready for Disney+ in 2027. No exact premiere date has been announced. It continues the legacy animated X-Men continuity.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+        "https://www.gamesradar.com/entertainment/marvel-movies/marvel-tv-head-confirms-x-men-97-season-3-is-complete-and-season-4-is-officially-in-development-with-scripts-already-underway/"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000005"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000012",
+      "name": "Marvel Zombies: The Winter Soldier",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced animated two-part special event",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The first of three announced Marvel Zombies two-part special events. Marvel Television and Marvel Animation announced it for Halloween 2027 on Disney+. It is a special event in the Marvel Zombies animated branch, not a separately announced season.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000006"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000013",
+      "name": "Untitled X-Men film (2028)",
+      "nodeType": "Film",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced Marvel Studios theatrical feature; final title unannounced",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Studios' new X-Men theatrical film, officially described by Disney as untitled. The Walt Disney Company lists its theatrical release for May 5, 2028. Kevin Feige has positioned the X-Men film within the studio's post-Secret Wars slate.",
+      "descriptionSourceUrls": [
+        "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000001",
+        "ewn_2026122800000007"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000014",
+      "name": "Ghost Rider (2028 film)",
+      "nodeType": "Film",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced Marvel Studios theatrical feature",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "Marvel Studios announced a new Ghost Rider theatrical film for 2028. Disney's official San Diego Comic-Con recap confirms the film and year; Entertainment Weekly's November 2026 coverage lists July 28, 2028 as the scheduled date. The node records only project-level facts.",
+      "descriptionSourceUrls": [
+        "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000001",
+        "ewn_2026122800000007"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000015",
+      "name": "Black Panther 3 (working title)",
+      "nodeType": "Film",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced Marvel Studios theatrical feature; final title unannounced",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The third Black Panther theatrical film from Marvel Studios. Disney confirmed a theatrical release date of December 15, 2028. Black Panther 3 is used as a working title here; the final film title has not been announced.",
+      "descriptionSourceUrls": [
+        "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000001",
+        "ewn_2026122800000007"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000016",
+      "name": "Zodiac",
+      "nodeType": "Series / Franchise",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced Marvel Television live-action series",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "A new live-action spy-thriller series announced by Marvel Television for Disney+ in 2028, with production planned to begin in 2027. Marvel has not publicly established its precise story or MCU continuity placement; this node deliberately leaves that connection open.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+        "https://abcnews.com/culture/story/marvel-tv-series-zodiac-sets-2028-disney-release/?id=137144999"
+      ],
+      "relatedNodeIds": []
+    },
+    {
+      "id": "ewn_2026122800000017",
+      "name": "Marvel Zombies: The Fist of Khonshu",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced animated two-part special event",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The second of three announced Marvel Zombies two-part special events. Marvel Television and Marvel Animation announced it for Halloween 2028 on Disney+. The title references the Khonshu mythology but no additional story details are confirmed in the cited announcement.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000006"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000018",
+      "name": "Marvel Zombies: The Last Guardian",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Announced animated two-part special event",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The third of three announced Marvel Zombies two-part special events. Marvel Television and Marvel Animation announced it for Halloween 2029 on Disney+. The announcement does not identify the story's full cast or plot.",
+      "descriptionSourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000006"
+      ]
+    },
+    {
+      "id": "ewn_2026122800000019",
+      "name": "X-Men '97 — Season 4",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Film & Television",
+      "canonicalUrl": "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+      "verificationStatus": "Verified",
+      "identityNature": "Confirmed animated television season in development; release window unannounced",
+      "lastVerified": "2026-12-28",
+      "layerIds": [
+        "ewl_e071d7b8ab26f729"
+      ],
+      "description": "The fourth season of Marvel Animation's X-Men '97 is confirmed in development, with industry reporting that production is underway and scripts are being worked on. No release year or date has been announced; it is tracked as an undated confirmed project, not assigned to 2028 or 2029.",
+      "descriptionSourceUrls": [
+        "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+        "https://www.gamesradar.com/entertainment/marvel-movies/marvel-tv-head-confirms-x-men-97-season-3-is-complete-and-season-4-is-officially-in-development-with-scripts-already-underway/"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122800000005"
+      ]
     }
   ]
 }

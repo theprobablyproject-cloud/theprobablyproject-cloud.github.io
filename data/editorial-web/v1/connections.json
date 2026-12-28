@@ -2614,6 +2614,322 @@
         "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
         "https://www.focusfeatures.com/werwulf"
       ]
+    },
+    {
+      "id": "ewc_2026122800000001",
+      "from": "ewn_2026122800000001",
+      "to": "ewn_2026122800000007",
+      "label": "Marvel Cinematic Universe — includes → Avengers: Secret Wars",
+      "relationshipType": "Part of franchise",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000001"
+      ],
+      "sourceUrls": [
+        "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000002",
+      "from": "ewn_2026122800000001",
+      "to": "ewn_2026122800000004",
+      "label": "Marvel Cinematic Universe — includes → Daredevil: Born Again",
+      "relationshipType": "Part of MCU",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000004"
+      ],
+      "sourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000003",
+      "from": "ewn_2026122800000004",
+      "to": "ewn_2026122800000010",
+      "label": "Daredevil: Born Again — has season → Season 3",
+      "relationshipType": "Season of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000004"
+      ],
+      "sourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000004",
+      "from": "ewn_2026122800000002",
+      "to": "ewn_2026122800000008",
+      "label": "Spider-Verse film series — next installment → Beyond the Spider-Verse",
+      "relationshipType": "Installment in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000002"
+      ],
+      "sourceUrls": [
+        "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse/"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000005",
+      "from": "ewn_2026122800000003",
+      "to": "ewn_2026122800000009",
+      "label": "Your Friendly Neighborhood Spider-Man — has season → Season 2",
+      "relationshipType": "Season of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000003",
+        "ewe_2026122800000004"
+      ],
+      "sourceUrls": [
+        "https://www.disneyplus.com/browse/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7",
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000006",
+      "from": "ewn_2026122800000005",
+      "to": "ewn_2026122800000011",
+      "label": "X-Men '97 — has season → Season 3",
+      "relationshipType": "Season of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000005",
+        "ewe_2026122800000006"
+      ],
+      "sourceUrls": [
+        "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+        "https://www.gamesradar.com/entertainment/marvel-movies/marvel-tv-head-confirms-x-men-97-season-3-is-complete-and-season-4-is-officially-in-development-with-scripts-already-underway/"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000007",
+      "from": "ewn_2026122800000005",
+      "to": "ewn_2026122800000019",
+      "label": "X-Men '97 — has season → Season 4",
+      "relationshipType": "Season of",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000005",
+        "ewe_2026122800000006"
+      ],
+      "sourceUrls": [
+        "https://www.disneyplus.com/explore/articles/san-diego-comic-con-2026-announcements",
+        "https://www.gamesradar.com/entertainment/marvel-movies/marvel-tv-head-confirms-x-men-97-season-3-is-complete-and-season-4-is-officially-in-development-with-scripts-already-underway/"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000008",
+      "from": "ewn_2026122800000006",
+      "to": "ewn_2026122800000012",
+      "label": "Marvel Zombies — special event → The Winter Soldier",
+      "relationshipType": "Special event in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000004"
+      ],
+      "sourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000009",
+      "from": "ewn_2026122800000006",
+      "to": "ewn_2026122800000017",
+      "label": "Marvel Zombies — special event → The Fist of Khonshu",
+      "relationshipType": "Special event in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000004"
+      ],
+      "sourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000010",
+      "from": "ewn_2026122800000006",
+      "to": "ewn_2026122800000018",
+      "label": "Marvel Zombies — special event → The Last Guardian",
+      "relationshipType": "Special event in",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000004"
+      ],
+      "sourceUrls": [
+        "https://newsroom.disney.fr/actualites/multiplication-d-annonces-marvel-television-et-marvel-animation-pour-de-futures-exclusivites-disney-lors-du-comic-con-de-new-york-a55b0-dc71f.html"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000011",
+      "from": "ewn_2026122800000001",
+      "to": "ewn_2026122800000013",
+      "label": "Marvel Cinematic Universe — includes → Untitled X-Men film",
+      "relationshipType": "Part of post-Secret Wars MCU slate",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000007",
+        "ewe_2026122800000009"
+      ],
+      "sourceUrls": [
+        "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000012",
+      "from": "ewn_2026122800000001",
+      "to": "ewn_2026122800000014",
+      "label": "Marvel Cinematic Universe — includes → Ghost Rider",
+      "relationshipType": "Part of post-Secret Wars MCU slate",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000008",
+        "ewe_2026122800000009"
+      ],
+      "sourceUrls": [
+        "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000013",
+      "from": "ewn_2026122800000001",
+      "to": "ewn_2026122800000015",
+      "label": "Marvel Cinematic Universe — includes → Black Panther 3",
+      "relationshipType": "Part of post-Secret Wars MCU slate",
+      "direction": "from_to",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000008",
+        "ewe_2026122800000009"
+      ],
+      "sourceUrls": [
+        "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000014",
+      "from": "ewn_2026122800000007",
+      "to": "ewn_2026122800000013",
+      "label": "Avengers: Secret Wars — precedes in announced post-Secret Wars slate → Untitled X-Men film",
+      "relationshipType": "Precedes in announced post-Secret Wars slate",
+      "direction": "contextual_non_causal",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000009"
+      ],
+      "sourceUrls": [
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000015",
+      "from": "ewn_2026122800000007",
+      "to": "ewn_2026122800000014",
+      "label": "Avengers: Secret Wars — precedes in announced post-Secret Wars slate → Ghost Rider",
+      "relationshipType": "Precedes in announced post-Secret Wars slate",
+      "direction": "contextual_non_causal",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000009"
+      ],
+      "sourceUrls": [
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ]
+    },
+    {
+      "id": "ewc_2026122800000016",
+      "from": "ewn_2026122800000007",
+      "to": "ewn_2026122800000015",
+      "label": "Avengers: Secret Wars — precedes in announced post-Secret Wars slate → Black Panther 3",
+      "relationshipType": "Precedes in announced post-Secret Wars slate",
+      "direction": "contextual_non_causal",
+      "status": "Active",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "firstObserved": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "evidenceIds": [
+        "ewe_2026122800000009"
+      ],
+      "sourceUrls": [
+        "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
