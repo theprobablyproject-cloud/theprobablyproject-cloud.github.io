@@ -1,0 +1,57 @@
+{
+  "contractVersion": "1.0.0",
+  "repository": "theprobablyproject-cloud/theprobablyproject-cloud.github.io",
+  "snapshotId": "omega-flight-7-batch-1-mirror-20261228",
+  "snapshotCommit": "88cc04432de4b67c05ed268d3f297d647e118634",
+  "counts": {
+    "nodes": 142,
+    "aliases": 26,
+    "connections": 130,
+    "evidence": 188,
+    "constellationV1Records": 102
+  },
+  "schemaVersions": {
+    "editorialWebNodes": "1.1.0",
+    "editorialWebConnections": "1.0.0",
+    "editorialWebEvidence": "1.0.0",
+    "editorialWebAliases": "1.0.0",
+    "constellationV1": "1.0.0"
+  },
+  "files": [
+    {
+      "path": "data/editorial-web/v1/nodes.json",
+      "sha256": "a734d11193bebd91248f0b0b2f57da067e176e79c9db3aa99dc48b5d74b7abb4",
+      "records": 142
+    },
+    {
+      "path": "data/editorial-web/v1/aliases.json",
+      "sha256": "d31e4a903cdafa9c692143fb688dda27f1edd4ec25912bbceeb9715ba7cef4a0",
+      "records": 26
+    },
+    {
+      "path": "data/editorial-web/v1/connections.json",
+      "sha256": "54e3bc21c5ad801490eb79fd199c02d80a95259bdab69f240437d38398405a07",
+      "records": 130
+    },
+    {
+      "path": "data/editorial-web/v1/evidence.json",
+      "sha256": "cd7d57f3e4505ef62a02251e24f66fec541af0c9504d37b975a8ddd4ae0c5e11",
+      "records": 188
+    },
+    {
+      "path": "data/constellation/v1/catalogue.json",
+      "sha256": "1b9475b5ca543e09bd600d2414ceae7db8bb187dcbd66ff09e569b9c38cbf47c",
+      "records": 102
+    }
+  ],
+  "layerPackage": {
+    "status": "absent",
+    "path": "data/editorial-web/v1/layers.json",
+    "unresolvedReferenceCount": 153,
+    "distinctLayerIds": 17
+  },
+  "knownExceptions": {
+    "aliasTargetGaps": 9,
+    "registrySubjectGaps": 13
+  }
+}

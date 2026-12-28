@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "governance",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "publicOnly",
+        "verificationRequired",
+        "publicationAuthorizationRequired",
+        "rightsClearanceRequiredForImages",
+        "excludedRecords"
+      ],
+      "properties": {
+        "publicOnly": {
+          "type": "boolean"
+        },
+        "verificationRequired": {
+          "type": "boolean"
+        },
+        "publicationAuthorizationRequired": {
+          "type": "boolean"
+        },
+        "rightsClearanceRequiredForImages": {
+          "type": "boolean"
+        },
+        "excludedRecords": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "recordType",
+          "title",
+          "summary",
+          "canonicalRoute",
+          "subjectIds",
+          "aliases",
+          "medium",
+          "date",
+          "dateType",
+          "tags",
+          "publicationStatus",
+          "publicEligibility",
+          "provenance"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^constellation:con_(?:[a-f0-9]{16}|[0-9]{14}|omega[0-9]{14})$"
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "system",
+              "id"
+            ],
+            "properties": {
+              "system": {
+                "type": "string",
+                "minLength": 1
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "recordType": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canonicalRoute": {
+            "type": "string",
+            "pattern": "^/"
+          },
+          "subjectIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+            },
+            "uniqueItems": true
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "medium": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "dateType": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "publicationStatus": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publicEligibility": {
+            "enum": [
+              "approved-public-index",
+              "eligible",
+              "excluded-unpublished"
+            ]
+          },
+          "provenance": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "alias",
+          "canonicalNodeId",
+          "aliasKind",
+          "verificationStatus"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ewa_(?:[a-f0-9]{16}|[0-9]{14})$"
+          },
+          "alias": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canonicalNodeId": {
+            "type": "string",
+            "pattern": "^ewn_(?:[a-f0-9]{16}|[0-9]{14}|[0-9]{8}lwfranchise[0-9]{2}|omega[0-9]{14})$"
+          },
+          "aliasKind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verificationStatus": {
+            "const": "Verified"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}
