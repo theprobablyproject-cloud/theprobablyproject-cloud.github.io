@@ -206,3 +206,8 @@ html body .page-hero .status-line,
 html body .browse-panel .status-line,
 html body .site-footer .status-line{color:var(--omega-confirmation-green-on-dark)!important}
 html body .hero-note .status-line{color:var(--omega-confirmation-green-on-dark)!important}
+
+
+/* Flight 7 AA completion: keep muted metadata and investigation status legible on dark surfaces. */
+html body .hero-note .meta-label{color:var(--muted-on-dark)!important}
+html body .status-alert{color:var(--omega-investigation-red-on-dark)!important}
