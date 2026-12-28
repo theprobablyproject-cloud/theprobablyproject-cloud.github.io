@@ -53,5 +53,7 @@
   "knownExceptions": {
     "aliasTargetGaps": 9,
     "registrySubjectGaps": 13
-  }
+  },
+  "checksumAlgorithm": "SHA-256",
+  "checksumFile": "SHA256SUMS"
 }
