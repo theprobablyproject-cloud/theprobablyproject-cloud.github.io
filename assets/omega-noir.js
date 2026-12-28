@@ -12,10 +12,12 @@ const primaryDestinations=[
   {key:"about",label:"About",href:"/about.html"}
 ];
 
+const calendarHref=window.location.hostname==="theprobablyproject-cloud.github.io"?"/calendar.html":"https://theprobablyproject-cloud.github.io/calendar.html";
+
 const footerDestinations=[
   ...primaryDestinations,
   {key:"discover",label:"Discover",href:"/discover.html"},
-  {key:"calendar",label:"Media Calendar",href:"/calendar.html"},
+  {key:"calendar",label:"Media Calendar",href:calendarHref},
   {key:"throne-room",label:"Throne Room",href:"/throne-room.html"},
   {key:"services",label:"Services",href:"/services.html"},
   {key:"creators",label:"Creators",href:"/creators.html"},
@@ -152,10 +154,17 @@ function initNavigation(){
   });
 }
 
+function initThemeColor(){
+  let meta=one('meta[name="theme-color"]');
+  if(!meta){meta=document.createElement("meta");meta.name="theme-color";document.head.append(meta);}
+  meta.content="#101014";
+}
+
 function initYear(){
   const year=one("[data-current-year]");
   if(year)year.textContent=String(new Date().getFullYear());
 }
 
+initThemeColor();
 initNavigation();
 initYear();
