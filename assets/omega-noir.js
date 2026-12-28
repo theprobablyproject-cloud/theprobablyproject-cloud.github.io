@@ -4,7 +4,7 @@ const many=(selector,root=document)=>Array.from(root.querySelectorAll(selector))
 const primaryDestinations=[
   {key:"home",label:"Home",href:"/index.html"},
   {key:"stories",label:"Story Archive",href:"/archive.html"},
-  {key:"research",label:"Research",href:"/research.html"},
+  {key:"research",label:"Research",href:"/editorial-web.html"},
   {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
   {key:"atlas",label:"Atlas Directory",href:"/atlas.html"},
   {key:"image-vault",label:"Image Vault",href:"/image-vault.html"},
@@ -15,7 +15,6 @@ const primaryDestinations=[
 const footerDestinations=[
   ...primaryDestinations,
   {key:"discover",label:"Discover",href:"/discover.html"},
-  {key:"editorial-web",label:"Editorial Web",href:"/editorial-web.html"},
   {key:"calendar",label:"Media Calendar",href:"/calendar.html"},
   {key:"throne-room",label:"Throne Room",href:"/throne-room.html"},
   {key:"services",label:"Services",href:"/services.html"},
