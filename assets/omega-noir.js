@@ -4,7 +4,7 @@ const many=(selector,root=document)=>Array.from(root.querySelectorAll(selector))
 const primaryDestinations=[
   {key:"home",label:"Home",href:"/index.html"},
   {key:"stories",label:"Story Archive",href:"/archive.html"},
-  {key:"research",label:"Research",href:"/research.html"},
+  {key:"research",label:"Research",href:"/editorial-web.html"},
   {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
   {key:"atlas",label:"Atlas Directory",href:"/atlas.html"},
   {key:"image-vault",label:"Image Vault",href:"/image-vault.html"},
@@ -12,11 +12,12 @@ const primaryDestinations=[
   {key:"about",label:"About",href:"/about.html"}
 ];
 
+const calendarHref=window.location.hostname==="theprobablyproject-cloud.github.io"?"/calendar.html":"https://theprobablyproject-cloud.github.io/calendar.html";
+
 const footerDestinations=[
   ...primaryDestinations,
   {key:"discover",label:"Discover",href:"/discover.html"},
-  {key:"calendar",label:"Media Calendar",href:"/calendar.html"},
-  {key:"throne-room",label:"Throne Room",href:"/throne-room.html"},
+  {key:"calendar",label:"Media Calendar",href:calendarHref},
   {key:"services",label:"Services",href:"/services.html"},
   {key:"creators",label:"Creators",href:"/creators.html"},
   {key:"portfolio",label:"Portfolio",href:"/portfolio/corbin-shanklin/"},
@@ -152,10 +153,17 @@ function initNavigation(){
   });
 }
 
+function initThemeColor(){
+  let meta=one('meta[name="theme-color"]');
+  if(!meta){meta=document.createElement("meta");meta.name="theme-color";document.head.append(meta);}
+  meta.content="#101014";
+}
+
 function initYear(){
   const year=one("[data-current-year]");
   if(year)year.textContent=String(new Date().getFullYear());
 }
 
+initThemeColor();
 initNavigation();
 initYear();
