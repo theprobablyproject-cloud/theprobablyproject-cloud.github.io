@@ -13,7 +13,17 @@ const safeUrl=value=>{try{const u=new URL(value,location.origin);return ["http:"
 const q=$("#calendar-query"),m=$("#calendar-medium"),v=$("#calendar-view"),dt=$("#calendar-date"),out=$("#calendar-results"),empty=$("#calendar-empty"),status=$("#calendar-status"),range=$("#calendar-range-label");
 if(q&&out){
  if(!dt.value)dt.value=today;
- let records=[];
+ let records=[],releaseRequested=false,releaseLoaded=false,releaseLoading=false;
+ const requestReleases=()=>{
+  releaseRequested=true;
+  if(releaseLoaded){renderReleases();return}
+  if(releaseLoading)return;
+  releaseLoading=true;status.textContent="Loading releases for your selected view…";
+  Promise.all(["01","02","03","04","05"].map(n=>fetch("/data/media-calendar/v1/releases-"+n+".json").then(r=>{if(!r.ok)throw Error("Release data unavailable");return r.json()})))
+   .then(parts=>{records=parts.flatMap(p=>p.records||[]);releaseLoaded=true;$("#release-total").textContent=records.length;if(releaseRequested)renderReleases()})
+   .catch(()=>{status.textContent="Release records could not be loaded.";empty.hidden=false})
+   .finally(()=>{releaseLoading=false});
+ };
  const releaseBounds=()=>{
   const d=parseDate(dt.value||today);let a=new Date(d),b=new Date(d);
   if(v.value==="week"){a=weekStart(d);b=new Date(a);b.setDate(b.getDate()+6)}
@@ -44,23 +54,32 @@ if(q&&out){
    out.append(card);
   });
  }
- function moveRelease(n){const d=parseDate(dt.value||today);if(v.value==="day")d.setDate(d.getDate()+n);else if(v.value==="week")d.setDate(d.getDate()+7*n);else if(v.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);dt.value=localKey(d);renderReleases()}
- $("#calendar-prev")?.addEventListener("click",()=>moveRelease(-1));
- $("#calendar-next")?.addEventListener("click",()=>moveRelease(1));
- $("#calendar-today")?.addEventListener("click",()=>{dt.value=today;renderReleases()});
- $("#calendar-clear")?.addEventListener("click",()=>{q.value="";m.value="";v.value="month";dt.value=today;renderReleases()});
- [q,m,v,dt].forEach(x=>x.addEventListener("input",renderReleases));
- Promise.all(["01","02","03","04","05"].map(n=>fetch("/data/media-calendar/v1/releases-"+n+".json").then(r=>{if(!r.ok)throw Error("Release data unavailable");return r.json()})))
- .then(parts=>{records=parts.flatMap(p=>p.records||[]);$("#release-total").textContent=records.length;renderReleases()})
- .catch(()=>{status.textContent="Release records could not be loaded.";empty.hidden=false});
+ function moveRelease(n){const d=parseDate(dt.value||today);if(v.value==="day")d.setDate(d.getDate()+n);else if(v.value==="week")d.setDate(d.getDate()+7*n);else if(v.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);dt.value=localKey(d)}
+ $("#calendar-prev")?.addEventListener("click",()=>{moveRelease(-1);requestReleases()});
+ $("#calendar-next")?.addEventListener("click",()=>{moveRelease(1);requestReleases()});
+ $("#calendar-today")?.addEventListener("click",()=>{dt.value=today;requestReleases()});
+ $("#calendar-clear")?.addEventListener("click",()=>{q.value="";m.value="";v.value="month";dt.value=today;releaseRequested=false;out.replaceChildren();empty.hidden=true;status.textContent="Search or choose a filter to load releases.";});
+ [q,m,v,dt].forEach(x=>x.addEventListener("input",requestReleases));
+ status.textContent="Search or choose a filter to load releases.";
+ out.replaceChildren();empty.hidden=true;
 }
 
 /* Anniversary calendar: date-only calculations, preserving platform, territory and milestone identity. */
 const aq=$("#anniversary-query"),am=$("#anniversary-medium"),av=$("#anniversary-view"),ad=$("#anniversary-date");
 const aout=$("#anniversary-results"),aempty=$("#anniversary-empty"),astatus=$("#anniversary-status"),arange=$("#anniversary-range-label");
 if(aq&&aout&&ad){
- let anniversaryRecords=[];
- const ages=()=>$$(".anniversary-age:checked").map(x=>x.value);
+ let anniversaryRecords=[],anniversaryRequested=false,anniversaryLoaded=false,anniversaryLoading=false;
+ const requestAnniversaries=()=>{
+  anniversaryRequested=true;
+  if(anniversaryLoaded){renderAnniversaries();return}
+  if(anniversaryLoading)return;
+  anniversaryLoading=true;astatus.textContent="Loading milestones for your selected view…";
+  fetch("/data/media-calendar/v1/anniversaries.json").then(r=>{if(!r.ok)throw Error("Anniversary data unavailable");return r.json()})
+   .then(data=>{anniversaryRecords=(data.records||[]).filter(publicEligible);anniversaryLoaded=true;if(anniversaryRequested)renderAnniversaries()})
+   .catch(()=>{astatus.textContent="Anniversary records could not be loaded.";aempty.hidden=false})
+   .finally(()=>{anniversaryLoading=false});
+ };
+ const ages=()=>$(".anniversary-age:checked").map(x=>x.value);
  const leap=y=>y%4===0&&(y%100!==0||y%400===0);
  const sourceYear=r=>{const raw=r.originalReleaseDate||r.original_release_date||r.originalReleaseYear||r.original_release_year;const n=Number(String(raw||"").slice(0,4));return Number.isInteger(n)&&n>0?n:null};
  const milestoneDate=(r,targetYear)=>{
@@ -116,13 +135,14 @@ if(aq&&aout&&ad){
   if(!list.length&&anniversaryRecords.length){aempty.querySelector("h3").textContent="No matching anniversaries";aempty.querySelector("p").textContent=av.value==="year"?"No verified milestones match this year and filter combination.":"No exact-date milestones match this date range. Year-only records appear only in the year view."}
   else if(!anniversaryRecords.length){aempty.querySelector("h3").textContent="No verified anniversary entries yet";aempty.querySelector("p").textContent="Historical entries will appear only after their original milestone date, date type, territory and supporting evidence meet the publication standard. Year-only records stay in the year view; no month or day is invented."}
  }
- function moveAnniversary(n){const d=parseDate(ad.value||"2027-01-01");if(av.value==="day")d.setDate(d.getDate()+n);else if(av.value==="week")d.setDate(d.getDate()+7*n);else if(av.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);ad.value=localKey(d);renderAnniversaries()}
- $("#anniversary-prev")?.addEventListener("click",()=>moveAnniversary(-1));
- $("#anniversary-next")?.addEventListener("click",()=>moveAnniversary(1));
- $("#anniversary-today")?.addEventListener("click",()=>{ad.value=today;renderAnniversaries()});
- $("#anniversary-clear")?.addEventListener("click",()=>{aq.value="";am.value="";av.value="year";ad.value=new Date().getFullYear()+"-12-21";$$(".anniversary-age").forEach(x=>x.checked=true);renderAnniversaries()});
- [aq,am,av,ad,...$$(".anniversary-age")].forEach(x=>x.addEventListener("input",renderAnniversaries));
- fetch("/data/media-calendar/v1/anniversaries.json").then(r=>{if(!r.ok)throw Error("Anniversary data unavailable");return r.json()}).then(data=>{anniversaryRecords=(data.records||[]).filter(publicEligible);renderAnniversaries()}).catch(()=>{astatus.textContent="Anniversary records could not be loaded.";aempty.hidden=false});
+ function moveAnniversary(n){const d=parseDate(ad.value||"2027-01-01");if(av.value==="day")d.setDate(d.getDate()+n);else if(av.value==="week")d.setDate(d.getDate()+7*n);else if(av.value==="month")d.setMonth(d.getMonth()+n);else d.setFullYear(d.getFullYear()+n);ad.value=localKey(d)}
+ $("#anniversary-prev")?.addEventListener("click",()=>{moveAnniversary(-1);requestAnniversaries()});
+ $("#anniversary-next")?.addEventListener("click",()=>{moveAnniversary(1);requestAnniversaries()});
+ $("#anniversary-today")?.addEventListener("click",()=>{ad.value=today;requestAnniversaries()});
+ $("#anniversary-clear")?.addEventListener("click",()=>{aq.value="";am.value="";av.value="year";ad.value=new Date().getFullYear()+"-12-21";$(".anniversary-age").forEach(x=>x.checked=true);anniversaryRequested=false;aout.replaceChildren();aempty.hidden=true;astatus.textContent="Search or choose a filter to load anniversaries.";});
+ [aq,am,av,ad,...$(".anniversary-age")].forEach(x=>x.addEventListener("input",requestAnniversaries));
+ astatus.textContent="Search or choose a filter to load anniversaries.";
+ aout.replaceChildren();aempty.hidden=true;
 }
 $$(".calendar-tab").forEach(btn=>btn.addEventListener("click",()=>{
  $$(".calendar-tab").forEach(x=>{const on=x===btn;x.classList.toggle("is-active",on);x.setAttribute("aria-selected",String(on))});
