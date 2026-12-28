@@ -108,7 +108,7 @@ a:hover{color:#514078}
 .breadcrumbs a,.text-link,.result-kind,.record-related a{color:#514078}
 .page-hero .eyebrow,.hero .eyebrow,.browse-panel .eyebrow{color:#D4AF37}
 .page-hero .page-deck,.hero .hero-copy,.browse-panel p,.site-footer .footer-top p,.site-footer .footer-bottom{color:#FFFFFF}
-.hero h1,.hero h1 .headline-question{color:var(--parchment)}
+.hero h1,.hero h1 em{color:var(--parchment)}
 .hero-note{border-color:#34343D}
 .hero-note .status-line{color:#39FF88}
 .hero-note .meta-label,.page-hero .meta-label,.browse-panel .meta-label{color:#D4AF37}
