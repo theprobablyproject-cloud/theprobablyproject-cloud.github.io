@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Search The Probably Project's curated Atlas Directory: source-led research collections on creators, characters, stories and projects.">
+<link rel="canonical" href="https://theprobablyproject-cloud.github.io/atlas.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atlas Directory — The Probably Project">
+<meta property="og:description" content="Search The Probably Project's curated Atlas Directory: source-led research collections on creators, characters, stories and projects.">
+<meta property="og:url" content="https://theprobablyproject-cloud.github.io/atlas.html">
+<meta property="og:image" content="https://res.cloudinary.com/c0ovhqie/image/upload/v1797729440/probably-project/image-vault/original-tpp-artwork/omega-noir-celestial-atlas-01.png">
+<meta property="og:image:alt" content="Original Celestial Atlas artwork created by The Probably Project.">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#19161F">
 <title>Atlas Directory — The Probably Project</title>
 <link rel="stylesheet" href="/assets/omega-noir.css">
@@ -148,7 +156,25 @@ const message=document.getElementById("atlas-results-status");
 const empty=document.getElementById("atlas-empty");
 const cards=Array.from(document.querySelectorAll(".atlas-result-card"));
 const defaultMessage="Search or choose a category or status to display matching Atlases. Results are intentionally hidden until you interact with the filters.";
+const params=new URLSearchParams(window.location.search);
+const allowedCategories=new Set(["creator-careers","characters-stories","franchises-projects"]);
+const allowedStatuses=new Set(["published","framework"]);
+search.value=params.get("q")||"";
+const initialCategory=params.get("category")||"";
+const initialStatus=params.get("status")||"";
+if(allowedCategories.has(initialCategory))category.value=initialCategory;
+if(allowedStatuses.has(initialStatus))status.value=initialStatus;
+function syncUrl(){
+ const next=new URLSearchParams(window.location.search);
+ const q=search.value.trim();
+ if(q)next.set("q",q);else next.delete("q");
+ if(category.value)next.set("category",category.value);else next.delete("category");
+ if(status.value)next.set("status",status.value);else next.delete("status");
+ const query=next.toString();
+ window.history.replaceState({}, "", window.location.pathname+(query?"?"+query:"")+window.location.hash);
+}
 function render(){
+syncUrl();
 const query=search.value.trim().toLowerCase();
 const active=Boolean(query||category.value||status.value);
 results.hidden=!active;
