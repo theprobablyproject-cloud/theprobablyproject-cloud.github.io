@@ -124,7 +124,6 @@ function initNavigation(){
       const link=document.createElement("a");
       link.href=item.href;
       link.textContent=item.label;
-      footerNav.append(link);
       return link;
     }));
   });
