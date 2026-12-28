@@ -889,7 +889,7 @@
       "recordType": "Image",
       "title": "Raven Library",
       "summary": "A signature Probably Project library visual built around the central Ω, with raven imagery, Norse knotwork and runic details, bronze architectural motifs, and TPP blackletter lettering.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:original-artwork:raven-library",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -917,7 +917,7 @@
       "recordType": "Image",
       "title": "Starforge Bridge",
       "summary": "An original Probably Project scene centered on the Starforge Bridge, one of the named environments in the project's visual world.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:original-artwork:starforge-bridge",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -945,7 +945,7 @@
       "recordType": "Image",
       "title": "Moonlit Observatory",
       "summary": "An original Probably Project scene depicting the Moonlit Observatory, another named environment within the project's visual world.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:original-artwork:moonlit-observatory",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -973,7 +973,7 @@
       "recordType": "Image",
       "title": "Hall of Unwritten Worlds",
       "summary": "An Probably Project environment piece imagining a hall devoted to stories, histories, and worlds that have yet to be written.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:original-artwork:hall-of-unwritten-worlds",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -1001,7 +1001,7 @@
       "recordType": "Image",
       "title": "World Tree: Nine Realms",
       "summary": "An Probably Project cosmology visual drawing on the World Tree motif to connect multiple realms within one shared imaginative framework.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:original-artwork:world-tree-nine-realms",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -1029,7 +1029,7 @@
       "recordType": "Image",
       "title": "Obsidian Tide Clock",
       "summary": "An Probably Project concept image built around an obsidian timepiece and the movement of tides, combining time, cycles, and atmosphere.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:original-artwork:obsidian-tide-clock",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -1057,7 +1057,7 @@
       "recordType": "Image",
       "title": "Cassandra Cain: Calligraphic Movement",
       "summary": "Original character-focused artwork accompanying the Cassandra Cain / Batgirl / Orphan Node. Warm parchment and dark ink create a visual language of movement, control, and martial discipline.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:character-artwork:cassandra-cain-calligraphic-movement",
       "subjectIds": [
         "ewn_5c4b2a91d7e6038f"
       ],
@@ -1087,7 +1087,7 @@
       "recordType": "Image",
       "title": "Jason Todd / Red Hood: Rebuilt from the Ruins",
       "summary": "Original character artwork accompanying the Jason Todd / Red Hood Node, presenting the character through a dramatic visual of reconstruction, survival, and identity after upheaval.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:character-artwork:jason-todd-red-hood-rebuilt-from-the-ruins",
       "subjectIds": [
         "ewn_4f8736568d60475a"
       ],
@@ -1117,7 +1117,7 @@
       "recordType": "Image",
       "title": "Tim Drake / Robin III: Deductive Pathways",
       "summary": "Abstract architectural artwork accompanying the Tim Drake / Robin III Node. Layered dark pathways converge toward a narrow illuminated opening, giving the image a visual language of investigation, inference and discovery.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:character-artwork:tim-drake-robin-iii-deductive-pathways",
       "subjectIds": [
         "ewn_6f4b2d91a8c7e305",
         "ewn_9b3e7a61c4d820f5"
@@ -1148,7 +1148,7 @@
       "recordType": "Image",
       "title": "Constellation Registry: Anglo-Saxon Celestial Atlas",
       "summary": "The existing hero artwork displayed on the public Constellation Registry, bringing an Anglo-Saxon-inspired celestial atlas into the visual identity of the research directory.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:research-artwork:constellation-registry-anglo-saxon-celestial-atlas",
       "subjectIds": [],
       "aliases": [],
       "medium": [
@@ -1176,7 +1176,7 @@
       "recordType": "Image",
       "title": "Eric July: Independent Signal",
       "summary": "Abstract original artwork accompanying the published Eric July Node. Its independent-signal motif frames his work across music and comics without presenting a documentary portrait.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:character-artwork:eric-july-independent-signal",
       "subjectIds": [
         "ewn_fd39f5f50c40e6f7"
       ],
@@ -1206,7 +1206,7 @@
       "recordType": "Image",
       "title": "Gustavo Rocque: Control Room",
       "summary": "Stylized recording-control-room artwork accompanying the published Gustavo Rocque character Node, representing the fictional music producer through the creative environment he inhabits.",
-      "canonicalRoute": "/image-vault.html",
+      "canonicalRoute": "/image-vault.html#explore:character-artwork:gustavo-rocque-control-room",
       "subjectIds": [],
       "aliases": [],
       "medium": [
