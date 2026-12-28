@@ -26,3 +26,29 @@ main{min-height:65vh}.breadcrumbs{padding:1.1rem var(--gutter) 0;max-width:var(-
 .button,.pathfinder-form button{background:#60309e;border-color:#60309e;color:#fff5e5}
 .button-secondary{background:transparent;color:#f0e5d1;border-color:#cbbba3}
 .button:hover,.pathfinder-form button:hover{background:#c5aaf4;color:#19161f;border-color:#c5aaf4}
+
+
+/* Flight 001: consistent primary navigation and accessible global search. */
+.site-header{grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(.75rem,1.5vw,1.25rem)}
+.primary-nav{min-width:0;flex-wrap:wrap;justify-content:center;gap:clamp(.45rem,1vw,.95rem)}
+.primary-nav a{font-size:.8rem;white-space:nowrap}
+.global-search{display:flex;align-items:center;justify-self:end;gap:.35rem;min-width:0}
+.search-mark{color:var(--omega-lavender);font: .9rem var(--serif)}
+.global-search input{width:clamp(8.5rem,13vw,12rem);min-width:0;min-height:2.2rem;padding:.45rem .55rem;border:1px solid var(--archive-tan);border-radius:2px;background:var(--parchment);color:var(--obsidian);font:.75rem var(--sans)}
+.global-search input::placeholder{color:#514a5e;opacity:1}
+.global-search button{min-height:2.2rem;padding:.45rem .6rem;border:1px solid var(--omega-purple);border-radius:2px;background:var(--omega-purple);color:#fff5e5;font:.72rem var(--sans);font-weight:700;cursor:pointer}
+.global-search button:hover{background:var(--omega-lavender);border-color:var(--omega-lavender);color:var(--obsidian)}
+@media(max-width:1250px){
+  .site-header{grid-template-columns:auto minmax(0,1fr);gap:1rem}
+  .primary-nav{grid-column:1/-1;grid-row:2;justify-content:flex-start}
+  .global-search{grid-column:2;grid-row:1}
+}
+@media(max-width:720px){
+  .site-header{grid-template-columns:minmax(0,1fr) auto}
+  .primary-nav{grid-column:1/-1;grid-row:2}
+  .global-search{grid-column:1/-1;grid-row:3;width:100%}
+  .global-search input{flex:1;width:auto}
+}
+
+/* Flight 001: the Home hero has one content column; avoid an empty desktop grid track. */
+body[data-page="home"] .hero{grid-template-columns:minmax(0,1fr)}
