@@ -2930,6 +2930,88 @@
       "sourceUrls": [
         "https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231"
       ]
+    },
+    {
+      "id": "ewc_2026122900000001",
+      "label": "The Butcher of Nazareth — written by — David Scott Hay",
+      "relationshipType": "Written by",
+      "direction": "from_to",
+      "from": "ewn_20261226000001",
+      "to": "ewn_20261226000002",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-29",
+      "lastVerified": "2026-12-29",
+      "evidenceIds": [
+        "ewe_2026122900000005",
+        "ewe_2026122900000001"
+      ],
+      "sourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309",
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/"
+      ]
+    },
+    {
+      "id": "ewc_2026122900000002",
+      "label": "The Butcher of Nazareth — original edition published by — Headless",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "from": "ewn_20261226000001",
+      "to": "ewn_2026122900000003",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-29",
+      "lastVerified": "2026-12-29",
+      "evidenceIds": [
+        "ewe_2026122900000001"
+      ],
+      "sourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/"
+      ]
+    },
+    {
+      "id": "ewc_2026122900000003",
+      "label": "Headless — imprint of — Whisk(e)y Tit",
+      "relationshipType": "Imprint of",
+      "direction": "from_to",
+      "from": "ewn_2026122900000003",
+      "to": "ewn_2026122900000002",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-29",
+      "lastVerified": "2026-12-29",
+      "evidenceIds": [
+        "ewe_2026122900000001",
+        "ewe_2026122900000002"
+      ],
+      "sourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/",
+        "https://whiskeytit.com/"
+      ]
+    },
+    {
+      "id": "ewc_2026122900000004",
+      "label": "The Butcher of Nazareth — 2026 editions published by — Saga Press",
+      "relationshipType": "Published by",
+      "direction": "from_to",
+      "from": "ewn_20261226000001",
+      "to": "ewn_2026122900000001",
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "status": "Active",
+      "firstObserved": "2026-12-29",
+      "lastVerified": "2026-12-29",
+      "evidenceIds": [
+        "ewe_2026122900000004",
+        "ewe_2026122900000005"
+      ],
+      "sourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287323",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309"
+      ]
     }
   ],
   "schemaVersion": "1.0.0"
