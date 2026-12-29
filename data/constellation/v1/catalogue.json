@@ -3644,7 +3644,7 @@
       },
       "recordType": "Publication",
       "title": "The Butcher of Nazareth",
-      "summary": "Literary horror novel by David Scott Hay, first published by Headless on 26 February 2026 and later issued in Saga Press eBook, Simon Maverick audiobook, and Saga Press trade paperback editions. Flight 131 review candidate only.",
+      "summary": "Literary horror novel by David Scott Hay, first published by Headless on 26 February 2026 and later issued in Saga Press eBook, Simon Maverick audiobook, and Saga Press trade paperback editions.",
       "canonicalRoute": "/nodes/the-butcher-of-nazareth.html",
       "subjectIds": [
         "ewn_20261226000001",
@@ -3668,12 +3668,11 @@
         "Whisk(e)y Tit",
         "Saga Press"
       ],
-      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
-      "publicEligibility": "excluded-unpublished",
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_20261226000001",
-        "flight": "131",
-        "reviewOnly": true
+        "flight": "131"
       }
     },
     {
@@ -3684,7 +3683,7 @@
       },
       "recordType": "Person",
       "title": "David Scott Hay",
-      "summary": "Award-winning playwright, screenwriter, and novelist; author of The Butcher of Nazareth. Flight 131 review candidate only.",
+      "summary": "Award-winning playwright, screenwriter, and novelist; author of The Butcher of Nazareth.",
       "canonicalRoute": "/nodes/david-scott-hay.html",
       "subjectIds": [
         "ewn_20261226000002",
@@ -3703,12 +3702,11 @@
         "Screenwriter",
         "The Butcher of Nazareth"
       ],
-      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
-      "publicEligibility": "excluded-unpublished",
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_20261226000002",
-        "flight": "131",
-        "reviewOnly": true
+        "flight": "131"
       }
     },
     {
@@ -3719,7 +3717,7 @@
       },
       "recordType": "Organization",
       "title": "Saga Press",
-      "summary": "Simon & Schuster publishing imprint focused on fantasy, horror, science fiction, and speculative fiction; publisher of the 2026 Saga Press editions of The Butcher of Nazareth. Flight 131 review candidate only.",
+      "summary": "Simon & Schuster publishing imprint focused on fantasy, horror, science fiction, and speculative fiction; publisher of the 2026 Saga Press editions of The Butcher of Nazareth.",
       "canonicalRoute": "/nodes/saga-press.html",
       "subjectIds": [
         "ewn_2026122900000001",
@@ -3739,12 +3737,11 @@
         "Imprint",
         "Simon & Schuster"
       ],
-      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
-      "publicEligibility": "excluded-unpublished",
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_2026122900000001",
-        "flight": "131",
-        "reviewOnly": true
+        "flight": "131"
       }
     },
     {
@@ -3755,7 +3752,7 @@
       },
       "recordType": "Organization",
       "title": "Whisk(e)y Tit",
-      "summary": "Independent publisher whose programme includes books, a print quarterly, and an online journal; publisher of the Headless literary-horror imprint. Flight 131 review candidate only.",
+      "summary": "Independent publisher whose programme includes books, a print quarterly, and an online journal; publisher of the Headless literary-horror imprint.",
       "canonicalRoute": "/nodes/whiskey-tit.html",
       "subjectIds": [
         "ewn_2026122900000002",
@@ -3777,12 +3774,11 @@
         "Independent Press",
         "Headless"
       ],
-      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
-      "publicEligibility": "excluded-unpublished",
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_2026122900000002",
-        "flight": "131",
-        "reviewOnly": true
+        "flight": "131"
       }
     },
     {
@@ -3793,7 +3789,7 @@
       },
       "recordType": "Organization",
       "title": "Headless",
-      "summary": "Literary-horror imprint of Whisk(e)y Tit; The Butcher of Nazareth is identified by its publisher as the first novel released on the imprint. Flight 131 review candidate only.",
+      "summary": "Literary-horror imprint of Whisk(e)y Tit; The Butcher of Nazareth is identified by its publisher as the first novel released on the imprint.",
       "canonicalRoute": "/nodes/headless.html",
       "subjectIds": [
         "ewn_2026122900000003",
@@ -3813,12 +3809,11 @@
         "Literary Horror",
         "Whisk(e)y Tit"
       ],
-      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
-      "publicEligibility": "excluded-unpublished",
+      "publicationStatus": "Published",
+      "publicEligibility": "approved-public-index",
       "provenance": {
         "sourceRecordId": "con_2026122900000003",
-        "flight": "131",
-        "reviewOnly": true
+        "flight": "131"
       }
     }
   ]
