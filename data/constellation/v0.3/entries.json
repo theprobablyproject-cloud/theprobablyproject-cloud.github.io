@@ -507,7 +507,7 @@
       "id": "con_20261226000001",
       "title": "The Butcher of Nazareth",
       "entryType": "Publication",
-      "status": "Flight 131 review preview — owner review pending; not published",
+      "status": "Published",
       "publicSummary": "Literary horror novel by David Scott Hay, first published by Headless in February 2026 and later issued in Saga Press formats.",
       "publicRoute": "/nodes/the-butcher-of-nazareth.html",
       "editorialWebIds": [
@@ -522,7 +522,7 @@
       "id": "con_20261226000002",
       "title": "David Scott Hay",
       "entryType": "Person",
-      "status": "Flight 131 review preview — owner review pending; not published",
+      "status": "Published",
       "publicSummary": "Award-winning playwright, screenwriter, and novelist; author of The Butcher of Nazareth.",
       "publicRoute": "/nodes/david-scott-hay.html",
       "editorialWebIds": [
@@ -534,7 +534,7 @@
       "id": "con_2026122900000001",
       "title": "Saga Press",
       "entryType": "Organization",
-      "status": "Flight 131 review preview — owner review pending; not published",
+      "status": "Published",
       "publicSummary": "Simon & Schuster publishing imprint focused on fantasy, horror, science fiction, and speculative fiction.",
       "publicRoute": "/nodes/saga-press.html",
       "editorialWebIds": [
@@ -546,7 +546,7 @@
       "id": "con_2026122900000002",
       "title": "Whisk(e)y Tit",
       "entryType": "Organization",
-      "status": "Flight 131 review preview — owner review pending; not published",
+      "status": "Published",
       "publicSummary": "Independent publisher whose programme includes books, a print quarterly, and an online journal; publisher of Headless.",
       "publicRoute": "/nodes/whiskey-tit.html",
       "editorialWebIds": [
@@ -559,7 +559,7 @@
       "id": "con_2026122900000003",
       "title": "Headless",
       "entryType": "Organization",
-      "status": "Flight 131 review preview — owner review pending; not published",
+      "status": "Published",
       "publicSummary": "Literary-horror imprint of Whisk(e)y Tit; The Butcher of Nazareth is its first novel listed by the publisher.",
       "publicRoute": "/nodes/headless.html",
       "editorialWebIds": [
