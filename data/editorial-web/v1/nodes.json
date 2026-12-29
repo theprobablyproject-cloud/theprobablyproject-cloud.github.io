@@ -2950,6 +2950,116 @@
       "relatedNodeIds": [
         "ewn_2026122800000005"
       ]
+    },
+    {
+      "id": "ewn_20261226000001",
+      "name": "The Butcher of Nazareth",
+      "nodeType": "Creative Work",
+      "primaryDomain": "Books & Literature / Horror",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/the-butcher-of-nazareth.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Published creative work",
+      "lastVerified": "2026-12-29",
+      "description": "Literary horror novel by David Scott Hay, first published by Headless, Whisk(e)y Tit's literary-horror imprint, on 26 February 2026; later issued in Saga Press eBook, Simon Maverick audiobook, and Saga Press trade paperback editions. These are formats of one work.",
+      "descriptionSourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287323",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9798347213979"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000002",
+        "ewn_2026122900000003",
+        "ewn_2026122900000002",
+        "ewn_2026122900000001"
+      ]
+    },
+    {
+      "id": "ewn_20261226000002",
+      "name": "David Scott Hay",
+      "nodeType": "Person",
+      "primaryDomain": "Literature / Theatre / Screenwriting",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/david-scott-hay.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-29",
+      "description": "Award-winning playwright, screenwriter, and novelist. This record documents his public professional identity and authorship of The Butcher of Nazareth; it does not infer private or unverified biographical details.",
+      "descriptionSourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287323"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000001"
+      ]
+    },
+    {
+      "id": "ewn_2026122900000001",
+      "name": "Saga Press",
+      "nodeType": "Organization",
+      "primaryDomain": "Books & Literature / Speculative Fiction",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/saga-press.html",
+      "verificationStatus": "Verified",
+      "identityNature": "Publishing identity",
+      "lastVerified": "2026-12-29",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "description": "Publishing imprint of Simon & Schuster focused on fantasy, horror, science fiction, and speculative fiction; publisher of the 2026 eBook and trade paperback editions of The Butcher of Nazareth.",
+      "descriptionSourceUrls": [
+        "https://www.sagapress.com/",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287323",
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000001"
+      ]
+    },
+    {
+      "id": "ewn_2026122900000002",
+      "name": "Whisk(e)y Tit",
+      "nodeType": "Organization",
+      "primaryDomain": "Books & Literature / Independent Publishing",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/whiskey-tit.html",
+      "verificationStatus": "Partially Verified",
+      "identityNature": "Real-world / Historical",
+      "lastVerified": "2026-12-29",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "description": "Independent publisher whose public programme includes books, a print quarterly, and an online journal; its Headless imprint published the original edition of The Butcher of Nazareth. Legal entity, jurisdiction, and ownership remain unverified.",
+      "descriptionSourceUrls": [
+        "https://whiskeytit.com/",
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/"
+      ],
+      "relatedNodeIds": [
+        "ewn_2026122900000003",
+        "ewn_20261226000001"
+      ]
+    },
+    {
+      "id": "ewn_2026122900000003",
+      "name": "Headless",
+      "nodeType": "Organization",
+      "primaryDomain": "Books & Literature / Literary Horror",
+      "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/headless.html",
+      "verificationStatus": "Partially Verified",
+      "identityNature": "Publishing identity",
+      "lastVerified": "2026-12-29",
+      "layerIds": [
+        "ewl_5e8711009e352663",
+        "ewl_6751b8809253b84b"
+      ],
+      "description": "Literary-horror imprint identified by Whisk(e)y Tit; The Butcher of Nazareth is described by its publisher as the first novel released on the imprint. No separate legal identity or wider catalogue is asserted.",
+      "descriptionSourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/",
+        "https://whiskeytit.com/"
+      ],
+      "relatedNodeIds": [
+        "ewn_20261226000001",
+        "ewn_2026122900000002"
+      ]
     }
   ]
 }

@@ -2694,6 +2694,94 @@
       "lastChecked": "2026-12-28",
       "evidenceLevel": "Secondary / Direct Executive Statement",
       "claimScope": "Marvel Studios Head of TV and Streaming Brad Winderbaum said X-Men '97 Season 3 would release in 2027 and Season 4 the year after, establishing a 2028 release window for Season 4."
+    },
+    {
+      "id": "ewe_2026122900000001",
+      "title": "Whisk(e)y Tit — The Butcher of Nazareth / Headless original edition",
+      "sourceType": "Official Publisher Product Page",
+      "authorOrganization": "Whisk(e)y Tit",
+      "publicationDate": "2026-02-26",
+      "sourceUrls": [
+        "https://whiskeytit.com/product/the-butcher-of-nazareth/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-29",
+      "evidenceLevel": "Primary / Direct",
+      "claimScope": "Identifies Headless as Whisk(e)y Tit's literary-horror imprint, describes The Butcher of Nazareth as the first novel released on Headless, and lists the original edition date and ISBN."
+    },
+    {
+      "id": "ewe_2026122900000002",
+      "title": "Whisk(e)y Tit — official publisher website",
+      "sourceType": "Official Publisher Website",
+      "authorOrganization": "Whisk(e)y Tit",
+      "sourceUrls": [
+        "https://whiskeytit.com/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-29",
+      "evidenceLevel": "Primary / Direct",
+      "claimScope": "Establishes the publisher's public identity and current publishing programme. Legal entity, jurisdiction, ownership, and founding date are not established by this source."
+    },
+    {
+      "id": "ewe_2026122900000003",
+      "title": "Saga Press — official imprint website",
+      "sourceType": "Official Publisher Imprint Website",
+      "authorOrganization": "Saga Press / Simon & Schuster",
+      "sourceUrls": [
+        "https://www.sagapress.com/"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-29",
+      "evidenceLevel": "Primary / Direct",
+      "claimScope": "Identifies Saga Press as a Simon & Schuster imprint and describes its focus on fantasy, horror, science fiction, and speculative fiction."
+    },
+    {
+      "id": "ewe_2026122900000004",
+      "title": "Simon & Schuster — The Butcher of Nazareth eBook edition",
+      "sourceType": "Official Publisher Product Page",
+      "authorOrganization": "Simon & Schuster / Saga Press",
+      "publicationDate": "2026-10-06",
+      "sourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287323"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-29",
+      "evidenceLevel": "Primary / Direct",
+      "claimScope": "Confirms the Saga Press eBook edition, publication date, 352-page listing, author, and ISBN 9781668287323."
+    },
+    {
+      "id": "ewe_2026122900000005",
+      "title": "Simon & Schuster — The Butcher of Nazareth trade paperback edition",
+      "sourceType": "Official Publisher Product Page",
+      "authorOrganization": "Simon & Schuster / Saga Press",
+      "publicationDate": "2026-12-29",
+      "sourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9781668287309"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-29",
+      "evidenceLevel": "Primary / Direct",
+      "claimScope": "Confirms the Saga Press trade paperback edition, December 29, 2026 release, 336-page listing, author, and ISBN 9781668287309."
+    },
+    {
+      "id": "ewe_2026122900000006",
+      "title": "Simon & Schuster — The Butcher of Nazareth audiobook edition",
+      "sourceType": "Official Publisher Audio Product Page",
+      "authorOrganization": "Simon & Schuster / Simon Maverick",
+      "publicationDate": "2026-10-20",
+      "sourceUrls": [
+        "https://www.simonandschuster.com/books/The-Butcher-of-Nazareth/David-Scott-Hay/9798347213979"
+      ],
+      "verificationStatus": "Verified",
+      "confidence": "High",
+      "lastChecked": "2026-12-29",
+      "evidenceLevel": "Primary / Direct",
+      "claimScope": "Confirms the Simon Maverick audiobook edition, October 20, 2026 release, narrator Brian Alan Hill, runtime 6 hours 39 minutes, and ISBN 9798347213979."
     }
   ],
   "schemaVersion": "1.0.0"

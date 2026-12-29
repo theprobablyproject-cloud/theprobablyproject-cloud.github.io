@@ -3635,6 +3635,191 @@
           "ewn_2026122700000002"
         ]
       }
+    },
+    {
+      "id": "constellation:con_20261226000001",
+      "source": {
+        "system": "Constellation Register v0.3",
+        "id": "con_20261226000001"
+      },
+      "recordType": "Publication",
+      "title": "The Butcher of Nazareth",
+      "summary": "Literary horror novel by David Scott Hay, first published by Headless on 26 February 2026 and later issued in Saga Press eBook, Simon Maverick audiobook, and Saga Press trade paperback editions. Flight 131 review candidate only.",
+      "canonicalRoute": "/nodes/the-butcher-of-nazareth.html",
+      "subjectIds": [
+        "ewn_20261226000001",
+        "ewn_20261226000002",
+        "ewn_2026122900000003",
+        "ewn_2026122900000002",
+        "ewn_2026122900000001"
+      ],
+      "aliases": [],
+      "medium": [
+        "Book",
+        "Literary Horror"
+      ],
+      "date": "2026-02-26",
+      "dateType": "Original publication",
+      "tags": [
+        "David Scott Hay",
+        "Literary horror",
+        "Biblical horror",
+        "Headless",
+        "Whisk(e)y Tit",
+        "Saga Press"
+      ],
+      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
+      "publicEligibility": "excluded-unpublished",
+      "provenance": {
+        "sourceRecordId": "con_20261226000001",
+        "flight": "131",
+        "reviewOnly": true
+      }
+    },
+    {
+      "id": "constellation:con_20261226000002",
+      "source": {
+        "system": "Constellation Register v0.3",
+        "id": "con_20261226000002"
+      },
+      "recordType": "Person",
+      "title": "David Scott Hay",
+      "summary": "Award-winning playwright, screenwriter, and novelist; author of The Butcher of Nazareth. Flight 131 review candidate only.",
+      "canonicalRoute": "/nodes/david-scott-hay.html",
+      "subjectIds": [
+        "ewn_20261226000002",
+        "ewn_20261226000001"
+      ],
+      "aliases": [],
+      "medium": [
+        "Person",
+        "Literature"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Author",
+        "Playwright",
+        "Screenwriter",
+        "The Butcher of Nazareth"
+      ],
+      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
+      "publicEligibility": "excluded-unpublished",
+      "provenance": {
+        "sourceRecordId": "con_20261226000002",
+        "flight": "131",
+        "reviewOnly": true
+      }
+    },
+    {
+      "id": "constellation:con_2026122900000001",
+      "source": {
+        "system": "Constellation Register v0.3",
+        "id": "con_2026122900000001"
+      },
+      "recordType": "Organization",
+      "title": "Saga Press",
+      "summary": "Simon & Schuster publishing imprint focused on fantasy, horror, science fiction, and speculative fiction; publisher of the 2026 Saga Press editions of The Butcher of Nazareth. Flight 131 review candidate only.",
+      "canonicalRoute": "/nodes/saga-press.html",
+      "subjectIds": [
+        "ewn_2026122900000001",
+        "ewn_20261226000001"
+      ],
+      "aliases": [],
+      "medium": [
+        "Books",
+        "Publishing",
+        "Horror",
+        "Science Fiction"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Publisher",
+        "Imprint",
+        "Simon & Schuster"
+      ],
+      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
+      "publicEligibility": "excluded-unpublished",
+      "provenance": {
+        "sourceRecordId": "con_2026122900000001",
+        "flight": "131",
+        "reviewOnly": true
+      }
+    },
+    {
+      "id": "constellation:con_2026122900000002",
+      "source": {
+        "system": "Constellation Register v0.3",
+        "id": "con_2026122900000002"
+      },
+      "recordType": "Organization",
+      "title": "Whisk(e)y Tit",
+      "summary": "Independent publisher whose programme includes books, a print quarterly, and an online journal; publisher of the Headless literary-horror imprint. Flight 131 review candidate only.",
+      "canonicalRoute": "/nodes/whiskey-tit.html",
+      "subjectIds": [
+        "ewn_2026122900000002",
+        "ewn_2026122900000003",
+        "ewn_20261226000001"
+      ],
+      "aliases": [
+        "Whiskey Tit"
+      ],
+      "medium": [
+        "Books",
+        "Publishing",
+        "Independent Publishing"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Publisher",
+        "Independent Press",
+        "Headless"
+      ],
+      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
+      "publicEligibility": "excluded-unpublished",
+      "provenance": {
+        "sourceRecordId": "con_2026122900000002",
+        "flight": "131",
+        "reviewOnly": true
+      }
+    },
+    {
+      "id": "constellation:con_2026122900000003",
+      "source": {
+        "system": "Constellation Register v0.3",
+        "id": "con_2026122900000003"
+      },
+      "recordType": "Organization",
+      "title": "Headless",
+      "summary": "Literary-horror imprint of Whisk(e)y Tit; The Butcher of Nazareth is identified by its publisher as the first novel released on the imprint. Flight 131 review candidate only.",
+      "canonicalRoute": "/nodes/headless.html",
+      "subjectIds": [
+        "ewn_2026122900000003",
+        "ewn_2026122900000002",
+        "ewn_20261226000001"
+      ],
+      "aliases": [],
+      "medium": [
+        "Books",
+        "Publishing",
+        "Literary Horror"
+      ],
+      "date": null,
+      "dateType": "",
+      "tags": [
+        "Imprint",
+        "Literary Horror",
+        "Whisk(e)y Tit"
+      ],
+      "publicationStatus": "Flight 131 review preview — owner review pending; not published",
+      "publicEligibility": "excluded-unpublished",
+      "provenance": {
+        "sourceRecordId": "con_2026122900000003",
+        "flight": "131",
+        "reviewOnly": true
+      }
     }
   ]
 }

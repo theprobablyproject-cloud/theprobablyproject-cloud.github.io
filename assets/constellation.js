@@ -3,7 +3,7 @@ const root=document.getElementById("constellation-entries"),status=document.getE
 const controls={category:document.getElementById("registry-category"),subject:document.getElementById("registry-subject"),medium:document.getElementById("registry-medium"),date:document.getElementById("registry-date")};
 if(!root||!status||!form||!search||Object.values(controls).some(x=>!x))return;
 const norm=v=>String(v||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
-const initialParams=new URLSearchParams(window.location.search);
+const initialParams=new URLSearchParams(window.location.search),reviewMode=initialParams.get("review")==="flight131";
 let records=[],subjects=new Map();
 function option(select,value,label){const o=document.createElement("option");o.value=value;o.textContent=label;select.append(o);}
 function populate(){
@@ -29,7 +29,7 @@ function syncUrl(){
 }
 function render(){
  const query=norm(search.value),tokens=query.split(" ").filter(Boolean),selected={category:controls.category.value,subject:controls.subject.value,medium:controls.medium.value,date:controls.date.value};
- const activated=Boolean(query||Object.values(selected).some(Boolean));
+ const activated=Boolean(reviewMode||query||Object.values(selected).some(Boolean));
  if(!activated){root.replaceChildren();root.hidden=true;status.textContent="The catalogue is ready. Search or choose a filter to begin.";syncUrl();return;}
  const matches=records.filter(r=>{
   if(selected.category&&r.recordType!==selected.category)return false;
@@ -38,7 +38,7 @@ function render(){
   if(selected.date&&String(r.date||"").slice(0,4)!==selected.date)return false;
   const hay=searchText(r);return !tokens.length||tokens.every(t=>hay.includes(t));
  }).sort((a,b)=>a.title.localeCompare(b.title));
- root.replaceChildren();root.hidden=false;status.textContent="Showing "+matches.length+" of "+records.length+" eligible public records.";
+ root.replaceChildren();root.hidden=false;status.textContent=reviewMode?"Showing "+matches.length+" of "+records.length+" Flight 131 review-only candidates — not published.":"Showing "+matches.length+" of "+records.length+" eligible public records.";
  if(!matches.length){const p=document.createElement("p");p.className="registry-empty";p.textContent="No public records match that combination. Try another name, alias or filter.";root.append(p);syncUrl();return;}
  matches.forEach(r=>{
   const card=document.createElement("article");card.className="registry-card";
@@ -64,14 +64,14 @@ async function load(){
   ]);
   const nodes=(nodeData.records||[]).filter(n=>n.verificationStatus==="Verified"),aliases=aliasData.records||[];
   subjects=new Map(nodes.map(n=>[n.id,{name:n.name,aliases:aliases.filter(a=>a.canonicalNodeId===n.id&&a.verificationStatus==="Verified").map(a=>a.alias)}]));
-  records=(catalog.records||[]).filter(r=>r.publicEligibility==="approved-public-index"&&r.publicationStatus&&r.source&&r.source.id&&r.id&&r.title&&r.canonicalRoute&&r.recordType);
+  records=(catalog.records||[]).filter(r=>(reviewMode?(r.publicEligibility==="excluded-unpublished"&&String(r.publicationStatus||"").includes("Flight 131 review preview")):r.publicEligibility==="approved-public-index")&&r.publicationStatus&&r.source&&r.source.id&&r.id&&r.title&&r.canonicalRoute&&r.recordType);
   if(!records.length)throw Error();
   populate();
   search.value=initialParams.get("q")||"";
   Object.entries(controls).forEach(([key,control])=>{const value=initialParams.get(key);if(value&&Array.from(control.options).some(o=>o.value===value))control.value=value;});
   status.textContent="The catalogue is ready. Search or choose a filter to begin.";
   root.hidden=true;
-  if(search.value.trim()||Object.values(controls).some(x=>x.value))render();
+  if(reviewMode||search.value.trim()||Object.values(controls).some(x=>x.value))render();
   else syncUrl();
  }catch(e){root.replaceChildren();root.hidden=true;status.textContent="The public catalogue could not be verified. No results are being displayed.";}
 }
