@@ -57,6 +57,6 @@ const index = {
   recordCount: records.length,
   records
 };
-const output = JSON.stringify(index, null, 2) + "\n";
+const output = JSON.stringify(index) + "\n";
 writeFileSync(root + "/universal-search-index.json", output, "utf8");
 console.log("Built " + records.length + " Media Calendar search records.");
