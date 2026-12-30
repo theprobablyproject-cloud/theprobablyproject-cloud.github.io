@@ -3,6 +3,7 @@ const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(
 const localKey=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
 const parseDate=s=>new Date(s+"T12:00:00");
 const today=localKey(new Date());
+const params=new URLSearchParams(location.search);
 const fmt=d=>d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
 const weekStart=d=>{const x=new Date(d);x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
@@ -13,6 +14,8 @@ const safeUrl=value=>{try{const u=new URL(value,location.origin);return ["http:"
 const q=$("#calendar-query"),m=$("#calendar-medium"),v=$("#calendar-view"),dt=$("#calendar-date"),out=$("#calendar-results"),empty=$("#calendar-empty"),status=$("#calendar-status"),range=$("#calendar-range-label");
 if(q&&out){
  if(!dt.value)dt.value=today;
+ if(params.get("q"))q.value=params.get("q");
+ if(/^\\d{4}-\\d{2}-\\d{2}$/.test(params.get("date")||""))dt.value=params.get("date");
  let records=[],releaseRequested=false,releaseLoaded=false,releaseLoading=false;
  const requestReleases=()=>{
   releaseRequested=true;
@@ -62,6 +65,7 @@ if(q&&out){
  [q,m,v,dt].forEach(x=>x.addEventListener("input",requestReleases));
  status.textContent="Search or choose a filter to load releases.";
  out.replaceChildren();empty.hidden=true;
+ if(params.get("q")||params.get("date"))requestReleases();
 }
 
 /* Anniversary calendar: date-only calculations, preserving platform, territory and milestone identity. */
@@ -69,6 +73,8 @@ const aq=$("#anniversary-query"),am=$("#anniversary-medium"),av=$("#anniversary-
 const aout=$("#anniversary-results"),aempty=$("#anniversary-empty"),astatus=$("#anniversary-status"),arange=$("#anniversary-range-label");
 if(aq&&aout&&ad){
  let anniversaryRecords=[],anniversaryRequested=false,anniversaryLoaded=false,anniversaryLoading=false;
+ if(params.get("q"))aq.value=params.get("q");
+ if(/^\\d{4}-\\d{2}-\\d{2}$/.test(params.get("date")||""))ad.value=params.get("date");
  const requestAnniversaries=()=>{
   anniversaryRequested=true;
   if(anniversaryLoaded){renderAnniversaries();return}
@@ -143,9 +149,11 @@ if(aq&&aout&&ad){
  [aq,am,av,ad,...$(".anniversary-age")].forEach(x=>x.addEventListener("input",requestAnniversaries));
  astatus.textContent="Search or choose a filter to load anniversaries.";
  aout.replaceChildren();aempty.hidden=true;
+ if(params.get("view")==="anniversaries"&&(params.get("q")||params.get("date")))requestAnniversaries();
 }
 $$(".calendar-tab").forEach(btn=>btn.addEventListener("click",()=>{
  $$(".calendar-tab").forEach(x=>{const on=x===btn;x.classList.toggle("is-active",on);x.setAttribute("aria-selected",String(on))});
  $("#release-panel").hidden=btn.dataset.panel!=="releases";$("#anniversary-panel").hidden=btn.dataset.panel!=="anniversaries";
 }));
+if(params.get("view")==="anniversaries")$("#anniversaries-tab")?.click();
 })();
