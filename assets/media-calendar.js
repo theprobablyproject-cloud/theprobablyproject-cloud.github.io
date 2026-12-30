@@ -15,7 +15,7 @@ const q=$("#calendar-query"),m=$("#calendar-medium"),v=$("#calendar-view"),dt=$(
 if(q&&out){
  if(!dt.value)dt.value=today;
  if(params.get("q"))q.value=params.get("q");
- if(/^\\d{4}-\\d{2}-\\d{2}$/.test(params.get("date")||""))dt.value=params.get("date");
+ if(/^\d{4}-\d{2}-\d{2}$/.test(params.get("date")||""))dt.value=params.get("date");
  let records=[],releaseRequested=false,releaseLoaded=false,releaseLoading=false;
  const requestReleases=()=>{
   releaseRequested=true;
@@ -74,7 +74,7 @@ const aout=$("#anniversary-results"),aempty=$("#anniversary-empty"),astatus=$("#
 if(aq&&aout&&ad){
  let anniversaryRecords=[],anniversaryRequested=false,anniversaryLoaded=false,anniversaryLoading=false;
  if(params.get("q"))aq.value=params.get("q");
- if(/^\\d{4}-\\d{2}-\\d{2}$/.test(params.get("date")||""))ad.value=params.get("date");
+ if(/^\d{4}-\d{2}-\d{2}$/.test(params.get("date")||""))ad.value=params.get("date");
  const requestAnniversaries=()=>{
   anniversaryRequested=true;
   if(anniversaryLoaded){renderAnniversaries();return}
