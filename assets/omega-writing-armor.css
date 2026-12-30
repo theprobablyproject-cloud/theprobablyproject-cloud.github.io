@@ -85,3 +85,9 @@ button{cursor:pointer}
 @media(max-width:1050px){.header-inner{align-items:flex-start}.menu-toggle{display:inline-flex;margin-left:auto}.primary-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:.4rem 0 1rem}.primary-nav.open{display:flex}.primary-nav a{padding:.65rem .25rem;border-bottom:1px solid var(--owa-border)}.global-search{order:4;width:100%;max-width:none}.global-search input{flex:1}.owa-hero-grid{grid-template-columns:1fr}.owa-aside{max-width:42rem}.owa-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-top{display:block}.footer-nav{margin-top:1rem}}
 @media(max-width:640px){.owa-container{width:min(calc(100% - 1.25rem),var(--owa-content))}.owa-hero{padding-inline:1rem}.owa-hero h1{font-size:clamp(2.35rem,11vw,3.8rem)}.owa-section{padding-block:2.4rem}.owa-section-heading{display:block}.owa-section-index{display:block;margin-top:.6rem}.owa-card-grid,.owa-checklist{grid-template-columns:1fr}.owa-card-featured{grid-column:auto}.owa-card{min-height:0}.owa-template-text{min-height:28rem;font-size:.75rem}.footer-bottom{display:block}.footer-bottom span{display:block}.footer-bottom span+span{margin-top:.45rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Accessibility and multi-link support for existing Studios cards */
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.owa-card-links{display:flex;flex-wrap:wrap;gap:.45rem .85rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--owa-border)}
+.owa-card-links a{font:700 .75rem/1.45 var(--owa-sans);text-decoration:none}
+.owa-card-links a:hover{text-decoration:underline}
