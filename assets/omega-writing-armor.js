@@ -54,7 +54,7 @@
   const empty = document.getElementById("studios-empty");
   const cards = Array.from(document.querySelectorAll("[data-studio-card]"));
   if (input && cards.length) {
-    const normalize = value => String(value || "").normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase();
+    const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const update = () => {
       const query = normalize(input.value.trim());
       let visible = 0;
