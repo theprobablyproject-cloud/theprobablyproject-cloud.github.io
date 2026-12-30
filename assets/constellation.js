@@ -1,82 +1,69 @@
 (()=>{"use strict";
-const root=document.getElementById("constellation-entries"),status=document.getElementById("constellation-status"),form=document.getElementById("registry-form"),search=document.getElementById("registry-search");
-const controls={category:document.getElementById("registry-category"),subject:document.getElementById("registry-subject"),medium:document.getElementById("registry-medium"),date:document.getElementById("registry-date")};
-if(!root||!status||!form||!search||Object.values(controls).some(x=>!x))return;
-const norm=v=>String(v||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
-const initialParams=new URLSearchParams(window.location.search),reviewMode=initialParams.get("review")==="flight131";
-let records=[],subjects=new Map();
-function option(select,value,label){const o=document.createElement("option");o.value=value;o.textContent=label;select.append(o);}
-function populate(){
- const values={category:new Set(),subject:new Set(),medium:new Set(),date:new Set()};
- records.forEach(r=>{if(r.recordType)values.category.add(r.recordType);(r.subjectIds||[]).forEach(id=>{const n=subjects.get(id);if(n)values.subject.add(id);});(r.medium||[]).forEach(v=>values.medium.add(v));if(r.date)values.date.add(String(r.date).slice(0,4));});
- Object.entries(values).forEach(([key,set])=>[...set].sort((a,b)=>String(a).localeCompare(String(b))).forEach(v=>option(controls[key],v,key==="subject"?subjects.get(v).name:v)));
+const root=document.getElementById("constellation-results"),status=document.getElementById("constellation-status"),healthNode=document.getElementById("constellation-source-health"),form=document.getElementById("registry-form"),search=document.getElementById("registry-search"),collection=document.getElementById("registry-collection");
+if(!root||!status||!form||!search||!collection)return;
+const norm=v=>String(v||"").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+const params=new URLSearchParams(location.search);search.value=params.get("q")||"";
+let records=[],health=[],nodeNames=new Map();
+const safeHref=(href,base)=>{try{const u=new URL(href,base);return ["http:","https:"].includes(u.protocol)?u.href:null}catch{return null}};
+const textOf=(el)=>el?el.textContent.replace(/\\s+/g," ").trim():"";
+async function page(path){const r=await fetch(path,{cache:"no-cache"});if(!r.ok)throw Error(path+" HTTP "+r.status);return new DOMParser().parseFromString(await r.text(),"text/html");}
+function cardRecord(card,source,kind,base){
+ const heading=card.querySelector("h2,h3,h1"),title=textOf(heading);if(!title)return null;
+ const summary=[...card.querySelectorAll("p")].filter(p=>!p.classList.contains("card-code")&&!p.classList.contains("atlas-card-code")).map(textOf).filter(Boolean).join(" ");
+ const links=[...card.querySelectorAll("a[href]")].map(a=>({href:a.getAttribute("href"),label:textOf(a)})).filter(a=>a.href);
+ let href=links[0]?.href||base;
+ if(source==="Image Vault"){const id=card.id;href=id?"/image-vault.html#"+encodeURIComponent(id):"/image-vault.html?q="+encodeURIComponent(title);}
+ const meta=[card.dataset.category,card.dataset.subcategory,card.dataset.categories,card.dataset.status,card.dataset.type].filter(Boolean).join(" ");
+ return {id:source.toLowerCase().replace(/[^a-z]+/g,"-")+":"+(card.id||norm(title)),collection:source,kind,title,summary,href:safeHref(href,location.origin),searchText:norm([title,summary,textOf(card),meta,...links.map(x=>x.label)].join(" "))};
 }
-function searchText(r){
- const related=(r.subjectIds||[]).map(id=>{const n=subjects.get(id);return n?[n.name,...(n.aliases||[])].join(" "):"";}).join(" ");
- const media=(r.medium||[]).flatMap(v=>{const n=norm(v);return n==="image"?["image","images","artwork"]:n==="comic"?["comic","comics"]:n==="music"?["music","album","albums","song","songs"]:[v];});
- return norm([r.title,r.summary,r.recordType,...(r.aliases||[]),...media,...(r.tags||[]),related].join(" "));
+function addCards(doc,selector,source,kind,base,templateId){const cards=[...doc.querySelectorAll(selector)];if(templateId){const template=doc.getElementById(templateId);if(template?.content)cards.push(...template.content.querySelectorAll(".path-card"));}const out=[],seen=new Set();for(const card of cards){const r=cardRecord(card,source,kind,base);if(r?.href&&!seen.has(r.href)){seen.add(r.href);out.push(r);}}return out;}
+async function loadArchive(){const d=await page("/archive.html"),template=d.getElementById("archive-directory-source"),cards=template?.content?[...template.content.querySelectorAll(".path-card")]:[],out=[],seen=new Set();for(const card of cards){const heading=textOf(card.querySelector("h2,h3")),summary=[...card.querySelectorAll("p")].filter(p=>!p.classList.contains("card-code")).map(textOf).filter(Boolean).join(" "),links=[...card.querySelectorAll("a[href^=\"/stories/\"]")];links.forEach((link,i)=>{const href=safeHref(link.getAttribute("href"),location.origin);if(!href||seen.has(href))return;seen.add(href);const title=i===0&&heading?heading:textOf(link).replace(/[→←]+/g,"").trim();out.push({id:"story:"+href,collection:"Story Archive",kind:"Article",title,summary,href,searchText:norm([title,summary,textOf(card)].join(" "))});});}return out;}
+async function loadAtlas(){const d=await page("/atlas.html");let cards=addCards(d,".atlas-result-card, #atlas-directory-source .path-card","Atlas Directory","Atlas","/atlas.html","atlas-directory-source");return cards;}
+async function loadEditorial(){const [d,n,a,c]=await Promise.all([page("/editorial-web.html"),fetch("/data/editorial-web/v1/nodes.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Editorial nodes unavailable");return r.json()}),fetch("/data/editorial-web/v1/aliases.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Editorial aliases unavailable");return r.json()}),fetch("/data/editorial-web/v1/connections.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Editorial connections unavailable");return r.json()})]);
+ const cards=addCards(d,"#editorial-grid .path-card, #editorial-record-source .path-card","Editorial Web","Research Node","/editorial-web.html","editorial-record-source");
+ const byId=new Map(cards.map(x=>[x.id.split(":").pop(),x]));
+ const nodeById=new Map((n.records||[]).filter(x=>x.verificationStatus==="Verified").map(x=>[x.id,x]));
+ for(const alias of a.records||[]){if(alias.verificationStatus!=="Verified")continue;const node=nodeById.get(alias.canonicalNodeId);if(!node)continue;const r=byId.get(node.id);if(r)r.searchText=norm(r.searchText+" "+alias.alias+" "+(alias.scope||""));}
+ for(const edge of c.records||[]){if(edge.verificationStatus!=="Verified"||edge.status!=="Active")continue;const from=nodeById.get(edge.from),to=nodeById.get(edge.to);for(const [own,other] of [[from,to],[to,from]]){if(!own||!other)continue;const r=byId.get(own.id);if(r)r.searchText=norm(r.searchText+" "+other.name+" "+edge.label+" "+edge.relationshipType);}}
+ return cards;
 }
-function routeFor(raw){
- if(typeof raw!=="string"||!raw.startsWith("/")||raw.startsWith("//")||raw.includes(".."))return null;
- return raw.replace(/^\/(editorial-web|research|alpha-clash-tcg-atlas|comics-creators-atlas|rippaverse-atlas|dick-tracy-atlas)(#|$)/,(m,p,s)=>"/"+p+".html"+s);
-}
-function syncUrl(){
- const params=new URLSearchParams(window.location.search);
- const values={q:search.value.trim(),category:controls.category.value,subject:controls.subject.value,medium:controls.medium.value,date:controls.date.value};
- Object.entries(values).forEach(([key,value])=>{if(value)params.set(key,value);else params.delete(key);});
- const query=params.toString(),url=window.location.pathname+(query?"?"+query:"")+window.location.hash;
- window.history.replaceState(null,"",url);
+async function loadImages(){const d=await page("/image-vault.html");return addCards(d,".vault-card","Image Vault","Image","/image-vault.html");}
+async function loadCalendar(){
+ const base="https://theprobablyproject-cloud.github.io/data/media-calendar/v1/";
+ const chunks=["01","02","03","04","05"];
+ const [parts,ann]=await Promise.all([Promise.all(chunks.map(n=>fetch(base+"releases-"+n+".json",{mode:"cors"}).then(r=>{if(!r.ok)throw Error("Media Calendar release chunk "+n+" unavailable");return r.json()}))),fetch(base+"anniversaries.json",{mode:"cors"}).then(r=>{if(!r.ok)throw Error("Media Calendar anniversaries unavailable");return r.json()})]);
+ const out=[];
+ for(const p of parts)for(const x of p.records||[])out.push({id:"calendar-release:"+x.id,collection:"Media Calendar",kind:"Release",title:x.title,summary:x.summary||"",href:"https://theprobablyproject-cloud.github.io/calendar.html?date="+encodeURIComponent(x.date||"")+"&q="+encodeURIComponent(x.title||""),date:x.date,searchText:norm([x.title,x.summary,x.medium,x.subtype,x.publisher,x.platform,x.format,x.territory,x.verification].join(" "))});
+ for(const x of ann.records||[]){const verification=String(x.verificationStatus||x.verification_status||"").toLowerCase();if(!["confirmed","corroborated"].includes(verification)||!Array.isArray(x.sources)||!x.sources.length)continue;const date=x.originalReleaseDate||x.original_release_date||x.originalReleaseYear||x.original_release_year||"";out.push({id:"calendar-anniversary:"+x.id,collection:"Media Calendar",kind:"Anniversary",title:x.title,summary:x.summary||"",href:"https://theprobablyproject-cloud.github.io/calendar.html?view=anniversaries&q="+encodeURIComponent(x.title||""),date,searchText:norm([x.title,x.summary,x.medium,x.subtype,x.dateType,x.territory,x.creator,x.publisher,x.verificationStatus].join(" "))});}
+ return out;
 }
 function render(){
- const query=norm(search.value),tokens=query.split(" ").filter(Boolean),selected={category:controls.category.value,subject:controls.subject.value,medium:controls.medium.value,date:controls.date.value};
- const activated=Boolean(reviewMode||query||Object.values(selected).some(Boolean));
- if(!activated){root.replaceChildren();root.hidden=true;status.textContent="The catalogue is ready. Search or choose a filter to begin.";syncUrl();return;}
- const matches=records.filter(r=>{
-  if(selected.category&&r.recordType!==selected.category)return false;
-  if(selected.subject&&!(r.subjectIds||[]).includes(selected.subject))return false;
-  if(selected.medium&&!(r.medium||[]).includes(selected.medium))return false;
-  if(selected.date&&String(r.date||"").slice(0,4)!==selected.date)return false;
-  const hay=searchText(r);return !tokens.length||tokens.every(t=>hay.includes(t));
- }).sort((a,b)=>a.title.localeCompare(b.title));
- root.replaceChildren();root.hidden=false;status.textContent=reviewMode?"Showing "+matches.length+" of "+records.length+" Flight 131 review-only candidates — not published.":"Showing "+matches.length+" of "+records.length+" eligible public records.";
- if(!matches.length){const p=document.createElement("p");p.className="registry-empty";p.textContent="No public records match that combination. Try another name, alias or filter.";root.append(p);syncUrl();return;}
- matches.forEach(r=>{
-  const card=document.createElement("article");card.className="registry-card";
-  const meta=document.createElement("div");meta.className="registry-card-meta";
-  const kind=document.createElement("span");kind.textContent=r.recordType;meta.append(kind);
-  (r.medium||[]).slice(0,2).forEach(v=>{const s=document.createElement("span");s.textContent=v;meta.append(s);});
-  if(r.publicationStatus){const s=document.createElement("span");s.textContent=r.publicationStatus;meta.append(s);}
-  if(r.date){const d=document.createElement("span");d.textContent=(r.dateType==="last-verified"?"Last verified: ":"Date: ")+r.date;meta.append(d);}
-  const h=document.createElement("h3");h.textContent=r.title;
-  const p=document.createElement("p");p.className="registry-card-summary";p.textContent=r.summary||"Public catalogue record.";
-  const actions=document.createElement("div");actions.className="registry-card-actions";
-  const href=routeFor(r.canonicalRoute);if(href){const a=document.createElement("a");a.href=href;a.textContent="Open record →";actions.append(a);}
-  card.append(meta,h,p,actions);root.append(card);
- });
- syncUrl();
+ const q=norm(search.value),tokens=q.split(" ").filter(Boolean),selected=collection.value;
+ const matches=records.filter(r=>(!selected||r.collection===selected)&&(!tokens.length||tokens.every(t=>r.searchText.includes(t))));
+ root.replaceChildren();root.hidden=true;
+ const counts=new Map();for(const r of matches)counts.set(r.collection,(counts.get(r.collection)||0)+1);
+ if(!q&&!selected){status.textContent="Search across the Story Archive, Atlas Directory, Editorial Web, Image Vault and Media Calendar. Choose a collection to narrow results.";sync();return;}
+ if(!matches.length){status.textContent="No matching results across the connected collections. Try another term or collection.";root.hidden=false;const p=document.createElement("p");p.className="registry-empty";p.textContent="No results found. Try a broader subject or remove a filter.";root.append(p);sync();return;}
+ for(const source of ["Story Archive","Atlas Directory","Editorial Web","Image Vault","Media Calendar"]){
+  const group=matches.filter(r=>r.collection===source);if(!group.length)continue;
+  const section=document.createElement("section");section.className="registry-group";const h=document.createElement("h2");h.className="registry-group-title";h.textContent=source+" ("+group.length+")";section.append(h);
+  const grid=document.createElement("div");grid.className="registry-results-grid";
+  for(const r of group){const card=document.createElement("article");card.className="registry-card";const meta=document.createElement("p");meta.className="registry-card-meta";meta.textContent=r.kind+(r.date?" · "+r.date:"");const h3=document.createElement("h3");h3.textContent=r.title;const p=document.createElement("p");p.className="registry-card-summary";p.textContent=r.summary;const a=document.createElement("a");a.href=r.href;a.textContent=source==="Image Vault"?"Find in Image Vault →":source==="Media Calendar"?"Open calendar result →":"Open "+source+" result →";card.append(meta,h3,p,a);grid.append(card);}
+  section.append(grid);root.append(section);
+ }
+ root.hidden=false;status.textContent=matches.length+" results across "+counts.size+" of 5 collections.";sync();
 }
-async function load(){
- try{
-  const [catalog,nodeData,aliasData]=await Promise.all([
-   fetch("/data/constellation/v1/catalogue.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();}),
-   fetch("/data/editorial-web/v1/nodes.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();}),
-   fetch("/data/editorial-web/v1/aliases.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json();})
-  ]);
-  const nodes=(nodeData.records||[]).filter(n=>n.verificationStatus==="Verified"),aliases=aliasData.records||[];
-  subjects=new Map(nodes.map(n=>[n.id,{name:n.name,aliases:aliases.filter(a=>a.canonicalNodeId===n.id&&a.verificationStatus==="Verified").map(a=>a.alias)}]));
-  records=(catalog.records||[]).filter(r=>(reviewMode?(r.publicEligibility==="excluded-unpublished"&&String(r.publicationStatus||"").includes("Flight 131 review preview")):r.publicEligibility==="approved-public-index")&&r.publicationStatus&&r.source&&r.source.id&&r.id&&r.title&&r.canonicalRoute&&r.recordType);
-  if(!records.length)throw Error();
-  populate();
-  search.value=initialParams.get("q")||"";
-  Object.entries(controls).forEach(([key,control])=>{const value=initialParams.get(key);if(value&&Array.from(control.options).some(o=>o.value===value))control.value=value;});
-  status.textContent="The catalogue is ready. Search or choose a filter to begin.";
-  root.hidden=true;
-  if(reviewMode||search.value.trim()||Object.values(controls).some(x=>x.value))render();
-  else syncUrl();
- }catch(e){root.replaceChildren();root.hidden=true;status.textContent="The public catalogue could not be verified. No results are being displayed.";}
+function sync(){const u=new URL(location.href);if(search.value.trim())u.searchParams.set("q",search.value.trim());else u.searchParams.delete("q");if(collection.value)u.searchParams.set("collection",collection.value);else u.searchParams.delete("collection");history.replaceState(null,"",u);}
+async function init(){
+ const sources=[["Story Archive",loadArchive],["Atlas Directory",loadAtlas],["Editorial Web",loadEditorial],["Image Vault",loadImages],["Media Calendar",loadCalendar]];
+ const settled=await Promise.allSettled(sources.map(async([name,fn])=>({name,items:await fn()})));
+ for(let i=0;i<settled.length;i++){const x=settled[i];if(x.status==="fulfilled"){records.push(...x.value.items);health.push(x.value.name+": "+x.value.items.length+" indexed");}else{health.push(sources[i][0]+": unavailable");}}
+ if(healthNode)healthNode.textContent=health.join(" · ");
+ const requested=params.get("collection");if(requested&&[...collection.options].some(o=>o.value===requested))collection.value=requested;
+ status.textContent=health.join(" · ");
+ if(!records.length){status.textContent="Universal search could not connect to its source collections. No independent catalogue is available as a fallback.";return;}
+ if(search.value.trim()||collection.value)render();
 }
-form.addEventListener("submit",e=>{e.preventDefault();render();});
-search.addEventListener("input",render);
-Object.values(controls).forEach(c=>c.addEventListener("change",render));
-load();
+form.addEventListener("submit",e=>{e.preventDefault();render();});search.addEventListener("input",render);collection.addEventListener("change",render);
+init();
 })();
