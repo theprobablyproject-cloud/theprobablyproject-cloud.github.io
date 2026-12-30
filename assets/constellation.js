@@ -29,12 +29,23 @@ async function loadEditorial(){const [d,n,a,c]=await Promise.all([page("/editori
 }
 async function loadImages(){const d=await page("/image-vault.html");return addCards(d,".vault-card","Image Vault","Image","/image-vault.html");}
 async function loadCalendar(){
- const base="https://theprobablyproject-cloud.github.io/data/media-calendar/v1/";
- const chunks=["01","02","03","04","05"];
- const [parts,ann]=await Promise.all([Promise.all(chunks.map(n=>fetch(base+"releases-"+n+".json",{mode:"cors"}).then(r=>{if(!r.ok)throw Error("Media Calendar release chunk "+n+" unavailable");return r.json()}))),fetch(base+"anniversaries.json",{mode:"cors"}).then(r=>{if(!r.ok)throw Error("Media Calendar anniversaries unavailable");return r.json()})]);
+ const response=await fetch("/data/media-calendar/v1/universal-search-index.json",{cache:"no-cache"});
+ if(!response.ok)throw Error("Media Calendar search projection unavailable");
+ const data=await response.json();
+ if(!Array.isArray(data.records)||data.recordCount!==data.records.length)throw Error("Media Calendar search projection failed its count check");
  const out=[];
- for(const p of parts)for(const x of p.records||[])out.push({id:"calendar-release:"+x.id,collection:"Media Calendar",kind:"Release",title:x.title,summary:x.summary||"",href:"https://theprobablyproject-cloud.github.io/calendar.html?date="+encodeURIComponent(x.date||"")+"&q="+encodeURIComponent(x.title||""),date:x.date,searchText:norm([x.title,x.summary,x.medium,x.subtype,x.publisher,x.platform,x.format,x.territory,x.verification].join(" "))});
- for(const x of ann.records||[]){const verification=String(x.verificationStatus||x.verification_status||"").toLowerCase();if(!["confirmed","corroborated"].includes(verification)||!Array.isArray(x.sources)||!x.sources.length)continue;const original=x.originalReleaseDate||x.original_release_date||x.originalReleaseYear||x.original_release_year||"";const sourceYear=Number(String(original).slice(0,4));const age=Number.isFinite(sourceYear)&&sourceYear>0?Math.max(10,Math.ceil((new Date().getFullYear()-sourceYear)/10)*10):10;const targetYear=sourceYear+age;const targetDate=/^\d{4}-\d{2}-\d{2}$/.test(original)?targetYear+String(original).slice(4):targetYear+"-01-01";out.push({id:"calendar-anniversary:"+x.id,collection:"Media Calendar",kind:"Anniversary",title:x.title,summary:x.summary||"",href:"https://theprobablyproject-cloud.github.io/calendar.html?view=anniversaries&date="+encodeURIComponent(targetDate)+"&q="+encodeURIComponent(x.title||""),date:age+"-year anniversary · "+targetYear,searchText:norm([x.title,x.summary,x.medium,x.subtype,x.dateType,x.territory,x.creator,x.publisher,x.verificationStatus].join(" "))});}
+ for(const x of data.records){
+  if(x.recordType==="release"){
+   out.push({id:"calendar-release:"+x.id,collection:"Media Calendar",kind:"Release",title:x.title,summary:x.summary||"",href:"https://theprobablyproject-cloud.github.io/calendar.html?date="+encodeURIComponent(x.date||"")+"&q="+encodeURIComponent(x.title||""),date:x.date,searchText:norm([x.title,x.summary,x.medium,x.subtype,x.publisher,x.platform,x.format,x.territory,x.verification].join(" "))});
+  }else if(x.recordType==="anniversary"){
+   const original=x.originalReleaseDate||x.originalReleaseYear||"";
+   const sourceYear=Number(String(original).slice(0,4)),validYear=Number.isInteger(sourceYear)&&sourceYear>0;
+   const currentYear=new Date().getFullYear(),age=validYear?Math.max(10,Math.ceil((currentYear-sourceYear)/10)*10):10,targetYear=validYear?sourceYear+age:currentYear+10;
+   const exactDate=typeof original==="string"&&original.length===10&&original[4]==="-"&&original[7]==="-";
+   const targetDate=exactDate?targetYear+String(original).slice(4):targetYear+"-01-01";
+   out.push({id:"calendar-anniversary:"+x.id,collection:"Media Calendar",kind:"Anniversary",title:x.title,summary:x.summary||"",href:"https://theprobablyproject-cloud.github.io/calendar.html?view=anniversaries&date="+encodeURIComponent(targetDate)+"&q="+encodeURIComponent(x.title||""),date:age+"-year anniversary · "+targetYear,searchText:norm([x.title,x.summary,x.medium,x.subtype,x.dateType,x.territory,(x.territories||[]).join(" "),x.creator,x.publisher,x.verificationStatus].join(" "))});
+  }
+ }
  return out;
 }
 function render(){
