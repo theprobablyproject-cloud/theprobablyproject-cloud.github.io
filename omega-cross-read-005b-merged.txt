@@ -1,6 +1,0 @@
-OMEGA CROSS-SITE TEST 005B — MERGED READBACK
-Source: WordPress — code word ORBIT
-Source: GitHub Pages — number 27
-Source: Cloudflare Pages — shape TRIANGLE
-All three source records were independently read or integrity-verified and combined under explicit instruction.
-Synthetic test data only; not editorial content.
