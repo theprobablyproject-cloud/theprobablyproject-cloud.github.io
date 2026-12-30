@@ -4023,14 +4023,17 @@
       },
       "recordType": "Writing template",
       "title": "Omega Writing Armor — Comic Book Plot-First / Art-First Template",
-      "summary": "A collaborative comic workflow: story breakdown first, artist-led visual development, then dialogue and lettering after the art. Explicitly distinguished from the Marvel Method.",
+      "summary": "A collaborative comic workflow: the writer supplies the story breakdown, the artist develops the visual sequence, and dialogue / lettering are scripted after the art. This plot-first / art-first production workflow is commonly called the Marvel Method; a separate 14-page Hero's Journey outline historically labelled “Marvel-Style” is not the Marvel Method.",
       "canonicalRoute": "/omega-writing-armor-comic-plot-first.html",
       "subjectIds": [],
       "aliases": [
         "plot-first comic writing",
         "art-first comic scripting",
         "plot first art first comics",
-        "artist-led comic breakdown"
+        "artist-led comic breakdown",
+        "Marvel Method",
+        "plot-first art-first comic workflow",
+        "artist-led comic scripting"
       ],
       "medium": [
         "Comics",
@@ -4044,7 +4047,8 @@
         "art-first",
         "artist collaboration",
         "post-art scripting",
-        "not Marvel Method"
+        "Marvel Method",
+        "Hero's Journey outline distinction"
       ],
       "publicationStatus": "Owner-authorized public working edition v0.1 — workflow template",
       "publicEligibility": "approved-public-index",
