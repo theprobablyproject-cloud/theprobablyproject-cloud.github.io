@@ -3815,6 +3815,289 @@
         "sourceRecordId": "con_2026122900000003",
         "flight": "131"
       }
+    },
+    {
+      "id": "explore:omega-writing-armor",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-series-001"
+      },
+      "recordType": "Writing guide",
+      "title": "Omega Writing Armor — The Storycraft Series",
+      "summary": "A five-volume TPP Studios writing toolkit for television, feature film and comic-book scripting, supported by a shared Universal Story Intake. Working public edition v0.1; flexible tools, not mandatory industry standards.",
+      "canonicalRoute": "/omega-writing-armor.html",
+      "subjectIds": [],
+      "aliases": [
+        "Omega Writing Armor",
+        "Storycraft Series",
+        "screenwriting templates",
+        "comic writing templates",
+        "scriptwriting templates",
+        "story development tools"
+      ],
+      "medium": [
+        "Writing",
+        "Screenwriting",
+        "Comic writing"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "TPP Studios",
+        "storycraft",
+        "screenwriting",
+        "television writing",
+        "feature film",
+        "comic book scripting",
+        "writing templates"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — draft/proposed source, not a mandatory standard",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-series-001",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12",
+        "editorialNote": "Adapted from recovered TPP working templates; source caveats are disclosed on the relevant pages."
+      }
+    },
+    {
+      "id": "explore:omega-writing-armor:tv-half-hour",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-volume-01"
+      },
+      "recordType": "Writing template",
+      "title": "Omega Writing Armor — Half-Hour Television Template",
+      "summary": "A 20–30-minute episode planning template with a cold open, three-act progression, A-story engine and optional B-story. Source page-count discrepancy and incomplete Act 3 beats are disclosed.",
+      "canonicalRoute": "/omega-writing-armor-tv-half-hour.html",
+      "subjectIds": [],
+      "aliases": [
+        "half-hour TV script",
+        "20-minute television outline",
+        "30-minute episode template",
+        "sitcom outline"
+      ],
+      "medium": [
+        "Television",
+        "Screenwriting"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "half-hour television",
+        "20-30 minutes",
+        "cold open",
+        "three acts",
+        "A-story",
+        "B-story",
+        "screenwriting template"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — flexible template",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-volume-01",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12"
+      }
+    },
+    {
+      "id": "explore:omega-writing-armor:tv-hour-long",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-volume-02"
+      },
+      "recordType": "Writing template",
+      "title": "Omega Writing Armor — Hour-Long Television Template",
+      "summary": "A flexible 45-minute / hour-long episode template for A-, B- and optional C-stories, escalation, turning points and payoff. Page ranges are working guidance, not universal runtime conversion.",
+      "canonicalRoute": "/omega-writing-armor-tv-hour-long.html",
+      "subjectIds": [],
+      "aliases": [
+        "hour-long TV script",
+        "45-minute television outline",
+        "60-minute episode template",
+        "one-hour drama outline"
+      ],
+      "medium": [
+        "Television",
+        "Screenwriting"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "hour-long television",
+        "45-minute",
+        "60-minute",
+        "A-story",
+        "B-story",
+        "C-story",
+        "screenwriting template"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — flexible template",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-volume-02",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12"
+      }
+    },
+    {
+      "id": "explore:omega-writing-armor:feature-film",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-volume-03"
+      },
+      "recordType": "Writing template",
+      "title": "Omega Writing Armor — Feature Film Template",
+      "summary": "A flexible approximately 90-page feature-film planning map that preserves the recovered beat labels and flags its mixed Save the Cat! / Hero's Journey vocabulary, page gaps and missing distinct beat.",
+      "canonicalRoute": "/omega-writing-armor-feature-film.html",
+      "subjectIds": [],
+      "aliases": [
+        "feature screenplay template",
+        "90-page screenplay outline",
+        "movie beat sheet",
+        "feature film story map"
+      ],
+      "medium": [
+        "Film",
+        "Screenwriting"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "feature film",
+        "screenplay",
+        "90 pages",
+        "beat map",
+        "Save the Cat",
+        "Hero's Journey",
+        "screenwriting template"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — historical working map with caveats",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-volume-03",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12"
+      }
+    },
+    {
+      "id": "explore:omega-writing-armor:comic-full-script",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-volume-04"
+      },
+      "recordType": "Writing template",
+      "title": "Omega Writing Armor — Comic Book Full-Script Template",
+      "summary": "A page-and-panel comic scripting workflow with drawable visual descriptions, dialogue, captions, sound effects, thoughts, lettering notes and page-level checks. Publisher-format distinctions are disclosed.",
+      "canonicalRoute": "/omega-writing-armor-comic-full-script.html",
+      "subjectIds": [],
+      "aliases": [
+        "comic script template",
+        "full script comics",
+        "page and panel comic writing",
+        "comic book script format"
+      ],
+      "medium": [
+        "Comics",
+        "Writing"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "comic book",
+        "full script",
+        "page panel",
+        "visual storytelling",
+        "dialogue",
+        "lettering",
+        "Dark Horse format"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — TPP working preference, not official DC format",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-volume-04",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12"
+      }
+    },
+    {
+      "id": "explore:omega-writing-armor:comic-plot-first",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-volume-05"
+      },
+      "recordType": "Writing template",
+      "title": "Omega Writing Armor — Comic Book Plot-First / Art-First Template",
+      "summary": "A collaborative comic workflow: the writer supplies the story breakdown, the artist develops the visual sequence, and dialogue / lettering are scripted after the art. This plot-first / art-first production workflow is commonly called the Marvel Method; a separate 14-page Hero's Journey outline historically labelled “Marvel-Style” is not the Marvel Method.",
+      "canonicalRoute": "/omega-writing-armor-comic-plot-first.html",
+      "subjectIds": [],
+      "aliases": [
+        "plot-first comic writing",
+        "art-first comic scripting",
+        "plot first art first comics",
+        "artist-led comic breakdown",
+        "Marvel Method",
+        "plot-first art-first comic workflow",
+        "artist-led comic scripting"
+      ],
+      "medium": [
+        "Comics",
+        "Writing"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "comic book",
+        "plot-first",
+        "art-first",
+        "artist collaboration",
+        "post-art scripting",
+        "Marvel Method",
+        "Hero's Journey outline distinction"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — workflow template",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-volume-05",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12"
+      }
+    },
+    {
+      "id": "explore:omega-writing-armor:universal-intake",
+      "source": {
+        "system": "TPP Studios / Omega Writing Armor",
+        "id": "owa-foundation-001"
+      },
+      "recordType": "Writing template",
+      "title": "Omega Writing Armor — Universal Story Intake",
+      "summary": "The shared starting worksheet for all five volumes: twelve storytelling foundations, decision-status labels, open questions and rights / factual / continuity checks. It is a companion foundation, not a sixth volume.",
+      "canonicalRoute": "/omega-writing-armor-universal-intake.html",
+      "subjectIds": [],
+      "aliases": [
+        "universal story intake",
+        "story development worksheet",
+        "story premise worksheet",
+        "twelve storytelling foundations"
+      ],
+      "medium": [
+        "Story development",
+        "Writing"
+      ],
+      "date": "2026-12-30",
+      "dateType": "publication",
+      "tags": [
+        "story development",
+        "premise",
+        "characters",
+        "setting",
+        "chronology",
+        "conflict",
+        "stakes",
+        "theme",
+        "structure",
+        "emotional payoff"
+      ],
+      "publicationStatus": "Owner-authorized public working edition v0.1 — shared companion tool",
+      "publicEligibility": "approved-public-index",
+      "provenance": {
+        "sourceRecordId": "owa-foundation-001",
+        "sourcePage": "https://app.notion.com/p/43126e12f4ec810fad01c9a067656c12"
+      }
     }
   ]
 }
