@@ -67,6 +67,7 @@
   const input = document.getElementById("studios-query");
   const form = document.getElementById("studios-search-form");
   const clear = document.getElementById("studios-clear");
+  const category = document.getElementById("studios-category");
   const count = document.getElementById("studios-count");
   const empty = document.getElementById("studios-empty");
   const cards = Array.from(document.querySelectorAll("[data-studio-card]"));
@@ -74,26 +75,41 @@
     const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
     const params = new URLSearchParams(window.location.search);
     if (params.get("q")) input.value = params.get("q");
+    const requestedCategory = params.get("category");
+    if (category && requestedCategory && Array.from(category.options).some(option => option.value === requestedCategory)) {
+      category.value = requestedCategory;
+    }
     const update = () => {
       const query = normalize(input.value.trim());
       const terms = query ? query.split(/\s+/).filter(Boolean) : [];
+      const selectedCategory = category?.value || "all";
       let visible = 0;
       cards.forEach(card => {
         const haystack = normalize((card.dataset.studioSearch || "") + " " + card.textContent);
-        const match = terms.every(term => haystack.includes(term));
+        const textMatch = terms.every(term => haystack.includes(term));
+        const categoryMatch = selectedCategory === "all" || card.dataset.studioCategory === selectedCategory;
+        const match = textMatch && categoryMatch;
         card.hidden = !match;
         if (match) visible++;
       });
-      if (count) count.textContent = query ? "SHOWING " + visible + " OF " + cards.length + " STUDIOS RESOURCES" : cards.length + " STUDIOS RESOURCES";
+      const filtered = Boolean(input.value.trim() || selectedCategory !== "all");
+      if (count) count.textContent = filtered ? "SHOWING " + visible + " OF " + cards.length + " STUDIOS RESOURCES" : cards.length + " STUDIOS RESOURCES";
       if (empty) empty.hidden = visible !== 0;
       const next = new URLSearchParams(window.location.search);
       if (input.value.trim()) next.set("q", input.value.trim()); else next.delete("q");
+      if (selectedCategory !== "all") next.set("category", selectedCategory); else next.delete("category");
       const queryString = next.toString();
       window.history.replaceState({}, "", window.location.pathname + (queryString ? "?" + queryString : "") + window.location.hash);
     };
     form?.addEventListener("submit", event => { event.preventDefault(); update(); });
     input.addEventListener("input", update);
-    clear?.addEventListener("click", () => { input.value = ""; update(); input.focus(); });
+    category?.addEventListener("change", update);
+    clear?.addEventListener("click", () => {
+      input.value = "";
+      if (category) category.value = "all";
+      update();
+      input.focus();
+    });
     update();
   }
 })();
