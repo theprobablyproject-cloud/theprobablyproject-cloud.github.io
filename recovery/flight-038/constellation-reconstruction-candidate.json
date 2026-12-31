@@ -1,0 +1,960 @@
+{
+  "schema": "tpp.flight-038.constellation-reconstruction-candidate.v1",
+  "candidateStatus": "ISOLATED CANDIDATE — NOT APPROVED FOR MERGE OR DEPLOYMENT",
+  "createdDate": "2026-12-31",
+  "mission": "Flight 38 — Constellation subject-reference reconstruction",
+  "sourceLineage": {
+    "cloudflareProductionDeployment": "c7b5f6ef-2f92-4e59-9fcf-387b4590922c",
+    "cloudflareProductionSourceCommit": "814cf1cac1054a503e5a4626531f8950a914b3c0",
+    "rollbackDeployment": "92e2412f-b2be-4f4c-a991-2cefe28516c2",
+    "exactPreRegressionSourceCommit": "0f2c60e7d7189234055e7cb9ae8a510e7dd41e59",
+    "exactPreRegressionCommitRelationship": "Direct parent of f2810c362517d1704952f9953de69006300eb28c",
+    "nodeRemovalRegressionCommit": "f2810c362517d1704952f9953de69006300eb28c",
+    "connectionAndEvidenceRegressionCommit": "32296b9f069b426d78b7a98bbd0f05b1aab4053c",
+    "historicalComparisonSnapshot": "d77af3a4fbd4f603adf7608c66f9703dafd0b09d",
+    "productionManifestPathCount": 313,
+    "productionManifestUniquePathCount": 313
+  },
+  "audit": {
+    "constellationCatalogueRecords": 114,
+    "approvedPublicIndexRecords": 109,
+    "distinctSubjectReferences": 52,
+    "statusCounts": {
+      "verified": 35,
+      "partiallyVerified": 6,
+      "missing": 11
+    },
+    "unresolvedReferences": 17,
+    "existingPartiallyVerified": [
+      {
+        "id": "ewn_cb20261221000018",
+        "name": "Moving Beyond the Bat: An Exploration of Paternal Responsibility Within the Dynamic Duo"
+      },
+      {
+        "id": "ewn_1c614dcc3c7e05f6",
+        "name": "Rippaverse"
+      },
+      {
+        "id": "ewn_20261220lwfranchise01",
+        "name": "The Legendary Witch Is Reborn as an Oppressed Princess"
+      },
+      {
+        "id": "ewn_cb20261220000007",
+        "name": "Titan Manga"
+      },
+      {
+        "id": "ewn_2026122900000003",
+        "name": "Headless"
+      },
+      {
+        "id": "ewn_2026122900000002",
+        "name": "Whisk(e)y Tit"
+      }
+    ],
+    "recoveredMissingNodeIds": [
+      "ewn_cb20261221000022",
+      "ewn_cb20261222000003",
+      "ewn_cb20261222000004",
+      "ewn_cb20261222000005",
+      "ewn_cb20261222000006",
+      "ewn_cb20261222000007",
+      "ewn_cb20261222000008",
+      "ewn_cb20261222000009",
+      "ewn_cb20261222000010",
+      "ewn_cb20261222000011",
+      "ewn_cb20261222000012"
+    ]
+  },
+  "recoveredRecords": {
+    "nodes": [
+      {
+        "id": "ewn_cb20261221000022",
+        "name": "Joe Deckelmeier",
+        "nodeType": "Person",
+        "primaryDomain": "Entertainment / Media & Journalism",
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/joe-deckelmeier.html",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Partially Verified",
+        "lastVerified": "2026-12-21",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "description": "Joe Deckelmeier is an entertainment journalist and interview host whose public professional profile and byline record connect him with The Illuminerdi, MovieWeb and Screen Rant. Muck Rack lists him as a journalist, host and producer at Screen Rant; a host at MovieWeb; and Founder & Host of The Illuminerdi. Its profile biography also describes him as a founder of That Hashtag Show. These are attributed profile claims, not an independently audited employment or ownership history. Recent MovieWeb bylines are indexed through 19 December 2026; exact role dates, contract terms and legal ownership are not established.",
+        "descriptionSourceUrls": [
+          "https://muckrack.com/joe-deckelmeier",
+          "https://muckrack.com/joe-deckelmeier/articles",
+          "https://podcasts.apple.com/ng/podcast/the-illuminerdi/id1465984270",
+          "https://www.youtube.com/watch?v=acKJM0qrrJQ",
+          "https://wondercon2026.sched.com/event/2IztG",
+          "https://muckrack.com/criteria"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261221000021"
+        ]
+      },
+      {
+        "id": "ewn_cb20261222000003",
+        "name": "Knights Templar",
+        "nodeType": "Collective / Group",
+        "primaryDomain": "Cross-Domain",
+        "canonicalUrl": "https://www.britannica.com/topic/Knights-Templars",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_5e8711009e352663"
+        ],
+        "description": "The Knights Templar were a medieval Catholic religious-military order that emerged in Jerusalem around 1119–1120, after the First Crusade. The order is distinct from the broader category of Crusaders and did not exist at the 1099 capture of Jerusalem.",
+        "descriptionSourceUrls": [
+          "https://www.britannica.com/topic/Knights-Templars",
+          "https://www.cambridge.org/core/journals/urban-history/article/knights-templar-in-english-towns/1EB941BD556C016793A6B83499ABC110",
+          "https://www.history.com/templars-crusader-origins",
+          "https://www.ebsco.com/research-starters/history/order-knights-templar/",
+          "https://academic.oup.com/book/55960/chapter-abstract/439441520",
+          "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ]
+      },
+      {
+        "id": "ewn_cb20261222000004",
+        "name": "Capture of Jerusalem by the First Crusade — 1099",
+        "nodeType": "Event",
+        "primaryDomain": "Cross-Domain",
+        "canonicalUrl": "https://www.metmuseum.org/de/toah/ht/07/wae",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_516da39bbe858f4d"
+        ],
+        "description": "The First Crusade captured Jerusalem on 15 July 1099 after a siege that began in June. The event established Crusader rule in the city and is distinct from Saladin’s 1187 recapture; the Knights Templar formed roughly two decades later.",
+        "descriptionSourceUrls": [
+          "https://academic.oup.com/book/55960/chapter-abstract/439441520",
+          "https://sourcebooks.web.fordham.edu/source/fulk2.asp",
+          "https://doi.org/10.1080/03044181.2015.1084353",
+          "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/papacy-and-the-establishment-of-the-kingdoms-of-jerusalem-sicily-and-portugal-twelfthcentury-papal-political-thought-on-incipient-kingship/C1C5F8F8DF68F33F0DF642133085379F",
+          "https://www.metmuseum.org/de/toah/ht/07/wae",
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/aristotles-ethics.html",
+        "id": "ewn_cb20261222000005",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_6b9256bba4f61c78"
+        ],
+        "name": "Aristotle’s Ethics",
+        "nodeType": "Source / Publication",
+        "primaryDomain": "Philosophy / Ethics / Academic Reference",
+        "verificationStatus": "Verified",
+        "description": "Richard Kraut’s scholarly Stanford Encyclopedia of Philosophy article on Aristotle’s ethical thought, first published in 2001 and substantively revised on 11 August 2026. It discusses virtue, habituation, practical wisdom and context-sensitive ethical judgment; it is a secondary reference, not an ancient treatise by Aristotle.",
+        "descriptionSourceUrls": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/",
+          "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
+          "https://philpapers.org/rec/KRAAEI-2"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261221000018"
+        ]
+      },
+      {
+        "id": "ewn_cb20261222000006",
+        "name": "Children, Paternalism and Respect",
+        "nodeType": "Source / Publication",
+        "primaryDomain": "Philosophy / Ethics / Children's Rights",
+        "canonicalUrl": "https://doi.org/10.1007/s42048-025-00227-3",
+        "identityNature": "Real-world / Historical",
+        "verificationStatus": "Verified",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_6b9256bba4f61c78"
+        ],
+        "description": "Dave Archard’s peer-reviewed 2025 journal article examines the moral tension between paternalism toward children and respect for their expressed views. It argues that children capable of forming views are owed content-independent respect and that their views must carry moral weight, even when they do not have full decisional authority. The article is a philosophical analysis, not a legal ruling about guardianship or fictional characters.",
+        "descriptionSourceUrls": [
+          "https://link.springer.com/article/10.1007/s42048-025-00227-3",
+          "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
+          "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda.html",
+        "id": "ewn_cb20261222000007",
+        "identityNature": "Fictional / Series & Franchise",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "SANDA",
+        "nodeType": "Series / Franchise",
+        "primaryDomain": "Comics / Manga",
+        "verificationStatus": "Verified",
+        "description": "SANDA is a completed manga series by Paru Itagaki, serialized in Akita Shoten’s Weekly Shōnen Champion from 2021 to 2024 and collected in 16 Japanese volumes. Set in a near-future Japan shaped by an extreme decline in births, it follows middle-school student Kazushige Sanda and classmate Shiori Fuyumura as they confront a society that controls childhood and treats Santa Claus as a threat.",
+        "descriptionSourceUrls": [
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://sanda.red/",
+          "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261222000008",
+          "ewn_cb20261222000009",
+          "ewn_cb20261222000010",
+          "ewn_cb20261222000011",
+          "ewn_cb20261222000012"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/sanda-volume-4.html",
+        "id": "ewn_cb20261222000008",
+        "identityNature": "Published Creative Work",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_0605abc7d9dffae8"
+        ],
+        "name": "SANDA — Volume 4",
+        "nodeType": "Creative Work / Manga Volume",
+        "primaryDomain": "Comics / Manga",
+        "verificationStatus": "Partially Verified",
+        "description": "The fourth English-language paperback volume of Paru Itagaki’s SANDA, published by Titan Manga. The 208-page edition carries ISBN 9781787747272. Titan lists a U.S. price of $12.99 and 22 December 2026; PRH Comics Retail lists $13.99 for 22 December, while PRH’s consumer listing shows $13.99 and 15 December. These catalogue differences are preserved as source-specific listings.",
+        "descriptionSourceUrls": [
+          "https://titan-comics.com/manga/2499-sanda/",
+          "https://prhcomics.com/book/?isbn=9781787747272",
+          "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/",
+          "https://www.akitashoten.co.jp/comics/4253281044"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000009",
+          "ewn_cb20261220000007"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/paru-itagaki.html",
+        "id": "ewn_cb20261222000009",
+        "identityNature": "Real-world / Historical",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_d129abe328e59dd4"
+        ],
+        "name": "Paru Itagaki",
+        "nodeType": "Person",
+        "primaryDomain": "Comics / Manga",
+        "verificationStatus": "Verified",
+        "description": "Paru Itagaki is a Japanese manga artist and creator whose works include BEASTARS, BEAST COMPLEX and SANDA. Her manga career began in Weekly Shōnen Champion in 2016; SANDA followed in 2021. This profile focuses on source-supported creator credits and publishing context.",
+        "descriptionSourceUrls": [
+          "https://www.anime-expo.org/talent/paru-itagaki/",
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://sanda.red/",
+          "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000008",
+          "ewn_cb20261222000010"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/akita-shoten.html",
+        "id": "ewn_cb20261222000010",
+        "identityNature": "Real-world Publishing Organization",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_5e8711009e352663",
+          "ewl_6751b8809253b84b"
+        ],
+        "name": "Akita Shoten",
+        "nodeType": "Organization",
+        "primaryDomain": "Comics / Manga Publishing",
+        "verificationStatus": "Verified",
+        "description": "Akita Shoten is a Japanese publishing company founded in 1948 and known for manga and magazines. It publishes SANDA in Weekly Shōnen Champion and issued the original Japanese collected volumes. Akita Shoten is the original Japanese publisher; Titan Manga is the separate English-language publisher. Its official website footer uses the English corporate name AKITA PUBLISHING CO., LTD.",
+        "descriptionSourceUrls": [
+          "https://www.akitashoten.co.jp/",
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://www.akitashoten.co.jp/comics/4253281044",
+          "https://www.jbpa.or.jp/en/members/index.html"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000009"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/kazushige-sanda.html",
+        "id": "ewn_cb20261222000011",
+        "identityNature": "Fictional",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "name": "Kazushige Sanda",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictional Character",
+        "verificationStatus": "Verified",
+        "description": "Kazushige Sanda is the middle-school protagonist of Paru Itagaki’s SANDA. He is descended from Santa Claus, a fact that draws him into conflict with a society that regards Santa as dangerous. His classmate Shiori Fuyumura seeks his help in finding her missing friend. Santa Claus is a distinct transformation/identity association, not an alternate name for this character node.",
+        "descriptionSourceUrls": [
+          "https://sanda.red/",
+          "https://www.penguinrandomhouse.com/series/47J/sanda/",
+          "https://titan-comics.com/manga/2499-sanda/"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000012"
+        ]
+      },
+      {
+        "canonicalUrl": "https://theprobablyproject-cloud.github.io/nodes/shiori-fuyumura.html",
+        "id": "ewn_cb20261222000012",
+        "identityNature": "Fictional",
+        "lastVerified": "2026-12-22",
+        "layerIds": [
+          "ewl_fa2b9010fa491d6a"
+        ],
+        "name": "Shiori Fuyumura",
+        "nodeType": "Character",
+        "primaryDomain": "Comics / Fictional Character",
+        "verificationStatus": "Verified",
+        "description": "Shiori Fuyumura is a central character in Paru Itagaki’s SANDA and a classmate of Kazushige Sanda. Her search for her missing best friend, Ichie Ono, is the immediate catalyst for the story: she believes Sanda’s connection to Santa Claus may help her find Ichie. This record does not create a separate Editorial Web node for Ichie Ono.",
+        "descriptionSourceUrls": [
+          "https://sanda.red/",
+          "https://www.penguinrandomhouse.com/series/47J/sanda/",
+          "https://titan-comics.com/manga/2499-sanda/"
+        ],
+        "relatedNodeIds": [
+          "ewn_cb20261222000007",
+          "ewn_cb20261222000011"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "ewc_cb20261221000004",
+        "label": "The Illuminerdi — profile-listed founder — Joe Deckelmeier",
+        "relationshipType": "Founded by",
+        "direction": "from_to",
+        "from": "ewn_cb20261221000021",
+        "to": "ewn_cb20261221000022",
+        "status": "Active",
+        "verificationStatus": "Partially Verified",
+        "confidence": "Moderate",
+        "firstObserved": "2026-12-21",
+        "lastVerified": "2026-12-21",
+        "evidenceIds": [
+          "ewe_cb20261221000045"
+        ],
+        "sourceUrls": [
+          "https://muckrack.com/joe-deckelmeier"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000001",
+        "label": "The French Baron — campaign reference → Knights Templar",
+        "from": "ewn_9c1c4a734802433a",
+        "to": "ewn_cb20261222000003",
+        "relationshipType": "References",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-11-29",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_adc74aca472a2306",
+          "ewe_d94802a89eb795b2"
+        ],
+        "sourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000010",
+        "from": "ewn_cb20261221000018",
+        "to": "ewn_cb20261222000005",
+        "label": "Moving Beyond the Bat — References — Aristotle’s Ethics",
+        "relationshipType": "References",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000016"
+        ],
+        "sourceUrls": [
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000011",
+        "from": "ewn_cb20261221000018",
+        "to": "ewn_cb20261222000006",
+        "label": "Moving Beyond the Bat — References — Children, Paternalism and Respect",
+        "relationshipType": "References",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000017"
+        ],
+        "sourceUrls": [
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html",
+          "https://doi.org/10.1007/s42048-025-00227-3"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000012",
+        "from": "ewn_cb20261222000007",
+        "to": "ewn_cb20261222000010",
+        "label": "SANDA — originally published by — Akita Shoten",
+        "relationshipType": "Published by",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000018",
+          "ewe_cb20261222000019"
+        ],
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://www.akitashoten.co.jp/comics/4253281044"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000013",
+        "from": "ewn_cb20261222000009",
+        "to": "ewn_cb20261222000007",
+        "label": "Paru Itagaki — creator of → SANDA",
+        "relationshipType": "Created by",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000018",
+          "ewe_cb20261222000024",
+          "ewe_cb20261222000025"
+        ],
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/series/11345",
+          "https://www.anime-expo.org/talent/paru-itagaki/",
+          "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000014",
+        "from": "ewn_cb20261222000008",
+        "to": "ewn_cb20261222000007",
+        "label": "SANDA Volume 4 — part of → SANDA",
+        "relationshipType": "Part of",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000019",
+          "ewe_cb20261222000020"
+        ],
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/comics/4253281044",
+          "https://titan-comics.com/manga/2499-sanda/"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000015",
+        "from": "ewn_cb20261222000008",
+        "to": "ewn_cb20261220000007",
+        "label": "SANDA Volume 4 — English-language edition published by → Titan Manga",
+        "relationshipType": "Published by",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000020",
+          "ewe_cb20261222000021",
+          "ewe_cb20261222000022"
+        ],
+        "sourceUrls": [
+          "https://titan-comics.com/manga/2499-sanda/",
+          "https://prhcomics.com/book/?isbn=9781787747272",
+          "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000016",
+        "from": "ewn_cb20261222000009",
+        "to": "ewn_cb20261222000008",
+        "label": "Paru Itagaki — writer of → SANDA Volume 4",
+        "relationshipType": "Written by",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000020",
+          "ewe_cb20261222000021",
+          "ewe_cb20261222000022"
+        ],
+        "sourceUrls": [
+          "https://titan-comics.com/manga/2499-sanda/",
+          "https://prhcomics.com/book/?isbn=9781787747272",
+          "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000017",
+        "from": "ewn_cb20261222000011",
+        "to": "ewn_cb20261222000007",
+        "label": "Kazushige Sanda — protagonist of → SANDA",
+        "relationshipType": "Protagonist",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000023"
+        ],
+        "sourceUrls": [
+          "https://sanda.red/"
+        ]
+      },
+      {
+        "id": "ewc_cb20261222000018",
+        "from": "ewn_cb20261222000012",
+        "to": "ewn_cb20261222000007",
+        "label": "Shiori Fuyumura — appears in → SANDA",
+        "relationshipType": "Appears in",
+        "direction": "from_to",
+        "status": "Active",
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "firstObserved": "2026-12-22",
+        "lastVerified": "2026-12-22",
+        "evidenceIds": [
+          "ewe_cb20261222000023"
+        ],
+        "sourceUrls": [
+          "https://sanda.red/"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "authorOrganization": "The Metropolitan Museum of Art; Oxford University Press; Crusades Research Atlas",
+        "confidence": "High",
+        "evidenceLevel": "Official / Institutional",
+        "id": "ewe_d94802a89eb795b2",
+        "lastChecked": "2026-11-29",
+        "publicationDate": "2026-11-29",
+        "sourceType": "Specialist Reference",
+        "sourceUrls": [
+          "https://www.metmuseum.org/de/toah/ht/07/wae",
+          "https://doi.org/10.1093/oso/9780190937805.003.0012",
+          "https://crusadesatlas.org/en"
+        ],
+        "title": "Crusades chronology — Jerusalem 1099 and 1187; Templar order timeline",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_adc74aca472a2306",
+        "title": "Indiegogo campaign / pledge page — The French Baron: A Graphic Novel by Chuck Dixon",
+        "sourceType": "Primary Artifact",
+        "authorOrganization": "Vincent Shade / TFB Comics LLC",
+        "sourceUrls": [
+          "https://www.indiegogo.com/en/projects/vincentshade/the-french-baron-a-graphic-novel-by-chuck-dixon"
+        ],
+        "verificationStatus": "Verified",
+        "confidence": "High",
+        "lastChecked": "2026-12-06",
+        "evidenceLevel": "Primary / Direct"
+      },
+      {
+        "id": "ewe_cb20261221000045",
+        "title": "Muck Rack — Joe Deckelmeier professional profile",
+        "sourceType": "Journalist Profile / Professional Directory",
+        "authorOrganization": "Muck Rack",
+        "sourceUrls": [
+          "https://muckrack.com/joe-deckelmeier"
+        ],
+        "evidenceLevel": "Specialist media directory / profile",
+        "confidence": "Moderate",
+        "lastChecked": "2026-12-21",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000016",
+        "title": "Stanford Encyclopedia of Philosophy — Aristotle’s Ethics (Richard Kraut)",
+        "sourceType": "Scholarly Encyclopedia Article",
+        "authorOrganization": "Richard Kraut / Stanford Encyclopedia of Philosophy",
+        "sourceUrls": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/",
+          "https://philosophy.northwestern.edu/people/emeriti-faculty/kraut-richard.html",
+          "https://philpapers.org/rec/KRAAEI-2",
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+        ],
+        "evidenceLevel": "Specialist academic reference / secondary scholarship",
+        "claimScope": "Confirms the article’s author, title, venue, first-publication date (1 May 2001), substantive revision (11 August 2026), and its account of ethical virtue, habituation/upbringing, practical wisdom and judgment in particular circumstances. The manuscript’s Batman/Robin mentorship analysis is an interpretive application by the manuscript author, not a claim made by Kraut.",
+        "confidence": "High",
+        "publicationDate": "2001-05-01",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000017",
+        "title": "Dave Archard — “Children, paternalism and respect” (2025)",
+        "sourceType": "Peer-reviewed Journal Article",
+        "authorOrganization": "Dave Archard / Zeitschrift für Ethik und Moralphilosophie",
+        "publicationDate": "2025-10-01",
+        "sourceUrls": [
+          "https://link.springer.com/article/10.1007/s42048-025-00227-3",
+          "https://doi.org/10.1007/s42048-025-00227-3",
+          "https://pure.qub.ac.uk/en/publications/children-paternalism-and-respect/",
+          "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/648123022/Children_paternalism_and_respect.pdf",
+          "https://theprobablyproject-cloud.github.io/stories/moving-beyond-the-bat.html"
+        ],
+        "evidenceLevel": "Peer-reviewed scholarship / publisher and institutional repository",
+        "claimScope": "Confirms Dave Archard’s authorship, exact article title, peer-reviewed journal venue, volume 8 issue 2 (2025), pages 507–521, online publication 15 July 2025, DOI 10.1007/s42048-025-00227-3, open-access CC BY license, and the article’s argument that children capable of forming views are owed content-independent respect; their expressed views carry moral weight without necessarily determining the final decision. The Moving Beyond the Bat manuscript cites the article at pages 507–521; the Batman/Robin application is the manuscript author’s interpretive use, not Archard’s subject.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000018",
+        "title": "Akita Shoten — SANDA official series catalogue",
+        "sourceType": "Official Publisher Series Catalogue",
+        "authorOrganization": "Akita Shoten",
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/series/11345"
+        ],
+        "evidenceLevel": "Publisher / Primary",
+        "claimScope": "Supports SANDA’s identity, creator credit, synopsis, Akita Shoten / Weekly Shōnen Champion publishing context and 16 collected Japanese volumes.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000019",
+        "title": "Akita Shoten — SANDA Volume 4 Japanese edition listing",
+        "sourceType": "Official Publisher Volume Catalogue",
+        "authorOrganization": "Akita Shoten",
+        "sourceUrls": [
+          "https://www.akitashoten.co.jp/comics/4253281044"
+        ],
+        "evidenceLevel": "Publisher / Primary",
+        "claimScope": "Identifies the Japanese Volume 4 edition, Paru Itagaki as author, ISBN 978-4-253-28104-1, imprint and 7 July 2022 release date.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000020",
+        "title": "Titan Comics — SANDA Vol.4 English edition listing",
+        "sourceType": "Official Publisher Product Listing",
+        "authorOrganization": "Titan Comics / Titan Manga",
+        "sourceUrls": [
+          "https://titan-comics.com/manga/2499-sanda/"
+        ],
+        "evidenceLevel": "Publisher / Primary",
+        "claimScope": "Confirms English SANDA Vol.4, writer credit, 22 December 2026 date, U.S. listed price $12.99, paperback format, 208 pages, ISBN 9781787747272 and synopsis.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000021",
+        "title": "Penguin Random House Comics Retail — SANDA Vol.4",
+        "sourceType": "Distributor / Retail Catalogue",
+        "authorOrganization": "Penguin Random House Comics Retail",
+        "sourceUrls": [
+          "https://prhcomics.com/book/?isbn=9781787747272"
+        ],
+        "evidenceLevel": "Distributor / Retail Catalogue",
+        "claimScope": "Lists the Titan Manga paperback by Paru Itagaki, ISBN 9781787747272, 208 pages, $13.99 US and 22 December 2026 on-sale date.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000022",
+        "title": "Penguin Random House consumer catalogue — SANDA Vol.4",
+        "sourceType": "Publisher / Consumer Catalogue",
+        "authorOrganization": "Penguin Random House",
+        "sourceUrls": [
+          "https://www.penguinrandomhouse.com/books/830904/sanda-vol4-by-written-by-paru-itagaki/"
+        ],
+        "evidenceLevel": "Publisher / Consumer Catalogue",
+        "claimScope": "Lists SANDA Vol.4 at $13.99 and 208 pages, with availability date 15 December 2026; preserved separately from the 22 December listings.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000023",
+        "title": "SANDA official anime website — story and character profiles",
+        "sourceType": "Official Anime Website",
+        "authorOrganization": "SANDA Production Committee",
+        "sourceUrls": [
+          "https://sanda.red/"
+        ],
+        "evidenceLevel": "Official Production / Primary",
+        "claimScope": "Supports the series premise, Sanda–Fuyumura–Ono story relationship, Kazushige Sanda’s Santa lineage and official character names.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000024",
+        "title": "Anime Expo — Paru Itagaki creator profile",
+        "sourceType": "Official Convention Creator Profile",
+        "authorOrganization": "Anime Expo",
+        "sourceUrls": [
+          "https://www.anime-expo.org/talent/paru-itagaki/"
+        ],
+        "evidenceLevel": "Official Event Profile",
+        "claimScope": "Identifies Paru Itagaki as manga artist and notes her Weekly Shōnen Champion career and SANDA beginning in 2021.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      },
+      {
+        "id": "ewe_cb20261222000025",
+        "title": "Crunchyroll News — SANDA serialization announcement",
+        "sourceType": "Trade / Industry News",
+        "authorOrganization": "Crunchyroll News",
+        "sourceUrls": [
+          "https://www.crunchyroll.com/news/latest/2021/7/14/beastars-creator-paru-itagaki-launches-new-manga-serialization-next-week"
+        ],
+        "evidenceLevel": "Independent Industry Reporting",
+        "claimScope": "Reports that SANDA began serialization in Weekly Shōnen Champion on 21 July 2021.",
+        "confidence": "High",
+        "lastChecked": "2026-12-22",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "aliases": [
+      {
+        "id": "ewa_cb20261222000003",
+        "alias": "Templars",
+        "canonicalNodeId": "ewn_cb20261222000003",
+        "aliasKind": "Common Name",
+        "verificationStatus": "Verified",
+        "scope": "Common short form for the medieval Knights Templar; not a synonym for all Crusaders or for modern groups using Templar names."
+      },
+      {
+        "id": "ewa_cb20261222000004",
+        "alias": "Order of the Temple",
+        "canonicalNodeId": "ewn_cb20261222000003",
+        "aliasKind": "Common Name",
+        "verificationStatus": "Verified",
+        "scope": "Historical common name for the medieval Knights Templar; distinguish from modern organizations using the same name."
+      },
+      {
+        "id": "ewa_cb20261222000005",
+        "alias": "Poor Fellow-Soldiers of Christ and of the Temple of Solomon",
+        "canonicalNodeId": "ewn_cb20261222000003",
+        "aliasKind": "Common Name",
+        "verificationStatus": "Verified",
+        "scope": "Traditional English rendering of the order’s formal name; not a separate organization."
+      },
+      {
+        "id": "ewa_cb20261222000006",
+        "alias": "Siege of Jerusalem (1099)",
+        "canonicalNodeId": "ewn_cb20261222000004",
+        "aliasKind": "Alternate Title",
+        "verificationStatus": "Verified",
+        "scope": "The First Crusade siege and capture of Jerusalem in 1099; distinct from Saladin’s 1187 recapture."
+      },
+      {
+        "id": "ewa_cb20261222000007",
+        "alias": "First Crusade capture of Jerusalem",
+        "canonicalNodeId": "ewn_cb20261222000004",
+        "aliasKind": "Common Name",
+        "verificationStatus": "Verified",
+        "scope": "Descriptive variant for the capture of Jerusalem on 15 July 1099."
+      },
+      {
+        "id": "ewa_cb20261222000008",
+        "alias": "Fall of Jerusalem to the First Crusade",
+        "canonicalNodeId": "ewn_cb20261222000004",
+        "aliasKind": "Common Name",
+        "verificationStatus": "Verified",
+        "scope": "Descriptive variant for the 15 July 1099 capture; not the separate 1187 event."
+      },
+      {
+        "id": "ewa_cb20261222000001",
+        "alias": "AKITA PUBLISHING CO., LTD.",
+        "canonicalNodeId": "ewn_cb20261222000010",
+        "aliasKind": "Official English Corporate Name",
+        "verificationStatus": "Verified",
+        "scope": "Official English company name shown in Akita Shoten’s corporate website footer; canonical public name remains Akita Shoten."
+      }
+    ]
+  },
+  "comparisonAgainstLiveCloudflare": {
+    "liveCounts": {
+      "nodes": 162,
+      "connections": 145,
+      "evidence": 198,
+      "aliases": 26
+    },
+    "missingNodes": [
+      "ewn_cb20261221000022",
+      "ewn_cb20261222000003",
+      "ewn_cb20261222000004",
+      "ewn_cb20261222000005",
+      "ewn_cb20261222000006",
+      "ewn_cb20261222000007",
+      "ewn_cb20261222000008",
+      "ewn_cb20261222000009",
+      "ewn_cb20261222000010",
+      "ewn_cb20261222000011",
+      "ewn_cb20261222000012"
+    ],
+    "missingConnections": [
+      "ewc_cb20261221000004",
+      "ewc_cb20261222000001",
+      "ewc_cb20261222000010",
+      "ewc_cb20261222000011",
+      "ewc_cb20261222000012",
+      "ewc_cb20261222000013",
+      "ewc_cb20261222000014",
+      "ewc_cb20261222000015",
+      "ewc_cb20261222000016",
+      "ewc_cb20261222000017",
+      "ewc_cb20261222000018"
+    ],
+    "missingEvidence": [
+      "ewe_cb20261221000045",
+      "ewe_cb20261222000016",
+      "ewe_cb20261222000017",
+      "ewe_cb20261222000018",
+      "ewe_cb20261222000019",
+      "ewe_cb20261222000020",
+      "ewe_cb20261222000021",
+      "ewe_cb20261222000022",
+      "ewe_cb20261222000023",
+      "ewe_cb20261222000024",
+      "ewe_cb20261222000025"
+    ],
+    "evidenceAlreadyPresent": [
+      "ewe_adc74aca472a2306",
+      "ewe_d94802a89eb795b2"
+    ],
+    "aliasesAlreadyPresentButDangling": [
+      {
+        "id": "ewa_cb20261222000003",
+        "alias": "Templars",
+        "canonicalNodeId": "ewn_cb20261222000003"
+      },
+      {
+        "id": "ewa_cb20261222000004",
+        "alias": "Order of the Temple",
+        "canonicalNodeId": "ewn_cb20261222000003"
+      },
+      {
+        "id": "ewa_cb20261222000005",
+        "alias": "Poor Fellow-Soldiers of Christ and of the Temple of Solomon",
+        "canonicalNodeId": "ewn_cb20261222000003"
+      },
+      {
+        "id": "ewa_cb20261222000006",
+        "alias": "Siege of Jerusalem (1099)",
+        "canonicalNodeId": "ewn_cb20261222000004"
+      },
+      {
+        "id": "ewa_cb20261222000007",
+        "alias": "First Crusade capture of Jerusalem",
+        "canonicalNodeId": "ewn_cb20261222000004"
+      },
+      {
+        "id": "ewa_cb20261222000008",
+        "alias": "Fall of Jerusalem to the First Crusade",
+        "canonicalNodeId": "ewn_cb20261222000004"
+      },
+      {
+        "id": "ewa_cb20261222000001",
+        "alias": "AKITA PUBLISHING CO., LTD.",
+        "canonicalNodeId": "ewn_cb20261222000010"
+      }
+    ],
+    "sixPartiallyVerifiedRemainPresentAndUnchanged": [
+      {
+        "id": "ewn_cb20261221000018",
+        "name": "Moving Beyond the Bat: An Exploration of Paternal Responsibility Within the Dynamic Duo"
+      },
+      {
+        "id": "ewn_1c614dcc3c7e05f6",
+        "name": "Rippaverse"
+      },
+      {
+        "id": "ewn_20261220lwfranchise01",
+        "name": "The Legendary Witch Is Reborn as an Oppressed Princess"
+      },
+      {
+        "id": "ewn_cb20261220000007",
+        "name": "Titan Manga"
+      },
+      {
+        "id": "ewn_2026122900000003",
+        "name": "Headless"
+      },
+      {
+        "id": "ewn_2026122900000002",
+        "name": "Whisk(e)y Tit"
+      }
+    ]
+  },
+  "integrity": {
+    "recoveredNodeCount": 11,
+    "recoveredConnectionCount": 11,
+    "recoveredEvidenceCount": 13,
+    "historicalAliasCount": 7,
+    "everyConnectionEndpointResolves": true,
+    "everyConnectionEvidenceReferenceResolves": true,
+    "everyHistoricalAliasTargetsARecoveredNode": true,
+    "allSixPartiallyVerifiedReferencesRetainTheirStatus": true,
+    "noIdsReassigned": true,
+    "noExistingAliasDuplicated": true,
+    "existingEvidenceNotDuplicated": [
+      "ewe_adc74aca472a2306",
+      "ewe_d94802a89eb795b2"
+    ]
+  },
+  "holds": [
+    "Do not merge this candidate into any production branch.",
+    "Do not deploy a preview or production release from this branch.",
+    "Do not change the six Partially Verified records or promote their verification status.",
+    "Do not duplicate the seven aliases already present in the live graph.",
+    "Do not duplicate the two evidence records already present in the live graph.",
+    "Do not change the 313-path production manifest or protected content.",
+    "Retain rollback deployment 92e2412f-b2be-4f4c-a991-2cefe28516c2."
+  ],
+  "qcNotes": {
+    "browserRuntime": "Live Constellation page returned HTTP 200 and reported 788 records across five collections.",
+    "responsive": "390px viewport tested; no horizontal overflow.",
+    "accessibility": "Structural checks completed; full WCAG contrast and keyboard-path audit remains open.",
+    "search": "Clear control resets the query and ready status. SANDA currently returns no results; Joe Deckelmeier returns an unrelated The Illuminerdi organization record.",
+    "fullManifest": "Read-only scan of 313 unique deployed paths: 266 exact Pages-hash matches, zero failed fetches, 47 initial mismatches. One mismatch is .nojekyll hash suffix handling; 31 HTML mismatches are redirected to extensionless routes; 14 CSS assets and one JS asset report manifest-matching ETags but raw-body hash discrepancy. These remain unresolved, not accepted as exact source.",
+    "visual": "DOM and responsive checks completed; full screenshot-level visual acceptance remains open."
+  }
+}
