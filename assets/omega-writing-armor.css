@@ -91,3 +91,8 @@ button{cursor:pointer}
 .owa-card-links{display:flex;flex-wrap:wrap;gap:.45rem .85rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--owa-border)}
 .owa-card-links a{font:700 .75rem/1.45 var(--owa-sans);text-decoration:none}
 .owa-card-links a:hover{text-decoration:underline}
+
+#studios-clear{background:transparent!important;color:var(--owa-teal)!important;border-color:var(--owa-border)!important}
+#studios-clear:hover{background:var(--owa-surface)!important;color:var(--owa-ink)!important}
+.owa-search-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.owa-search-row input{min-width:12rem}
