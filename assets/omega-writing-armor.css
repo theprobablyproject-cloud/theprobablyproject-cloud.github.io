@@ -96,3 +96,11 @@ button{cursor:pointer}
 #studios-clear:hover{background:var(--owa-surface)!important;color:var(--owa-ink)!important}
 .owa-search-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
 .owa-search-row input{min-width:12rem}
+
+
+/* Flight 038 — local TPP Studios project-type filter */
+.owa-filter-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:.8rem}
+.owa-filter-row label{color:var(--owa-muted);font:700 .68rem var(--owa-sans);letter-spacing:.06em;text-transform:uppercase}
+.owa-filter-row select{flex:1 1 15rem;min-width:12rem;max-width:100%;border:1px solid var(--owa-border);border-radius:.3rem;background:var(--owa-ivory);color:var(--owa-ink);padding:.8rem .9rem;font:1rem var(--owa-sans)}
+.owa-filter-row select:focus-visible{outline:3px solid var(--owa-teal);outline-offset:2px}
+@media(max-width:640px){.owa-filter-row{display:grid;grid-template-columns:1fr}.owa-filter-row select{width:100%;min-width:0}}
