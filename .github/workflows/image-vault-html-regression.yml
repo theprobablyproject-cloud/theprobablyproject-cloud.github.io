@@ -1,0 +1,36 @@
+name: Image Vault HTML regression
+
+on:
+  pull_request:
+    paths:
+      - 'image-vault.html'
+
+permissions:
+  contents: read
+
+jobs:
+  image-vault-html-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Reject the stray character after a closing script tag
+        run: |
+          node --input-type=commonjs <<'NODE'
+          const fs = require("node:fs");
+          const html = fs.readFileSync("image-vault.html", "utf8");
+          const malformed = "</script>>";
+
+          if (html.includes(malformed)) {
+            console.error("FAIL: malformed closing script sequence found in image-vault.html");
+            process.exit(1);
+          }
+
+          console.log("PASS: no malformed closing script sequence found.");
+          NODE
