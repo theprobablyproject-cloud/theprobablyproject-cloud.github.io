@@ -1,0 +1,168 @@
+/* OMEGA VIRUS — Media Calendar warm editorial theme.
+   Page-scoped overrides only. Loaded after omega-noir.css and media-calendar.css. */
+body[data-page="calendar"]{
+  --calendar-paper:#F6F1E7;
+  --calendar-ivory:#FFFDF8;
+  --calendar-ink:#292824;
+  --calendar-muted:#625F56;
+  --calendar-border:#D8CDBB;
+  --calendar-rust:#9C503D;
+  --calendar-olive:#65745B;
+  --calendar-brass:#A98550;
+  background:var(--calendar-paper)!important;
+  color:var(--calendar-ink)!important;
+}
+body[data-page="calendar"] .site-header{
+  background:var(--calendar-paper)!important;
+  color:var(--calendar-ink)!important;
+  border-bottom:1px solid var(--calendar-border)!important;
+  box-shadow:0 2px 12px rgba(55,45,32,.045);
+}
+body[data-page="calendar"] .site-header .wordmark,
+body[data-page="calendar"] .site-header .wordmark-name{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .site-header .wordmark-sub{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .primary-nav a{color:var(--calendar-ink)!important;border-bottom-color:transparent!important}
+body[data-page="calendar"] .primary-nav a:hover,
+body[data-page="calendar"] .primary-nav a[aria-current="page"]{color:var(--calendar-rust)!important;border-bottom-color:var(--calendar-rust)!important}
+body[data-page="calendar"] .menu-toggle{background:var(--calendar-ivory)!important;color:var(--calendar-ink)!important;border:1px solid var(--calendar-border)!important}
+body[data-page="calendar"] .global-search input{background:var(--calendar-ivory)!important;color:var(--calendar-ink)!important;border:1px solid var(--calendar-border)!important}
+body[data-page="calendar"] .global-search button{background:var(--calendar-olive)!important;border-color:var(--calendar-olive)!important;color:#fff!important}
+body[data-page="calendar"] .breadcrumbs ol{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .breadcrumbs a{color:var(--calendar-rust)!important}
+body[data-page="calendar"] .page-hero.calendar-hero{
+  background:linear-gradient(145deg,#F1E8D8 0%,#F8F4EB 62%,#EEE5D6 100%)!important;
+  color:var(--calendar-ink)!important;
+  border-bottom:1px solid var(--calendar-border);
+}
+body[data-page="calendar"] .calendar-hero .eyebrow,
+body[data-page="calendar"] .calendar-kicker{color:var(--calendar-rust)!important}
+body[data-page="calendar"] .calendar-hero h1,
+body[data-page="calendar"] .calendar-hero h2,
+body[data-page="calendar"] .calendar-hero h3{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-hero .page-deck{color:#514D45!important}
+body[data-page="calendar"] .calendar-hero-meta{color:var(--calendar-olive)!important}
+body[data-page="calendar"] .tpp-editorial-art img{
+  border-color:var(--calendar-border)!important;
+  box-shadow:0 12px 34px rgba(55,45,32,.10);
+}
+body[data-page="calendar"] .tpp-editorial-art figcaption{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .calendar-shell{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-tabs{border-bottom-color:var(--calendar-border)!important}
+body[data-page="calendar"] .calendar-tab{color:var(--calendar-ink)!important;border-radius:4px 4px 0 0}
+body[data-page="calendar"] .calendar-tab.is-active{
+  background:#EAE2D4!important;
+  border-color:var(--calendar-border)!important;
+  border-bottom-color:var(--calendar-rust)!important;
+  color:var(--calendar-rust)!important;
+}
+body[data-page="calendar"] .calendar-section-heading h2,
+body[data-page="calendar"] .calendar-section-heading h3{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-intro{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .calendar-count{border-color:var(--calendar-border)!important}
+body[data-page="calendar"] .calendar-count strong{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-count span{color:var(--calendar-olive)!important}
+body[data-page="calendar"] .calendar-controls,
+body[data-page="calendar"] .anniversary-controls{
+  background:#F0EADD!important;
+  border:1px solid var(--calendar-border)!important;
+  border-radius:6px;
+  box-shadow:0 3px 14px rgba(55,45,32,.035);
+}
+body[data-page="calendar"] .calendar-search label,
+body[data-page="calendar"] .calendar-filter label,
+body[data-page="calendar"] .anniversary-search label,
+body[data-page="calendar"] .anniversary-age-filters legend{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .calendar-search input,
+body[data-page="calendar"] .calendar-filter select,
+body[data-page="calendar"] .calendar-filter input,
+body[data-page="calendar"] .anniversary-search input{
+  background:var(--calendar-ivory)!important;
+  color:var(--calendar-ink)!important;
+  border:1px solid #CFC3B0!important;
+  border-radius:4px!important;
+}
+body[data-page="calendar"] .calendar-search input::placeholder,
+body[data-page="calendar"] .anniversary-search input::placeholder{color:#777166!important;opacity:1}
+body[data-page="calendar"] .calendar-range-nav button,
+body[data-page="calendar"] .calendar-clear{
+  background:var(--calendar-ivory)!important;
+  color:var(--calendar-ink)!important;
+  border:1px solid var(--calendar-border)!important;
+  border-radius:4px;
+}
+body[data-page="calendar"] .calendar-range-nav button:hover,
+body[data-page="calendar"] .calendar-clear:hover{
+  background:var(--calendar-olive)!important;
+  border-color:var(--calendar-olive)!important;
+  color:#fff!important;
+}
+body[data-page="calendar"] .calendar-range-nav strong{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-result-meta{border-color:var(--calendar-border)!important}
+body[data-page="calendar"] .calendar-result-meta p{color:var(--calendar-olive)!important}
+body[data-page="calendar"] .calendar-results .release-card,
+body[data-page="calendar"] .calendar-results .anniversary-card{
+  background:var(--calendar-ivory)!important;
+  border:1px solid var(--calendar-border)!important;
+  border-radius:6px;
+  color:var(--calendar-ink)!important;
+  box-shadow:0 3px 12px rgba(55,45,32,.035);
+}
+body[data-page="calendar"] .calendar-day-heading{color:var(--calendar-rust)!important;border-color:var(--calendar-border)!important}
+body[data-page="calendar"] .release-card h3,
+body[data-page="calendar"] .anniversary-card h3{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .release-card p,
+body[data-page="calendar"] .anniversary-card p,
+body[data-page="calendar"] .release-details p{color:#514D45!important}
+body[data-page="calendar"] .release-medium,
+body[data-page="calendar"] .anniversary-number{color:var(--calendar-olive)!important}
+body[data-page="calendar"] .release-subtype,
+body[data-page="calendar"] .verification-status,
+body[data-page="calendar"] .release-related{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .release-footer{border-color:var(--calendar-border)!important}
+body[data-page="calendar"] .release-sources a,
+body[data-page="calendar"] .release-related a,
+body[data-page="calendar"] .calendar-editorial .text-link{color:var(--calendar-rust)!important}
+body[data-page="calendar"] .anniversary-age-filters{border-color:var(--calendar-border)!important}
+body[data-page="calendar"] .anniversary-age-filters label{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .anniversary-age-filters input{accent-color:var(--calendar-olive)!important}
+body[data-page="calendar"] .calendar-empty{
+  background:var(--calendar-ivory)!important;
+  border:1px dashed var(--calendar-border)!important;
+  border-radius:6px;
+  color:var(--calendar-ink)!important;
+}
+body[data-page="calendar"] .calendar-empty h3{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-empty p{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .anniversary-research-note{
+  background:#EAE2D4!important;
+  color:var(--calendar-ink)!important;
+  border:1px solid var(--calendar-border);
+  border-left:4px solid var(--calendar-olive);
+  border-radius:4px;
+}
+body[data-page="calendar"] .anniversary-research-note h3{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .anniversary-research-note p{color:#514D45!important}
+body[data-page="calendar"] .anniversary-research-note .calendar-kicker{color:var(--calendar-rust)!important}
+body[data-page="calendar"] .calendar-editorial{
+  border-top:1px solid var(--calendar-border)!important;
+  color:var(--calendar-ink)!important;
+}
+body[data-page="calendar"] .calendar-editorial h2{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .calendar-editorial p{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .site-footer{
+  background:#EEE7DA!important;
+  color:var(--calendar-ink)!important;
+  border-top:1px solid var(--calendar-border)!important;
+}
+body[data-page="calendar"] .site-footer .footer-brand,
+body[data-page="calendar"] .site-footer .footer-top nav a{color:var(--calendar-ink)!important}
+body[data-page="calendar"] .site-footer .footer-top p,
+body[data-page="calendar"] .site-footer .footer-bottom{color:var(--calendar-muted)!important}
+body[data-page="calendar"] .site-footer .footer-note{color:var(--calendar-rust)!important}
+body[data-page="calendar"] .site-footer .footer-bottom{border-color:var(--calendar-border)!important}
+body[data-page="calendar"] :focus-visible{outline-color:var(--calendar-rust)!important}
+@media(max-width:720px){
+  body[data-page="calendar"] .calendar-controls,
+  body[data-page="calendar"] .anniversary-controls{padding:1rem}
+  body[data-page="calendar"] .calendar-hero-meta{gap:.55rem .9rem}
+}
