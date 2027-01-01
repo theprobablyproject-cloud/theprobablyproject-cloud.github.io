@@ -616,7 +616,7 @@ function openGallery(id){const galleryCards=cards.filter(card=>card.dataset.gall
 cards.forEach(card=>card.querySelector('.vault-image').addEventListener('click',e=>{e.preventDefault();galleryMode=false;thumbStrip.hidden=true;attribution.hidden=true;visible=cards.filter(c=>!c.hidden);show(visible.indexOf(card));dialog.showModal();}));
 document.querySelectorAll('[data-open-gallery]').forEach(button=>button.addEventListener('click',()=>openGallery(button.dataset.openGallery)));
 search.addEventListener('input',filter);category.addEventListener('change',filter);document.getElementById('vault-lightbox-close').addEventListener('click',()=>dialog.close());document.getElementById('vault-lightbox-prev').addEventListener('click',()=>show(active-1));document.getElementById('vault-lightbox-next').addEventListener('click',()=>show(active+1));dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(active-1);}if(e.key==='ArrowRight'){e.preventDefault();show(active+1);}});let swipeStartX=null;dialog.addEventListener('pointerdown',e=>{if(e.target===viewerImage)swipeStartX=e.clientX;});dialog.addEventListener('pointerup',e=>{if(swipeStartX===null)return;const delta=e.clientX-swipeStartX;swipeStartX=null;if(Math.abs(delta)>45)show(active+(delta<0?1:-1));});dialog.addEventListener('pointercancel',()=>{swipeStartX=null;});filter();})();
-</script>>
+</script>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">
