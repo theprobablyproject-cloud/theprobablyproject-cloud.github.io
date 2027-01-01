@@ -1,39 +1,45 @@
 const one=(selector,root=document)=>root.querySelector(selector);
 const many=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
 
+/* One shared destination registry drives every page header and footer.
+   Existing public routes are retained; Atlas and Editorial Web are explicit. */
 const primaryDestinations=[
   {key:"home",label:"Home",href:"/index.html"},
   {key:"stories",label:"Story Archive",href:"/archive.html"},
-  {key:"research",label:"Research & Atlas Directory",href:"/research.html"},
-  {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
+  {key:"discover",label:"Discover",href:"/discover.html"},
+  {key:"research",label:"Research",href:"/research.html"},
   {key:"editorial-web",label:"Editorial Web",href:"/editorial-web.html"},
+  {key:"atlas",label:"Atlas Directory",href:"/atlas.html"},
+  {key:"constellation",label:"Constellation Registry",href:"/constellation.html"},
   {key:"image-vault",label:"Image Vault",href:"/image-vault.html"},
   {key:"studios",label:"TPP Studios",href:"/projects.html"},
-  {key:"about",label:"About & Contact",href:"/about.html"},
-  {key:"discover",label:"Discover",href:"/discover.html"},
   {key:"calendar",label:"Media Calendar",href:"/calendar.html"},
-  {key:"throne-room",label:"Throne Room",href:"/throne-room.html"},
   {key:"services",label:"Services",href:"/services.html"},
-  {key:"portfolio",label:"Portfolio",href:"/portfolio/corbin-shanklin/"}
+  {key:"creators",label:"Creators",href:"/creators.html"},
+  {key:"portfolio",label:"Portfolio",href:"/portfolio/corbin-shanklin/"},
+  {key:"about",label:"About",href:"/about.html"},
+  {key:"contact",label:"Contact",href:"mailto:theprobablyproject@gmail.com"}
 ];
 
-
-const footerDestinations=[
-  ...primaryDestinations.slice(0,7),
-  {key:"campaign-spotlight",label:"Campaign Spotlight",href:"/campaign-spotlight.html"},
-  ...primaryDestinations.slice(7)
-];
+const footerDestinations=primaryDestinations;
 
 function currentNavigationKey(){
-  const path=window.location.pathname.replace(/\/+$/, "")||"/";
+  const path=window.location.pathname.replace(/\/+$/,"")||"/";
   const routes={
-    "/":"home","/index.html":"home","/archive.html":"stories",
-    "/research.html":"research","/atlas.html":"research",
-    "/constellation.html":"constellation","/editorial-web.html":"editorial-web",
-    "/image-vault.html":"image-vault","/projects.html":"studios","/tpp-studios.html":"studios",
-    "/about.html":"about","/contact.html":"about","/discover.html":"discover",
-    "/calendar.html":"calendar","/throne-room.html":"throne-room",
-    "/services.html":"services","/portfolio/corbin-shanklin/":"portfolio"
+    "/":"home","/index.html":"home",
+    "/archive.html":"stories",
+    "/research.html":"research",
+    "/editorial-web.html":"editorial-web",
+    "/atlas.html":"atlas",
+    "/constellation.html":"constellation",
+    "/image-vault.html":"image-vault",
+    "/projects.html":"studios","/tpp-studios.html":"studios",
+    "/calendar.html":"calendar",
+    "/services.html":"services",
+    "/creators.html":"creators",
+    "/portfolio/corbin-shanklin/":"portfolio",
+    "/about.html":"about","/contact.html":"contact",
+    "/discover.html":"discover"
   };
   if(routes[path])return routes[path];
   if(path.startsWith("/stories/"))return "stories";
@@ -55,47 +61,44 @@ function ensureGlobalSearch(header){
     mark.setAttribute("aria-hidden","true");
     mark.textContent="Ω";
     const input=document.createElement("input");
-    input.id="global-query";
-    input.name="q";
-    input.type="search";
-    input.autocomplete="off";
-    input.placeholder="Search the research catalogue…";
+    input.id="global-query";input.name="q";input.type="search";
+    input.autocomplete="off";input.placeholder="Search the research catalogue…";
     const button=document.createElement("button");
-    button.type="submit";
-    button.textContent="Search";
-    form.append(label,mark,input,button);
-    header.append(form);
+    button.type="submit";button.textContent="Search";
+    form.append(label,mark,input,button);header.append(form);
   }
   form.action="/constellation.html";
   form.method="get";
   form.setAttribute("role","search");
   const input=one('input[name="q"]',form);
   if(input){
-    input.type="search";
-    input.autocomplete="off";
+    input.type="search";input.autocomplete="off";
     input.placeholder="Search the research catalogue…";
     if(!input.id)input.id="global-query";
   }
   if(input&&!one('label[for="'+input.id+'"]',form)){
     const label=document.createElement("label");
-    label.className="visually-hidden";
-    label.htmlFor=input.id;
-    label.textContent="Search The Probably Project";
-    form.prepend(label);
+    label.className="visually-hidden";label.htmlFor=input.id;
+    label.textContent="Search The Probably Project";form.prepend(label);
   }
   if(!one(".search-mark",form)){
     const mark=document.createElement("span");
-    mark.className="search-mark";
-    mark.setAttribute("aria-hidden","true");
-    mark.textContent="Ω";
-    form.insertBefore(mark,input);
+    mark.className="search-mark";mark.setAttribute("aria-hidden","true");
+    mark.textContent="Ω";form.insertBefore(mark,input);
   }
   if(!one('button[type="submit"]',form)){
     const button=document.createElement("button");
-    button.type="submit";
-    button.textContent="Search";
-    form.append(button);
+    button.type="submit";button.textContent="Search";form.append(button);
   }
+}
+
+function buildLinks(container,destinations,activePage,includeCurrent){
+  container.replaceChildren(...destinations.map(item=>{
+    const link=document.createElement("a");
+    link.href=item.href;link.dataset.nav=item.key;link.textContent=item.label;
+    if(includeCurrent&&item.key===activePage)link.setAttribute("aria-current","page");
+    return link;
+  }));
 }
 
 function initNavigation(){
@@ -107,46 +110,50 @@ function initNavigation(){
   if(header)ensureGlobalSearch(header);
   if(nav){
     nav.setAttribute("aria-label","Primary navigation");
-    nav.replaceChildren(...primaryDestinations.map(item=>{
-      const link=document.createElement("a");
-      link.href=item.href;
-      link.dataset.nav=item.key;
-      link.textContent=item.label;
-      if(item.key===activePage)link.setAttribute("aria-current","page");
-      return link;
-    }));
+    buildLinks(nav,primaryDestinations,activePage,true);
   }
   many('footer nav[aria-label="Footer navigation"]').forEach(footerNav=>{
-    footerNav.replaceChildren(...footerDestinations.map(item=>{
-      const link=document.createElement("a");
-      link.href=item.href;
-      link.textContent=item.label;
-      return link;
-    }));
+    buildLinks(footerNav,footerDestinations,activePage,false);
   });
   many(".footer-note").forEach(note=>note.textContent="THE PROBABLY PROJECT · INDEPENDENT PUBLICATION");
   if(!nav||!toggle)return;
 
+  nav.id="primary-nav";
+  toggle.type="button";
   toggle.setAttribute("aria-controls","primary-nav");
+  toggle.setAttribute("aria-haspopup","true");
   toggle.setAttribute("aria-expanded","false");
-  const close=()=>{
+  toggle.textContent="Explore";
+  nav.hidden=true;
+  nav.classList.remove("open");
+
+  const close=returnFocus=>{
     toggle.setAttribute("aria-expanded","false");
+    nav.hidden=true;
     nav.classList.remove("open");
+    header?.removeAttribute("data-menu-open");
+    if(returnFocus)toggle.focus();
   };
+  const open=()=>{
+    nav.hidden=false;
+    nav.classList.add("open");
+    toggle.setAttribute("aria-expanded","true");
+    header?.setAttribute("data-menu-open","true");
+    one("a",nav)?.focus();
+  };
+
   toggle.addEventListener("click",()=>{
-    const open=toggle.getAttribute("aria-expanded")!=="true";
-    toggle.setAttribute("aria-expanded",String(open));
-    nav.classList.toggle("open",open);
-    if(open)one("a",nav)?.focus();
+    if(toggle.getAttribute("aria-expanded")==="true")close(false);
+    else open();
   });
   nav.addEventListener("click",event=>{
-    if(event.target.closest("a"))close();
+    if(event.target.closest("a"))close(false);
+  });
+  document.addEventListener("click",event=>{
+    if(toggle.getAttribute("aria-expanded")==="true"&&!header?.contains(event.target))close(false);
   });
   document.addEventListener("keydown",event=>{
-    if(event.key==="Escape"&&toggle.getAttribute("aria-expanded")==="true"){
-      close();
-      toggle.focus();
-    }
+    if(event.key==="Escape"&&toggle.getAttribute("aria-expanded")==="true")close(true);
   });
 }
 
@@ -155,12 +162,10 @@ function initThemeColor(){
   if(!meta){meta=document.createElement("meta");meta.name="theme-color";document.head.append(meta);}
   meta.content="#F4EBDD";
 }
-
 function initYear(){
   const year=one("[data-current-year]");
   if(year)year.textContent=String(new Date().getFullYear());
 }
-
 initThemeColor();
 initNavigation();
 initYear();
