@@ -1,0 +1,149 @@
+/* Flight 38 D05 — page-scoped editorial calendar theme.
+   Preserves release/anniversary data, markup, controls and scripts. */
+body[data-page="calendar"] {
+  color-scheme: light;
+  --obsidian: #29252B;
+  --parchment: #F4EBDD;
+  --archive-tan: #CFC5B7;
+  --omega-purple: #246B68;
+  --omega-lavender: #EEE5D7;
+  --omega-gold: #B45B48;
+  --muted: #625B61;
+  --bg: #F4EBDD;
+  --panel: #FFFDF8;
+  --ink: #29252B;
+  --line: #CFC5B7;
+  --surface: #EEE5D7;
+  --surface-raised: #FFFDF8;
+  --text: #29252B;
+  --text-muted: #625B61;
+  --border: #CFC5B7;
+  background: var(--parchment);
+  color: var(--obsidian);
+}
+body[data-page="calendar"] .site-header {
+  background: #FFFDF8;
+  color: var(--obsidian);
+  border-bottom: 1px solid var(--archive-tan);
+}
+body[data-page="calendar"] .wordmark,
+body[data-page="calendar"] .primary-nav a {
+  color: var(--obsidian);
+}
+body[data-page="calendar"] .wordmark-sub {
+  color: #625B61;
+}
+body[data-page="calendar"] .primary-nav a:hover,
+body[data-page="calendar"] .primary-nav a[aria-current="page"] {
+  color: #246B68;
+  border-color: #246B68;
+}
+body[data-page="calendar"] .menu-toggle {
+  color: var(--obsidian);
+  border-color: var(--archive-tan);
+}
+body[data-page="calendar"] .page-hero {
+  background: #EEE5D7;
+  color: var(--obsidian);
+  border-bottom: 1px solid var(--archive-tan);
+}
+body[data-page="calendar"] .page-hero .eyebrow,
+body[data-page="calendar"] .calendar-kicker {
+  color: #246B68;
+}
+body[data-page="calendar"] .page-deck,
+body[data-page="calendar"] .calendar-intro {
+  color: #4B454B;
+}
+body[data-page="calendar"] .calendar-hero-meta {
+  color: #625B61;
+}
+body[data-page="calendar"] .calendar-tabs {
+  border-color: var(--archive-tan);
+}
+body[data-page="calendar"] .calendar-tab {
+  color: var(--obsidian);
+}
+body[data-page="calendar"] .calendar-tab.is-active {
+  background: #E2EEE9;
+  border-color: #9CBDB5;
+  border-bottom-color: #246B68;
+}
+body[data-page="calendar"] .calendar-controls,
+body[data-page="calendar"] .anniversary-controls {
+  background: #FFFDF8;
+  border-color: var(--archive-tan);
+}
+body[data-page="calendar"] .calendar-search input,
+body[data-page="calendar"] .calendar-filter select,
+body[data-page="calendar"] .calendar-filter input,
+body[data-page="calendar"] .anniversary-search input {
+  background: #FFFFFF;
+  color: var(--obsidian);
+  border-color: #A99F94;
+}
+body[data-page="calendar"] .calendar-range-nav button,
+body[data-page="calendar"] .calendar-clear {
+  background: #FFFDF8;
+  color: var(--obsidian);
+  border-color: #A99F94;
+}
+body[data-page="calendar"] .calendar-range-nav button:hover,
+body[data-page="calendar"] .calendar-clear:hover {
+  background: #E2EEE9;
+  border-color: #246B68;
+}
+body[data-page="calendar"] .release-card,
+body[data-page="calendar"] .anniversary-priorities article {
+  background: #FFFDF8;
+  border-color: var(--archive-tan);
+}
+body[data-page="calendar"] .release-medium,
+body[data-page="calendar"] .release-sources a,
+body[data-page="calendar"] .calendar-editorial .text-link,
+body[data-page="calendar"] .release-related a {
+  color: #17645F;
+}
+body[data-page="calendar"] .release-subtype,
+body[data-page="calendar"] .release-details p,
+body[data-page="calendar"] .release-related {
+  color: #4B454B;
+}
+body[data-page="calendar"] .verification-status,
+body[data-page="calendar"] .anniversary-number,
+body[data-page="calendar"] .priority-label {
+  color: #17645F;
+}
+body[data-page="calendar"] .anniversary-number.secondary,
+body[data-page="calendar"] .secondary-label {
+  color: #8B4B3F;
+}
+body[data-page="calendar"] .anniversary-research-note {
+  background: #EEE5D7;
+  color: var(--obsidian);
+  border: 1px solid var(--archive-tan);
+}
+body[data-page="calendar"] .anniversary-research-note p,
+body[data-page="calendar"] .anniversary-research-note .calendar-kicker {
+  color: #4B454B;
+}
+body[data-page="calendar"] .calendar-empty,
+body[data-page="calendar"] .anniversary-empty {
+  color: var(--obsidian);
+  border-color: #A99F94;
+}
+body[data-page="calendar"] .site-footer {
+  background: #29252B;
+  color: #FFFDF8;
+}
+body[data-page="calendar"] :focus-visible {
+  outline-color: #17645F;
+}
+@media (max-width: 900px) {
+  body[data-page="calendar"] .site-header {
+    grid-template-columns: 1fr auto;
+  }
+  body[data-page="calendar"] .primary-nav {
+    background: #FFFDF8;
+  }
+}
