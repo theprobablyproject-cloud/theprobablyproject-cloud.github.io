@@ -6,27 +6,8 @@
 <meta name="description" content="The Probably Project: independent journalism, connected research, creative work and selected editorial campaigns.">
 <meta name="theme-color" content="#F4EBDD">
 <title>Home — The Probably Project</title>
+<link rel="stylesheet" href="/assets/tpp-shared-shell.css">
 <style>
-:root{color-scheme:light;--paper:#F4EBDD;--ivory:#FFFDF8;--ink:#29252B;--muted:#5B555B;--teal:#246B68;--teal-dark:#194F4D;--coral:#C65A4B;--border:#CFC5B7;--surface-muted:#EEE5D7;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;--content:72rem;--gutter:clamp(1rem,4vw,3rem)}
-*{box-sizing:border-box}
-html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:1rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--serif);-webkit-font-smoothing:antialiased}
-a{color:var(--teal);text-decoration-thickness:.08em;text-underline-offset:.18em}
-a:hover{color:var(--teal-dark)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-button{font:inherit;cursor:pointer}
-.container{width:min(calc(100% - 2rem),var(--content));margin-inline:auto}
-.skip-link{position:absolute;left:.75rem;top:.75rem;z-index:1000;padding:.7rem 1rem;background:var(--ivory);color:var(--ink);transform:translateY(-180%)}
-.skip-link:focus{transform:translateY(0)}
-.site-header{background:var(--ivory);border-bottom:1px solid var(--border)}
-.header-inner{width:min(calc(100% - 2rem),var(--content));min-height:5rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding-block:.75rem}
-.brand{color:var(--ink);font:700 1rem/1.2 var(--sans);letter-spacing:.04em;text-decoration:none;white-space:nowrap}
-.brand small{display:block;margin-top:.25rem;color:var(--muted);font:700 .62rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-.primary-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.2rem .8rem}
-.primary-nav a,.footer-nav a{color:var(--ink);font:600 .78rem/1.35 var(--sans);text-decoration:none;padding:.45rem .15rem}
-.primary-nav a:hover,.primary-nav a[aria-current=page],.footer-nav a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:.25em}
-.menu-toggle{display:none;border:1px solid var(--border);border-radius:.35rem;background:var(--ivory);color:var(--ink);padding:.6rem .8rem;font:700 .8rem var(--sans)}
-main{min-height:55vh}
 .hero{padding:clamp(2.6rem,6vw,5rem) var(--gutter);background:var(--surface-muted);border-bottom:1px solid var(--border)}
 .hero-grid{width:min(100%,var(--content));margin:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(16rem,.8fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
 .eyebrow{margin:0 0 .8rem;color:var(--teal);font:700 .72rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}
@@ -55,17 +36,10 @@ main{min-height:55vh}
 .principle{margin:0 auto clamp(2.5rem,5vw,4rem);padding:0 var(--gutter)}
 .principle-inner{max-width:var(--content);margin:auto;padding:1.1rem 1.3rem;background:var(--ivory);border-left:4px solid var(--coral);color:var(--muted);font-size:.94rem}
 .principle strong{color:var(--ink)}
-.site-footer{background:var(--ivory);border-top:1px solid var(--border);padding:2rem var(--gutter)}
-.footer-inner{width:min(100%,var(--content));margin:auto}
-.footer-top{display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;padding-bottom:1.3rem}
-.footer-brand{color:var(--ink);font:700 .95rem var(--sans);letter-spacing:.04em}
-.footer-top p{margin:.45rem 0 0;color:var(--muted);font-size:.9rem}
-.footer-nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;max-width:48rem}
-.footer-note{margin-top:1rem;color:var(--muted);font:700 .68rem var(--sans);letter-spacing:.09em;text-transform:uppercase}
-.footer-bottom{padding-top:1rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:1rem;color:var(--muted);font:.72rem/1.5 var(--sans)}
-@media(max-width:1050px){.header-inner{align-items:flex-start;flex-wrap:wrap}.menu-toggle{display:inline-flex;margin-left:auto}.primary-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:.4rem 0 1rem}.primary-nav[data-open="true"]{display:flex}.primary-nav a{padding:.65rem .25rem;border-bottom:1px solid var(--border)}.hero-grid{grid-template-columns:1fr}.home-visual{max-width:42rem}.footer-top{display:block}.footer-nav{margin-top:1rem}}
-@media(max-width:620px){.hero{padding-inline:1rem}.hero h1{font-size:clamp(2.5rem,12vw,4rem)}.section{padding-block:2.6rem}.section-heading{display:block}.section-index{display:block;margin-top:.6rem}.explore-grid{grid-template-columns:1fr}.explore-card{min-height:0}.footer-bottom{display:block}.footer-bottom span{display:block}.footer-bottom span+span{margin-top:.45rem}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}.explore-card:hover{transform:none}}
+@media(max-width:1050px){.hero-grid{grid-template-columns:1fr}.home-visual{max-width:42rem}}
+@media(max-width:620px){.hero{padding-inline:1rem}.hero h1{font-size:clamp(2.5rem,12vw,4rem)}.section{padding-block:2.6rem}.section-heading{display:block}.section-index{display:block;margin-top:.6rem}.explore-grid{grid-template-columns:1fr}.explore-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){.explore-card:hover{transform:none}}
+
 </style>
 </head>
 <body>
@@ -82,8 +56,9 @@ main{min-height:55vh}
       <a href="/editorial-web.html">Editorial Web</a>
       <a href="/image-vault.html">Image Vault</a>
       <a href="/projects.html">TPP Studios</a>
+      <a href="/campaign-spotlight.html">Campaign Spotlight</a>
       <a href="/about.html">About &amp; Contact</a>
-      <a href="/discover.html">Discover</a>
+      
       <a href="/calendar.html">Media Calendar</a>
       <a href="/throne-room.html">Throne Room</a>
       <a href="/services.html">Services</a>
@@ -153,7 +128,7 @@ main{min-height:55vh}
         <p>There’s probably more to the question.</p>
         <p class="footer-note">Independent journalism &amp; research</p>
       </div>
-      <nav class="footer-nav" aria-label="Footer navigation"><a href="/index.html">Home</a><a href="/archive.html">Story Archive</a><a href="/research.html">Research &amp; Atlas Directory</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/campaign-spotlight.html">Campaign Spotlight</a><a href="/about.html">About &amp; Contact</a><a href="/discover.html">Discover</a><a href="/calendar.html">Media Calendar</a><a href="/throne-room.html">Throne Room</a><a href="/services.html">Services</a><a href="/portfolio/corbin-shanklin/">Portfolio</a></nav>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="/index.html">Home</a><a href="/archive.html">Story Archive</a><a href="/research.html">Research &amp; Atlas Directory</a><a href="/constellation.html">Constellation Registry</a><a href="/editorial-web.html">Editorial Web</a><a href="/image-vault.html">Image Vault</a><a href="/projects.html">TPP Studios</a><a href="/campaign-spotlight.html">Campaign Spotlight</a><a href="/about.html">About &amp; Contact</a><a href="/calendar.html">Media Calendar</a><a href="/throne-room.html">Throne Room</a><a href="/services.html">Services</a><a href="/portfolio/corbin-shanklin/">Portfolio</a></nav>
     </div>
     <div class="footer-bottom">
       <span>Independent journalism &amp; research about the interesting, overlooked and complicated.</span>
