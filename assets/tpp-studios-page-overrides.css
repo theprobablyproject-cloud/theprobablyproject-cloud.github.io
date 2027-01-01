@@ -1,0 +1,23 @@
+/* Flight 38 D04 — page-scoped TPP Studios layout and navigation corrections. */
+body[data-page="studios"] .owa-card-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+body[data-page="studios"] .owa-card-featured {
+  grid-column: 1 / -1;
+}
+body[data-page="studios"] .owa-empty:not([hidden]) {
+  display: block;
+}
+body[data-page="studios"] .primary-nav a[href="/discover.html"],
+body[data-page="studios"] .footer-nav a[href="/discover.html"] {
+  display: none !important;
+}
+@media (max-width: 640px) {
+  body[data-page="studios"] .owa-card-grid {
+    grid-template-columns: 1fr;
+  }
+  body[data-page="studios"] .owa-card-featured {
+    grid-column: auto;
+  }
+}
