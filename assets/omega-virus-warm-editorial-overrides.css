@@ -1,0 +1,97 @@
+/* OMEGA VIRUS — Flight 38 GitHub peer warm-editorial parity bridge.
+   Uses the verified Cloudflare/Home palette and existing page markup.
+   This is an additive approximation, NOT a recovered copy of the Cloudflare-only
+   tpp-bright-editorial-about-contact.css or tpp-bright-editorial-throne-room.css. */
+:root{
+  --paper:#F4EBDD;
+  --ivory:#FFFDF8;
+  --ink:#29252B;
+  --muted:#5B555B;
+  --teal:#246B68;
+  --teal-dark:#194F4D;
+  --coral:#C65A4B;
+  --border:#CFC5B7;
+  --surface-muted:#EEE5D7;
+}
+body[data-page="about"] .site-header,
+body.throne-room-page .site-header{
+  background:var(--ivory);
+  color:var(--ink);
+  border-bottom:1px solid var(--border);
+}
+body[data-page="about"] .wordmark,
+body.throne-room-page .wordmark,
+body[data-page="about"] .wordmark-name,
+body.throne-room-page .wordmark-name{color:var(--ink)}
+body[data-page="about"] .wordmark-sub,
+body.throne-room-page .wordmark-sub{color:var(--muted)}
+body[data-page="about"] .primary-nav a,
+body.throne-room-page .primary-nav a{
+  color:var(--ink);
+  border-bottom-color:transparent;
+}
+body[data-page="about"] .primary-nav a:hover,
+body[data-page="about"] .primary-nav a[aria-current="page"],
+body.throne-room-page .primary-nav a:hover,
+body.throne-room-page .primary-nav a[aria-current="page"]{
+  color:var(--teal);
+  border-bottom-color:var(--teal);
+}
+body[data-page="about"] .menu-toggle,
+body.throne-room-page .menu-toggle{
+  background:var(--ivory);
+  color:var(--ink);
+  border-color:var(--border);
+}
+body[data-page="about"] .page-hero,
+body.throne-room-page .page-hero{
+  background:var(--paper);
+  color:var(--ink);
+  border-bottom:1px solid var(--border);
+}
+body[data-page="about"] .page-hero h1,
+body.throne-room-page .page-hero h1{color:var(--ink)}
+body[data-page="about"] .page-hero .eyebrow,
+body.throne-room-page .page-hero .eyebrow{color:var(--teal)}
+body[data-page="about"] .page-hero .page-deck,
+body.throne-room-page .page-hero .page-deck{color:var(--muted)}
+body[data-page="about"] .site-footer,
+body.throne-room-page .site-footer{
+  background:var(--ivory);
+  color:var(--ink);
+  border-top:1px solid var(--border);
+}
+body[data-page="about"] .site-footer a,
+body.throne-room-page .site-footer a,
+body[data-page="about"] .footer-brand,
+body.throne-room-page .footer-brand{color:var(--ink)}
+body[data-page="about"] .footer-note,
+body[data-page="about"] .footer-bottom,
+body.throne-room-page .footer-note,
+body.throne-room-page .footer-bottom{color:var(--muted)}
+body.throne-room-page .atlas-note{
+  background:var(--ivory);
+  color:var(--muted);
+  border-left:3px solid var(--coral);
+}
+body.throne-room-page .atlas-tag{
+  border-color:var(--border);
+  color:var(--muted);
+}
+body.throne-room-page .atlas-panel,
+body.throne-room-page .atlas-card,
+body.throne-room-page .atlas-fact{
+  background:var(--ivory);
+  border-color:var(--border);
+  color:var(--ink);
+}
+body.throne-room-page .atlas-fact small,
+body.throne-room-page .atlas-card .card-code,
+body.throne-room-page .atlas-table th,
+body.throne-room-page .atlas-small{color:var(--muted)}
+body.throne-room-page .atlas-status{
+  border-color:var(--teal);
+  color:var(--teal);
+}
+body.throne-room-page .atlas-table th,
+body.throne-room-page .atlas-table td{border-bottom-color:var(--border)}
