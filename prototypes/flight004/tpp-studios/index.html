@@ -295,7 +295,7 @@ main{min-height:55vh}
   const count=document.getElementById("studios-count");
   const empty=document.getElementById("studios-empty");
   const cards=[...document.querySelectorAll("[data-studio-card]")];
-  const normalize=value=>String(value||"").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+  const normalize=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
   const params=new URLSearchParams(location.search);
   if(params.get("q"))input.value=params.get("q");
   if(params.get("category")&&[...category.options].some(o=>o.value===params.get("category")))category.value=params.get("category");
