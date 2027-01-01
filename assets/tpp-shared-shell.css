@@ -32,3 +32,13 @@ main{min-height:55vh}
 @media(max-width:1050px){.header-inner{align-items:flex-start;flex-wrap:wrap}.menu-toggle{display:inline-flex;margin-left:auto}.primary-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:.4rem 0 1rem}.primary-nav[data-open="true"]{display:flex}.primary-nav a{padding:.65rem .25rem;border-bottom:1px solid var(--border)}.footer-top{display:block}.footer-nav{margin-top:1rem}}
 @media(max-width:620px){.footer-bottom{display:block}.footer-bottom span{display:block}.footer-bottom span+span{margin-top:.45rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* Shared-shell search accessory retained on pages that already expose catalogue search. */
+.global-search{display:flex;align-items:center;gap:.35rem;min-width:0;margin-left:1rem}
+.global-search .search-mark{color:var(--teal);font:700 .9rem var(--sans)}
+.global-search input{width:clamp(9rem,14vw,13rem);min-width:0;min-height:2.35rem;padding:.45rem .6rem;border:1px solid var(--border);border-radius:.35rem;background:var(--paper);color:var(--ink);font:.78rem var(--sans)}
+.global-search input::placeholder{color:var(--muted);opacity:1}
+.global-search button{min-height:2.35rem;padding:.45rem .75rem;border:1px solid var(--teal);border-radius:.35rem;background:var(--teal);color:var(--ivory);font:700 .75rem var(--sans)}
+.global-search button:hover{background:var(--teal-dark);border-color:var(--teal-dark)}
+@media(max-width:1050px){.global-search{width:100%;margin:0 0 .75rem}.global-search input{flex:1;width:auto}}
