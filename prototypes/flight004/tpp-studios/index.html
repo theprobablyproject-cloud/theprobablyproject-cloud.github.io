@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TPP Studios — original creative projects and development work from The Probably Project.">
+<meta name="theme-color" content="#F4EBDD">
+<title>TPP Studios — Flight 004 Prototype — The Probably Project</title>
+<style>
+:root{color-scheme:light;--owa-paper:#F4EBDD;--owa-ivory:#FFFDF8;--owa-ink:#29252B;--owa-muted:#5B555B;--owa-teal:#246B68;--owa-teal-dark:#194F4D;--owa-coral:#C65A4B;--owa-border:#CFC5B7;--owa-surface:#EEE5D7;--owa-serif:Georgia,"Times New Roman",serif;--owa-sans:Arial,Helvetica,sans-serif;--owa-content:72rem;--owa-gutter:clamp(1rem,4vw,3rem)}
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--owa-paper);color:var(--owa-ink);font:1rem/1.65 var(--owa-serif);-webkit-font-smoothing:antialiased}
+a{color:var(--owa-teal);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{color:var(--owa-teal-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--owa-teal);outline-offset:3px}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.owa-container{width:min(calc(100% - 2rem),var(--owa-content));margin-inline:auto}
+.skip-link{position:absolute;left:.75rem;top:.75rem;z-index:1000;padding:.7rem 1rem;background:var(--owa-ivory);color:var(--owa-ink);transform:translateY(-180%)}
+.skip-link:focus{transform:translateY(0)}
+.site-header{background:var(--owa-ivory);border-bottom:1px solid var(--owa-border);color:var(--owa-ink)}
+.header-inner{width:min(calc(100% - 2rem),var(--owa-content));min-height:5rem;margin:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1.25rem;padding-block:.75rem}
+.wordmark{display:flex;flex-direction:column;color:var(--owa-ink);font:700 1rem/1.2 var(--owa-sans);letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.wordmark-sub{display:block;margin-top:.25rem;color:var(--owa-muted);font:700 .62rem/1.3 var(--owa-sans);letter-spacing:.12em;text-transform:uppercase}
+.menu-toggle{display:none;border:1px solid var(--owa-border);border-radius:.35rem;background:var(--owa-ivory);color:var(--owa-ink);padding:.6rem .8rem;font:700 .8rem var(--owa-sans)}
+.primary-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.15rem .75rem}
+.primary-nav a,.footer-nav a{color:var(--owa-ink);font:600 .76rem/1.35 var(--owa-sans);text-decoration:none;padding:.4rem .12rem}
+.primary-nav a:hover,.primary-nav a[aria-current=page],.footer-nav a:hover{color:var(--owa-teal);text-decoration:underline;text-underline-offset:.25em}
+.global-search{display:flex;align-items:center;gap:.4rem;max-width:19rem}
+.global-search .search-mark{color:var(--owa-teal);font-weight:700}
+.global-search input{min-width:7rem;width:100%;border:1px solid var(--owa-border);border-radius:.25rem;background:#fff;color:var(--owa-ink);padding:.45rem .55rem;font:.76rem var(--owa-sans)}
+.global-search button{border:1px solid var(--owa-teal);border-radius:.25rem;background:var(--owa-teal);color:white;padding:.48rem .65rem;font:700 .72rem var(--owa-sans)}
+.owa-hero{padding:clamp(2.6rem,6vw,5rem) var(--owa-gutter) clamp(2.5rem,5vw,4rem);background:var(--owa-surface);border-bottom:1px solid var(--owa-border)}
+.owa-hero-grid{width:min(100%,var(--owa-content));margin:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(16rem,.8fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.owa-eyebrow{margin:0 0 .8rem;color:var(--owa-teal);font:700 .7rem/1.4 var(--owa-sans);letter-spacing:.13em;text-transform:uppercase}
+.owa-hero h1{max-width:13ch;margin:0 0 1rem;color:var(--owa-ink);font:700 clamp(2.5rem,6vw,4.8rem)/1.03 var(--owa-sans);letter-spacing:-.045em}
+.owa-deck{max-width:46rem;margin:0;color:#464047;font:clamp(1.08rem,1.7vw,1.28rem)/1.65 var(--owa-serif)}
+.owa-aside{padding:1.35rem;background:var(--owa-ivory);border:1px solid var(--owa-border);border-radius:.7rem;box-shadow:0 8px 24px rgb(41 37 43 / 6%)}
+.owa-aside .owa-meta{margin:0 0 .65rem;color:var(--owa-teal);font:700 .66rem var(--owa-sans);letter-spacing:.1em;text-transform:uppercase}
+.owa-aside h2{margin:0 0 .55rem;color:var(--owa-ink);font:700 1.3rem/1.2 var(--owa-sans)}
+.owa-aside p{margin:0;color:var(--owa-muted);font-size:.93rem}
+.owa-breadcrumb{padding:1rem var(--owa-gutter) 0;color:var(--owa-muted);font:700 .68rem var(--owa-sans)}
+.owa-breadcrumb a{color:var(--owa-teal)}
+.owa-section{padding:clamp(2.5rem,5vw,4.25rem) var(--owa-gutter)}
+.owa-section-inner{max-width:var(--owa-content);margin:auto}
+.owa-section-heading{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:1.4rem}
+.owa-section-heading h2{margin:0;color:var(--owa-ink);font:700 clamp(1.6rem,3vw,2.25rem)/1.12 var(--owa-sans);letter-spacing:-.025em}
+.owa-section-heading p{max-width:44rem;margin:.55rem 0 0;color:var(--owa-muted);font-size:.98rem}
+.owa-section-index{flex:none;color:var(--owa-muted);font:700 .64rem var(--owa-sans);letter-spacing:.1em;text-transform:uppercase}
+.owa-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.owa-card{display:flex;flex-direction:column;min-width:0;min-height:13rem;padding:1.25rem;background:var(--owa-ivory);border:1px solid var(--owa-border);border-radius:.65rem;box-shadow:0 8px 24px rgb(41 37 43 / 5%)}
+.owa-card-featured{grid-column:1/-1;border-left:4px solid var(--owa-coral)}
+.owa-card-kicker{margin:0 0 .55rem;color:var(--owa-teal);font:700 .65rem var(--owa-sans);letter-spacing:.1em;text-transform:uppercase}
+.owa-card h3{margin:0 0 .6rem;color:var(--owa-ink);font:700 1.18rem/1.25 var(--owa-sans)}
+.owa-card p{margin:0 0 .8rem;color:var(--owa-muted);font-size:.93rem}
+.owa-card .owa-card-link{margin-top:auto;padding-top:.7rem;font:700 .82rem var(--owa-sans);text-decoration:none}
+.owa-card .owa-card-link:hover{text-decoration:underline}
+.owa-search-panel{padding:1.2rem;background:var(--owa-ivory);border:1px solid var(--owa-border);border-radius:.65rem;margin-bottom:1.4rem}
+.owa-search-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.owa-search-row input{flex:1 1 18rem;min-width:10rem;border:1px solid var(--owa-border);border-radius:.3rem;background:white;color:var(--owa-ink);padding:.8rem .9rem;font:1rem var(--owa-sans)}
+.owa-search-row button,.owa-button{border:1px solid var(--owa-teal);border-radius:.3rem;background:var(--owa-teal);color:#fff;padding:.72rem .9rem;font:700 .78rem var(--owa-sans);text-decoration:none}
+.owa-search-row button:hover,.owa-button:hover{background:var(--owa-teal-dark);color:#fff}
+.owa-search-count{margin:.65rem 0 0;color:var(--owa-muted);font:700 .68rem var(--owa-sans);letter-spacing:.06em}
+.owa-empty{display:none;margin-top:1rem;padding:1.3rem;background:var(--owa-surface);border:1px dashed var(--owa-border);color:var(--owa-muted)}
+.owa-card[hidden]{display:none!important}
+.owa-note{margin:1.2rem 0;padding:1rem 1.15rem;background:var(--owa-ivory);border-left:4px solid var(--owa-coral);color:var(--owa-muted);font-size:.9rem}
+.owa-note strong{color:var(--owa-ink)}
+.owa-pill{display:inline-block;padding:.28rem .55rem;border:1px solid var(--owa-border);border-radius:99px;background:var(--owa-surface);color:var(--owa-ink);font:700 .62rem var(--owa-sans);letter-spacing:.07em;text-transform:uppercase}
+.owa-template-wrap{max-width:var(--owa-content);margin:auto}
+.owa-template-panel{padding:clamp(1rem,3vw,1.6rem);background:var(--owa-ivory);border:1px solid var(--owa-border);border-radius:.7rem;box-shadow:0 8px 24px rgb(41 37 43 / 5%)}
+.owa-template-toolbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.8rem}
+.owa-template-toolbar h2{margin:0;color:var(--owa-ink);font:700 1.35rem/1.2 var(--owa-sans)}
+.owa-template-text{display:block;width:100%;min-height:34rem;resize:vertical;border:1px solid var(--owa-border);border-radius:.35rem;background:#fff;color:#302b2b;padding:1rem;font:.82rem/1.65 "IBM Plex Mono",Consolas,monospace;white-space:pre;tab-size:2}
+.owa-copy-status{min-height:1.4rem;margin:.55rem 0 0;color:var(--owa-teal-dark);font:700 .7rem var(--owa-sans)}
+.owa-checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.owa-check{padding:1rem;background:var(--owa-ivory);border:1px solid var(--owa-border);border-radius:.5rem}
+.owa-check strong{display:block;margin-bottom:.25rem;color:var(--owa-ink);font:700 .92rem var(--owa-sans)}
+.owa-check p{margin:0;color:var(--owa-muted);font-size:.9rem}
+.owa-related{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.3rem}
+.owa-related a{display:inline-flex;align-items:center;padding:.55rem .75rem;border:1px solid var(--owa-border);border-radius:.3rem;background:var(--owa-ivory);font:700 .75rem var(--owa-sans);text-decoration:none}
+.owa-related a:hover{border-color:var(--owa-teal)}
+.owa-source-list{padding-left:1.2rem;color:var(--owa-muted)}
+.owa-source-list li{margin:.45rem 0}
+.site-footer{background:var(--owa-ivory);border-top:1px solid var(--owa-border);padding:2rem var(--owa-gutter);color:var(--owa-ink)}
+.footer-inner{width:min(100%,var(--owa-content));margin:auto}
+.footer-top{display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;padding-bottom:1.2rem}
+.footer-brand{color:var(--owa-ink);font:700 .95rem var(--owa-sans);letter-spacing:.04em;text-decoration:none}
+.footer-top p{margin:.45rem 0 0;color:var(--owa-muted);font-size:.88rem}
+.footer-nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;max-width:48rem}
+.footer-note{margin-top:1rem;color:var(--owa-muted);font:700 .66rem var(--owa-sans);letter-spacing:.09em;text-transform:uppercase}
+.footer-bottom{padding-top:1rem;border-top:1px solid var(--owa-border);display:flex;justify-content:space-between;gap:1rem;color:var(--owa-muted);font:.72rem/1.5 var(--owa-sans)}
+@media(max-width:1050px){.header-inner{align-items:flex-start}.menu-toggle{display:inline-flex;margin-left:auto}.primary-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:.4rem 0 1rem}.primary-nav.open{display:flex}.primary-nav a{padding:.65rem .25rem;border-bottom:1px solid var(--owa-border)}.global-search{order:4;width:100%;max-width:none}.global-search input{flex:1}.owa-hero-grid{grid-template-columns:1fr}.owa-aside{max-width:42rem}.owa-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-top{display:block}.footer-nav{margin-top:1rem}}
+@media(max-width:640px){.owa-container{width:min(calc(100% - 1.25rem),var(--owa-content))}.owa-hero{padding-inline:1rem}.owa-hero h1{font-size:clamp(2.35rem,11vw,3.8rem)}.owa-section{padding-block:2.4rem}.owa-section-heading{display:block}.owa-section-index{display:block;margin-top:.6rem}.owa-card-grid,.owa-checklist{grid-template-columns:1fr}.owa-card-featured{grid-column:auto}.owa-card{min-height:0}.owa-template-text{min-height:28rem;font-size:.75rem}.footer-bottom{display:block}.footer-bottom span{display:block}.footer-bottom span+span{margin-top:.45rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Accessibility and multi-link support for existing Studios cards */
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.owa-card-links{display:flex;flex-wrap:wrap;gap:.45rem .85rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--owa-border)}
+.owa-card-links a{font:700 .75rem/1.45 var(--owa-sans);text-decoration:none}
+.owa-card-links a:hover{text-decoration:underline}
+
+#studios-clear{background:transparent!important;color:var(--owa-teal)!important;border-color:var(--owa-border)!important}
+#studios-clear:hover{background:var(--owa-surface)!important;color:var(--owa-ink)!important}
+.owa-search-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.owa-search-row input{min-width:12rem}
+
+
+/* Flight 038 — local TPP Studios project-type filter */
+.owa-filter-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:.8rem}
+.owa-filter-row label{color:var(--owa-muted);font:700 .68rem var(--owa-sans);letter-spacing:.06em;text-transform:uppercase}
+.owa-filter-row select{flex:1 1 15rem;min-width:12rem;max-width:100%;border:1px solid var(--owa-border);border-radius:.3rem;background:var(--owa-ivory);color:var(--owa-ink);padding:.8rem .9rem;font:1rem var(--owa-sans)}
+.owa-filter-row select:focus-visible{outline:3px solid var(--owa-teal);outline-offset:2px}
+@media(max-width:640px){.owa-filter-row{display:grid;grid-template-columns:1fr}.owa-filter-row select{width:100%;min-width:0}}
+
+/* Project Omega / Flight 38 — Alpha shared editorial shell.
+   Additive reconstruction derived from exact-recovered Home and Campaign Spotlight source.
+   This is NOT the unrecovered tpp-bright-editorial-shell.css asset. */
+:root{color-scheme:light;--paper:#F4EBDD;--ivory:#FFFDF8;--ink:#29252B;--muted:#5B555B;--teal:#246B68;--teal-dark:#194F4D;--coral:#C65A4B;--border:#CFC5B7;--surface-muted:#EEE5D7;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;--content:72rem;--gutter:clamp(1rem,4vw,3rem);--obsidian:var(--ink);--parchment:var(--ivory);--archive-tan:var(--border);--omega-gold:var(--coral);--omega-purple:var(--teal);--mono:var(--sans)}
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{color:var(--teal-dark)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.container{width:min(calc(100% - 2rem),var(--content));margin-inline:auto}
+.skip-link{position:absolute;left:.75rem;top:.75rem;z-index:1000;padding:.7rem 1rem;background:var(--ivory);color:var(--ink);transform:translateY(-180%)}
+.skip-link:focus{transform:translateY(0)}
+.site-header{background:var(--ivory);border-bottom:1px solid var(--border)}
+.header-inner{width:min(calc(100% - 2rem),var(--content));min-height:5rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding-block:.75rem}
+.brand{color:var(--ink);font:700 1rem/1.2 var(--sans);letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.brand small{display:block;margin-top:.25rem;color:var(--muted);font:700 .62rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.primary-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.2rem .8rem}
+.primary-nav a,.footer-nav a{color:var(--ink);font:600 .78rem/1.35 var(--sans);text-decoration:none;padding:.45rem .15rem}
+.primary-nav a:hover,.primary-nav a[aria-current=page],.footer-nav a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:.25em}
+.menu-toggle{display:none;border:1px solid var(--border);border-radius:.35rem;background:var(--ivory);color:var(--ink);padding:.6rem .8rem;font:700 .8rem var(--sans)}
+main{min-height:55vh}
+.site-footer{background:var(--ivory);border-top:1px solid var(--border);padding:2rem var(--gutter)}
+.footer-inner{width:min(100%,var(--content));margin:auto}
+.footer-top{display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;padding-bottom:1.3rem}
+.footer-brand{color:var(--ink);font:700 .95rem var(--sans);letter-spacing:.04em}
+.footer-top p{margin:.45rem 0 0;color:var(--muted);font-size:.9rem}
+.footer-nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;max-width:48rem}
+.footer-note{margin-top:1rem;color:var(--muted);font:700 .68rem var(--sans);letter-spacing:.09em;text-transform:uppercase}
+.footer-bottom{padding-top:1rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:1rem;color:var(--muted);font:.72rem/1.5 var(--sans)}
+@media(max-width:1050px){.header-inner{align-items:flex-start;flex-wrap:wrap}.menu-toggle{display:inline-flex;margin-left:auto}.primary-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:.4rem 0 1rem}.primary-nav[data-open="true"]{display:flex}.primary-nav a{padding:.65rem .25rem;border-bottom:1px solid var(--border)}.footer-top{display:block}.footer-nav{margin-top:1rem}}
+@media(max-width:620px){.footer-bottom{display:block}.footer-bottom span{display:block}.footer-bottom span+span{margin-top:.45rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* Shared-shell search accessory retained on pages that already expose catalogue search. */
+.global-search{display:flex;align-items:center;gap:.35rem;min-width:0;margin-left:1rem}
+.global-search .search-mark{color:var(--teal);font:700 .9rem var(--sans)}
+.global-search input{width:clamp(9rem,14vw,13rem);min-width:0;min-height:2.35rem;padding:.45rem .6rem;border:1px solid var(--border);border-radius:.35rem;background:var(--paper);color:var(--ink);font:.78rem var(--sans)}
+.global-search input::placeholder{color:var(--muted);opacity:1}
+.global-search button{min-height:2.35rem;padding:.45rem .75rem;border:1px solid var(--teal);border-radius:.35rem;background:var(--teal);color:var(--ivory);font:700 .75rem var(--sans)}
+.global-search button:hover{background:var(--teal-dark);border-color:var(--teal-dark)}
+@media(max-width:1050px){.global-search{width:100%;margin:0 0 .75rem}.global-search input{flex:1;width:auto}}
+
+.owa-hero{padding:clamp(2.6rem,6vw,5rem) var(--owa-gutter);background:var(--surface-muted);border-bottom:1px solid var(--border)}
+.owa-hero-grid{width:min(100%,var(--content));margin:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(16rem,.8fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.owa-eyebrow{color:var(--teal);font:700 .72rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+.owa-hero h1{font:700 clamp(2.6rem,6vw,5rem)/1.03 var(--sans);letter-spacing:-.045em;color:var(--ink)}
+.owa-deck{max-width:43rem;color:#464047;font:clamp(1.08rem,1.7vw,1.3rem)/1.65 var(--serif)}
+.owa-aside{background:var(--ivory);border:1px solid var(--border);border-radius:.65rem;box-shadow:0 8px 24px rgb(41 37 43 / 7%)}
+.owa-section{padding:clamp(2.8rem,5vw,4.5rem) var(--gutter)}
+.owa-section-inner{width:min(100%,var(--content));margin:auto}
+.owa-section-heading h2{font:700 clamp(1.65rem,3vw,2.4rem)/1.1 var(--sans);color:var(--ink)}
+.owa-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.owa-card{background:var(--ivory);border:1px solid var(--border);border-radius:.65rem;box-shadow:0 8px 24px rgb(41 37 43 / 5%)}
+.owa-card[hidden]{display:none!important}
+.owa-search-panel{padding:1.2rem;background:var(--ivory);border:1px solid var(--border);border-radius:.65rem}
+.owa-search-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.55rem}
+.owa-search-row input,.owa-filter-row select{min-width:0;min-height:2.7rem;padding:.65rem .8rem;border:1px solid var(--border);border-radius:.35rem;background:var(--paper);color:var(--ink);font: .9rem var(--sans)}
+.owa-search-row button{min-height:2.7rem;padding:.65rem .9rem;border:1px solid var(--teal);border-radius:.35rem;background:var(--teal);color:var(--ivory);font:700 .76rem var(--sans);cursor:pointer}
+.owa-search-row button#studios-clear{background:transparent;color:var(--teal)}
+.owa-filter-row{display:flex;align-items:center;gap:.8rem;margin-top:.8rem;font:700 .78rem var(--sans);color:var(--ink)}
+.owa-filter-row select{min-width:12rem}
+.owa-search-count{margin:.85rem 0 0;color:var(--muted);font:700 .68rem var(--sans);letter-spacing:.08em}
+#studios-empty{padding:1rem;background:var(--surface-muted);border-left:4px solid var(--coral);color:var(--ink)}
+.prototype-note{margin:1.25rem auto 0;padding:.7rem 1rem;max-width:var(--content);border-left:4px solid var(--coral);background:var(--ivory);color:var(--muted);font:700 .7rem/1.5 var(--sans);letter-spacing:.04em}
+@media(max-width:900px){.owa-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.owa-hero-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.owa-card-grid{grid-template-columns:1fr}.owa-search-row{grid-template-columns:1fr 1fr}.owa-search-row input{grid-column:1/-1}.owa-filter-row{align-items:stretch;flex-direction:column}.owa-filter-row select{width:100%}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/index.html">THE PROBABLY PROJECT<small>Independent journalism &amp; research</small></a>
+<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">Menu <span aria-hidden="true">＋</span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="/index.html">Home</a>
+<a href="/archive.html">Story Archive</a>
+<a href="/research.html">Research & Atlas Directory</a>
+<a href="/constellation.html">Constellation Registry</a>
+<a href="/editorial-web.html">Editorial Web</a>
+<a href="/image-vault.html">Image Vault</a>
+<a href="/projects.html" aria-current="page">TPP Studios</a>
+<a href="/campaign-spotlight.html">Campaign Spotlight</a>
+<a href="/about.html">About & Contact</a>
+<a href="/calendar.html">Media Calendar</a>
+<a href="/throne-room.html">Throne Room</a>
+<a href="/services.html">Services</a>
+<a href="/portfolio/corbin-shanklin/">Portfolio</a></nav>
+</div></header>
+<main id="main-content">
+<section class="owa-hero"><div class="owa-hero-grid"><div><p class="owa-eyebrow">THE PROBABLY PROJECT / CREATIVE DEVELOPMENT</p><h1>TPP Studios</h1><p class="owa-deck">Some ideas become articles. Others need a different kind of room to grow. TPP Studios brings together the creative projects developed under The Probably Project: books, music concepts, games and practical creative resources.</p></div><aside class="owa-aside"><p class="owa-meta">PROBABLY PROJECT PRODUCTIONS</p><h2>Triple P, not Triple A.</h2><p>Original projects, working ideas and practical tools—presented with their current status clearly identified.</p></aside></div></section>
+<p class="prototype-note">FLIGHT 004 · ISOLATED PROTOTYPE · NOT A LIVE SITE CHANGE</p>
+<section class="owa-section"><div class="owa-section-inner">
+<div class="owa-section-heading"><div><p class="owa-eyebrow">SEARCH THE STUDIO</p><h2>Find a project or writing resource.</h2><p>Search by project name, medium, format or subject, or narrow the catalogue by project type.</p></div><span class="owa-section-index">PROJECT SEARCH + FILTERS</span></div>
+<div class="owa-search-panel"><form id="studios-search-form" class="owa-search-row" role="search"><label class="visually-hidden" for="studios-query">Search TPP Studios</label><input id="studios-query" type="search" placeholder="Try screenwriting, comic script, feature film, SEA-MOP…" autocomplete="off" aria-controls="studios-count studios-empty"><button id="studios-submit" type="submit">Search</button><button id="studios-clear" type="button">Clear all</button></form><div class="owa-filter-row"><label for="studios-category">Filter by project type</label><select id="studios-category" aria-controls="studios-count studios-empty"><option value="all">All resource types</option><option value="storycraft">Storycraft</option><option value="books">Books</option><option value="music">Music</option><option value="games">Games</option></select></div><p class="owa-search-count" id="studios-count" aria-live="polite">11 STUDIOS RESOURCES</p><p id="studios-empty" hidden>No projects match those terms. Try another search or clear all filters.</p></div>
+</div></section>
+<section class="owa-section" style="padding-top:0"><div class="owa-section-inner">
+<div class="owa-section-heading"><div><p class="owa-eyebrow">THE CREATIVE CATALOGUE</p><h2>Projects &amp; resources</h2><p>Eleven existing resources, retained without rewriting their underlying content or destination paths.</p></div><span class="owa-section-index">11 EXISTING RESOURCES</span></div>
+<div class="owa-card-grid"><article class="owa-card owa-card-featured" data-studio-card data-studio-category="storycraft" data-studio-search="Omega Writing Armor collection screenwriting screenplay television film comic book comics storycraft series templates"><p class="owa-card-kicker">TPP STUDIOS / STORYCRAFT SERIES</p><h3>Omega Writing Armor — The Complete Collection</h3><p>A practical series for shaping stories across television, feature film and comics. Explore the five standalone templates, the shared Universal Story Intake, the working philosophy and the editorial notes that distinguish flexible guidance from fixed rules.</p><a class="owa-card-link" href="/omega-writing-armor.html">Explore the complete collection →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="storycraft" data-studio-search="half hour television tv sitcom comedy drama 20 30 minute episode cold open act structure script template"><p class="owa-card-kicker">VOLUME 01 / TELEVISION</p><h3>Half-Hour Television</h3><p>A 20–30-minute episode planning template with a cold open, three-act progression, A-story engine and optional supporting threads.</p><a class="owa-card-link" href="/omega-writing-armor-tv-half-hour.html">Open Volume 01 →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="storycraft" data-studio-search="hour long television tv 45 minute 60 minute drama series act structure screenplay template"><p class="owa-card-kicker">VOLUME 02 / TELEVISION</p><h3>Hour-Long Television</h3><p>A flexible 45-minute / hour-long episode template for A-, B- and optional C-stories, escalation, turning points and payoff.</p><a class="owa-card-link" href="/omega-writing-armor-tv-hour-long.html">Open Volume 02 →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="storycraft" data-studio-search="feature film movie screenplay 90 page beat sheet structure save the cat hero journey template"><p class="owa-card-kicker">VOLUME 03 / FEATURE FILM</p><h3>Feature Film</h3><p>A flexible approximately 90-page planning map with preserved beat labels, optional story threads and transparent notes about its combined structural vocabulary.</p><a class="owa-card-link" href="/omega-writing-armor-feature-film.html">Open Volume 03 →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="storycraft" data-studio-search="comic book comics full script page panel visual description dialogue captions sound effects lettering template"><p class="owa-card-kicker">VOLUME 04 / COMICS</p><h3>Comic Book — Full Script</h3><p>A page-and-panel workflow for writers who script the visual sequence before the art, including drawable descriptions, dialogue, captions, sound effects and lettering notes.</p><a class="owa-card-link" href="/omega-writing-armor-comic-full-script.html">Open Volume 04 →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="storycraft" data-studio-search="comic book plot first art first artist collaboration marvel method dialogue scripting workflow"><p class="owa-card-kicker">VOLUME 05 / COMICS</p><h3>Comic Book — Plot-First / Art-First</h3><p>A plot-first / art-first comic workflow often called the Marvel Method: the writer supplies the story breakdown, the artist develops the visual sequence, and the writer scripts dialogue and lettering to the finished art.</p><a class="owa-card-link" href="/omega-writing-armor-comic-plot-first.html">Open Volume 05 →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="storycraft" data-studio-search="universal story intake premise characters setting time chronology conflict stakes theme structure emotional payoff"><p class="owa-card-kicker">SHARED COMPANION / FOUNDATION</p><h3>Universal Story Intake</h3><p>The common starting worksheet: twelve storytelling foundations, decision-status labels, open questions and rights / continuity checks. It supports all five volumes and is not counted as a sixth volume.</p><a class="owa-card-link" href="/omega-writing-armor-universal-intake.html">Open the shared foundation →</a></article>
+<article class="owa-card" data-studio-card data-studio-category="books" data-studio-search="the omega blueprint book practical guide ai assisted digital operation omega blueprint green field manual companion chapter">
+<p class="owa-card-kicker">BOOK / PRACTICAL GUIDE</p><h3>The Omega Blueprint</h3>
+<p><em>Volume One: The Operating System.</em> A practical, step-by-step guide to building a capable AI-assisted digital operation, from defining the outcome and choosing tools to delegation, verification, delivery and recovery.</p>
+<p>Its special companion chapter, <strong>Omega Blueprint Green — The Omega Zord Field Manual</strong>, explores the Zord's anatomy, connected workspaces, mission contracts, checkpoints and operating safeguards. It is a companion to the book, not a separate standalone book.</p>
+<div class="owa-card-links"><a href="/omega-blueprint.html">Read The Omega Blueprint →</a><a href="/omega-blueprint-green.html">Read the Omega Blueprint Green companion →</a><a href="/stories/omega-blueprint-announcement.html">Read the official announcement →</a></div>
+</article>
+<article class="owa-card" data-studio-card data-studio-category="music" data-studio-search="jason todd red hood concept album fourteen chapter music dc comics fan project robin gotham">
+<p class="owa-card-kicker">MUSIC / CHARACTER CONCEPT</p><h3>Jason Todd / Red Hood Concept Album</h3>
+<p>A fourteen-chapter, AI-assisted fan concept album tracing Jason Todd's journey from Robin to Red Hood through Gotham, unlikely alliances, personal reckonings and questions of justice. The album remains untitled and in development.</p>
+<div class="owa-card-links"><a href="/red-hood-ai-album.html">Explore the concept album →</a><a href="/stories/jason-todd-red-hood-concept-album-announcement.html">Read the TPP Studios announcement →</a></div>
+</article>
+<article class="owa-card" data-studio-card data-studio-category="books" data-studio-search="moving beyond the bat book critical study batman robin paternal responsibility dynamic duo">
+<p class="owa-card-kicker">BOOK / CRITICAL STUDY</p><h3>Moving Beyond the Bat</h3>
+<p><em>An Exploration of Paternal Responsibility Within the Dynamic Duo.</em> A book-length critical study of Batman and Robin, examining care, power, agency, succession and the responsibilities that come with the mantle. The website edition is developmental and remains distinct from the canonical manuscript and its review history.</p>
+<div class="owa-card-links"><a href="/nodes/moving-beyond-the-bat.html">Explore the book node →</a><a href="/stories/moving-beyond-the-bat.html">Read the developmental edition →</a></div>
+</article>
+<article class="owa-card" data-studio-card data-studio-category="games" data-studio-search="sea mop creature raising rpg digital wilderness companion ai caretaker game concept">
+<p class="owa-card-kicker">GAME / ORIGINAL TPP PROJECT</p><h3>SEA-MOP</h3>
+<p>A creature-raising RPG about one player and the digital companion that grows alongside them. Explore a strange digital wilderness, build a meaningful bond and shape a companion's development. The optional AI caretaker remains a design ambition, not a promised or implemented feature.</p>
+<div class="owa-card-links"><a href="/sea-mop.html">Explore SEA-MOP →</a></div>
+</article></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><div class="footer-brand">THE PROBABLY PROJECT</div><p>Independent journalism, connected research and creative work.</p></div><nav class="footer-nav" aria-label="Footer navigation"><a href="/index.html">Home</a>
+<a href="/archive.html">Story Archive</a>
+<a href="/research.html">Research & Atlas Directory</a>
+<a href="/constellation.html">Constellation Registry</a>
+<a href="/editorial-web.html">Editorial Web</a>
+<a href="/image-vault.html">Image Vault</a>
+<a href="/projects.html">TPP Studios</a>
+<a href="/campaign-spotlight.html">Campaign Spotlight</a>
+<a href="/about.html">About & Contact</a>
+<a href="/calendar.html">Media Calendar</a>
+<a href="/throne-room.html">Throne Room</a>
+<a href="/services.html">Services</a>
+<a href="/portfolio/corbin-shanklin/">Portfolio</a></nav></div><div class="footer-bottom"><span>THE PROBABLY PROJECT</span><span>Service with a smile. Research with purpose.</span></div></div></footer>
+<script>/* TPP shared editorial shell — menu behavior aligned with the verified Home page. */
+(() => {
+  const button = document.querySelector(".menu-toggle");
+  const nav = document.querySelector("#primary-nav");
+  const header = document.querySelector(".site-header");
+  if (!button || !nav || !header) return;
+
+  const setOpen = (open) => {
+    button.setAttribute("aria-expanded", String(open));
+    nav.dataset.open = String(open);
+    const symbol = button.querySelector("span");
+    if (symbol) symbol.textContent = open ? "−" : "＋";
+  };
+
+  button.addEventListener("click", () => {
+    setOpen(button.getAttribute("aria-expanded") !== "true");
+  });
+  nav.addEventListener("click", (event) => {
+    if (event.target.closest("a")) setOpen(false);
+  });
+  document.addEventListener("click", (event) => {
+    if (button.getAttribute("aria-expanded") === "true" && !header.contains(event.target)) {
+      setOpen(false);
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && button.getAttribute("aria-expanded") === "true") {
+      setOpen(false);
+      button.focus();
+    }
+  });
+})();
+
+(() => {
+  const form=document.getElementById("studios-search-form");
+  const input=document.getElementById("studios-query");
+  const category=document.getElementById("studios-category");
+  const clear=document.getElementById("studios-clear");
+  const count=document.getElementById("studios-count");
+  const empty=document.getElementById("studios-empty");
+  const cards=[...document.querySelectorAll("[data-studio-card]")];
+  const normalize=value=>String(value||"").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+  const params=new URLSearchParams(location.search);
+  if(params.get("q"))input.value=params.get("q");
+  if(params.get("category")&&[...category.options].some(o=>o.value===params.get("category")))category.value=params.get("category");
+  const update=()=>{
+    const terms=normalize(input.value).split(/\\s+/).filter(Boolean);
+    const selected=category.value||"all";let visible=0;
+    cards.forEach(card=>{
+      const haystack=normalize((card.dataset.studioSearch||"")+" "+card.textContent);
+      const match=terms.every(term=>haystack.includes(term))&&(selected==="all"||card.dataset.studioCategory===selected);
+      card.hidden=!match;if(match)visible++;
+    });
+    const filtered=Boolean(input.value.trim()||selected!=="all");
+    count.textContent=filtered?("SHOWING "+visible+" OF "+cards.length+" STUDIOS RESOURCES"):(cards.length+" STUDIOS RESOURCES");
+    empty.hidden=visible!==0;
+    const next=new URLSearchParams(location.search);
+    if(input.value.trim())next.set("q",input.value.trim());else next.delete("q");
+    if(selected!=="all")next.set("category",selected);else next.delete("category");
+    history.replaceState({},"",location.pathname+(next.toString()?"?"+next.toString():"")+location.hash);
+  };
+  form.addEventListener("submit",e=>{e.preventDefault();update()});
+  input.addEventListener("input",update);category.addEventListener("change",update);
+  clear.addEventListener("click",()=>{input.value="";category.value="all";update();input.focus()});
+  update();
+})();</script>
+</body></html>
