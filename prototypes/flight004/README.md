@@ -8,7 +8,7 @@
 ## Prototype surfaces
 
 - **GitHub Pages source candidate:** this branch only; `prototypes/flight004/tpp-studios/index.html`. No merge, no main-branch change, no Pages production publication.
-- **Cloudflare Pages preview:** deployment `43a2bcd7-eabb-4f61-8def-c00d1167e175`, environment `preview`, one-file isolated manifest, preview-only. The live production deployment remains `47157352-ddca-4fb4-8b50-de10acd84a50`.
+- **Cloudflare Pages preview:** latest deployment `6623b45d-8d2b-462d-8b6f-69292bf8c1cb`, environment `preview`, one-file isolated manifest, preview-only; initial preview `43a2bcd7-eabb-4f61-8def-c00d1167e175` is preserved as the superseded first version. The live production deployment remains `47157352-ddca-4fb4-8b50-de10acd84a50`.
 - **WordPress:** staging site `crafty-koala-heart.wpcomstaging.com`, draft page ID `428`, slug `flight-004-tpp-studios-prototype`. Original production page ID `96` remains unchanged.
 
 ## Source and preservation
@@ -25,7 +25,7 @@ WordPress draft card text and existing route destinations were copied from origi
 - Cloudflare upload: 1 successful asset, 0 unsuccessful; asset hash registered; preview deployment reports deploy/success.
 - Fresh Cloudflare production readback still reports deployment `47157352-ddca-4fb4-8b50-de10acd84a50`; no production deployment, alias change, or project setting change.
 - WordPress staging draft independently read back as status `draft`, ID `428`, with all 11 card records and custom HTML/style block preserved.
-- Visitor-level browser rendering was not independently verified in this runtime; the public-page inspection route could not access the Cloudflare preview URL.
+- Visitor-level browser rendering was not independently verified in this runtime; the public-page inspection route could not access the Cloudflare preview URL. The first Cloudflare preview is superseded by the corrected preview above; neither preview changes production.
 
 ## Explicit non-actions
 
