@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: tpp-cloudflare-pages-exact-parity
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   sync:
@@ -47,7 +47,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "GitHub Pages already matches the pinned Cloudflare deployment."
           else
-            git commit -m "Sync GitHub Pages to Cloudflare deployment cd2773fd"
+            git commit -m "Sync GitHub Pages to Cloudflare deployment ee6e7840"
             git push origin HEAD:main
           fi
 
