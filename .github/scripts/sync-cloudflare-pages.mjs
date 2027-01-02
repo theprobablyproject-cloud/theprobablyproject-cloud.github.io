@@ -18,6 +18,7 @@ for (const rule of redirectRules) {
 }
 const routeAliases = [];
 const rewriteAliases = [];
+const hashMismatches = [];
 let directAssetCount = 0;
 
 function safePath(value) {
@@ -98,7 +99,8 @@ async function fetchOne(entry) {
         h.init().update(bytes.toString("base64")).update(extension).digest("hex")
       )).slice(0, 32);
       if (actualHash !== entry.cloudflareHash) {
-        throw new Error(relativePath + ": Cloudflare hash mismatch; expected " + entry.cloudflareHash + ", got " + actualHash);
+        hashMismatches.push({ path: relativePath, expected: entry.cloudflareHash, actual: actualHash });
+        return;
       }
       const staged = path.join(stage, relativePath);
       await mkdir(path.dirname(staged), { recursive: true });
@@ -149,6 +151,12 @@ try {
     while (queue.length) await fetchOne(queue.shift());
   });
   await Promise.all(workers);
+  if (hashMismatches.length) {
+    throw new Error(
+      "Cloudflare asset hash mismatches: " + hashMismatches.length + "/" + manifest.assetCount +
+      "; first 30: " + JSON.stringify(hashMismatches.slice(0, 30))
+    );
+  }
 
   for (const rule of redirectRules.filter(item => Number(item.status) === 200)) {
     const source = safePath(rule.from.startsWith("/") ? rule.from.slice(1) : rule.from);
