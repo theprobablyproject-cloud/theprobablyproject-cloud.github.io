@@ -60,12 +60,18 @@ async function fetchOne(entry) {
   const rule = redirectByFrom.get(relativePath);
   if (rule && Number(rule.status) === 200) return;
   const url = new URL(relativePath.split("/").map(encodeURIComponent).join("/"), base);
+  url.searchParams.set("omega_deployment", manifest.deploymentId);
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const response = await fetch(url, {
         redirect: "follow",
-        headers: { "User-Agent": "TPP-Omega-Cloudflare-Mirror-Sync/1.0", "Cache-Control": "no-cache" }
+        headers: {
+          "User-Agent": "TPP-Omega-Cloudflare-Mirror-Sync/1.0",
+          "Cache-Control": "no-cache, no-store",
+          "Pragma": "no-cache",
+          "Accept-Encoding": "identity"
+        }
       });
       if (response.status !== 200) throw new Error(relativePath + ": HTTP " + response.status);
       const finalUrl = new URL(response.url);
@@ -111,7 +117,8 @@ async function fetchOne(entry) {
           headers: {
             "User-Agent": "TPP-Omega-Cloudflare-Mirror-Sync/1.0",
             "Cache-Control": "no-cache, no-store",
-            "Pragma": "no-cache"
+            "Pragma": "no-cache",
+            "Accept-Encoding": "identity"
           }
         });
         if (stableResponse.status === 200) {
@@ -132,7 +139,23 @@ async function fetchOne(entry) {
               path: relativePath,
               expected: entry.cloudflareHash,
               deploymentHostActual: actualHash,
-              stableHostActual: stableHash
+              stableHostActual: stableHash,
+              deploymentHeaders: {
+                contentType: response.headers.get("content-type"),
+                contentEncoding: response.headers.get("content-encoding"),
+                etag: response.headers.get("etag"),
+                cacheStatus: response.headers.get("cf-cache-status"),
+                age: response.headers.get("age"),
+                cacheControl: response.headers.get("cache-control")
+              },
+              stableHeaders: {
+                contentType: stableResponse.headers.get("content-type"),
+                contentEncoding: stableResponse.headers.get("content-encoding"),
+                etag: stableResponse.headers.get("etag"),
+                cacheStatus: stableResponse.headers.get("cf-cache-status"),
+                age: stableResponse.headers.get("age"),
+                cacheControl: stableResponse.headers.get("cache-control")
+              }
             });
             return;
           }
