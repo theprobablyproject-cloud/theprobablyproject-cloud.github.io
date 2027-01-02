@@ -19,7 +19,7 @@ if(q&&out){
   if(releaseLoaded){renderReleases();return}
   if(releaseLoading)return;
   releaseLoading=true;status.textContent="Loading releases for your selected view…";
-  Promise.all(["01","02","03","04","05"].map(n=>fetch("/data/media-calendar/v1/releases-"+n+".json").then(r=>{if(!r.ok)throw Error("Release data unavailable");return r.json()})))
+  Promise.all(["01","02","03","04","05","06"].map(n=>fetch("/data/media-calendar/v1/releases-"+n+".json").then(r=>{if(!r.ok)throw Error("Release data unavailable");return r.json()})))
    .then(parts=>{records=parts.flatMap(p=>p.records||[]);releaseLoaded=true;$("#release-total").textContent=records.length;if(releaseRequested)renderReleases()})
    .catch(()=>{status.textContent="Release records could not be loaded.";empty.hidden=false})
    .finally(()=>{releaseLoading=false});
@@ -60,8 +60,9 @@ if(q&&out){
  $("#calendar-today")?.addEventListener("click",()=>{dt.value=today;requestReleases()});
  $("#calendar-clear")?.addEventListener("click",()=>{q.value="";m.value="";v.value="month";dt.value=today;releaseRequested=false;out.replaceChildren();empty.hidden=true;status.textContent="Search or choose a filter to load releases.";});
  [q,m,v,dt].forEach(x=>x.addEventListener("input",requestReleases));
- status.textContent="Search or choose a filter to load releases.";
+ status.textContent="Loading verified release records…";
  out.replaceChildren();empty.hidden=true;
+ requestReleases();
 }
 
 /* Anniversary calendar: date-only calculations, preserving platform, territory and milestone identity. */
@@ -139,10 +140,11 @@ if(aq&&aout&&ad){
  $("#anniversary-prev")?.addEventListener("click",()=>{moveAnniversary(-1);requestAnniversaries()});
  $("#anniversary-next")?.addEventListener("click",()=>{moveAnniversary(1);requestAnniversaries()});
  $("#anniversary-today")?.addEventListener("click",()=>{ad.value=today;requestAnniversaries()});
- $("#anniversary-clear")?.addEventListener("click",()=>{aq.value="";am.value="";av.value="year";ad.value=new Date().getFullYear()+"-12-21";$(".anniversary-age").forEach(x=>x.checked=true);anniversaryRequested=false;aout.replaceChildren();aempty.hidden=true;astatus.textContent="Search or choose a filter to load anniversaries.";});
+ $("#anniversary-clear")?.addEventListener("click",()=>{aq.value="";am.value="";av.value="year";ad.value=today;$(".anniversary-age").forEach(x=>x.checked=true);anniversaryRequested=false;aout.replaceChildren();aempty.hidden=true;astatus.textContent="Search or choose a filter to load anniversaries.";});
  [aq,am,av,ad,...$(".anniversary-age")].forEach(x=>x.addEventListener("input",requestAnniversaries));
- astatus.textContent="Search or choose a filter to load anniversaries.";
+ astatus.textContent="Loading verified anniversary records…";
  aout.replaceChildren();aempty.hidden=true;
+ requestAnniversaries();
 }
 $$(".calendar-tab").forEach(btn=>btn.addEventListener("click",()=>{
  $$(".calendar-tab").forEach(x=>{const on=x===btn;x.classList.toggle("is-active",on);x.setAttribute("aria-selected",String(on))});
