@@ -1,0 +1,106 @@
+name: One-time exact GitHub Pages parity with Cloudflare
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/cloudflare-pages-deployment-manifest.json"
+      - ".github/scripts/sync-cloudflare-pages.mjs"
+      - ".github/workflows/cloudflare-pages-parity-sync.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tpp-cloudflare-pages-exact-parity
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Mirror and verify the immutable Cloudflare production snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out GitHub Pages mirror
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install the same BLAKE3 implementation used by the Cloudflare release workflow
+        run: npm install --no-save --package-lock=false hash-wasm
+
+      - name: Download, hash-check and stage the complete Cloudflare asset set
+        run: node .github/scripts/sync-cloudflare-pages.mjs
+
+      - name: Commit the exact asset set to GitHub Pages main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git add --pathspec-from-file="$RUNNER_TEMP/cloudflare-pages-sync-paths.txt"
+          if git diff --cached --quiet; then
+            echo "GitHub Pages already matches the pinned Cloudflare deployment."
+          else
+            git commit -m "Sync GitHub Pages to Cloudflare deployment cd2773fd"
+            git push origin HEAD:main
+          fi
+
+      - name: Verify every visitor-facing GitHub Pages asset
+        run: |
+          node --input-type=module <<'NODE'
+          import { createHash } from 'node:crypto';
+          import { readFile } from 'node:fs/promises';
+          import path from 'node:path';
+
+          const result = JSON.parse(await readFile(path.join(process.env.RUNNER_TEMP, 'cloudflare-pages-sync-result.json'), 'utf8'));
+          const base = 'https://theprobablyproject-cloud.github.io/';
+          const paths = Object.keys(result.sha256).filter(p => p !== '.nojekyll');
+          const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+          async function getHash(assetPath) {
+            const url = base + assetPath.split('/').map(encodeURIComponent).join('/');
+            const response = await fetch(url, { redirect: 'follow', headers: { 'Cache-Control': 'no-cache' } });
+            if (response.status !== 200) throw new Error(assetPath + ': HTTP ' + response.status);
+            if (new URL(response.url).hostname !== 'theprobablyproject-cloud.github.io') throw new Error(assetPath + ': unexpected redirect host');
+            return createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+          }
+
+          const indexExpected = result.sha256['index.html'];
+          let ready = false;
+          for (let attempt = 0; attempt < 60; attempt++) {
+            try {
+              if (await getHash('index.html') === indexExpected) { ready = true; break; }
+            } catch {}
+            await delay(5000);
+          }
+          if (!ready) throw new Error('GitHub Pages homepage did not reach the pinned Cloudflare content within five minutes.');
+
+          const queue = paths.filter(p => p !== 'index.html');
+          const failures = [];
+          const workers = Array.from({ length: 8 }, async () => {
+            while (queue.length) {
+              const assetPath = queue.shift();
+              let matched = false;
+              let lastError = '';
+              for (let attempt = 0; attempt < 3; attempt++) {
+                try {
+                  const actual = await getHash(assetPath);
+                  if (actual === result.sha256[assetPath]) { matched = true; break; }
+                  lastError = 'SHA-256 mismatch';
+                } catch (error) { lastError = String(error); }
+                await delay(1500);
+              }
+              if (!matched) failures.push(assetPath + ': ' + lastError);
+            }
+          });
+          await Promise.all(workers);
+          if (failures.length) throw new Error('GitHub Pages live parity failed for ' + failures.length + ' assets: ' + failures.slice(0, 20).join('; '));
+          console.log('GITHUB PAGES LIVE PARITY: PASS');
+          console.log('Visitor-facing assets SHA-256 verified: ' + paths.length + '/' + paths.length);
+          console.log('Cloudflare deployment: ' + result.deploymentId);
+          NODE
