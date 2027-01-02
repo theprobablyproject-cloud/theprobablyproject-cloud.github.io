@@ -47,7 +47,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "GitHub Pages already matches the pinned Cloudflare deployment."
           else
-            git commit -m "Sync GitHub Pages to Cloudflare deployment fbf9d088"
+            git commit -m "Sync GitHub Pages to Cloudflare deployment 48034607"
             git push origin HEAD:main
           fi
 

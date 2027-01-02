@@ -2,15 +2,15 @@
   "schemaVersion": "1.1.0",
   "purpose": "Immutable Cloudflare Pages production snapshot for GitHub Pages route-equivalent synchronization.",
   "project": "theprobablyproject",
-  "deploymentId": "fbf9d088-d9fb-4750-9ecc-2e2476f6da17",
-  "deploymentUrl": "https://fbf9d088.theprobablyproject.pages.dev",
-  "deploymentCreatedAt": "2027-01-02T01:48:09.728263Z",
+  "deploymentId": "48034607-e7fd-4f17-9b66-f8dda94170ff",
+  "deploymentUrl": "https://48034607.theprobablyproject.pages.dev",
+  "deploymentCreatedAt": "2027-01-02T01:49:15.347615Z",
   "environment": "production",
   "productionBranch": "main",
   "sourceBranchLabel": "main",
   "sourceCommit": "",
   "sourceDirty": true,
-  "sourceCommitMessage": "Omega Gold Standard 2.0 — expand Umamusume official character roster nodes",
+  "sourceCommitMessage": "Omega Gold Standard 2.0 — add Story of the Year anniversary milestones and broaden calendar age filters",
   "assetHashAlgorithm": "Cloudflare Pages BLAKE3-derived 32-hex asset key (base64 bytes + file extension)",
   "redirectRulesSource": {
     "repository": "theprobablyproject-cloud/probably-project-website",
@@ -18,7 +18,7 @@
     "ref": "main",
     "blobSha": "ef1067dd3c897fa35d9d077843c81bbc8b2b33f9"
   },
-  "assetCount": 372,
+  "assetCount": 367,
   "redirects": [
     {
       "from": "/assets/site.js",
@@ -292,7 +292,7 @@
     },
     {
       "path": "assets/media-calendar.js",
-      "cloudflareHash": "edf279732355658fd5bc0d650e7b6683"
+      "cloudflareHash": "965433ca1fcfada2839405a2d069819f"
     },
     {
       "path": "assets/month-loader.js",
@@ -416,7 +416,7 @@
     },
     {
       "path": "calendar.html",
-      "cloudflareHash": "033595e6c797f995067b5e531117bc91"
+      "cloudflareHash": "2f5d8c9d7478cadb10925e1b5059fa63"
     },
     {
       "path": "campaign-spotlight-redesign-preview.html",
@@ -464,19 +464,19 @@
     },
     {
       "path": "data/editorial-web/v1/connections.json",
-      "cloudflareHash": "440a4cbafc1229a37e6833661c33531a"
+      "cloudflareHash": "c59365e74965dbb82af94bcc91cc7c68"
     },
     {
       "path": "data/editorial-web/v1/evidence.json",
-      "cloudflareHash": "2dbf248ae0fa91cd766e0f5c3160d84e"
+      "cloudflareHash": "aa0ee989a1f2504b0f739b054b64f0f0"
     },
     {
       "path": "data/editorial-web/v1/nodes.json",
-      "cloudflareHash": "54a5f0cb1f067a775d4be5c7aa8e4406"
+      "cloudflareHash": "ae889fbc1a8e5a69fdc6c51a93f0a802"
     },
     {
       "path": "data/media-calendar/v1/anniversaries.json",
-      "cloudflareHash": "b94dc991d441d3ece3236af1e97ed284"
+      "cloudflareHash": "3026e0002c7a45ddac91e9a10e794612"
     },
     {
       "path": "data/media-calendar/v1/manifest.json",
@@ -504,7 +504,7 @@
     },
     {
       "path": "data/media-calendar/v1/universal-search-index.json",
-      "cloudflareHash": "9cc2e80585ed463da3cb658b6d0672e1"
+      "cloudflareHash": "6d9a2232f07aa0164a8e25e021ce0118"
     },
     {
       "path": "data/media-calendar/v2/2027-01/batch-01.json",
@@ -604,7 +604,7 @@
     },
     {
       "path": "editorial-web.html",
-      "cloudflareHash": "f806e5a0b49427d0189b927f79752323"
+      "cloudflareHash": "0ab37cdc0e8b4609868ba9e1bca2b836"
     },
     {
       "path": "explore.html",
@@ -747,10 +747,6 @@
       "cloudflareHash": "b3b9c5cf82a3453c549f1578c8e70b81"
     },
     {
-      "path": "nodes/daiwa-scarlet-umamusume",
-      "cloudflareHash": "11bafe6a8b66cb3b5cad45ec3326cffd"
-    },
-    {
       "path": "nodes/damian-wayne-robin.html",
       "cloudflareHash": "5c8f8f58fb6e950bff49df8d46519343"
     },
@@ -835,10 +831,6 @@
       "cloudflareHash": "31a6adf8d56dca7a7e4b25d555eecc4c"
     },
     {
-      "path": "nodes/fuji-kiseki-umamusume",
-      "cloudflareHash": "d62b68c6862081bd2f6677e2e6634718"
-    },
-    {
       "path": "nodes/gan-white-knight-robin.html",
       "cloudflareHash": "d734c3272962fea8593ddb60f187b0ec"
     },
@@ -911,10 +903,6 @@
       "cloudflareHash": "1118c6405114660a2c598035adb2024a"
     },
     {
-      "path": "nodes/maruzensky-umamusume",
-      "cloudflareHash": "fb39ffa375a3319139f217f1319bf6d5"
-    },
-    {
       "path": "nodes/marvel-cinematic-universe.html",
       "cloudflareHash": "8e04ab242c8173f8600c22d0f83fe591"
     },
@@ -941,10 +929,6 @@
     {
       "path": "nodes/max-allan-collins.html",
       "cloudflareHash": "cb18bd3ea814e3b6905bdf7df22af92b"
-    },
-    {
-      "path": "nodes/mejiro-mcqueen-umamusume",
-      "cloudflareHash": "d11212ef9d6fd60695d62fa0bf6a6017"
     },
     {
       "path": "nodes/moon-boy.html",
@@ -1211,10 +1195,6 @@
       "cloudflareHash": "be9b0641403165a3b885dfa882e3aac6"
     },
     {
-      "path": "nodes/vodka-umamusume",
-      "cloudflareHash": "6286eda05a074c42843af30b92534e03"
-    },
-    {
       "path": "nodes/werwulf-2026.html",
       "cloudflareHash": "caa3ead65497662b2efb3d1fb9611cb3"
     },
@@ -1464,7 +1444,7 @@
     },
     {
       "path": "sitemap.xml",
-      "cloudflareHash": "b0d947e95f8e4d2336c2122d50977705"
+      "cloudflareHash": "7b48cac477573c334bcbeafd31b8d0ba"
     },
     {
       "path": "standards.html",
