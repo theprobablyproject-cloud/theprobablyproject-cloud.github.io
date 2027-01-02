@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The Throne Room is The Probably Project's evidence-led program for building useful independent research resources and inviting fair, source-based challenges.">
+<meta name="description" content="Explore The Throne Room: how to join, why thrones are earned, how fair evidence-led challenges work, and how everyone benefits from stronger research.">
 <meta name="theme-color" content="#19161F">
 <title>The Throne Room — The Probably Project</title>
 <link rel="stylesheet" href="/assets/omega-noir.css"><link rel="stylesheet" href="/assets/omega-virus-warm-editorial-overrides.css">
@@ -48,6 +48,42 @@
 @media(max-width:390px){.atlas-facts{grid-template-columns:1fr}}
 
 </style>
+
+/* Throne Room visitor directory and participation experience */
+.throne-room-page .throne-program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+.throne-room-page .throne-program-card{border:1px solid var(--archive-tan);padding:1.05rem;background:rgba(255,255,255,.035);min-width:0}
+.throne-room-page .throne-program-card h3{font-family:var(--serif);font-size:1.2rem;line-height:1.2;margin:.35rem 0 .55rem}
+.throne-room-page .throne-program-card p{font-size:.9rem}
+.throne-room-page .throne-program-card p:last-child{margin-bottom:0}
+.throne-room-page .throne-steps{counter-reset:throne-step;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.throne-room-page .throne-step{counter-increment:throne-step;border:1px solid var(--archive-tan);padding:1rem;min-width:0}
+.throne-room-page .throne-step:before{content:"0" counter(throne-step) " /";display:block;margin-bottom:.6rem;color:var(--archive-tan);font:.65rem var(--mono);letter-spacing:.1em}
+.throne-room-page .throne-step h3{font-family:var(--serif);font-size:1.15rem;margin:.2rem 0 .45rem}
+.throne-room-page .throne-directory{padding:1.2rem;border:1px solid var(--archive-tan);background:rgba(255,255,255,.025)}
+.throne-room-page .throne-search-form{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.65rem;align-items:stretch}
+.throne-room-page .throne-search-form input{width:100%;min-width:0;min-height:3rem;padding:.75rem .9rem;border:1px solid var(--archive-tan);border-radius:2px;background:var(--parchment);color:var(--obsidian);font:1rem var(--sans)}
+.throne-room-page .throne-search-form button{min-height:3rem;padding:.7rem 1rem;border:1px solid var(--obsidian);background:var(--obsidian);color:var(--parchment);font:.68rem var(--mono);letter-spacing:.07em;text-transform:uppercase;cursor:pointer}
+.throne-room-page .throne-search-form .throne-clear{background:transparent;color:var(--obsidian)}
+.throne-room-page .throne-filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.throne-room-page .throne-filter{padding:.5rem .75rem;border:1px solid var(--archive-tan);background:transparent;color:var(--obsidian);font:.66rem var(--mono);letter-spacing:.04em;cursor:pointer}
+.throne-room-page .throne-filter[aria-pressed="true"]{background:var(--obsidian);border-color:var(--obsidian);color:var(--parchment)}
+.throne-room-page .throne-search-status{min-height:1.5rem;margin:.7rem 0;color:var(--obsidian);font:.74rem var(--mono)}
+.throne-room-page .throne-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.throne-room-page .throne-results[hidden]{display:none!important}
+.throne-room-page .throne-result[hidden]{display:none!important}
+.throne-room-page .throne-result{display:flex;flex-direction:column;min-width:0;border:1px solid var(--archive-tan);padding:1rem;background:rgba(255,255,255,.045)}
+.throne-room-page .throne-result h3{font-family:var(--serif);font-size:1.15rem;line-height:1.2;margin:.4rem 0 .55rem}
+.throne-room-page .throne-result p{font-size:.87rem}
+.throne-room-page .throne-result .card-code{font:.62rem var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--archive-tan)}
+.throne-room-page .throne-result .text-link{margin-top:auto;padding-top:.6rem}
+.throne-room-page .throne-rule-table{width:100%;border-collapse:collapse;font-size:.85rem}
+.throne-room-page .throne-rule-table th,.throne-room-page .throne-rule-table td{padding:.65rem .7rem;border-bottom:1px solid rgba(190,177,146,.42);text-align:left;vertical-align:top}
+.throne-room-page .throne-rule-table th{font:.63rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--archive-tan)}
+.throne-room-page .throne-table-wrap{overflow-x:auto}
+.throne-room-page .throne-muted{font-size:.82rem;color:var(--atlas-muted)}
+@media(max-width:850px){.throne-room-page .throne-results{grid-template-columns:repeat(2,minmax(0,1fr))}.throne-room-page .throne-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.throne-room-page .throne-program-grid,.throne-room-page .throne-results,.throne-room-page .throne-steps{grid-template-columns:1fr}.throne-room-page .throne-search-form{grid-template-columns:1fr}.throne-room-page .throne-search-form button{width:100%}}
+
 </head>
 <body data-page="research" class="throne-room-page">
 <header class="site-header">
@@ -58,111 +94,180 @@
 </nav>
 </header>
 <main id="main-content">
-<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/atlas.html">Atlas Directory</a></li><li><span aria-current="page">The Throne Room</span></li></ol></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><span aria-current="page">The Throne Room</span></li></ol></nav>
+
 <section class="page-hero">
 <p class="eyebrow">THE PROBABLY PROJECT / OPEN RESEARCH PROGRAM</p>
 <h1>The <em>Throne Room</em></h1>
-<p class="page-deck">An evidence-led program for building unusually useful independent resources around creative work, cultural subjects and specialist communities—and inviting others to improve them.</p>
-<div class="atlas-note"><strong>Our principle:</strong> a throne is earned through useful work, careful sourcing and responsible stewardship. It is never self-awarded, and it is always open to a stronger challenge.</div>
+<p class="page-deck">A seat at the table is earned by making the work better. The Throne Room brings researchers, creators, readers and specialist communities together to build useful public resources—and to challenge those resources with better evidence.</p>
+<div class="atlas-note"><strong>The central idea:</strong> this is a contest for excellence, not a fight between people. We want the strongest research, the most useful resources and the fairest record. When someone improves the work, the whole room benefits.</div>
+<div class="atlas-tags" aria-label="Program principles"><span class="atlas-tag">EVIDENCE FIRST</span><span class="atlas-tag">OPEN PARTICIPATION</span><span class="atlas-tag">FAIR CHALLENGES</span><span class="atlas-tag">SHARED BENEFIT</span></div>
 </section>
 
-<section class="section-wrap" aria-labelledby="hall-title">
-<div class="section-heading"><div><p>01 / THE HALL</p><h2 id="hall-title">Active pilots</h2></div><p>PUBLIC RESEARCH</p></div>
-<div class="atlas-panel">
-<p>The Hall is the directory of the program's active and developing research pilots. Each pilot has a defined scope, a dedicated evidence resource and a visible account of what is established and what remains open.</p>
-<div class="atlas-card">
-<p class="card-code">PILOT 001 / CREATOR CAREER &amp; CREATIVE NETWORK</p>
-<h3>Denys Cowan</h3>
-<p>The first pilot connects selected career history, comics credits, Milestone work, animation, collaborators, interviews, original-art research and the communities that preserve this work.</p>
-<p><span class="atlas-status">First public Atlas edition live · Living research</span></p>
-<p><a class="text-link" href="/denys-cowan-atlas.html">Explore the Denys Cowan Atlas →</a></p>
-</div>
-</div>
-</section>
-
-<section class="section-wrap" aria-labelledby="seat-title">
-<div class="section-heading"><div><p>02 / THE SEAT</p><h2 id="seat-title">A focused resource for each subject</h2></div><p>SCOPE &amp; PURPOSE</p></div>
+<section class="section-wrap" aria-labelledby="welcome-title">
+<div class="section-heading"><div><p>01 / THE IDEA</p><h2 id="welcome-title">A better resource is the prize.</h2></div><p>WHY THE THRONE ROOM EXISTS</p></div>
 <div class="atlas-layout">
 <div class="atlas-panel">
-<h2>Why this pilot exists</h2>
-<p>Denys Cowan's work is documented across creator and publisher sources, books, interviews, comics databases, convention records, original-art communities and collector resources. The pilot tests whether a consistently maintained, source-linked destination can make those materials easier to discover, compare and verify.</p>
-<p>This is not a claim that the subject has been overlooked or that existing resources are inadequate. The project builds on prior research and credits the people and communities already doing valuable work.</p>
+<h2>What is the Throne Room?</h2>
+<p>The Throne Room is The Probably Project's open research and stewardship program. It develops focused, source-linked resources around creators, characters, stories, creative work and the communities that preserve their history.</p>
+<p>People can contribute research, corrections, source leads and expertise. When a formal challenge is opened, participants can propose a stronger resource or a defined improvement and have the evidence assessed against published criteria.</p>
+<p>The aim is not to crown whoever is loudest or most popular. It is to recognize useful work, make the evidence easier to inspect and leave the subject better documented than we found it.</p>
 </div>
 <div class="atlas-panel">
-<h2>What the Atlas does</h2>
+<h2>What it is—and what it isn't</h2>
 <ul class="atlas-list">
-<li>Connects works, credits, collaborators and related subjects.</li>
-<li>Separates verified facts from attributed database records and open questions.</li>
-<li>Preserves source links and role-specific credit distinctions.</li>
-<li>Shows what is covered and what still needs research.</li>
-<li>Provides a stable place for corrections and future additions.</li>
+<li>A collaborative program for building and maintaining genuinely useful resources.</li>
+<li>A fair way to test claims, coverage, sourcing, accessibility and long-term stewardship.</li>
+<li>A place where contributions can be credited and stronger evidence can improve an existing resource.</li>
+<li>Not an official representative of any creator, publisher, company or community.</li>
+<li>Not a popularity contest, a pay-to-win system or a claim of ownership over a subject.</li>
 </ul>
-<p><a class="text-link" href="/denys-cowan-atlas.html">Open Pilot 001 →</a></p>
 </div>
 </div>
 </section>
 
-<section class="section-wrap" aria-labelledby="ledger-title">
-<div class="section-heading"><div><p>03 / THE LEDGER</p><h2 id="ledger-title">Evidence before assertion</h2></div><p>SOURCES &amp; CORRECTIONS</p></div>
+<section class="section-wrap" aria-labelledby="join-title" id="join">
+<div class="section-heading"><div><p>02 / TAKE PART</p><h2 id="join-title">There is more than one way to enter.</h2></div><p>HOW TO JOIN</p></div>
+<p class="atlas-intro">You do not need to arrive with a finished Atlas or a formal challenge. Useful participation can begin with one well-sourced correction. The program grows through work people can inspect and build on.</p>
+<div class="throne-steps">
+<article class="throne-step"><h3>Contribute evidence</h3><p>Send a source lead, correction, missing credit, chronology detail, bibliography entry or research note. Explain what it supports and where its limits are.</p><p><a class="text-link" href="mailto:theprobablyproject@gmail.com?subject=Throne%20Room%20%E2%80%94%20Source%20or%20Correction">Send a source or correction →</a></p></article>
+<article class="throne-step"><h3>Propose a challenge</h3><p>Identify a defined gap or offer a stronger resource. A formal challenge only begins after its scope, dates, submission route, reviewers and criteria are publicly confirmed.</p><p><a class="text-link" href="mailto:theprobablyproject@gmail.com?subject=Throne%20Room%20%E2%80%94%20Challenge%20Proposal">Discuss a challenge →</a></p></article>
+<article class="throne-step"><h3>Offer expertise or a pilot</h3><p>Researchers and subject specialists can express interest in reviewing, collaborating or proposing a new pilot. Reviewer roles require explicit consent and conflict checks; an inquiry is not an appointment.</p><p><a class="text-link" href="mailto:theprobablyproject@gmail.com?subject=Throne%20Room%20%E2%80%94%20Participation%20Inquiry">Get involved →</a></p></article>
+</div>
+<div class="atlas-note"><strong>Participation is transparent:</strong> a correction does not automatically enroll someone in a contest or make them a Council member. Contributions are credited accurately, with consent where a named role or public acknowledgment is involved. Submitting material does not transfer copyright or grant reproduction rights.</div>
+</section>
+
+<section class="section-wrap" aria-labelledby="throne-title" id="benefits">
+<div class="section-heading"><div><p>03 / THE SEAT</p><h2 id="throne-title">Why would someone want a throne?</h2></div><p>RECOGNITION &amp; STEWARDSHIP</p></div>
+<div class="atlas-layout">
 <div class="atlas-panel">
-<p>The Ledger is the evidence layer behind each pilot: sources, chronology, bibliography, creator credits, corrections, unresolved conflicts and review history. Material claims should be traceable to a source, with the source's role and limitations made clear.</p>
+<h2>A throne is earned standing—not a trophy you claim.</h2>
+<p>In this program, a throne represents recognized stewardship of a defined research resource or subject area. It is a signal that someone's work has demonstrated care, accuracy, usefulness and a willingness to keep improving the record.</p>
+<p>It is not ownership of a creator, character or community, and it does not make someone an official spokesperson. The work—not the title—comes first. A throne carries responsibility to maintain the resource, welcome credible corrections and keep its limits visible.</p>
+</div>
+<div class="atlas-panel">
+<h2>What a throne can do for its holder</h2>
 <ul class="atlas-list">
-<li>Primary sources are preferred for identity, official credits, publication details and event records.</li>
-<li>Secondary research and specialist databases are attributed to the source that reports them.</li>
-<li>Conflicting dates, credits and interpretations remain visible until reconciled.</li>
-<li>An open research gap is not proof that no source or coverage exists.</li>
+<li>Make substantial research and contributions visible, attributable and easy to share.</li>
+<li>Build a public track record of subject knowledge, sourcing and responsible stewardship.</li>
+<li>Give a defined place to guide future improvements and invite constructive collaboration.</li>
+<li>Connect the holder with readers and contributors who care about the same subject.</li>
+<li>Help create a durable resource that remains useful beyond a single contest.</li>
 </ul>
-<p>The Denys Cowan Atlas links its public source shelf and documents the limits of its first edition. It is a living reference, not an exhaustive career bibliography.</p>
-<p><a class="text-link" href="/denys-cowan-atlas.html#sources-title">Visit the Atlas source shelf →</a></p>
+<p class="throne-muted">Recognition is not a promise of payment, employment, endorsement, exclusive access or ownership. Any future prize or compensation would need to be stated explicitly in a separate challenge brief.</p>
+</div>
 </div>
 </section>
 
-<section class="section-wrap" aria-labelledby="gallery-title">
-<div class="section-heading"><div><p>04 / THE GALLERY</p><h2 id="gallery-title">A rights-aware visual record</h2></div><p>PROVENANCE &amp; PERMISSION</p></div>
+<section class="section-wrap" aria-labelledby="challenge-title" id="challenges">
+<div class="section-heading"><div><p>04 / THE CHALLENGE</p><h2 id="challenge-title">Compete with the work. Respect the people.</h2></div><p>HOW CHALLENGES WORK</p></div>
 <div class="atlas-panel">
-<p>Visual material is included only when the exact asset, creator or photographer, provenance, attribution and intended use have been checked. Owning an original object, linking to a public image, or finding an image on a publisher or creator website does not automatically grant reproduction rights.</p>
-<p>The first public Denys Cowan Atlas edition reproduces no third-party comic artwork, covers or subject portrait. It links to official galleries and publisher sources as references, not as blanket image permissions.</p>
-<p><a class="text-link" href="/image-vault.html">Explore the Image Vault →</a></p>
+<p>A challenge asks whether a defined resource can be made more accurate, complete, useful and maintainable. It is not a personal attack on the current steward. The incumbent can respond with improvements; a challenger can contribute a stronger alternative; and the final record can recognize useful work from more than one participant.</p>
+<div class="atlas-facts">
+<div class="atlas-fact"><small>Submission window</small><strong>21 calendar days after formal opening</strong></div>
+<div class="atlas-fact"><small>Review model</small><strong>Hybrid, consent-based panel</strong></div>
+<div class="atlas-fact"><small>Assessment</small><strong>Six published dimensions</strong></div>
+<div class="atlas-fact"><small>Appeal window</small><strong>Seven calendar days after result</strong></div>
 </div>
-</section>
-
-<section class="section-wrap" aria-labelledby="council-title">
-<div class="section-heading"><div><p>05 / THE COUNCIL</p><h2 id="council-title">Expertise, credited with consent</h2></div><p>PEOPLE &amp; COMMUNITIES</p></div>
+</div>
+<div class="throne-program-grid" style="margin-top:.9rem">
+<article class="throne-program-card"><p class="card-code">01 / DEFINE</p><h3>Publish the brief</h3><p>State the incumbent resource, exact scope, entry requirements, dates, submission route, review method and appeal process. No public brief means no live challenge.</p></article>
+<article class="throne-program-card"><p class="card-code">02 / SUBMIT</p><h3>Bring evidence</h3><p>Focused corrections need the exact claim and best source. Full-resource challenges need a defined scope, claim register, annotated bibliography, relevant chronology, method note, limitations, rights/provenance statement and conflict disclosures.</p></article>
+<article class="throne-program-card"><p class="card-code">03 / REVIEW</p><h3>Independent eyes</h3><p>The pilot model uses the TPP editorial lead, two independent subject reviewers and one methodology reviewer. Participation is voluntary, and relevant conflicts must be disclosed and managed.</p></article>
+<article class="throne-program-card"><p class="card-code">04 / ASSESS</p><h3>Score the resource</h3><p>Reviewers assess accuracy, coverage, original research, reader utility, maintenance and community trust. Each dimension is scored from 0–5 with written reasons; the weighted score supports, but does not replace, editorial judgment.</p></article>
+<article class="throne-program-card"><p class="card-code">05 / PUBLISH</p><h3>Explain the outcome</h3><p>Results include the evidence basis, reasons, reviewer roles, relevant conflicts, limitations and any dissent. Outcomes can include a stronger submission, a partial improvement, a tie or no valid challenge.</p></article>
+<article class="throne-program-card"><p class="card-code">06 / APPEAL</p><h3>Correct fairly</h3><p>A seven-day appeal is limited to procedural error, an undisclosed conflict, a material scoring inconsistency or genuinely new primary evidence. Material corrections are public and prior versions remain preserved.</p></article>
+</div>
+<div class="atlas-note"><strong>Current status:</strong> Pilot 001's operating rules are published, but no formal challenge window is open. No countdown is running, and no reviewer or participant roster is being implied. Opening requires a separate challenge brief and completion of the published readiness gates.</div>
 <div class="atlas-panel">
-<p>The Council is the place for voluntary expert contributions, interviews, corrections and community knowledge. Contributors are credited for the role they actually accept; no one is presented as an adviser, partner, supporter or endorser without their explicit agreement.</p>
-<p>The pilot builds on existing work by creator-owned sources, publishers, researchers, journalists, interviewers, cataloguers and original-art communities. Their work is credited in the Atlas rather than being presented as a TPP discovery.</p>
-<p>No formal Council membership is being claimed at this stage.</p>
+<h2>The Pilot 001 assessment weights</h2>
+<div class="throne-table-wrap"><table class="throne-rule-table"><thead><tr><th>Dimension</th><th>Weight</th><th>What it measures</th></tr></thead><tbody>
+<tr><td>Accuracy, traceable sourcing and transparent uncertainty</td><td>30%</td><td>Claim reliability, source quality, provenance and honest confidence labels.</td></tr>
+<tr><td>Coverage and completeness within scope</td><td>20%</td><td>How thoroughly the declared subject boundaries are served.</td></tr>
+<tr><td>Original research or meaningful synthesis</td><td>15%</td><td>Primary research, careful reconciliation and useful connections.</td></tr>
+<tr><td>Reader utility, navigation and accessibility</td><td>15%</td><td>Findability, clarity, structure, accessibility and practical usefulness.</td></tr>
+<tr><td>Maintenance, correction responsiveness and freshness</td><td>10%</td><td>Update discipline, correction handling and version history.</td></tr>
+<tr><td>Community contribution, attribution and trust</td><td>10%</td><td>Accurate credit, respectful collaboration and responsible use of community knowledge.</td></tr>
+</tbody></table></div>
+<p><a class="text-link" href="/throne-room-challenge-board.html">Read the complete Pilot 001 Challenge Board rules →</a></p>
 </div>
 </section>
 
-<section class="section-wrap" aria-labelledby="challenge-title">
-<div class="section-heading"><div><p>06 / THE CHALLENGE BOARD</p><h2 id="challenge-title">Show the stronger evidence</h2></div><p>FAIR REVIEW</p></div>
+<section class="section-wrap" aria-labelledby="mutual-title" id="stewardship">
+<div class="section-heading"><div><p>05 / SHARED VALUE</p><h2 id="mutual-title">A rising tide, not a zero-sum game.</h2></div><p>WHY THIS BENEFITS EVERYONE</p></div>
+<div class="throne-program-grid">
+<article class="throne-program-card"><p class="card-code">FOR CONTRIBUTORS</p><h3>Credit for useful work</h3><p>Good research can be attributed, shared and built into a lasting public resource. A strong contribution matters even if it does not become the overall challenge winner.</p></article>
+<article class="throne-program-card"><p class="card-code">FOR CURRENT STEWARDS</p><h3>A stronger resource</h3><p>Challenges bring fresh eyes, new sources and constructive pressure. The incumbent can adopt improvements, correct gaps and receive credit for maintaining a better edition.</p></article>
+<article class="throne-program-card"><p class="card-code">FOR READERS</p><h3>Better answers, easier to verify</h3><p>Readers gain clearer navigation, traceable sources, visible uncertainty, correction paths and a resource that can improve over time.</p></article>
+<article class="throne-program-card"><p class="card-code">FOR SUBJECT COMMUNITIES</p><h3>Respectful preservation</h3><p>Knowledge is connected and credited rather than appropriated. The program does not speak for a community or claim that existing work began here.</p></article>
+</div>
+<div class="atlas-note"><strong>Winning is not the only useful outcome.</strong> If a challenger supplies a missing source, the incumbent fixes a mistake, a reviewer identifies a weakness or the resource becomes easier to use, the project has moved forward. The purpose is shared improvement—not humiliation or rivalry for its own sake.</div>
+</section>
+
+<section class="section-wrap" aria-labelledby="pilot-title" id="pilots">
+<div class="section-heading"><div><p>06 / THE HALL</p><h2 id="pilot-title">The first public pilot</h2></div><p>ACTIVE RESEARCH</p></div>
 <div class="atlas-panel">
-<p>A challenge is an evidence-based invitation to improve a defined resource—not a personal contest. Useful challenges may supply stronger sources, a better chronology or bibliography, missing coverage, a competing interpretation, or a more reliable way to maintain the record.</p>
-<p>The Pilot 001 operating rules are now published: a 21-day submission window, proportionate evidence packets, a consent-based hybrid review panel, the six-part weighted rubric, and a seven-day procedural/new-evidence appeal window. These rules do not open a challenge or start a countdown. <a class="text-link" href="/throne-room-challenge-board.html">Read the Challenge Board rules →</a></p>
-<p><span class="atlas-status">No formal challenge window is currently open</span></p>
-<p>Corrections and source leads are welcome at <a href="mailto:theprobablyproject@gmail.com">theprobablyproject@gmail.com</a>. Sending a correction does not make someone a Council member or imply endorsement.</p>
+<p class="card-code">PILOT 001 / CREATOR CAREER &amp; CREATIVE NETWORK</p>
+<h2>Denys Cowan Atlas</h2>
+<p>The first pilot connects selected career history, comics credits, Milestone work, animation, collaborators, interviews, original-art research and the communities that preserve this work. It is a curated, scope-limited living reference—not an exhaustive bibliography or an official resource endorsed by the subject or any publisher.</p>
+<p><span class="atlas-status">Public Atlas edition live · Living research</span></p>
+<p><a class="text-link" href="/denys-cowan-atlas.html">Explore the Denys Cowan Atlas →</a></p>
 </div>
 </section>
 
-<section class="section-wrap" aria-labelledby="archive-title">
-<div class="section-heading"><div><p>07 / THE ARCHIVE</p><h2 id="archive-title">Preserve the record</h2></div><p>VERSIONS &amp; HISTORY</p></div>
-<div class="atlas-panel">
-<p>Published editions, corrections and material changes are preserved as the work develops. New research should add to the record without silently erasing earlier evidence or hiding unresolved questions.</p>
-<p>The Denys Cowan Atlas is the first public pilot. Its current edition and research limits are documented on the Atlas page; no prior public challenge outcomes are claimed.</p>
-<p><a class="text-link" href="/atlas.html">Return to the Atlas Directory →</a></p>
+<section class="section-wrap" aria-labelledby="directory-title" id="explore">
+<div class="section-heading"><div><p>07 / EXPLORE</p><h2 id="directory-title">Find your way around the Throne Room.</h2></div><p>SEARCH &amp; FILTER</p></div>
+<div class="throne-directory">
+<p>Search the program or choose a topic to reveal the relevant guides and resources. Nothing is expanded into a results list until you make a selection.</p>
+<form class="throne-search-form" id="throne-search-form" role="search">
+<label class="visually-hidden" for="throne-search">Search the Throne Room</label>
+<input id="throne-search" type="search" placeholder="Search pilots, participation, challenges or benefits…" autocomplete="off">
+<button type="submit">Search</button>
+<button class="throne-clear" id="throne-clear" type="button">Clear</button>
+</form>
+<div class="throne-filter-row" role="group" aria-label="Filter Throne Room topics">
+<button class="throne-filter" type="button" data-filter="all" aria-pressed="false">All topics</button>
+<button class="throne-filter" type="button" data-filter="pilot" aria-pressed="false">Research pilots</button>
+<button class="throne-filter" type="button" data-filter="participation" aria-pressed="false">Participation</button>
+<button class="throne-filter" type="button" data-filter="challenge" aria-pressed="false">Challenges</button>
+<button class="throne-filter" type="button" data-filter="recognition" aria-pressed="false">Thrones &amp; recognition</button>
+<button class="throne-filter" type="button" data-filter="community" aria-pressed="false">Community</button>
+<button class="throne-filter" type="button" data-filter="standards" aria-pressed="false">Standards</button>
+</div>
+<p class="throne-search-status" id="throne-search-status" aria-live="polite">Choose a topic or enter a search to reveal matching resources. No results are shown by default.</p>
+<div class="throne-results" id="throne-results" hidden>
+<article class="throne-result" data-category="pilot" data-search="pilot 001 denys cowan atlas creator career comics milestone animation collaborators research public atlas">
+<p class="card-code">RESEARCH PILOT / 001</p><h3>Denys Cowan Atlas</h3><p>The first public Throne Room pilot: a source-led resource connecting selected career history, credits, collaborators and creative work.</p><a class="text-link" href="/denys-cowan-atlas.html">Explore the pilot →</a>
+</article>
+<article class="throne-result" data-category="participation" data-search="join participate contribute source correction bibliography expertise volunteer reviewer propose new pilot">
+<p class="card-code">PARTICIPATION</p><h3>How to get involved</h3><p>Learn how to contribute evidence, propose a challenge, offer subject expertise or suggest a future pilot.</p><a class="text-link" href="#join">See participation routes →</a>
+</article>
+<article class="throne-result" data-category="challenge" data-search="challenge board rules 21 days evidence packet review panel scoring rubric appeal no open challenge">
+<p class="card-code">CHALLENGE PROCESS</p><h3>How challenges work</h3><p>Understand the submission window, evidence requirements, independent review model, scoring and appeal process.</p><a class="text-link" href="#challenges">Read the process →</a>
+</article>
+<article class="throne-result" data-category="recognition" data-search="throne seat recognition stewardship credit public track record leadership benefits">
+<p class="card-code">RECOGNITION &amp; STEWARDSHIP</p><h3>What a throne means</h3><p>Explore why a throne is earned, what it recognizes and the practical benefits and responsibilities attached to stewardship.</p><a class="text-link" href="#benefits">Understand the seat →</a>
+</article>
+<article class="throne-result" data-category="community" data-search="mutual benefit collaboration readers contributors communities shared improvement not adversarial">
+<p class="card-code">SHARED VALUE</p><h3>Why everyone benefits</h3><p>See how contributors, current stewards, readers and subject communities can all gain from a stronger public resource.</p><a class="text-link" href="#stewardship">Explore shared value →</a>
+</article>
+<article class="throne-result" data-category="standards" data-search="evidence standards rights privacy attribution sources uncertainty correction version history methodology">
+<p class="card-code">EVIDENCE &amp; STANDARDS</p><h3>How the work is protected</h3><p>Learn about source traceability, responsible attribution, rights and privacy checks, corrections and preserved versions.</p><a class="text-link" href="#challenges">Review the standards →</a>
+</article>
+</div>
 </div>
 </section>
 
-<section class="section-wrap">
+<section class="section-wrap" aria-labelledby="independence-title">
 <div class="atlas-panel">
 <p class="eyebrow">INDEPENDENCE &amp; SCOPE</p>
-<h2>Independent research, not official representation</h2>
+<h2 id="independence-title">Independent research. Shared standards. No false claims.</h2>
 <p>The Throne Room is an independent editorial program of The Probably Project. It does not claim ownership of a subject, speak for a community, or imply official affiliation, access, endorsement or image rights from any creator, publisher, company, event organizer or collecting platform.</p>
-<p><a class="text-link" href="/about.html">About The Probably Project →</a></p>
-<p class="atlas-small">First public program page · 27 December 2026. The operating charter is a pilot standard under development; formal challenge procedures will be published before a challenge opens.</p>
+<p>Evidence and attribution remain visible. Rights and privacy are reviewed separately from challenge scoring. Earlier versions and material corrections are preserved rather than silently overwritten.</p>
+<p class="atlas-small">Pilot 001 operating rules v0.1 · Published 27 December 2026 · No formal challenge currently open.</p>
 </div>
 </section>
+</main>
 </main>
 <footer class="site-footer">
 <div class="footer-top"><div><a class="footer-brand" href="/index.html">THE PROBABLY PROJECT</a><p>There’s probably more to the question.</p></div>
@@ -170,5 +275,54 @@
 <p class="footer-note">THE PROBABLY PROJECT · INDEPENDENT PUBLICATION</p></div>
 <div class="footer-bottom"><span>Independent journalism &amp; research about the interesting, overlooked &amp; complicated.</span><span>Stories, research and connections — with evidence and provenance.</span></div>
 </footer>
+
+<script>
+(() => {
+  const form = document.getElementById("throne-search-form");
+  const input = document.getElementById("throne-search");
+  const clear = document.getElementById("throne-clear");
+  const status = document.getElementById("throne-search-status");
+  const resultsWrap = document.getElementById("throne-results");
+  const filters = [...document.querySelectorAll(".throne-filter")];
+  const cards = [...document.querySelectorAll(".throne-result")];
+  if (!form || !input || !clear || !status || !resultsWrap || !cards.length) return;
+  let activeFilter = "";
+  const normalize = value => String(value || "").toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+  function render() {
+    const query = normalize(input.value);
+    const terms = query.split(/\s+/).filter(Boolean);
+    const engaged = Boolean(query || activeFilter);
+    let visible = 0;
+    cards.forEach(card => {
+      const categoryMatch = !activeFilter || activeFilter === "all" || card.dataset.category === activeFilter;
+      const haystack = normalize(card.textContent + " " + (card.dataset.search || ""));
+      const queryMatch = !terms.length || terms.every(term => haystack.includes(term));
+      const show = engaged && categoryMatch && queryMatch;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    resultsWrap.hidden = !engaged || visible === 0;
+    if (!engaged) status.textContent = "Choose a topic or enter a search to reveal matching resources. No results are shown by default.";
+    else if (!visible) status.textContent = "No matching resources yet. Try another term or choose a different topic.";
+    else status.textContent = "Showing " + visible + " " + (visible === 1 ? "resource" : "resources") + " in the Throne Room.";
+  }
+  filters.forEach(button => button.addEventListener("click", () => {
+    activeFilter = button.dataset.filter === "all" ? "" : (button.dataset.filter || "");
+    filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+    render();
+  }));
+  input.addEventListener("input", render);
+  form.addEventListener("submit", event => { event.preventDefault(); render(); });
+  clear.addEventListener("click", () => {
+    input.value = "";
+    activeFilter = "";
+    filters.forEach(item => item.setAttribute("aria-pressed", "false"));
+    render();
+    input.focus();
+  });
+  render();
+})();
+</script>
+
 </body>
 </html>
