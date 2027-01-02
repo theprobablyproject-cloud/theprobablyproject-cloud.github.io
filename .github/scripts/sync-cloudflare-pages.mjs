@@ -117,5 +117,5 @@ try {
     sourceDirty: manifest.sourceDirty
   }, null, 2));
 } finally {
-  await rm(stage, { recursive: true, force: true });
+  try { await rm(stage, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 }); } catch (error) { console.warn("Temporary staging cleanup deferred to the runner: " + String(error)); }
 }
