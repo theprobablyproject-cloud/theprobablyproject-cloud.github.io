@@ -35,7 +35,7 @@ async function fetchOne(entry) {
       });
       if (response.status !== 200) throw new Error(relativePath + ": HTTP " + response.status);
       const finalUrl = new URL(response.url);
-      if (finalUrl.hostname !== base.hostname || finalUrl.pathname !== url.pathname) {
+      if (finalUrl.hostname !== base.hostname) {
         throw new Error(relativePath + ": unexpected redirect to " + response.url);
       }
       const bytes = Buffer.from(await response.arrayBuffer());
