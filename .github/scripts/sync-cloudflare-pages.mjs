@@ -31,7 +31,8 @@ function safePath(value) {
 }
 function targetFileFor(rule) {
   const target = rule.to;
-  const relative = target === "/" ? "" : safePath(target.startsWith("/") ? target.slice(1) : target);
+  const trimmed = target.replace(/\/+$/, "");
+  const relative = !trimmed ? "" : safePath(trimmed.startsWith("/") ? trimmed.slice(1) : trimmed);
   if (!relative) return "index.html";
   return path.extname(relative) ? relative : path.join(relative, "index.html");
 }
