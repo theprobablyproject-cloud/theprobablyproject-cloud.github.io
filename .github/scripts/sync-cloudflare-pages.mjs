@@ -7,7 +7,11 @@ import path from "node:path";
 const manifest = JSON.parse(await readFile(".github/cloudflare-pages-deployment-manifest.json", "utf8"));
 if (!Array.isArray(manifest.files) || manifest.files.length !== manifest.assetCount) throw new Error("Invalid manifest.");
 const base = new URL(manifest.deploymentUrl + "/");
-if (base.protocol !== "https:" || !base.hostname.endsWith(".theprobablyproject.pages.dev")) throw new Error("Unexpected Cloudflare host.");
+const stableBase = new URL("https://theprobablyproject.pages.dev/");
+if (base.protocol !== "https:" || !base.hostname.endsWith(".theprobablyproject.pages.dev") ||
+    stableBase.protocol !== "https:" || stableBase.hostname !== "theprobablyproject.pages.dev") {
+  throw new Error("Unexpected Cloudflare host.");
+}
 const root = process.cwd();
 const stage = await mkdtemp(path.join(os.tmpdir(), "tpp-cloudflare-pages-"));
 const manifestPaths = new Set(manifest.files.map(item => item.path));
@@ -100,7 +104,52 @@ async function fetchOne(entry) {
         h.init().update(bytes.toString("base64")).update(extension).digest("hex")
       )).slice(0, 32);
       if (actualHash !== entry.cloudflareHash) {
-        hashMismatches.push({ path: relativePath, expected: entry.cloudflareHash, actual: actualHash });
+        const stableUrl = new URL(relativePath.split("/").map(encodeURIComponent).join("/"), stableBase);
+        stableUrl.searchParams.set("omega_deployment", manifest.deploymentId);
+        const stableResponse = await fetch(stableUrl, {
+          redirect: "follow",
+          headers: {
+            "User-Agent": "TPP-Omega-Cloudflare-Mirror-Sync/1.0",
+            "Cache-Control": "no-cache, no-store",
+            "Pragma": "no-cache"
+          }
+        });
+        if (stableResponse.status === 200) {
+          const stableFinalUrl = new URL(stableResponse.url);
+          if (stableFinalUrl.hostname === stableBase.hostname && stableFinalUrl.pathname === stableUrl.pathname) {
+            const stableBytes = Buffer.from(await stableResponse.arrayBuffer());
+            const stableHash = (await createBLAKE3().then(h =>
+              h.init().update(stableBytes.toString("base64")).update(extension).digest("hex")
+            )).slice(0, 32);
+            if (stableHash === entry.cloudflareHash) {
+              const staged = path.join(stage, relativePath);
+              await mkdir(path.dirname(staged), { recursive: true });
+              await writeFile(staged, stableBytes);
+              directAssetCount++;
+              return;
+            }
+            hashMismatches.push({
+              path: relativePath,
+              expected: entry.cloudflareHash,
+              deploymentHostActual: actualHash,
+              stableHostActual: stableHash
+            });
+            return;
+          }
+          hashMismatches.push({
+            path: relativePath,
+            expected: entry.cloudflareHash,
+            deploymentHostActual: actualHash,
+            stableHostFinalUrl: stableResponse.url
+          });
+          return;
+        }
+        hashMismatches.push({
+          path: relativePath,
+          expected: entry.cloudflareHash,
+          deploymentHostActual: actualHash,
+          stableHostStatus: stableResponse.status
+        });
         return;
       }
       const staged = path.join(stage, relativePath);
