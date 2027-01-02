@@ -2,17 +2,17 @@
   "schemaVersion": "1.0.0",
   "purpose": "Immutable Cloudflare Pages production snapshot for exact GitHub Pages asset synchronization.",
   "project": "theprobablyproject",
-  "deploymentId": "cd2773fd-c042-4694-974a-553faf0db9b8",
-  "deploymentUrl": "https://cd2773fd.theprobablyproject.pages.dev",
-  "deploymentCreatedAt": "2027-01-02T01:36:36.990329Z",
+  "deploymentId": "ee6e7840-2dcd-492a-a9d4-0ad88c726548",
+  "deploymentUrl": "https://ee6e7840.theprobablyproject.pages.dev",
+  "deploymentCreatedAt": "2027-01-02T01:42:09.281865Z",
   "environment": "production",
   "productionBranch": "main",
   "sourceBranchLabel": "main",
   "sourceCommit": "",
   "sourceDirty": true,
-  "sourceCommitMessage": "Omega Gold Standard 2.0 — reconcile Editorial Web published-entry count to live filter total",
+  "sourceCommitMessage": "Omega Gold Standard 2.0 — publish BoJack, Umamusume, Shadowverse, creator and studio research nodes",
   "assetHashAlgorithm": "Cloudflare Pages BLAKE3-derived 32-hex asset key (base64 bytes + file extension)",
-  "assetCount": 351,
+  "assetCount": 361,
   "files": [
     {
       "path": ".nojekyll",
@@ -236,15 +236,15 @@
     },
     {
       "path": "data/editorial-web/v1/connections.json",
-      "cloudflareHash": "bf8a53f0f32868bc4736e86c89f6e8ed"
+      "cloudflareHash": "78511ccf02740a03f7a91212702a6b79"
     },
     {
       "path": "data/editorial-web/v1/evidence.json",
-      "cloudflareHash": "c8011c7620abcedbdd6b76467b784a95"
+      "cloudflareHash": "21f24d6461f637bc51ecb7204a3436f0"
     },
     {
       "path": "data/editorial-web/v1/nodes.json",
-      "cloudflareHash": "9642c36ed489856373e285cba7e5fa48"
+      "cloudflareHash": "2b84d0dcfc59349e26391e9c2db17cbd"
     },
     {
       "path": "data/media-calendar/v1/anniversaries.json",
@@ -376,7 +376,7 @@
     },
     {
       "path": "editorial-web.html",
-      "cloudflareHash": "fbc1df63a43466580441e5cc751516fa"
+      "cloudflareHash": "3ceee16d1b0348a6d5ba86aa489d9079"
     },
     {
       "path": "explore.html",
@@ -459,6 +459,10 @@
       "cloudflareHash": "398b2ad2650d2e337aad314f9a5d6a03"
     },
     {
+      "path": "nodes/bojack-horseman",
+      "cloudflareHash": "b72ca230c0932944ff376b38d98a331a"
+    },
+    {
       "path": "nodes/bojack-horseman.html",
       "cloudflareHash": "52cf2617a569b9d1739c948915368f7f"
     },
@@ -511,6 +515,10 @@
       "cloudflareHash": "9edf145321a1f12142d7d81a985569ae"
     },
     {
+      "path": "nodes/cygames-inc",
+      "cloudflareHash": "ad0701be588772a4e29820037161d34b"
+    },
+    {
       "path": "nodes/damian-wayne-robin.html",
       "cloudflareHash": "5c8f8f58fb6e950bff49df8d46519343"
     },
@@ -555,8 +563,24 @@
       "cloudflareHash": "caa9f05ec4d88aaca12bfd61d97177ec"
     },
     {
+      "path": "nodes/digimon-hardware-timeline-atlas.html",
+      "cloudflareHash": "ca076dc19a7030a20ff3ded4388602ca"
+    },
+    {
+      "path": "nodes/digimon-pendulum-color-8-celestialwalker.html",
+      "cloudflareHash": "c42578c03fd77159801159c9e456457f"
+    },
+    {
+      "path": "nodes/digimon-pendulum-color-9-astralsentinel.html",
+      "cloudflareHash": "7bfc888870af266db6e46b8ec745a9c8"
+    },
+    {
       "path": "nodes/digimon-virtual-pets-digivices.html",
       "cloudflareHash": "f679cc03c63ec7b76f81ac6cd80bf5bb"
+    },
+    {
+      "path": "nodes/digimon-vital-bracelet-be-digivice-vv.html",
+      "cloudflareHash": "64c1264f75f9ff10ff03a694c23d4e0b"
     },
     {
       "path": "nodes/eric-july.html",
@@ -711,6 +735,10 @@
       "cloudflareHash": "d8c9da5c47f67d2f7299156608d0fd8d"
     },
     {
+      "path": "nodes/raphael-bob-waksberg",
+      "cloudflareHash": "5678c31603d6fcf90161d89e3194704a"
+    },
+    {
       "path": "nodes/relevo.html",
       "cloudflareHash": "5733cf2cf8bfed87d0f8e0096df7c98b"
     },
@@ -753,6 +781,14 @@
     {
       "path": "nodes/seven-deadly-sinners-graphic-novel.html",
       "cloudflareHash": "0e20001782c9e35a475cbd296500a8f3"
+    },
+    {
+      "path": "nodes/shadowverse-worlds-beyond",
+      "cloudflareHash": "16cc840f3ca3f84913371d26bc1c73f0"
+    },
+    {
+      "path": "nodes/shadowverse-worlds-beyond-winterfest-wonders",
+      "cloudflareHash": "75908e4d02c06a2b494216bd23f45a37"
     },
     {
       "path": "nodes/shadowverse-worlds-beyond-winterfest-wonders.html",
@@ -877,6 +913,10 @@
     {
       "path": "nodes/touko-amekawa.html",
       "cloudflareHash": "95237299a775ffab4af7b3cf01c83245"
+    },
+    {
+      "path": "nodes/umamusume-pretty-derby",
+      "cloudflareHash": "17365d7841067ec178a57f609bbb34b1"
     },
     {
       "path": "nodes/umamusume-pretty-derby.html",
@@ -1152,7 +1192,7 @@
     },
     {
       "path": "sitemap.xml",
-      "cloudflareHash": "b1bd0a30d61cd755a6f2557d1688dfad"
+      "cloudflareHash": "7600bb39331fec388975e256f1c833a1"
     },
     {
       "path": "standards.html",
