@@ -2,17 +2,17 @@
   "schemaVersion": "1.0.0",
   "purpose": "Immutable Cloudflare Pages production snapshot for exact GitHub Pages asset synchronization.",
   "project": "theprobablyproject",
-  "deploymentId": "53aa9f02-bede-46d0-8aee-514156632e68",
-  "deploymentUrl": "https://53aa9f02.theprobablyproject.pages.dev",
-  "deploymentCreatedAt": "2027-01-02T01:42:48.346333Z",
+  "deploymentId": "a34b0452-eb01-41de-b08a-18f54ffe362e",
+  "deploymentUrl": "https://a34b0452.theprobablyproject.pages.dev",
+  "deploymentCreatedAt": "2027-01-02T01:44:15.563786Z",
   "environment": "production",
   "productionBranch": "main",
   "sourceBranchLabel": "main",
   "sourceCommit": "",
   "sourceDirty": true,
-  "sourceCommitMessage": "Omega Gold Standard 2.0 — complete source citations on creator and studio nodes",
+  "sourceCommitMessage": "Omega Gold Standard 2.0 — add Umamusume starter character atlas and five sourced character nodes",
   "assetHashAlgorithm": "Cloudflare Pages BLAKE3-derived 32-hex asset key (base64 bytes + file extension)",
-  "assetCount": 361,
+  "assetCount": 367,
   "files": [
     {
       "path": ".nojekyll",
@@ -236,15 +236,15 @@
     },
     {
       "path": "data/editorial-web/v1/connections.json",
-      "cloudflareHash": "78511ccf02740a03f7a91212702a6b79"
+      "cloudflareHash": "c59365e74965dbb82af94bcc91cc7c68"
     },
     {
       "path": "data/editorial-web/v1/evidence.json",
-      "cloudflareHash": "21f24d6461f637bc51ecb7204a3436f0"
+      "cloudflareHash": "aa0ee989a1f2504b0f739b054b64f0f0"
     },
     {
       "path": "data/editorial-web/v1/nodes.json",
-      "cloudflareHash": "2b84d0dcfc59349e26391e9c2db17cbd"
+      "cloudflareHash": "ae889fbc1a8e5a69fdc6c51a93f0a802"
     },
     {
       "path": "data/media-calendar/v1/anniversaries.json",
@@ -376,7 +376,7 @@
     },
     {
       "path": "editorial-web.html",
-      "cloudflareHash": "3ceee16d1b0348a6d5ba86aa489d9079"
+      "cloudflareHash": "bdb2814e7023fdb6e7a3c764896f7dd1"
     },
     {
       "path": "explore.html",
@@ -611,6 +611,10 @@
       "cloudflareHash": "0e10c8d81152c2627d28033706b42c65"
     },
     {
+      "path": "nodes/gold-ship-umamusume",
+      "cloudflareHash": "fef5d1d7aac9a931f74c9c55658e92fc"
+    },
+    {
       "path": "nodes/gustavo-rocque.html",
       "cloudflareHash": "c405da39a7a1cbb77e3dcecab56b75a2"
     },
@@ -719,6 +723,10 @@
       "cloudflareHash": "93ef60aa80263896d1e9b2f750457ac9"
     },
     {
+      "path": "nodes/oguri-cap-umamusume",
+      "cloudflareHash": "5afc78a555d08174628dbaed6ab2253e"
+    },
+    {
       "path": "nodes/onyx-rayne-book-1.html",
       "cloudflareHash": "f9b6c523b7d975b61b03966058a19779"
     },
@@ -807,6 +815,10 @@
       "cloudflareHash": "8e7dc70a4d605de227bf745c93d1dc0f"
     },
     {
+      "path": "nodes/silence-suzuka-umamusume",
+      "cloudflareHash": "bad1c8613961eef1de81cee44fbbac0d"
+    },
+    {
       "path": "nodes/small-folk.html",
       "cloudflareHash": "b73d39fab1169e2e26ffff5b198a2403"
     },
@@ -817,6 +829,10 @@
     {
       "path": "nodes/sony-music-labels.html",
       "cloudflareHash": "c0eeeb08868248eee394c9b5ec73db53"
+    },
+    {
+      "path": "nodes/special-week-umamusume",
+      "cloudflareHash": "0063c9fa64b4bebd24aa60cfce59ce3b"
     },
     {
       "path": "nodes/spider-man-beyond-the-spider-verse.html",
@@ -907,12 +923,20 @@
       "cloudflareHash": "cd1c4935ee04aea3b322569826e75ddb"
     },
     {
+      "path": "nodes/tokai-teio-umamusume",
+      "cloudflareHash": "e142be116974349a3a3a7c7c4f7f5788"
+    },
+    {
       "path": "nodes/toryumon-takeda.html",
       "cloudflareHash": "8200e19651341cfdac5aa3b6b94f6a1a"
     },
     {
       "path": "nodes/touko-amekawa.html",
       "cloudflareHash": "95237299a775ffab4af7b3cf01c83245"
+    },
+    {
+      "path": "nodes/umamusume-character-roster-atlas",
+      "cloudflareHash": "34f9a3d4eca508745cf1aaa5635762d2"
     },
     {
       "path": "nodes/umamusume-pretty-derby",
@@ -1192,7 +1216,7 @@
     },
     {
       "path": "sitemap.xml",
-      "cloudflareHash": "7600bb39331fec388975e256f1c833a1"
+      "cloudflareHash": "7b48cac477573c334bcbeafd31b8d0ba"
     },
     {
       "path": "standards.html",
