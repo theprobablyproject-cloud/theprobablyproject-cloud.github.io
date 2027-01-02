@@ -2,15 +2,15 @@
   "schemaVersion": "1.0.0",
   "purpose": "Immutable Cloudflare Pages production snapshot for exact GitHub Pages asset synchronization.",
   "project": "theprobablyproject",
-  "deploymentId": "ee6e7840-2dcd-492a-a9d4-0ad88c726548",
-  "deploymentUrl": "https://ee6e7840.theprobablyproject.pages.dev",
-  "deploymentCreatedAt": "2027-01-02T01:42:09.281865Z",
+  "deploymentId": "53aa9f02-bede-46d0-8aee-514156632e68",
+  "deploymentUrl": "https://53aa9f02.theprobablyproject.pages.dev",
+  "deploymentCreatedAt": "2027-01-02T01:42:48.346333Z",
   "environment": "production",
   "productionBranch": "main",
   "sourceBranchLabel": "main",
   "sourceCommit": "",
   "sourceDirty": true,
-  "sourceCommitMessage": "Omega Gold Standard 2.0 — publish BoJack, Umamusume, Shadowverse, creator and studio research nodes",
+  "sourceCommitMessage": "Omega Gold Standard 2.0 — complete source citations on creator and studio nodes",
   "assetHashAlgorithm": "Cloudflare Pages BLAKE3-derived 32-hex asset key (base64 bytes + file extension)",
   "assetCount": 361,
   "files": [
@@ -516,7 +516,7 @@
     },
     {
       "path": "nodes/cygames-inc",
-      "cloudflareHash": "ad0701be588772a4e29820037161d34b"
+      "cloudflareHash": "b3b9c5cf82a3453c549f1578c8e70b81"
     },
     {
       "path": "nodes/damian-wayne-robin.html",
@@ -736,7 +736,7 @@
     },
     {
       "path": "nodes/raphael-bob-waksberg",
-      "cloudflareHash": "5678c31603d6fcf90161d89e3194704a"
+      "cloudflareHash": "b00970baa9a3a28d50dff4d234c99b1b"
     },
     {
       "path": "nodes/relevo.html",
@@ -784,7 +784,7 @@
     },
     {
       "path": "nodes/shadowverse-worlds-beyond",
-      "cloudflareHash": "16cc840f3ca3f84913371d26bc1c73f0"
+      "cloudflareHash": "eed5e91bebbf9cbbb54338f69b7c17ef"
     },
     {
       "path": "nodes/shadowverse-worlds-beyond-winterfest-wonders",
