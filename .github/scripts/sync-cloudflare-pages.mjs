@@ -66,31 +66,33 @@ async function fetchOne(entry) {
       if (finalUrl.hostname !== base.hostname) throw new Error(relativePath + ": cross-host redirect to " + response.url);
       const bytes = Buffer.from(await response.arrayBuffer());
 
-      if (rule && Number(rule.status) === 301) {
-        const expectedTarget = rule.to;
-        if (finalUrl.pathname !== expectedTarget && finalUrl.pathname !== (expectedTarget === "/" ? "/" : expectedTarget + "/")) {
-          throw new Error(relativePath + ": redirect landed at " + finalUrl.pathname + ", expected " + expectedTarget);
+      const explicit301 = rule && Number(rule.status) === 301;
+      const implicitRedirect = finalUrl.pathname !== url.pathname;
+      if (explicit301 || implicitRedirect) {
+        const target = explicit301 ? rule.to : finalUrl.pathname;
+        if (explicit301 && finalUrl.pathname !== target && finalUrl.pathname !== (target === "/" ? "/" : target + "/")) {
+          throw new Error(relativePath + ": redirect landed at " + finalUrl.pathname + ", expected " + target);
         }
-        const targetFile = targetFileFor(rule);
+        const targetFile = targetFileFor({ to: target });
         const targetStage = path.join(stage, targetFile);
         await mkdir(path.dirname(targetStage), { recursive: true });
         await writeFile(targetStage, bytes);
         if (relativePath !== "index.html") {
           const aliasStage = path.join(stage, relativePath);
           await mkdir(path.dirname(aliasStage), { recursive: true });
-          await writeFile(aliasStage, redirectStub(rule.to));
+          await writeFile(aliasStage, redirectStub(target));
         }
         routeAliases.push({
           from: relativePath,
-          to: rule.to,
+          to: target,
           targetFile,
           cloudflareAssetHash: entry.cloudflareHash,
-          responseSha256: createHash("sha256").update(bytes).digest("hex")
+          responseSha256: createHash("sha256").update(bytes).digest("hex"),
+          inferred: !explicit301
         });
         return;
       }
 
-      if (finalUrl.pathname !== url.pathname) throw new Error(relativePath + ": unexpected redirect to " + response.url);
       const extension = path.extname(relativePath).slice(1);
       const actualHash = (await createBLAKE3().then(h =>
         h.init().update(bytes.toString("base64")).update(extension).digest("hex")
