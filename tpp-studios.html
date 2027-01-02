@@ -60,7 +60,7 @@ main{min-height:55vh}.breadcrumb{padding:1.1rem var(--gutter) 0;color:var(--mute
     <span class="section-index">BOOKS / GAMES / MUSIC</span>
   </div>
   <div class="catalogue-tools">
-    <div class="catalogue-search"><label for="project-query">Search TPP Studios</label><input id="project-query" type="search" placeholder="Search projects by name or subject…" autocomplete="off" spellcheck="false"></div>
+    <form class="catalogue-search" id="project-search-form" role="search" action="/tpp-studios.html" method="get"><label for="project-query">Search TPP Studios</label><input id="project-query" name="q" type="search" placeholder="Search projects by name or subject…" autocomplete="off" spellcheck="false"></form>
     <div class="filter-list" role="group" aria-label="Filter TPP Studios projects by category">
       <button type="button" data-project-filter="all" aria-pressed="true">All projects</button>
       <button type="button" data-project-filter="books" aria-pressed="false">Books</button>
@@ -128,6 +128,9 @@ main{min-height:55vh}.breadcrumb{padding:1.1rem var(--gutter) 0;color:var(--mute
     });
   }
   const input=document.getElementById('project-query');
+  const form=document.getElementById('project-search-form');
+  const params=new URLSearchParams(location.search);
+  if(input&&params.has('q'))input.value=params.get('q')||'';
   const buttons=[...document.querySelectorAll('[data-project-filter]')];
   const cards=[...document.querySelectorAll('[data-project-card]')];
   const count=document.getElementById('project-count');
@@ -152,6 +155,7 @@ main{min-height:55vh}.breadcrumb{padding:1.1rem var(--gutter) 0;color:var(--mute
     run();
   }));
   input?.addEventListener('input',run);
+  form?.addEventListener('submit',event=>{event.preventDefault();run();});
   run();
 })();
 </script>
