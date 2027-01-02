@@ -1,19 +1,24 @@
 import { createHash } from "node:crypto";
 import { createBLAKE3 } from "hash-wasm";
-import { copyFile, mkdir, mkdtemp, readdir, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 
-const manifest = JSON.parse(await (await import("node:fs/promises")).readFile(".github/cloudflare-pages-deployment-manifest.json", "utf8"));
+const manifest = JSON.parse(await readFile(".github/cloudflare-pages-deployment-manifest.json", "utf8"));
 if (!Array.isArray(manifest.files) || manifest.files.length !== manifest.assetCount) throw new Error("Invalid manifest.");
 const base = new URL(manifest.deploymentUrl + "/");
 if (base.protocol !== "https:" || !base.hostname.endsWith(".theprobablyproject.pages.dev")) throw new Error("Unexpected Cloudflare host.");
 const root = process.cwd();
 const stage = await mkdtemp(path.join(os.tmpdir(), "tpp-cloudflare-pages-"));
 const manifestPaths = new Set(manifest.files.map(item => item.path));
-const results = [];
-const sha256 = Object.create(null);
-let removed = 0;
+const redirectRules = Array.isArray(manifest.redirects) ? manifest.redirects : [];
+const redirectByFrom = new Map();
+for (const rule of redirectRules) {
+  if (rule.from && rule.to) redirectByFrom.set(safePath(rule.from.startsWith("/") ? rule.from.slice(1) : rule.from), rule);
+}
+const routeAliases = [];
+const rewriteAliases = [];
+let directAssetCount = 0;
 
 function safePath(value) {
   if (typeof value !== "string" || !value || value.startsWith("/") ||
@@ -23,8 +28,31 @@ function safePath(value) {
   }
   return value;
 }
+function targetFileFor(rule) {
+  const target = rule.to;
+  const relative = target === "/" ? "" : safePath(target.startsWith("/") ? target.slice(1) : target);
+  if (!relative) return "index.html";
+  return path.extname(relative) ? relative : path.join(relative, "index.html");
+}
+function redirectStub(target) {
+  const canonical = target === "/" ? "/" : (target.endsWith("/") ? target : target + "/");
+  const htmlTarget = canonical.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
+  const jsTarget = JSON.stringify(canonical);
+  return Buffer.from(
+    '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width,initial-scale=1">' +
+    '<meta http-equiv="refresh" content="0;url=' + htmlTarget + '">' +
+    '<link rel="canonical" href="' + htmlTarget + '">' +
+    '<title>Redirecting — The Probably Project</title>' +
+    '<script>location.replace(' + jsTarget + ')</script></head><body>' +
+    '<p>Moved to <a href="' + htmlTarget + '">' + htmlTarget + '</a>.</p>' +
+    '</body></html>\n'
+  );
+}
 async function fetchOne(entry) {
   const relativePath = safePath(entry.path);
+  const rule = redirectByFrom.get(relativePath);
+  if (rule && Number(rule.status) === 200) return;
   const url = new URL(relativePath.split("/").map(encodeURIComponent).join("/"), base);
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt++) {
@@ -35,10 +63,34 @@ async function fetchOne(entry) {
       });
       if (response.status !== 200) throw new Error(relativePath + ": HTTP " + response.status);
       const finalUrl = new URL(response.url);
-      if (finalUrl.hostname !== base.hostname) {
-        throw new Error(relativePath + ": unexpected redirect to " + response.url);
-      }
+      if (finalUrl.hostname !== base.hostname) throw new Error(relativePath + ": cross-host redirect to " + response.url);
       const bytes = Buffer.from(await response.arrayBuffer());
+
+      if (rule && Number(rule.status) === 301) {
+        const expectedTarget = rule.to;
+        if (finalUrl.pathname !== expectedTarget && finalUrl.pathname !== (expectedTarget === "/" ? "/" : expectedTarget + "/")) {
+          throw new Error(relativePath + ": redirect landed at " + finalUrl.pathname + ", expected " + expectedTarget);
+        }
+        const targetFile = targetFileFor(rule);
+        const targetStage = path.join(stage, targetFile);
+        await mkdir(path.dirname(targetStage), { recursive: true });
+        await writeFile(targetStage, bytes);
+        if (relativePath !== "index.html") {
+          const aliasStage = path.join(stage, relativePath);
+          await mkdir(path.dirname(aliasStage), { recursive: true });
+          await writeFile(aliasStage, redirectStub(rule.to));
+        }
+        routeAliases.push({
+          from: relativePath,
+          to: rule.to,
+          targetFile,
+          cloudflareAssetHash: entry.cloudflareHash,
+          responseSha256: createHash("sha256").update(bytes).digest("hex")
+        });
+        return;
+      }
+
+      if (finalUrl.pathname !== url.pathname) throw new Error(relativePath + ": unexpected redirect to " + response.url);
       const extension = path.extname(relativePath).slice(1);
       const actualHash = (await createBLAKE3().then(h =>
         h.init().update(bytes.toString("base64")).update(extension).digest("hex")
@@ -49,7 +101,8 @@ async function fetchOne(entry) {
       const staged = path.join(stage, relativePath);
       await mkdir(path.dirname(staged), { recursive: true });
       await writeFile(staged, bytes);
-      return { path: relativePath, bytes: bytes.length, sha256: createHash("sha256").update(bytes).digest("hex") };
+      directAssetCount++;
+      return;
     } catch (error) {
       lastError = error;
       if (attempt < 3 && /HTTP 5\d\d|fetch failed|ECONNRESET|ETIMEDOUT/i.test(String(error))) {
@@ -62,60 +115,99 @@ async function fetchOne(entry) {
   throw lastError;
 }
 
-async function pruneNonManifest(directory, relativeDirectory) {
+async function pruneNonManifest(directory, relativeDirectory, expectedPaths) {
   const entries = await readdir(directory, { withFileTypes: true });
   for (const entry of entries) {
     const relativePath = relativeDirectory ? relativeDirectory + "/" + entry.name : entry.name;
     if (relativePath === ".git" || relativePath === "node_modules") continue;
     const fullPath = path.join(directory, entry.name);
     if (entry.isDirectory()) {
-      await pruneNonManifest(fullPath, relativePath);
+      await pruneNonManifest(fullPath, relativePath, expectedPaths);
       const remaining = await readdir(fullPath);
-      if (remaining.length === 0) await rm(fullPath, { recursive: true, force: true });
-    } else if (!manifestPaths.has(relativePath)) {
-      await rm(fullPath, { force: true });
-      removed++;
+      if (remaining.length === 0) await rm(fullPath, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 });
+    } else if (!expectedPaths.has(relativePath)) {
+      await rm(fullPath, { force: true, maxRetries: 10, retryDelay: 100 });
     }
   }
+}
+async function walkFiles(directory, relativeDirectory) {
+  const output = [];
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const relativePath = relativeDirectory ? relativeDirectory + "/" + entry.name : entry.name;
+    const fullPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) output.push(...await walkFiles(fullPath, relativePath));
+    else if (entry.isFile()) output.push(relativePath);
+  }
+  return output;
 }
 
 try {
   const queue = [...manifest.files];
   const workers = Array.from({ length: 8 }, async () => {
-    while (queue.length) results.push(await fetchOne(queue.shift()));
+    while (queue.length) await fetchOne(queue.shift());
   });
   await Promise.all(workers);
-  if (results.length !== manifest.assetCount) throw new Error("Incomplete download: " + results.length + "/" + manifest.assetCount);
 
-  // No repository file is changed until every immutable Cloudflare asset hash has passed.
-  for (const result of results) {
-    const destination = path.join(root, result.path);
-    await mkdir(path.dirname(destination), { recursive: true });
-    await copyFile(path.join(stage, result.path), destination);
-    sha256[result.path] = result.sha256;
+  for (const rule of redirectRules.filter(item => Number(item.status) === 200)) {
+    const source = safePath(rule.from.startsWith("/") ? rule.from.slice(1) : rule.from);
+    const target = safePath(rule.to.startsWith("/") ? rule.to.slice(1) : rule.to);
+    const targetStage = path.join(stage, target);
+    const sourceStage = path.join(stage, source);
+    const bytes = await readFile(targetStage);
+    await mkdir(path.dirname(sourceStage), { recursive: true });
+    await writeFile(sourceStage, bytes);
+    rewriteAliases.push({ from: source, to: target });
   }
 
-  // Exact public file-set match. The pre-sync tree is preserved on a separate Git branch and in Git history.
-  await pruneNonManifest(root, "");
+  const expectedPaths = new Set(manifestPaths);
+  for (const alias of routeAliases) expectedPaths.add(alias.targetFile);
+  for (const alias of rewriteAliases) expectedPaths.add(alias.from);
+
+  const stagedFiles = await walkFiles(stage, "");
+  if (stagedFiles.length !== expectedPaths.size) {
+    throw new Error("Final staged file count mismatch: " + stagedFiles.length + " files, expected " + expectedPaths.size);
+  }
+  const sha256 = Object.create(null);
+  let totalBytes = 0;
+  for (const relativePath of stagedFiles) {
+    const source = path.join(stage, relativePath);
+    const bytes = await readFile(source);
+    const destination = path.join(root, relativePath);
+    await mkdir(path.dirname(destination), { recursive: true });
+    await copyFile(source, destination);
+    sha256[relativePath] = createHash("sha256").update(bytes).digest("hex");
+    totalBytes += bytes.length;
+  }
+
+  await pruneNonManifest(root, "", expectedPaths);
 
   const temp = process.env.RUNNER_TEMP || os.tmpdir();
-  await writeFile(path.join(temp, "cloudflare-pages-sync-paths.txt"), manifest.files.map(item => item.path).join("\n") + "\n");
+  await writeFile(path.join(temp, "cloudflare-pages-sync-paths.txt"), [...expectedPaths].sort().join("\n") + "\n");
   await writeFile(path.join(temp, "cloudflare-pages-sync-result.json"), JSON.stringify({
     deploymentId: manifest.deploymentId,
     deploymentUrl: manifest.deploymentUrl,
     assetCount: manifest.assetCount,
+    finalFileCount: expectedPaths.size,
+    directAssetCount,
+    redirectAliasCount: routeAliases.length,
+    rewriteAliasCount: rewriteAliases.length,
+    totalBytes,
+    routeAliases,
+    rewriteAliases,
     sha256
   }));
   console.log(JSON.stringify({
-    status: "VERIFIED",
+    status: "STAGED_AND_VERIFIED",
     deploymentId: manifest.deploymentId,
-    deploymentUrl: manifest.deploymentUrl,
-    assetsDownloadedAndHashVerified: results.length,
-    mirrorOnlyFilesRemovedFromMain: removed,
-    deletionsFromGitHistory: 0,
+    cloudflareAssets: manifest.assetCount,
+    directAssetsBLAKE3Verified: directAssetCount,
+    redirectRoutesRecreated: routeAliases.length,
+    rewriteRoutesRecreated: rewriteAliases.length,
+    finalGitHubPagesFiles: expectedPaths.size,
     sourceCommit: manifest.sourceCommit,
     sourceDirty: manifest.sourceDirty
   }, null, 2));
 } finally {
-  try { await rm(stage, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 }); } catch (error) { console.warn("Temporary staging cleanup deferred to the runner: " + String(error)); }
+  try { await rm(stage, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 }); }
+  catch (error) { console.warn("Temporary staging cleanup deferred to the runner: " + String(error)); }
 }
