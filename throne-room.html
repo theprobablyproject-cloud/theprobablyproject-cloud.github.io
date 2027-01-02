@@ -308,7 +308,7 @@
     else status.textContent = "Showing " + visible + " " + (visible === 1 ? "resource" : "resources") + " in the Throne Room.";
   }
   filters.forEach(button => button.addEventListener("click", () => {
-    activeFilter = button.dataset.filter === "all" ? "" : (button.dataset.filter || "");
+    activeFilter = button.dataset.filter || "";
     filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
     render();
   }));
